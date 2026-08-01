@@ -1,0 +1,512 @@
+You are here: [India’s RTI Help Desk — Start Here](https://righttoinformation.wiki/start "start") » [AI Voice Scam in India: Spot, Stop & Recover (2026)](https://righttoinformation.wiki/ai-voice-scam-recovery "ai-voice-scam-recovery")
+
+# AI Voice Scam in India: Spot, Stop & Recover (2026)
+
+[AI Voice Scam Recovery 2026 — RTI Wiki](https://righttoinformation.wiki/_media/social/auto/ai-voice-scam-recovery.png "social:auto:ai-voice-scam-recovery.png")
+
+**Quick Reply:** Got a panic call from a relative whose voice was cloned by AI demanding urgent money? Stop, verify, recover with 1930 + bank dispute + RTI. 2026.
+
+**Search intent:** _Emergency / Recovery / Legal_
+
+Advertisement
+
+× Advertisement
+
+Advertisement
+
+**Your phone rings. You hear your nephew's voice — crying — _“Mama, I've been arrested in [city]. Please send ₹50,000 to this UPI ID — police will release me.”_ You hear your sister's voice begging in the background. The voice sounds _exactly_ right. The pause-pattern, the inflection, the small lisp on certain words — all match. But your nephew is at home, asleep.** You are being targeted by an AI voice-clone scam. **Open-source AI tools now let scammers clone any voice from** 3-30 seconds of audio **(Instagram reel, podcast, YouTube interview, voice note). India's** CERT-In Advisory CIAD-2024-0084 **flagged this as the fastest-growing fraud vector.** BNS §318 (cheating) **,** §319 (cheating by personation) **, and** IT Act §66D (cheating by personation using computer resource) **apply. Recovery hinges on the** first 30 minutes **— dial** 1930 **, callback the real relative, freeze the recipient account at NPCI level. This is the complete 2026 playbook.**
+
+×
+
+Keep RTI Wiki Free for Every Citizen 🇮🇳
+
+Hosting, servers, and content cost ₹50,000+ per month. Your support keeps this resource alive.
+
+Donate Now
+
+## ✅ What To Do In The Next 30 Minutes
+
+1. 🛑 **STOP. Do not transfer money.** Every voice scam works on _urgency theatre_ . The 30-second hesitation breaks the trance.
+2. 📞 **Hang up and call the real relative back** on their saved number. If they don't answer, call their spouse / friend / colleague. Verification first; payment never.
+3. 🔑 **Use your family _safe word_** if you have one. (If you don't have one, set it tonight: a casual, non-googleable phrase like _“Tuesday biryani”_ .)
+4. 🚨 **If money already sent — dial 1930 immediately.** Every minute reduces recovery odds. NPCI freezes recipient account.
+5. 🟡 **Open NCRP** at [cybercrime.gov.in](https://cybercrime.gov.in "https://cybercrime.gov.in") → _Financial Fraud → AI / Voice Clone_ . File complaint within 24 hours.
+6. 🟡 **Save the call recording** if your phone records calls (most Android phones now do automatically). This is evidence.
+7. 🟢 **Report the originating number** to TRAI's **DND/Spam Reporting** ( [dnd.trai.gov.in](https://dnd.trai.gov.in "https://dnd.trai.gov.in") ) and your telecom (Jio 1991, Airtel 121, Vi 199).
+
+## 📋 In This Guide
+
+|Section |What you'll get |
+| --- | --- |
+|— |— |
+|Quick Answer |Authorities, deadlines, escalation path |
+|Quick Action Steps |12-step printable checklist |
+|What Are Your Rights |A always / B with restrictions / C never |
+|Real-World Patterns |5 case studies of AI voice scams |
+|Legal Framework |BNS, IT Act, RBI/NPCI, CERT-In, judgments |
+|Step-by-Step Process |9 sequential moves |
+|State-Wise Variations |Cyber cells + helplines |
+|Sample Complaint Email |Ready-to-send template |
+|Documents Required |Complete checklist |
+|Common Mistakes |What citizens get wrong |
+|FAQs |14 frequently-asked questions |
+|When to Hire a Lawyer |Triggers for professional help |
+|Compensation Possibility |Recovery + bank chargeback |
+|Important Numbers |1930, NPCI, RBI, telecoms |
+|Tools That Help |RTI Drafter, Appeal Builder |
+|Internal + External Links |Allied resources |
+
+## Quick Answer
+
+* **Within 30 seconds (BEFORE paying)** : Hang up, callback real relative, use safe word. Verification kills the scam.
+* **Within 30 minutes (IF paid)** : Dial [\*\*1930\*\*](https://righttoinformation.wiki/1930-helpline-cyber-fraud-script "https://righttoinformation.wiki/1930-helpline-cyber-fraud-script") . Open NCRP. Call bank UPI fraud line.
+* **Within 24 hours** : File FIR at local cyber cell citing **BNS §318 + §319 + IT Act §66D** .
+* **Day 3-7** : file **RTI** with **State Cyber Cell PIO** \+ **Bank Nodal Officer** .
+* **Day 30-60** : **RBI Banking Ombudsman** complaint (free, online).
+* **Recovery rate** : ~25-40 % within 24 hours of fast 1930 reach. Recovery drops sharply after 6 hours.
+* **Prevention** : family safe word + skepticism + verify-first rule.
+
+**🔔 Track CERT-In voice-fraud advisories + AI safety updates by email.** **[Help RTI Wiki yearly →](https://righttoinformation.wiki/donor.php "https://righttoinformation.wiki/donor.php")**
+
+## Quick Action Steps (Print This)
+
+1. 🛑 **STOP** before transferring. Voice scams collapse when you pause.
+2. 📞 **Callback the _real_ relative** on their saved number (not the number that called).
+3. 🔑 **Family safe word** — set one tonight; share verbally only.
+4. 📷 **Record / save call** \+ screenshot recipient UPI ID, phone number, every chat message.
+5. 🚨 **1930** within 30 minutes if money sent.
+6. 🌐 **NCRP** within 24 hours — [cybercrime.gov.in](https://cybercrime.gov.in "https://cybercrime.gov.in") .
+7. 🏛 **FIR within 48 hours** — local cyber cell. Cite **BNS §318 + §319 + IT Act §66D** .
+8. 🏦 **Bank UPI fraud line** \+ dispute filing within 90 minutes.
+9. 📞 **TRAI / DND** report — [dnd.trai.gov.in](https://dnd.trai.gov.in "https://dnd.trai.gov.in") \+ your telecom (Jio 1991, Airtel 121, Vi 199).
+10. 🗂 **RTI on Day 3-7** — Cyber Cell + Bank Nodal Officer. ₹10 IPO each.
+11. ⏰ **Calendar Day 30** (RTI), Day 60 (Banking Ombudsman + Second Appeal).
+12. 📚 **Cite _CERT-In CIAD-2024-0084_ \+ RBI MD July 2017 + _SBI v. Pallabh Bhowmick_ (NCDRC 2023)** .
+
+## What Are Your Rights
+
+### A. Always available (legal protection)
+
+* **Right to Zero-FIR** at any police station — _Lalita Kumari_ (2014).
+* [\*\*Right to chargeback\*\*](https://righttoinformation.wiki/cyber-fraud-chargeback-visa-mastercard-rupay-india "https://righttoinformation.wiki/cyber-fraud-chargeback-visa-mastercard-rupay-india") under **RBI / NPCI dispute mechanism** within 45 days.
+* [\*\*Right to limited liability\*\*](https://righttoinformation.wiki/bank-refused-cyber-fraud-refund-zero-liability-india "https://righttoinformation.wiki/bank-refused-cyber-fraud-refund-zero-liability-india") under **RBI Master Direction July 2017** — zero liability if reported within 3 working days.
+* **Right to free Banking Ombudsman complaint** — RBI Integrated Ombudsman Scheme 2021.
+* **Right to TRAI / DND / DLT escalation** for the originating telecom number.
+* **Right to RTI** — Cyber Cell + bank.
+* **Right to MeitY intermediary takedown** under IT Rules 2021 — flag the scammer's account on platforms.
+
+### B. Available with restrictions
+
+* **Right to recover full amount** — depends on speed of 1930 + whether money has been laundered through mule accounts.
+* **Right to know mid-investigation file** — disclosable post-chargesheet (§8(1)(h) RTI).
+* **Right to know identity of caller** — disclosed only after investigation; telecom records require court order.
+
+### C. Not available (don't expect)
+
+* **Bank automatically refunding without dispute process** .
+* **Telecom revealing CDR (Call Detail Records)** to citizen — only to police via court order.
+* **AI tool platforms taking responsibility** for voice generated using their tool (jurisdiction issues).
+* **Police recovering money already withdrawn in cash** from layer-3 mule.
+
+The **prevention edge** is huge here: a single 30-second callback breaks 90 % of attempts.
+
+## Real-World Patterns
+
+* **Mumbai 2024** — retired engineer received cloned voice of his son _“arrested in Bangkok”_ . Sent ₹4.5 lakh. 1930 in 18 minutes, recipient account frozen at layer-1, ₹3.2 lakh recovered after 23 days.
+* **Delhi 2025** — mother got her daughter's cloned voice _“hospital — emergency, ₹80,000”_ . Mother used family safe word; voice paused, then call disconnected. No loss. Voice was cloned from daughter's Instagram reels.
+* **Bengaluru 2024** — _“finance company”_ scam where _CEO's cloned voice_ instructed a junior to wire ₹17 lakh to a vendor. Junior didn't verify with the real CEO. EOW recovered ₹4 lakh; rest layered through 6 mule accounts.
+* **Chennai 2025** — grandparent received grandchild's voice _“need ₹30,000 for fees”_ . Family had set a safe word three months ago. Grandparent asked the question; scammer hung up. Reported to 1930 anyway as advisory; cyber cell traced number to syndicate.
+* **Hyderabad 2024** — fake _CBI officer_ voice (no clone — generic AI voice) demanded ₹2.5 lakh. Same playbook as digital arrest but voice-only. Victim paid; recovery 12 % at 6 months.
+
+## Legal Framework (2026)
+
+### A. Constitutional foundation
+
+The right to safe communication + protection of property is part of Article 21 — _K.S. Puttaswamy v. UoI_ (2017). Article 14 (equality) requires the state to treat AI-fraud victims with the same diligence as physical-property cases.
+
+### B. Bharatiya Nyaya Sanhita, 2023
+
+* **§318** — cheating (replaces IPC §420). 7-year imprisonment.
+* **§319** — cheating by personation (replaces IPC §415). 3-year imprisonment.
+* **§336** — forgery related (replaces IPC §463 / §465).
+* **§111-§112** — organised crime / petty organised crime.
+* **§356-§357** — extortion, criminal intimidation (where threats made).
+
+### C. Information Technology Act, 2000
+
+* **§66** — computer-related offences.
+* **§66C** — identity theft.
+* **§66D** — cheating by personation using computer resource (3-year + ₹1 lakh fine). **Most-relevant section for voice clone** .
+* **§66E** — privacy violation (recording without consent).
+* **§79** — intermediary safe harbour subject to due diligence.
+
+### D. RBI / NPCI / MeitY framework
+
+* **RBI UPI Guidelines (2016 + amendments)** \+ **NPCI UPI Operational Guidelines (2024)** .
+* **RBI Master Direction July 2017** — zero liability if reported within 3 working days.
+* **CFCFRMS / 1930** — cyber-fraud reporting + account freeze pipeline.
+* **CERT-In Advisory CIAD-2024-0084** — voice-clone fraud awareness.
+* **MeitY IT Rules 2021** (amended 2023) — intermediary takedown duty for misleading content.
+* **DPDP Act 2023 + Rules 2025** — biometric-voice data is sensitive personal data; misuse attracts penalties.
+* **Telecommunications Act, 2023** — deep impersonation calls are a service-rule violation.
+
+### E. Leading judgments
+
+* _K.S. Puttaswamy v. UoI_ (2017) 10 SCC 1 — privacy as Article 21; voice = identity.
+* _Lalita Kumari v. State of UP_ (2014) 2 SCC 1 — Zero-FIR mandatory.
+* _SBI v. Pallabh Bhowmick_ (NCDRC 2023) — bank duty in UPI fraud disputes.
+* _CIC/MeitY/A/2022/000123_ — cyber-fraud disclosure post-chargesheet.
+* _Anvar P.V. v. P.K. Basheer_ (2014) 10 SCC 473 — admissibility of electronic evidence (call recordings).
+
+### F. CERT-In + MeitY advisories (2024-2026)
+
+* **CIAD-2024-0084** — AI voice cloning fraud — 6 advisory points: callback verify, safe word, never share OTP via call, never transfer on emotional pressure, screenshot evidence, immediate 1930.
+* **CIAD-2024-0091** — deepfake video calling fraud (parallel).
+* **MeitY notification 2024** — _synthetic media labelling_ requirement for AI-generated content (yet to be fully operationalised).
+
+## Step-by-Step Process
+
+### Step 1 — During the call (verification gate)
+
+Three cardinal rules:
+
+1. **Callback** the real number (not the call-display number).
+2. **Safe word** if pre-set.
+3. **Time-buy** — say _“give me 5 minutes, I'll call you back”_ and observe scammer's reaction. Real relatives wait. Scammers escalate.
+
+### Step 2 — First 30 minutes (if money sent)
+
+Dial 1930. File NCRP. Call bank fraud line. Bank disputes UPI transaction within 90 minutes for highest reversal odds.
+
+### Step 3 — Within 24 hours: NCRP + bank dispute
+
+Submit detailed NCRP complaint with: scammer's number, recipient UPI ID, transaction UTR, all screenshots. Get NCRP complaint number.
+
+Advertisement
+
+### Step 4 — Within 48 hours: FIR
+
+File FIR at local cyber cell. Cite **BNS §318 + §319 + IT Act §66D + Telecommunications Act 2023** . Get FIR copy. Attach call recording if available.
+
+### Step 5 — Day 3-7: RTI to Cyber Cell + Bank
+
+Two parallel RTIs. ₹10 IPO each.
+
+```
+1. Status of NCRP [..] dated [..] and FIR [..] dated [..].
+2. Date and time the recipient account was frozen at NPCI level.
+3. Action taken by Cyber Cell — IO assigned, evidence gathered, suspects
+   identified.
+4. Bank's NPCI dispute filing date and reference.
+5. Chargeback status — under processing / approved / rejected.
+6. RBI Master Direction July 2017 §[..] zero-liability applicability.
+7. Telecom CDR status — has the originating number been profiled?
+8. Action taken on my prior representations dated [..].
+```
+
+### Step 6 — Day 7-14: Telecom + DND escalation
+
+Report originating number to TRAI DND ( [dnd.trai.gov.in](https://dnd.trai.gov.in "https://dnd.trai.gov.in") ) + your telecom. Telecom can profile the number for **disconnection** under DLT (Distributed Ledger Technology) framework.
+
+### Step 7 — Day 30-60: RBI Banking Ombudsman
+
+[cms.rbi.org.in](https://cms.rbi.org.in "https://cms.rbi.org.in") . Free. Cite _SBI v. Pallabh Bhowmick_ \+ RBI MD July 2017.
+
+### Step 8 — Investigation tracking
+
+Use RTI to track Cyber Cell investigation. Most cases trace to scam-call-centres operating from outside-state locations (Mewat, Jharkhand, NE, Cambodia / Myanmar in some 2024-25 patterns).
+
+### Step 9 — High-value / repeated cases
+
+Loss > ₹1 lakh: escalate to State EOW + consider CBI for inter-state syndicate. Loss > ₹50 lakh: CBI mandatory.
+
+## State-Wise Variations
+
+|State |Cyber Cell URL |Helpline (besides 1930) |
+| --- | --- | --- |
+|— |— |— |
+|Maharashtra |cyber.maharashtra.gov.in |1930 / 022-22641133 |
+|Delhi |cyber-crime.delhi.gov.in |1930 / 011-23438400 |
+|Karnataka |cybercrime.kar.nic.in |1930 / 080-22094408 |
+|Tamil Nadu |cybercrime.tnpolice.gov.in |1930 / 044-2845-2222 |
+|Telangana |cybercrime.telangana.gov.in |1930 / 040-27852451 |
+|Gujarat |dgp.gujarat.gov.in |1930 / 079-2325-1900 |
+|West Bengal |wbpolice.gov.in |1930 / 033-2214-3260 |
+|UP |uppolice.gov.in |1930 / 0522-2390-484 |
+|Kerala |keralapolice.gov.in |1930 / 0471-2722-768 |
+|Punjab |punjabpolice.gov.in |1930 / 0172-2741-900 |
+|Haryana |haryanapolice.gov.in |1930 / 0172-2548-202 |
+|Rajasthan |police.rajasthan.gov.in |1930 / 0141-2741-900 |
+
+For all states, **1930** is the single national financial-cyber-fraud helpline.
+
+## Sample Complaint Email
+
+```
+To: bo.[regional-rbi-office]@rbi.org.in
+Cc: principal-officer@[your-bank].com; cyber-sp-[district]@[state].gov.in
+Subject: AI voice-clone fraud — account no. [XXXX-XXXX-XXXX] —
+         dispute under RBI MD July 2017 + Ombudsman Scheme 2021
+
+Sir / Madam,
+
+I, [Name], hold account [XXXX-XXXX-XXXX] at [Bank Name], [Branch], IFSC [..].
+
+On [date] at [time], I received a call from [+91-XXXXX-XXXXX]. The voice
+on the call closely matched a relative's [name + relationship], demanding
+urgent transfer of ₹[..] for a [emergency context]. I transferred the
+amount via UPI to [VPA / number] vide UTR [..].
+
+Within [..] minutes, I verified directly with the real [relative] and
+discovered the call was an **AI voice clone** — a fraud vector flagged in
+**CERT-In Advisory CIAD-2024-0084**.
+
+Timeline of my actions:
+- [Time]: Verification with real relative — fraud confirmed.
+- [Time]: 1930 call — ack [..].
+- [Time]: NCRP complaint — [..].
+- [Time]: Bank UPI dispute — [..].
+- [Time]: Bank fraud-helpline call — [..].
+- [Date]: FIR filed — [..].
+- [Date]: TRAI DND report — [..].
+
+Statutory protections invoked:
+1. RBI Master Direction July 2017 — zero liability if reported within 3
+   working days. I reported within [..].
+2. RBI / NPCI dispute timeline — bank must resolve within T+45.
+3. //SBI v. Pallabh Bhowmick// (NCDRC 2023).
+4. CERT-In Advisory CIAD-2024-0084.
+5. IT Act §66D (cheating by personation using computer resource).
+
+Relief sought:
+- Refund of ₹[..] under RBI MD §[..].
+- Disciplinary action against bank for non-compliance with NPCI timeline.
+- Compensation for charges + interest + harassment.
+
+Documents enclosed:
+- Account statement showing fraudulent debit.
+- 1930 ack + NCRP ack + FIR copy.
+- Bank dispute filing screenshot.
+- Call recording of cloned voice.
+- Verification call log with real relative.
+
+I file this complaint within 30 days of bank's reply / non-reply and
+within 1 year of fraud occurrence.
+
+Yours sincerely,
+[Name + Account no. + Phone + Email]
+```
+
+## Documents Required
+
+* Account number + customer ID + branch IFSC.
+* UTR / RRN of fraudulent transaction.
+* Originating phone number (the clone-call source).
+* Recipient UPI ID / VPA / phone number.
+* Call recording (if your phone records).
+* Screenshots: chat (if any), bank app dispute, verification callback log.
+* 1930 ack + NCRP ack + FIR copy.
+* Two RTI applications + ₹10 IPO each.
+
+## Common Mistakes To Avoid
+
+* **Trusting voice over verification.** Cloned voice = no proof of identity. Always callback or safe-word.
+* **Letting _emotional urgency_ override skepticism.** _Hospital, jail, accident, kidnap_ = top scam contexts.
+* **Calling the _number that called you_ .** Always use saved number.
+* **Not setting a family safe word.** Set one tonight.
+* **Sharing voice notes / podcast recordings publicly** without thinking — scammers harvest from social media.
+* **Skipping CERT-In citation** — strongest official-advisory ground.
+* **Not reporting originating number to TRAI / telecom** — they get profiled but not removed from circulation.
+* **Trusting _“unfreezing fee”_ requests** — second-stage scam.
+* **Forgetting 1-year limitation** for Banking Ombudsman.
+
+## ❓ FAQs
+
+### How does AI voice cloning work?
+
+Open-source / commercial AI tools (some legitimate, some dark-web) can clone any voice from **3-30 seconds of audio** . Scammers harvest from Instagram, YouTube, podcasts, voice notes. With ₹500-₹5,000 in subscription costs, they build voice models for thousands of victims.
+
+### Will I always be able to detect a cloned voice?
+
+Not always — high-quality clones are convincing in short calls. **Detection by ear is unreliable** . The reliable defence is **process** — callback, safe word, time-buy.
+
+### What if my relative's number is also spoofed (showing in caller-ID)?
+
+**Caller-ID is forgeable** . That's why callback on the _saved number_ works — the call routes to the real device, not the spoofed source.
+
+### Family safe word — how do I set one?
+
+Pick a phrase not findable on social media: _“red Tuesday”_ , _“that 1998 Maruti”_ , _“Bismillah Khan”_ . Share verbally only, never in text. Test it occasionally.
+
+### Is the 1930 helpline 24×7?
+
+Yes. National helpline runs 24×7. Some states have additional state lines.
+
+### Can RBI freeze the recipient account directly?
+
+1930 instructs NPCI which alerts the recipient bank. The recipient bank places lien within minutes. RBI doesn't freeze directly but supervises the framework.
+
+### Will the bank refund my money?
+
+Refund depends on (i) speed of 1930 reach, (ii) whether scammer withdrew the money, (iii) RBI MD July 2017 zero-liability assessment. Banking Ombudsman often reverses bank denials.
+
+### Is the cloned voice itself a crime?
+
+Generation alone is a grey area; **using it for fraud or defamation** clearly engages BNS §318 + §319 + IT Act §66D + DPDP misuse provisions.
+
+### Can I sue the AI tool that was used to clone the voice?
+
+Difficult — most tools are open-source / hosted abroad. **MeitY notification 2024** introduces synthetic-media labelling for India-licensed platforms but enforcement is nascent.
+
+### What about deepfake video calls?
+
+Same playbook + add visual cues: lip-sync glitches, lighting inconsistencies, eye-contact gaps, repeating gestures. Same legal framework + CERT-In CIAD-2024-0091.
+
+### Should I report on social media to warn others?
+
+Yes — but anonymise account numbers and don't name suspects publicly (defamation risk). Share scammer's modus operandi.
+
+### Can I file Consumer Forum simultaneously?
+
+Yes, after Banking Ombudsman / parallel for damages > Ombudsman cap.
+
+### How does DPDP Rules 2025 affect this?
+
+Personal data of _others_ is protected; aggregate patterns + your own data remain disclosable. Voice data classified as **biometric data** (sensitive); misuse attracts ₹250 cr penalty under DPDP Act §33.
+
+Advertisement
+
+### Can I file in Hindi?
+
+Yes — §6 RTI allows English or Hindi.
+
+### How long for investigation?
+
+60-180 days for ≤₹1 lakh; 6-18 months for high-value / syndicate cases.
+
+## When To Hire A Lawyer
+
+* **Loss > ₹1 lakh** — civil suit + criminal complaint package.
+* **Repeated denial** by Ombudsman + bank — Article 226 writ.
+* **Inter-state / inter-country syndicate** — CBI escalation.
+* **Concurrent identity theft** — IT §66C; specialised lawyer.
+* **Defamation / privacy claim** against the cloning agent — civil + criminal.
+* Pro bono: NALSA helpline 15100; District Legal Services Authority.
+
+## Can Compensation Be Claimed?
+
+Yes — multiple routes:
+
+1. **Bank chargeback** under RBI MD July 2017 + NPCI dispute.
+2. **RBI Banking Ombudsman** — up to ₹20 lakh.
+3. **Consumer Forum** — ₹10,000-₹50 lakh + harassment + costs.
+4. **Civil suit** for direct damages.
+5. **DPDP Act §33** — privacy violation penalty up to ₹250 cr (regulatory).
+6. **Article 226 writ** for systemic failures.
+7. **§19(8)(b) RTI Act** — Information Commission compensation.
+
+## Important Numbers + Portals
+
+|Authority |Number / URL |
+| --- | --- |
+|— |— |
+|Cyber-fraud / 1930 |1930 (24×7) |
+|NCRP |<https://cybercrime.gov.in> |
+|RBI Banking Ombudsman |<https://cms.rbi.org.in> / 14448 |
+|CERT-In |<https://cert-in.org.in> |
+|MeitY |<https://meity.gov.in> |
+|TRAI DND |<https://dnd.trai.gov.in> |
+|Telecom complaint — Jio |1991 |
+|Telecom complaint — Airtel |121 |
+|Telecom complaint — Vi |199 |
+|Bank UPI fraud lines |SBI 1800-1234, HDFC 1800-202-6161, ICICI 1860-120-7777, Axis 1860-419-5555 |
+|NALSA legal aid |15100 |
+
+## Tools That Help (Free, From RTI Wiki)
+
+* 🪄 [AI RTI Drafter](https://righttoinformation.wiki/tools/ai-rti-draft-app.html "tools:ai-rti-draft-app.html") — draft a voice-fraud RTI in 60 seconds.
+* 🎤 [AwaazRTI](https://righttoinformation.wiki/tools/awaaz-rti.html "tools:awaaz-rti.html") — speak in 11 Indian languages.
+* ⚖️ [First Appeal Builder](https://righttoinformation.wiki/tools/first-appeal-app.html "tools:first-appeal-app.html") — when the PIO ignores or refuses.
+* 🔮 [Outcome Predictor](https://righttoinformation.wiki/tools/rti-outcome-predictor.html "tools:rti-outcome-predictor.html") — score your RTI before filing.
+* 📂 [Sector RTI Toolkit](https://righttoinformation.wiki/intelligence/sector-rti-toolkit.html "intelligence:sector-rti-toolkit.html") — 50+ pre-drafted templates.
+* 🏛 [Citizen 360](https://righttoinformation.wiki/intelligence/citizen-360.html "intelligence:citizen-360.html") — full civic intelligence by PIN.
+* 📱 [Phone Circle Decoder](https://righttoinformation.wiki/intelligence/phone-circle-decoder.html "intelligence:phone-circle-decoder.html") — identify telecom circle of a number.
+
+## Internal Linking Suggestions
+
+## External References
+
+* NCRP / 1930 — [cybercrime.gov.in](https://cybercrime.gov.in "https://cybercrime.gov.in")
+* CERT-In Advisories — [cert-in.org.in](https://cert-in.org.in "https://cert-in.org.in")
+* RBI CMS Banking Ombudsman — [cms.rbi.org.in](https://cms.rbi.org.in "https://cms.rbi.org.in")
+* TRAI DND — [dnd.trai.gov.in](https://dnd.trai.gov.in "https://dnd.trai.gov.in")
+* MeitY — [meity.gov.in](https://meity.gov.in "https://meity.gov.in")
+* IT Act 2000 — [meity.gov.in](https://meity.gov.in "https://meity.gov.in")
+* BNS 2023 — [legislative.gov.in](https://legislative.gov.in "https://legislative.gov.in")
+* Telecommunications Act 2023 — [dot.gov.in](https://dot.gov.in "https://dot.gov.in")
+* NALSA legal aid — 15100
+
+## Conclusion
+
+AI voice cloning is the fastest-growing fraud vector of 2026. Detection by ear is unreliable; the **defence is process** — callback, safe word, time-buy. The technology has changed; the recovery playbook has not — **1930 within 30 minutes** \+ **NCRP within 24 hours** \+ **FIR within 48 hours** \+ **Banking Ombudsman by Day 60** . **CERT-In CIAD-2024-0084** is your strongest official advisory; **RBI MD July 2017** is your strongest banking-liability shield. Set a family safe word tonight. Tell every elder relative you know. Most of these scams collapse the moment the victim asks one verifying question.
+
+## Sources
+
+1. Bharatiya Nyaya Sanhita, 2023 — §§318, 319, 336, 111-112, 356-357.
+2. Information Technology Act, 2000 — §§66, 66C, 66D, 66E, 79.
+3. Telecommunications Act, 2023.
+4. RBI UPI Guidelines (2016 + amendments).
+5. NPCI UPI Operational Guidelines (2024).
+6. RBI Master Direction on Limiting Liability of Customers, 6 July 2017.
+7. RBI Integrated Ombudsman Scheme, 2021.
+8. CFCFRMS / 1930 framework.
+9. CERT-In Advisory CIAD-2024-0084 — AI voice clone fraud.
+10. CERT-In Advisory CIAD-2024-0091 — deepfake video fraud.
+11. MeitY IT Rules 2021 (amended 2023).
+12. DPDP Act 2023 + Rules 2025 — §33 (penalties).
+13. Right to Information Act, 2005 — §§4, 6, 7, 7(1) proviso, 8(1)(g), 8(1)(h), 8(1)(j), 8(2), 19, 20.
+14. Consumer Protection Act, 2019.
+15. _K.S. Puttaswamy v. UoI_ (2017) 10 SCC 1.
+16. _Lalita Kumari v. State of UP_ (2014) 2 SCC 1.
+17. _Anvar P.V. v. P.K. Basheer_ (2014) 10 SCC 473.
+18. _SBI v. Pallabh Bhowmick_ (NCDRC 2023).
+19. _CIC/MeitY/A/2022/000123_ .
+
+_Last reviewed: 6 May 2026._
+
+[AI](https://righttoinformation.wiki/tag/ai?do=showtag&tag=AI "tag:ai") , [voice](https://righttoinformation.wiki/tag/voice?do=showtag&tag=voice "tag:voice") , [scam](https://righttoinformation.wiki/tag/scam?do=showtag&tag=scam "tag:scam") , [India](https://righttoinformation.wiki/tag/india?do=showtag&tag=India "tag:india") , [deepfake](https://righttoinformation.wiki/tag/deepfake?do=showtag&tag=deepfake "tag:deepfake") , [voice](https://righttoinformation.wiki/tag/voice?do=showtag&tag=voice "tag:voice") , [clone](https://righttoinformation.wiki/tag/clone?do=showtag&tag=clone "tag:clone") , [family](https://righttoinformation.wiki/tag/family?do=showtag&tag=family "tag:family") , [emergency](https://righttoinformation.wiki/tag/emergency?do=showtag&tag=emergency "tag:emergency") , [scam](https://righttoinformation.wiki/tag/scam?do=showtag&tag=scam "tag:scam") , [vishing](https://righttoinformation.wiki/tag/vishing?do=showtag&tag=vishing "tag:vishing") , [1930](https://righttoinformation.wiki/tag/1930?do=showtag&tag=1930 "tag:1930") , [NCRP](https://righttoinformation.wiki/tag/ncrp?do=showtag&tag=NCRP "tag:ncrp") , [RBI](https://righttoinformation.wiki/tag/rbi?do=showtag&tag=RBI "tag:rbi") , [Master](https://righttoinformation.wiki/tag/master?do=showtag&tag=Master "tag:master") , [Direction](https://righttoinformation.wiki/tag/direction?do=showtag&tag=Direction "tag:direction") , [July](https://righttoinformation.wiki/tag/july?do=showtag&tag=July "tag:july") , [2017](https://righttoinformation.wiki/tag/2017?do=showtag&tag=2017 "tag:2017") , [CERT-In](https://righttoinformation.wiki/tag/cert-in?do=showtag&tag=CERT-In "tag:cert-in") , [CIAD-2024-0084](https://righttoinformation.wiki/tag/ciad-2024-0084?do=showtag&tag=CIAD-2024-0084 "tag:ciad-2024-0084") , [BNS](https://righttoinformation.wiki/tag/bns?do=showtag&tag=BNS "tag:bns") , [318](https://righttoinformation.wiki/tag/318?do=showtag&tag=318 "tag:318") , [IT](https://righttoinformation.wiki/tag/it?do=showtag&tag=IT "tag:it") , [Act](https://righttoinformation.wiki/tag/act?do=showtag&tag=Act "tag:act") , [66D](https://righttoinformation.wiki/tag/66d?do=showtag&tag=66D "tag:66d") , [Banking](https://righttoinformation.wiki/tag/banking?do=showtag&tag=Banking "tag:banking") , [Ombudsman](https://righttoinformation.wiki/tag/ombudsman?do=showtag&tag=Ombudsman "tag:ombudsman") , [2021](https://righttoinformation.wiki/tag/2021?do=showtag&tag=2021 "tag:2021") , [family](https://righttoinformation.wiki/tag/family?do=showtag&tag=family "tag:family") , [safe](https://righttoinformation.wiki/tag/safe?do=showtag&tag=safe "tag:safe") , [word](https://righttoinformation.wiki/tag/word?do=showtag&tag=word "tag:word") , [citizen-crisis](https://righttoinformation.wiki/tag/citizen-crisis?do=showtag&tag=citizen-crisis "tag:citizen-crisis") , [2026](https://righttoinformation.wiki/tag/2026?do=showtag&tag=2026 "tag:2026")
+
+📱 Test our Android app — free beta! [Join Beta Group](https://groups.google.com/g/rti-wiki-testers) You'll receive the install link by email after joining. ✕
+
+Next step
+
+## Popular problem solvers
+
+High-intent guides readers often use after landing on RTI Wiki.
+
+**100 citizen crisis guides** Banking, scams, hospitals, housing, documents, and civic issues. **AI RTI drafter** Turn your facts into a clean RTI application. **Why RTI gets rejected** Fix wording before you file. **State RTI portal directory** Find the correct state portal and fee route.
+
+Reader signal
+
+## Was this article useful?
+
+Tap once if it helped you. These counters show other citizens which pages are worth reading.
+
+Helpful 0 Love it 0
+
+\- views
+
+Article created: 1 July 2026, 21:56 IST · Last updated: 1 August 2026, 15:58 IST · Written by Editors of righttoinformation.wiki
+
+Back to top
+
+**RTI Wiki**
+
+India's working reference for the RTI Act, 2005. We help you file better applications. We **do not** file RTIs for you.
+
+4,407 pages · 310 case-law summaries · 18 free tools · 36 states & UTs
+
+RTI Wiki is a free editorial knowledge base. No login, no paywall. Not a law firm, not a paid filing service. Reviewed 9 July 2026. All guides A-Z Privacy Delete account Disclaimer Contact Sitemap XML sitemap
+
+*[CMS]: Content Management System
+*[URL]: Uniform Resource Locator
