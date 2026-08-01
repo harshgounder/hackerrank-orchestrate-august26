@@ -67,15 +67,7 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         }
 
     # Taxonomy family + pressure/credential signal → scam mute (warning-safe)
-    if family_hits and not family_warning:
-        if credential or account_pressure or payment_pressure or suspicious:
-            fam_names = ", ".join(family_hits)
-            return {
-                "action": "mute", "message_type": "scam",
-                "reason": f"Matches known scam family ({fam_names}) with pressure signals; muted as a safety risk.",
-                "confidence": 0.88,
-            }
-
+    # (block lives once, after the high-precision + wrong-number checks below)
     # High-precision scam families: the pattern itself is the scam signature
     # (task-farming, instant loan, APK malware, digital arrest). Mute outright.
     # Low-precision families (kyc, courier, upi, lottery) still need pressure.
@@ -106,6 +98,16 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
                 "action": "mute", "message_type": "scam",
                 "reason": f"Matches known scam family ({fam_names}) with pressure signals; muted as a safety risk.",
                 "confidence": 0.88,
+            }
+        # S1 guard (failure-case audit): scam-family hit WITHOUT pressure but
+        # WITH urgency must NEVER silent-notify — courier/KYC scripts weaponize
+        # urgency to force action. Digest keeps it visible but non-interrupting.
+        if f.get("urgency_hits", 0) >= 1 or f.get("time_sensitive_hits", 0) >= 1:
+            fam_names = ", ".join(family_hits)
+            return {
+                "action": "digest", "message_type": "scam",
+                "reason": f"Matches known scam family ({fam_names}) with urgency but no credential/payment ask; digested with warning.",
+                "confidence": 0.82,
             }
 
     reasons = []
