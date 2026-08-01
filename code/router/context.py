@@ -79,6 +79,7 @@ def build_message_context(ds: Dataset, msg: Dict[str, Any]) -> Dict[str, Any]:
     """Join all relevant context for one incoming message."""
     user_id = msg["user_id"]
     ctx: Dict[str, Any] = {
+        "_dataset": ds.root,
         "message": msg,
         "user": ds.users.get(user_id),
         "group": None,

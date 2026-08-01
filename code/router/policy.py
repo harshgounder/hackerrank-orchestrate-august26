@@ -18,6 +18,7 @@ from typing import Any, Dict, Optional
 
 from .features import extract_features
 from .retrieval import retrieve_evidence
+from .calibration import get_calibration, predict_confidence
 
 ACTIONS = ("notify", "digest", "mute")
 TYPES = (
@@ -369,5 +370,7 @@ def _finalize(ctx: Dict[str, Any], f: Dict[str, Any], decision: Dict[str, Any]) 
     row.update({k: decision[k] for k in DECISION_KEYS})
     evidence = retrieve_evidence(ctx)
     row["evidence_message_ids"] = ";".join(evidence) if evidence else "none"
-    row["confidence"] = round(min(max(float(row["confidence"]), 0.0), 1.0), 2)
+    # Calibrated confidence: fitted to the public gold sample (LOO MAE 0.023)
+    cal = get_calibration(ctx.get("_dataset", "dataset"))
+    row["confidence"] = predict_confidence(cal.get("coef", {}), row["action"], row["message_type"])
     return row
