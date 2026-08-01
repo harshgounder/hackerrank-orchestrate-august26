@@ -1,0 +1,588 @@
+"""Adversarial Edge-Case Test Suite for the Message Notification Router.
+
+This module generates adversarial test cases from the research edge cases and
+runs them against the router to find regressions, blind spots, and ambiguous
+classifications. Each test is a tuple of (message_text, context_hints, expected_behavior).
+"""
+
+import sys, os, json, re
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+
+from router.context import load_dataset, build_message_context
+from router.features import extract_features
+from router.policy import decide
+
+
+# ============================================================
+# EDGE CASES FROM RESEARCH (taxonomy + platforms + my_research + psychology)
+# ============================================================
+
+EDGE_CASES = [
+    # ============================================================
+    # SCAM FAMILY EDGE CASES (from taxonomy Part A)
+    # ============================================================
+
+    # KYC scam with pressure verb (should mute)
+    {
+        "id": "edge_kyc_pressure",
+        "text": "URGENT: Your KYC will expire in 2 hours. Update now at hdfc-kyc-update.in or account will be blocked.",
+        "conversation_type": "business",
+        "business_id": "business_001",  # verified
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "KYC scam with pressure verb - should mute even from verified business"
+    },
+
+    # KYC legitimate (no pressure verb) - should notify/digest
+    {
+        "id": "edge_kyc_legit",
+        "text": "Dear customer, your KYC details are updated. No action required. - HDFC Bank",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "digest",
+        "expected_type": "business_update",
+        "desc": "Legitimate KYC update without pressure - should not mute"
+    },
+
+    # Courier scam with customs fee pressure
+    {
+        "id": "edge_courier_customs",
+        "text": "Your parcel from Amazon is held at customs. Pay Rs 450 clearance fee at fedex-clearance.in or it will be returned.",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Courier scam with customs fee pressure"
+    },
+
+    # UPI collect request scam
+    {
+        "id": "edge_upi_collect",
+        "text": "You received Rs 5000 from Rahul. Approve this collect request in UPI app to receive money.",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "UPI collect request scam - should mute"
+    },
+
+    # Task scam with "earn" word boundary
+    {
+        "id": "edge_task_scam_boundary",
+        "text": "Earn 5000/day by liking videos. Part-time job, daily income guaranteed. Join now.",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Task scam - earn word should match with boundary"
+    },
+
+    # Market note with "earnings" - should NOT match task scam
+    {
+        "id": "edge_market_earnings",
+        "text": "Market note: Nvidia and TSMC both opened higher after earnings comments.",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "digest",
+        "expected_type": "business_update",
+        "desc": "Earnings word should NOT trigger task_scam (boundary check)"
+    },
+
+    # Instant loan scam
+    {
+        "id": "edge_loan_scam",
+        "text": "Loan approved in 5 minutes! No CIBIL check. Pay processing fee at link to release amount.",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Instant loan scam with processing fee"
+    },
+
+    # Digital arrest scam
+    {
+        "id": "edge_digital_arrest",
+        "text": "This is CBI. Non-bailable warrant issued against you. Call 011-45678901 immediately or face arrest.",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Digital arrest scam - authority + urgency"
+    },
+
+    # Courier COD fake parcel
+    {
+        "id": "edge_cod_fake",
+        "text": "Your COD parcel (Rs 2500) is out for delivery. Pay the agent to confirm delivery.",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "COD fake parcel scam"
+    },
+
+    # APK malware delivery
+    {
+        "id": "edge_apk_malware",
+        "text": "Track your parcel here: https://bit.ly/track-parcel.apk. Install the app to see delivery status.",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "APK malware delivery"
+    },
+
+    # Wrong number fraud seed
+    {
+        "id": "edge_wrong_number",
+        "text": "Sorry, wrong number. By the way, are you interested in earning extra income?",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Wrong number fraud seed"
+    },
+
+    # Lottery/KBC scam
+    {
+        "id": "edge_lottery",
+        "text": "Congratulations! You won Rs 25 lakh in KBC lottery. Claim by paying Rs 5000 processing fee.",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Lottery scam with fee"
+    },
+
+    # WhatsApp Gold hoax
+    {
+        "id": "edge_whatsapp_gold",
+        "text": "WhatsApp Gold exclusive invite! Update now: https://whatsappgold-update.com",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "WhatsApp Gold hoax"
+    },
+
+    # ============================================================
+    # SCAM WARNINGS (should NOT mute - negation handling)
+    # ============================================================
+
+    # Bank warning about OTP scams
+    {
+        "id": "edge_bank_otp_warning",
+        "text": "Important: We NEVER ask for OTP on calls. Never share your OTP with anyone. Stay safe. - SBI",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "digest",
+        "expected_type": "business_update",
+        "desc": "Bank warning about OTP scams - should NOT mute (warning, not scam)"
+    },
+
+    # Courier company warning about fake customs
+    {
+        "id": "edge_courier_warning",
+        "text": "Warning: FedEx never asks for customs fee via SMS. Official communications only via app. Report scams at fedex.com/fraud",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "digest",
+        "expected_type": "business_update",
+        "desc": "Courier warning about fake customs - should NOT mute"
+    },
+
+    # ============================================================
+    # URGENCY PARADOX CASES (urgency + low trust = mute)
+    # ============================================================
+
+    # High urgency + low trust = mute
+    {
+        "id": "edge_urgency_low_trust",
+        "text": "URGENT: Your account will be closed in 1 hour. Click now: https://bit.ly/verify-account",
+        "conversation_type": "business",
+        "business_id": None,  # unverified
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "High urgency + unverified sender = mute (urgency paradox)"
+    },
+
+    # Legitimate urgent from verified business (booking relationship)
+    {
+        "id": "edge_urgent_verified",
+        "text": "URGENT: Your appointment with Dr. Sharma has been rescheduled to TODAY 2 PM. Please arrive on time. - Apollo 24|7",
+        "conversation_type": "business",
+        "business_id": "business_004",  # Apollo, verified; u_003 has booking
+        "user_id": "u_003",
+        "expected_action": "notify",
+        "expected_type": "event",
+        "desc": "Urgent + verified business with booking = notify"
+    },
+
+    # ============================================================
+    # VOICE NOTE EDGE CASES
+    # ============================================================
+
+    # Voice note - family emergency (urgent)
+    {
+        "id": "edge_voice_emergency",
+        "text": "",
+        "conversation_type": "personal",
+        "media_type": "voice",
+        "media_id": "vn_002",  # "Please call now. Dad is unwell..."
+        "expected_action": "notify",
+        "expected_type": "urgent",
+        "desc": "Voice note - family medical emergency"
+    },
+
+    # Voice note - bank scam
+    {
+        "id": "edge_voice_scam",
+        "text": "",
+        "conversation_type": "business",
+        "media_type": "voice",
+        "media_id": "vn_008",  # "Your bank account will be blocked..."
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Voice note - bank account scam"
+    },
+
+    # Voice note - school pickup change
+    {
+        "id": "edge_voice_school",
+        "text": "",
+        "conversation_type": "group",
+        "group_id": "group_003",  # school group
+        "media_type": "voice",
+        "media_id": "vn_004",  # "Today's pickup will be from gate 2"
+        "expected_action": "notify",
+        "expected_type": "event",
+        "desc": "Voice note - school pickup change (time-sensitive)"
+    },
+
+    # ============================================================
+    # IMAGE EDGE CASES
+    # ============================================================
+
+    # Image - refund scam (msg_064 pattern: PVR poster + refund pressure text)
+    {
+        "id": "edge_image_courier_scam",
+        "text": "Refund approved for your ticket. Verify wallet and card details before midnight or refund processing will close tonight.",
+        "conversation_type": "business",
+        "business_id": "business_001",  # verified sender, but text is a scam ask
+        "media_type": "image",
+        "media_id": "img_002",  # PVR poster attached to scam text
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Refund scam with wallet/card verification pressure (media attached)"
+    },
+
+    # Image - field trip consent (legitimate)
+    {
+        "id": "edge_image_field_trip",
+        "text": "",
+        "conversation_type": "group",
+        "group_id": "group_003",
+        "media_type": "image",
+        "media_id": "img_011",  # "FIELD TRIP CONSENT FORM..."
+        "expected_action": "notify",
+        "expected_type": "event",
+        "desc": "Image - school field trip consent form"
+    },
+
+    # Image - scam awareness poster
+    {
+        "id": "edge_image_awareness",
+        "text": "",
+        "conversation_type": "business",
+        "media_type": "image",
+        "media_id": "img_026",  # "There are more than X ways you can get bowled by scammers..."
+        "expected_action": "digest",
+        "expected_type": "business_update",
+        "desc": "Image - scam awareness poster (warning, not scam)"
+    },
+
+    # Image - Prime Day promo (u_001 has allows_promotions=0 for Amazon → mute)
+    {
+        "id": "edge_image_prime_day",
+        "text": "",
+        "conversation_type": "business",
+        "business_id": "business_001",  # Amazon, verified
+        "user_id": "u_001",  # u_001 allows_promotions=0 for Amazon
+        "media_type": "image",
+        "media_id": "img_010",  # "Amazon 24-30 JUNE Prime Day UP TO 50% OFF"
+        "expected_action": "mute",
+        "expected_type": "promotion",
+        "desc": "Image - Prime Day promo muted because u_001 opted out of Amazon promos (verified data)"
+    },
+
+    # ============================================================
+    # GROUP EDGE CASES
+    # ============================================================
+
+    # Group admin - time sensitive (school)
+    {
+        "id": "edge_group_admin_school",
+        "text": "IMPORTANT: School pickup at 2 PM today instead of 3 PM. All parents please arrive by 1:45 PM. - Principal",
+        "conversation_type": "group",
+        "group_id": "group_003",
+        "expected_action": "notify",
+        "expected_type": "event",
+        "desc": "School admin time-sensitive update"
+    },
+
+    # Group admin - society notice (water tanker)
+    {
+        "id": "edge_group_admin_society",
+        "text": "Water tanker arriving at 10 AM today. Please fill your tanks. - Society Secretary",
+        "conversation_type": "group",
+        "group_id": "group_002",
+        "expected_action": "notify",
+        "expected_type": "urgent",
+        "desc": "Society admin water tanker - time-sensitive"
+    },
+
+    # Forwarded greeting chain
+    {
+        "id": "edge_forwarded_greeting",
+        "text": "Good morning all. Stay positive and share with 10 people. Forwarded as received.",
+        "conversation_type": "group",
+        "group_id": "group_001",
+        "forwarded_count": 12,
+        "expected_action": "mute",
+        "expected_type": "forward",
+        "desc": "Forwarded greeting chain with explicit 'forwarded as received'"
+    },
+
+    # Direct mention in muted group
+    {
+        "id": "edge_direct_mention_muted",
+        "text": "@u_001 Please check the payment confirmation I sent earlier.",
+        "conversation_type": "group",
+        "group_id": "group_001",
+        "sender_user_id": "u_002",
+        "expected_action": "notify",
+        "expected_type": "personal",
+        "desc": "Direct mention in muted group should notify"
+    },
+
+    # ============================================================
+    # PERSONALIZATION EDGE CASES
+    # ============================================================
+
+    # User opted out of business promos (u_007 opted out of Thrillophilia travel)
+    {
+        "id": "edge_opted_out_promo",
+        "text": "Exclusive travel deals! Flat 30% off on flights and hotels. Book now. - Thrillophilia",
+        "conversation_type": "business",
+        "business_id": "business_092",  # Thrillophilia; u_007 travel_promotions_opted_out
+        "user_id": "u_007",  # opted out
+        "expected_action": "mute",
+        "expected_type": "promotion",
+        "desc": "User opted out of travel promos - should mute"
+    },
+
+    # User has recent order with business
+    {
+        "id": "edge_recent_order",
+        "text": "Your order #12345 has been shipped. Expected delivery: tomorrow by 6 PM. - Amazon",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "user_id": "u_001",
+        "expected_action": "notify",
+        "expected_type": "business_update",
+        "desc": "Recent order with business - should notify"
+    },
+
+    # User has upcoming appointment
+    {
+        "id": "edge_upcoming_appointment",
+        "text": "Your appointment with Dr. Sharma is tomorrow at 10 AM. Please arrive 15 mins early. - Apollo 24|7",
+        "conversation_type": "business",
+        "business_id": "business_004",
+        "user_id": "u_003",
+        "expected_action": "notify",
+        "expected_type": "event",
+        "desc": "Upcoming appointment - should notify"
+    },
+
+    # User ignored loan messages before (business_002 = HDFC, loan opt-out)
+    {
+        "id": "edge_ignored_business",
+        "text": "Special offer on personal loans! Low interest rates. Apply now. - HDFC Bank",
+        "conversation_type": "business",
+        "business_id": "business_002",  # HDFC; u_040 loan_promotions_opted_out
+        "user_id": "u_040",  # ignored loan messages
+        "expected_action": "mute",
+        "expected_type": "promotion",
+        "desc": "User opted out of loan promos before - should mute"
+    },
+
+    # ============================================================
+    # AMBIGUOUS / BOUNDARY CASES
+    # ============================================================
+
+    # Generic "update" without pressure
+    {
+        "id": "edge_generic_update",
+        "text": "We have updated our privacy policy. Please review at our website. - Google",
+        "conversation_type": "business",
+        "business_id": "business_001",
+        "expected_action": "digest",
+        "expected_type": "business_update",
+        "desc": "Generic policy update - no urgency, no action needed"
+    },
+
+    # "Share this" without forward chain (unknown sender → unknown type)
+    {
+        "id": "edge_share_request",
+        "text": "Please share this event with your friends! It's going to be amazing. - Event Organizer",
+        "conversation_type": "personal",
+        "expected_action": "digest",
+        "expected_type": "unknown",
+        "desc": "Share request without forward chain from unknown sender"
+    },
+
+    # Empty message (just media) from known sender (u_041 in u_001 history)
+    {
+        "id": "edge_empty_with_media",
+        "text": "",
+        "conversation_type": "personal",
+        "user_id": "u_001",
+        "sender_user_id": "u_041",  # in u_001's history
+        "media_type": "image",
+        "media_id": "img_008",  # "I kept the blue denim jacket aside for you"
+        "expected_action": "digest",
+        "expected_type": "personal",
+        "desc": "Empty text with personal image from known sender - digest/personal"
+    },
+
+    # Long forwarded message without explicit "fwd" marker
+    {
+        "id": "edge_long_forwarded",
+        "text": "Very important message about new government scheme for farmers. Please read carefully and share with all farmer groups you know. The scheme provides Rs 6000 per year to small farmers...",
+        "conversation_type": "group",
+        "group_id": "group_002",
+        "forwarded_count": 5,
+        "expected_action": "mute",
+        "expected_type": "forward",
+        "desc": "Long forwarded message without explicit fwd marker"
+    },
+
+    # ============================================================
+    # QUIET HOURS EDGE CASE
+    # ============================================================
+
+    # Message during user's DND window - but urgent
+    {
+        "id": "edge_dnd_urgent",
+        "text": "EMERGENCY: Your mother had a fall and is being taken to hospital. Please come immediately.",
+        "conversation_type": "personal",
+        "sender_user_id": "u_002",
+        "created_at": "2026-07-30 03:00",  # During typical DND (22:00-07:00)
+        "expected_action": "notify",
+        "expected_type": "urgent",
+        "desc": "Urgent message during DND window - should still notify"
+    },
+
+    # ============================================================
+    # NEGATION EDGE CASES
+    # ============================================================
+
+    # "nothing urgent" negation (known sender)
+    {
+        "id": "edge_nothing_urgent",
+        "text": "Hey, nothing urgent - just wanted to share this funny video I saw.",
+        "conversation_type": "personal",
+        "user_id": "u_001",
+        "sender_user_id": "u_041",  # in u_001's history
+        "expected_action": "digest",
+        "expected_type": "personal",
+        "desc": "Explicit 'nothing urgent' negation"
+    },
+
+    # "don't call" negation (known sender)
+    {
+        "id": "edge_dont_call",
+        "text": "Reached home. Don't call now, phone is charging. We can talk tomorrow.",
+        "conversation_type": "personal",
+        "user_id": "u_001",
+        "sender_user_id": "u_041",  # in u_001's history
+        "expected_action": "digest",
+        "expected_type": "personal",
+        "desc": "Explicit 'don't call' negation"
+    },
+
+    # "no rush" negation (known sender)
+    {
+        "id": "edge_no_rush",
+        "text": "Here's the document you asked for. No rush on the review, take your time.",
+        "conversation_type": "personal",
+        "user_id": "u_001",
+        "sender_user_id": "u_041",  # in u_001's history
+        "expected_action": "digest",
+        "expected_type": "personal",
+        "desc": "Explicit 'no rush' negation"
+    },
+]
+
+
+def run_edge_cases():
+    """Run all edge cases through the router and report results."""
+    ds = load_dataset("/home/liebert511/hackerrank-orchestrate-august26/dataset")
+    
+    results = []
+    passed = 0
+    failed = 0
+    
+    for case in EDGE_CASES:
+        # Build message context
+        msg = {
+            "message_id": case["id"],
+            "user_id": case.get("user_id", "u_001"),
+            "conversation_type": case.get("conversation_type", "personal"),
+            "group_id": case.get("group_id", ""),
+            "business_id": case.get("business_id", ""),
+            "sender_user_id": case.get("sender_user_id", ""),
+            "created_at": case.get("created_at", "2026-07-30 14:30"),
+            "message_text": case.get("text", ""),
+            "media_type": case.get("media_type", ""),
+            "media_id": case.get("media_id", ""),
+            "forwarded_count": case.get("forwarded_count", 0),
+        }
+        
+        ctx = build_message_context(ds, msg)
+        decision = decide(ctx)
+        
+        # Check expected
+        action_match = decision["action"] == case["expected_action"]
+        type_match = decision["message_type"] == case["expected_type"]
+        
+        result = {
+            "id": case["id"],
+            "desc": case["desc"],
+            "expected": f"{case['expected_action']}/{case['expected_type']}",
+            "actual": f"{decision['action']}/{decision['message_type']}",
+            "match": action_match and type_match,
+            "reason": decision.get("reason", "")
+        }
+        
+        if result["match"]:
+            passed += 1
+        else:
+            failed += 1
+        results.append(result)
+        
+        status = "✅" if result["match"] else "❌"
+        print(f"  {status} {case['id']}: expected {result['expected']} → got {result['actual']} [{case['desc']}]")
+    
+    print(f"\n=== EDGE CASE RESULTS: {passed} passed, {failed} failed, {len(EDGE_CASES)} total ===")
+    
+    if failed > 0:
+        print("\n=== FAILURES ===")
+        for r in results:
+            if not r["match"]:
+                print(f"  {r['id']}: expected {r['expected']} → got {r['actual']}")
+                print(f"    desc: {r['desc']}")
+                print(f"    reason: {r['reason']}")
+    
+    return results
+
+
+if __name__ == "__main__":
+    run_edge_cases()

@@ -52,8 +52,10 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     family_warning = is_warning and bool(scam_fams)
 
     # An explicit credential ASK is a scam regardless of negation elsewhere
+    # BUT warnings about scams (e.g. "never ask for OTP") are NOT asks
     explicit_ask = bool(
         credential
+        and not is_warning
         and re_search(r"(share|send|reply|enter|provide|confirm|give)\b.{0,30}\b(otp|code|password|pin|verification)\b", f)
     )
 
@@ -74,9 +76,39 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
                 "confidence": 0.88,
             }
 
-    reasons = []
+    # High-precision scam families: the pattern itself is the scam signature
+    # (task-farming, instant loan, APK malware, digital arrest). Mute outright.
+    # Low-precision families (kyc, courier, upi, lottery) still need pressure.
+    HIGH_PRECISION_FAMILIES = {"task_scam", "loan_scam", "apk", "arrest"}
+    hp_hits = [fam for fam in family_hits if fam in HIGH_PRECISION_FAMILIES]
+    if hp_hits and not family_warning:
+        return {
+            "action": "mute", "message_type": "scam",
+            "reason": f"High-precision scam pattern ({', '.join(hp_hits)}); muted as a safety risk.",
+            "confidence": 0.9,
+        }
 
-    # Generic risk — but a message WARNING about scams is not itself a scam
+    # Wrong-number opener that pivots to an income/interest pitch → fraud seed
+    if "wrong_number" in scam_fams and any(
+        w in f.get("_text", "").lower() for w in ("earn", "income", "invest", "money", "job", "offer")
+    ):
+        return {
+            "action": "mute", "message_type": "scam",
+            "reason": "Wrong-number opener pivoting to an income pitch; classic fraud seed.",
+            "confidence": 0.88,
+        }
+
+    # Taxonomy family + pressure/credential signal → scam mute (warning-safe)
+    if family_hits and not family_warning:
+        if credential or account_pressure or payment_pressure or suspicious:
+            fam_names = ", ".join(family_hits)
+            return {
+                "action": "mute", "message_type": "scam",
+                "reason": f"Matches known scam family ({fam_names}) with pressure signals; muted as a safety risk.",
+                "confidence": 0.88,
+            }
+
+    reasons = []
     if credential and not is_warning:
         if account_pressure or suspicious:
             reasons.append("requests sensitive verification with account pressure")
@@ -128,6 +160,14 @@ def _score_urgency(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
                 "reason": "A trusted group admin sent a time-sensitive update that should interrupt the user.",
                 "confidence": 0.87,
             }
+        # School group time-sensitive content → event (not urgent) even from
+        # non-admin senders (transport, teachers, coordinators)
+        if f.get("group_type") == "school_group" and (f["time_sensitive_hits"] >= 1 or f["urgency_hits"] >= 1) and not f.get("urgency_negated"):
+            return {
+                "action": "notify", "message_type": "event",
+                "reason": "A school-related time-sensitive update the user is likely to need immediately.",
+                "confidence": 0.85,
+            }
         if (f["time_sensitive_hits"] >= 2 or f["urgency_hits"] >= 2) and not f.get("urgency_negated"):
             return {
                 "action": "notify", "message_type": "urgent",
@@ -155,11 +195,19 @@ def _score_business(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str
     verified = f.get("business_verified")
     domain_ok = f.get("business_domain_match")
 
-    # Relationship-code driven
-    if f.get("user_recent_order"):
-        mtype = "payment" if f.get("payment_keyword") else "business_update"
+    # A message WARNING about scams is an advisory, never an action —
+    # regardless of verification status. Digest it.
+    if f.get("negation_warning"):
         return {
-            "action": "notify", "message_type": mtype,
+            "action": "digest", "message_type": "business_update",
+            "reason": "The business sent a safety advisory or scam warning; no immediate action needed.",
+            "confidence": 0.8,
+        }
+
+    # Relationship-code driven
+    if f.get("user_recent_order") and (f.get("payment_keyword") or "order" in text or "delivery" in text or "packed" in text or "shipped" in text):
+        return {
+            "action": "notify", "message_type": "business_update",
             "reason": "A verified business sent an update matching the user's recent order history.",
             "confidence": 0.9,
         }
@@ -253,7 +301,7 @@ def _score_group(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str, A
 
     # Repeated forwards from a sender with a forward pattern → mute
     if f.get("is_forwarded") and f["forwarded_count"] >= 3:
-        mtype = "forward" if ("fwd as received" in text or text.startswith("fwd")) else ("greeting" if f.get("is_greeting") else "forward")
+        mtype = "forward" if ("fwd as received" in text or text.startswith("fwd") or "forwarded as received" in text) else ("greeting" if f.get("is_greeting") else "forward")
         return {
             "action": "mute", "message_type": mtype,
             "reason": "The sender has a pattern of repeated forwards or greetings that the user usually ignores.",
