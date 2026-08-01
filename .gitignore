@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# --- Env / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Data (participant-provided, keep local only) ---
+dataset/media/
+
+# --- Artifacts / reports (generated) ---
+artifacts/
+output.csv
+*.jsonl
+
+# --- Logs ---
+*.log
+log.txt
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/

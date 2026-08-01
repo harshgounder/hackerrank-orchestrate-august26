@@ -1,0 +1,115 @@
+"""Relational context builder.
+
+Loads every participant CSV and joins them into a per-message context dict so the
+feature extractor and policy only ever work on one clean structure.
+"""
+
+from __future__ import annotations
+
+import csv
+import os
+from dataclasses import dataclass, field
+from typing import Any, Dict, List, Optional
+
+
+@dataclass
+class Dataset:
+    root: str
+    messages: List[Dict[str, Any]] = field(default_factory=list)
+    users: Dict[str, Dict[str, Any]] = field(default_factory=dict)
+    groups: Dict[str, Dict[str, Any]] = field(default_factory=dict)
+    group_members: Dict[str, List[Dict[str, Any]]] = field(default_factory=dict)
+    businesses: Dict[str, Dict[str, Any]] = field(default_factory=dict)
+    user_business_history: Dict[str, List[Dict[str, Any]]] = field(default_factory=dict)
+    message_history: Dict[str, List[Dict[str, Any]]] = field(default_factory=dict)  # user_id -> msgs
+    message_events: Dict[str, Dict[str, Dict[str, Any]]] = field(default_factory=dict)  # user_id -> msg_id -> event
+    images: Dict[str, Dict[str, Any]] = field(default_factory=dict)
+    voice_notes: Dict[str, Dict[str, Any]] = field(default_factory=dict)
+    daily_summary: Dict[str, List[Dict[str, Any]]] = field(default_factory=dict)
+    sample_labels: Dict[str, Dict[str, Any]] = field(default_factory=dict)
+
+    def history_for(self, user_id: str, before_ts: Optional[str] = None) -> List[Dict[str, Any]]:
+        """Same-user prior-only historical messages (chronological)."""
+        msgs = self.message_history.get(user_id, [])
+        if before_ts is not None:
+            msgs = [m for m in msgs if m["created_at"] < before_ts]
+        return sorted(msgs, key=lambda m: m["created_at"])
+
+
+def _read_csv(path: str) -> List[Dict[str, Any]]:
+    with open(path, newline="", encoding="utf-8-sig") as fh:
+        return list(csv.DictReader(fh))
+
+
+def load_dataset(root: str, with_media: bool = True) -> Dataset:
+    ds = Dataset(root=root)
+    ds.messages = _read_csv(os.path.join(root, "messages.csv"))
+    ds.users = {r["user_id"]: r for r in _read_csv(os.path.join(root, "users.csv"))}
+    ds.groups = {r["group_id"]: r for r in _read_csv(os.path.join(root, "groups.csv"))}
+
+    for r in _read_csv(os.path.join(root, "group_members.csv")):
+        ds.group_members.setdefault(r["group_id"], []).append(r)
+
+    ds.businesses = {r["business_id"]: r for r in _read_csv(os.path.join(root, "business_accounts.csv"))}
+
+    for r in _read_csv(os.path.join(root, "user_business_history.csv")):
+        ds.user_business_history.setdefault(r["user_id"], []).append(r)
+
+    for r in _read_csv(os.path.join(root, "message_history.csv")):
+        ds.message_history.setdefault(r["user_id"], []).append(r)
+
+    for r in _read_csv(os.path.join(root, "message_events.csv")):
+        ds.message_events.setdefault(r["user_id"], {})[r["message_id"]] = r
+
+    ds.images = {r["image_id"]: r for r in _read_csv(os.path.join(root, "images.csv"))}
+    ds.voice_notes = {r["voice_note_id"]: r for r in _read_csv(os.path.join(root, "voice_notes.csv"))}
+
+    for r in _read_csv(os.path.join(root, "daily_notification_summary.csv")):
+        ds.daily_summary.setdefault(r["user_id"], []).append(r)
+
+    sample_path = os.path.join(root, "sample_messages.csv")
+    if os.path.exists(sample_path):
+        for r in _read_csv(sample_path):
+            ds.sample_labels[r["message_id"]] = r
+
+    return ds
+
+
+def build_message_context(ds: Dataset, msg: Dict[str, Any]) -> Dict[str, Any]:
+    """Join all relevant context for one incoming message."""
+    user_id = msg["user_id"]
+    ctx: Dict[str, Any] = {
+        "message": msg,
+        "user": ds.users.get(user_id),
+        "group": None,
+        "member": None,
+        "business": None,
+        "user_business": [],
+        "history": [],
+        "event": None,
+        "image": None,
+        "voice": None,
+        "daily": [],
+    }
+
+    if msg.get("group_id") and msg["group_id"] in ds.groups:
+        ctx["group"] = ds.groups[msg["group_id"]]
+        members = ds.group_members.get(msg["group_id"], [])
+        ctx["member"] = next((m for m in members if m.get("user_id") == user_id), None)
+
+    if msg.get("business_id") and msg["business_id"] in ds.businesses:
+        ctx["business"] = ds.businesses[msg["business_id"]]
+        ctx["user_business"] = [
+            r for r in ds.user_business_history.get(user_id, [])
+            if r.get("business_id") == msg["business_id"]
+        ]
+
+    ctx["history"] = ds.history_for(user_id, before_ts=msg.get("created_at"))
+
+    if msg.get("media_type") == "image" and msg.get("media_id") in ds.images:
+        ctx["image"] = ds.images[msg["media_id"]]
+    elif msg.get("media_type") == "voice" and msg.get("media_id") in ds.voice_notes:
+        ctx["voice"] = ds.voice_notes[msg["media_id"]]
+
+    ctx["daily"] = ds.daily_summary.get(user_id, [])
+    return ctx
