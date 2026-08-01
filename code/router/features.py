@@ -41,6 +41,31 @@ PHISHING_DOMAIN_HINTS = [
     "verify-", "update-", "bank-", "wallet", "otp-", "confirm",
 ]
 
+# Scam-family patterns from the 42-type attack taxonomy (see
+# docs/scouting/data-deposit/taxonomy/ATTACK_TAXONOMY.md). HIGH-PRECISION ONLY:
+# each pattern must be an explicit threat/ask, not a generic word (e.g. "kyc"
+# alone appears in legit bank messages, so KYC requires a pressure verb).
+SCAM_FAMILY_PATTERNS = {
+    # A4: fear/authority/coercion family
+    "arrest": r"digital arrest|arrest warrant|arrested by|cbi\b|non-bailable|police case|lookout notice|summons",
+    # A1: KYC/account — only when paired with a pressure verb
+    "kyc": r"kyc\b.{0,40}\b(expire|block|suspend|update|verif|deactivat|link)",
+    # A2: courier/parcel — only when customs/fee/hold pressure present
+    "courier": r"(parcel|package|courier)\b.{0,60}\b(customs|clearance fee|held|hold|undelivered|rs\.? ?\d+|delivery fee)",
+    # A2: UPI collect request
+    "upi_collect": r"upi collect|collect request|approve the request|payment request (of|for)",
+    # A3: task/click-farming
+    "task_scam": r"\bearn\b|\bper task\b|like videos|rate hotels|part-time job|daily income|receive and forward",
+    # A3: instant loan
+    "loan_scam": r"loan approved|instant loan|loan in \d+ minutes|no paperwork loan",
+    # A3: lottery/prize fee (complements PAYMENT_PRESSURE "prize"/"won")
+    "lottery": r"kbc\b|lottery|lucky draw|won \w+ (lakh|crore|rs)",
+    # A5: malware APK delivery
+    "apk": r"\.apk\b|install this app|download the app (to|from)|update (whatsapp|whats app) (gold|premium)|whatsapp gold",
+    # A5: wrong-number fraud seed
+    "wrong_number": r"wrong number\b|accidental (message|text)|sent this by mistake",
+}
+
 URGENCY_LEXICON = [
     "urgent", "asap", "immediately", "right now", "quick", "deadline",
     "last minute", "pulled to", "before eod", "escalation", "threshold", "alert",
@@ -225,6 +250,7 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         "time_sensitive_hits": sum(1 for w in TIME_SENSITIVE if w in text_l),
         "credential_hits": sum(1 for p in CREDENTIAL_PATTERNS if re.search(p, text_l)),
         "urgency_negated": any(n in text_l for n in URGENCY_NEGATIONS),
+        "scam_families": [name for name, pat in SCAM_FAMILY_PATTERNS.items() if re.search(pat, text_l)],
         "account_pressure_hits": sum(1 for w in ACCOUNT_PRESSURE if w in text_l),
         "payment_pressure_hits": sum(1 for w in PAYMENT_PRESSURE if w in text_l),
         "suspicious_url": bool(SUSPICIOUS_URL.search(fused)),

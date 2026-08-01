@@ -71,3 +71,32 @@ there while keeping 30/30. Mitigation: only add HIGH-precision patterns
 generic words like "kyc" alone (appears in legit bank messages).
 
 **Verification:** (pending — next entries)
+
+## 2026-08-02T04:30:00+05:30 — CHANGE: taxonomy scam-family layer (v3)
+
+**Change:** added SCAM_FAMILY_PATTERNS (9 high-precision families from the 42-type
+taxonomy: arrest, kyc, courier, upi_collect, task_scam, loan_scam, lottery, apk,
+wrong_number) + scam_families feature + family mute branch in _score_risk.
+
+**Choices & reasoning:**
+- families fire ONLY with pressure/credential signals (credential | account_pressure |
+  payment_pressure | suspicious_url) — a family keyword alone is never mute, so
+  verified-business KYC messages can't false-positive
+- wrong_number excluded from mute (it's a seed, not the attack itself)
+- negation (family_warning) blocks the mute — scam WARNINGS stay digest
+- confidence 0.88 (just below explicit-ask 0.90, above generic 0.86)
+
+**Alternatives rejected:**
+- scoring severity from taxonomy (S 0-10) into the gate — too much coupling for
+  one step; kept binary family trigger, severity refinement deferred
+- adding all 42 families now — 9 highest-value, highest-precision only; the rest
+  are lower frequency or need sender-graph context we don't have
+
+**Red-team catch:** 'earn' matched 'earnings' in a market note (task_scam FP);
+fixed with \\bearn\\b word boundary. Verified: only real hit in production is
+loan_scam on an actual instant-loan fraud.
+
+**Risk:** hidden-set over-muting is bounded by the pressure-signal requirement.
+
+**Verification:** sample joint 100% (30/30), production output 0 rows changed,
+8 tests pass. Checkpoint: taxonomy-v3-green.

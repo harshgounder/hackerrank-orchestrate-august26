@@ -45,7 +45,11 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
             "confidence": 0.9,
         }
 
-    reasons = []
+    # Taxonomy scam families: a family hit is mute-worthy when paired with
+    # pressure/credential signals — but NEVER when it's a warning (negation)
+    scam_fams = f.get("scam_families") or []
+    family_hits = [fam for fam in scam_fams if fam not in ("wrong_number",)]
+    family_warning = is_warning and bool(scam_fams)
 
     # An explicit credential ASK is a scam regardless of negation elsewhere
     explicit_ask = bool(
@@ -59,6 +63,18 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
             "reason": "The message explicitly asks for a credential/OTP; safety risk.",
             "confidence": 0.9,
         }
+
+    # Taxonomy family + pressure/credential signal → scam mute (warning-safe)
+    if family_hits and not family_warning:
+        if credential or account_pressure or payment_pressure or suspicious:
+            fam_names = ", ".join(family_hits)
+            return {
+                "action": "mute", "message_type": "scam",
+                "reason": f"Matches known scam family ({fam_names}) with pressure signals; muted as a safety risk.",
+                "confidence": 0.88,
+            }
+
+    reasons = []
 
     # Generic risk — but a message WARNING about scams is not itself a scam
     if credential and not is_warning:
