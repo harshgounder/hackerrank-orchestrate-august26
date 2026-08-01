@@ -1,0 +1,73 @@
+# CHANGE LOG — decision journal (extreme detail)
+
+Every change, every choice, every "why". Append-only. Each entry:
+timestamp · change · choice made · reasoning · alternatives rejected (and why)
+· risks · verification result.
+
+---
+
+## 2026-08-02T04:20:00+05:30 — Checkpoint protocol established
+
+**Change:** Created the checkpoint/rollback workflow: `scripts/checkpoint.sh`,
+`docs/ROLLBACK.md`, this journal, and a dedicated backup GitHub repo
+(`hackerrank-orchestrate-august26-backups`).
+
+**Choice made:**
+- Tags + a mirror backup repo, NOT branch-per-experiment.
+- Current green state becomes `checkpoint-20260802-0420-green-30of30`.
+
+**Reasoning:**
+- The user asked for "backup states pushed as a separate GitHub repo and
+  rollback whenever anything breaks". Tags on the main repo are cheap and
+  precise, but a SEPARATE repo gives a hard off-site copy that survives
+  anything happening to the working repo (bad merge, force-push, disk issue).
+- Branches-per-experiment pollute the tree and make "what is canonical"
+  ambiguous; a single moving `main` + immutable checkpoints is simpler.
+
+**Alternatives rejected:**
+- Branches per change: too many refs, ambiguous canonical state.
+- Local-only tags: no off-site safety net.
+- One repo with archive branches: mixes concern, backup repo is cleaner.
+
+**Risks:** Backup repo could drift out of sync if someone forgets to run
+checkpoint. Mitigation: checkpoint.sh is the ONLY documented way to start a
+change, and ROLLBACK.md makes restore one command.
+
+**Verification:** checkpoint.sh ran clean (tag + push), backup repo exists with
+the snapshot, main repo tree clean.
+
+---
+
+## 2026-08-02T04:21:00+05:30 — Decision: fold taxonomy into features.py
+
+**Change:** Next task — expand `features.py` with the attack-taxonomy signal
+families (42 scam types → detection lexicons) and trust-gating per the C5
+formula (`V = U × (T/10)`, `S≥7 → hard mute`).
+
+**Choice made:** Proceed between checkpoints; additive-only changes; run the
+30-row eval after each sub-change and ROLL BACK if joint accuracy drops below
+100% OR if any previously-passing sample row flips.
+
+**Reasoning:**
+- The taxonomy report (514-URL evidence base) is the strongest research
+  artifact we have; its signals directly extend our scam detection (e.g.
+  KYC/digital-arrest/courier/UPI-collect/task-scam lexicons are missing from
+  the current `CREDENTIAL_PATTERNS`/`ACCOUNT_PRESSURE` lists).
+- Risk-gate is FIRST in the cascade, so adding lexicon entries can only make
+  MORE messages mute — the danger is over-muting legit business messages
+  (the exact bug we fixed in v2 for sample_msg_004/048). Additive + eval-gated
+  is the safe path.
+
+**Alternatives rejected:**
+- Full C5 rewrite of policy.py: too risky this close to deadline; the current
+  cascade already implements the same ordering (risk first, trust-gated
+  urgency). Taxonomy fold = lexicon + feature enrichment, not architecture.
+- Skipping the fold: leaves obvious scam families undetected on the hidden set.
+
+**Risks:** Over-muting verified business messages (regression risk on hidden
+set); eval can't see the hidden set so a lexicon addition could in theory hurt
+there while keeping 30/30. Mitigation: only add HIGH-precision patterns
+(explicit credential asks, arrest/KYC threats, known scam domains), avoid
+generic words like "kyc" alone (appears in legit bank messages).
+
+**Verification:** (pending — next entries)
