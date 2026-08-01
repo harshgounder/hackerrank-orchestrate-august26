@@ -1,0 +1,184 @@
+---
+description: How to avoid malware sent using scam ‘missed parcel’ SMS messages, and what to do if your phone is already infected.
+title: Scam &#039;missed parcel&#039; SMS messages: advice on avoiding malware
+image: https://www.ncsc.gov.uk/sites/default/files/styles/uncropped_lg/public/images/iStock-1493935115.jpg?itok=E1yI1kQD
+---
+
+icons/chevron/16px/black 
+
+[ Skip to main content ](#main-content)
+
+Guidance
+
+[  Download & print article PDF ](https://www.ncsc.gov.uk/sites/default/files/pdfs/publication/scam-missed-parcel-sms-messages.pdf)
+
+[  Download & print article PDF ](https://www.ncsc.gov.uk/sites/default/files/pdfs/publication/scam-missed-parcel-sms-messages.pdf)
+
+# Scam 'missed parcel' SMS messages: advice on avoiding malware
+
+ How to avoid malware sent using scam ‘missed parcel’ SMS messages, and what to do if your phone is already infected.
+
+![](https://www.ncsc.gov.uk/sites/default/files/styles/uncropped_2xs/public/images/iStock-1493935115.jpg?itok=3HGrO77Y)
+
+ iStock.com/synthetick
+
+Cyber criminals are tricking UK citizens into downloading **mali**cious soft**ware** (known as malware) by sending scam ‘missed parcel' SMS messages. Around the festive period, this type of cyber scam is even more prevalent, as many of us will be expecting deliveries.
+
+The scam SMS messages contain links to what appear to be ‘official’ delivery/parcel-tracking apps, which you’re encouraged to install. But the ‘app’ is in fact a type of malware. If installed, this malware can steal your banking details, passwords, and other sensitive information.
+
+The malware will also attempt to access your contact list, and send scam SMS messages to these numbers as well, helping the malware to spread across the world.
+
+This guidance explains:
+
+* [what to do if you think you’ve already installed the malware](#section%5F1)
+* [how to _safely_ check if you've any missed parcels](#section%5F2)
+* [how to report suspicious-looking messages](#section%5F3)
+* [how to protect yourself from future scams](#section%5F4)
+
+We also provide some more details [about how this type of malware works](#section%5F5).
+
+![Examples of scam websites and messages](https://www.ncsc.gov.uk/sites/default/files/images/flubot1.jpg)
+
+##### Examples of scam websites and messages, which contain links to malware disguised as tracking apps. 
+
+---
+
+## If you think you have installed malware
+
+It can be hard to tell if your device has malware on it. However, if you think you may have been tricked into installing malware from a scam message, then it’s important that you **don’t** log into any accounts, as the malware may steal these details. Instead, as soon as you can, you should perform a factory reset on your device.
+
+### Note:
+
+It’s important that you **don’t** back up your data before you perform a factory reset, as the backup will also contain the malware. For the same reason, when you’re given the option to restore backups, you should only do so if you’re confident that the backup was created **before you installed the malware**. If you can’t be sure, you should perform a factory reset and **not** restore any backups.
+
+## Performing a factory reset
+
+On most phones, you can perform a ‘factory reset' on your phone by accessing the **Settings**. Refer to the device manufacturer’s website for specific details (it may be referred to as ‘Erase all content’). The reset will remove all your personal data from your device (including messages, contacts, photographs, browsing history, wifi codes, passwords, and any apps you've installed).
+
+You may need to enter a password when you reset your device. If this is the case, make sure you change this password.
+
+## Updating your passwords
+
+If you have logged into any accounts or apps since installing the malware, you must change the password for that account (as it may have been stolen). If you’ve used that _same_ password for any _other_ accounts, you also need to update those passwords (and make sure they are unique).
+
+* Remembering lots of passwords is difficult. [So consider using a password manager](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/password-managers).
+* Whilst updating your passwords, [set up two-step verification (2SV)](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/activate-2-step-verification-on-your-email) on accounts, where possible.
+* If you need help on creating strong passwords, refer to our [Cyber Aware advice on using 3 random words](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/three-random-words).
+
+---
+
+## How to safely check for missed parcels
+
+Even if you are expecting a parcel, a safer way of tracking its status is to use the **official website** of the delivery companies. We've listed the major delivery company websites below.
+
+* **DHL** Track a Parcel (<https://track.dhlparcel.co.uk/>)
+* **DPD** Track It (<https://www.dpd.co.uk/index.jsp>)
+* **Evri** Track Your Parcel (<https://www.evri.com/track-a-parcel>)
+* **FedEx** Tracking (<https://www.fedex.com/en-gb/tracking.html>)
+* **Royal Mail** Track your item (<https://www.royalmail.com/track-your-item>)
+* **UPS** Track (<https://www.ups.com/track?loc=en%5FGB&requester=ST/>)
+* **Whist**l Parcel Tracking (<https://trackmyitem.whistl.co.uk/tracking>)
+* **Yodel** Track your parcel (<https://www.yodel.co.uk/track>)
+
+Alternatively, you can use the delivery company’s official app for tracking deliveries. Only download these from an official app store (such as [Google Play](https://play.google.com/store/games?hl=en&gl=US), the [Apple App Store](https://www.apple.com/uk/app-store/), or the [Samsung Galaxy Store](https://www.samsung.com/uk/apps/galaxy-store/)).
+
+---
+
+## How to report suspicious-looking messages
+
+If you receive a ‘missed parcel’ message that looks suspicious, you can report it to your mobile operator. This costs nothing, and can reduce the amount of scam texts you receive (whilst helping to protect others from cyber crime).
+
+### To report a scam message:
+
+* 1  
+Do **not** click the link in the message, and do **not** install any apps if prompted.
+* 2  
+Forward the message to **7726**, a free spam-reporting service provided by phone operators.  
+There are instructions on how to do this on our [‘Report a scam text’ page](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message).
+* 3  
+Once reported, you can **Delete** the message.
+
+---
+
+## How to protect yourself from future scams
+
+There are a number of things you can do to reduce the likelihood of your phone being infected with malware.
+
+* Ensure your device is kept up to date by [installing the latest software and patches](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/install-the-latest-software-and-app-updates).
+* Only install apps from official app stores such as [Google Play](https://play.google.com/store/games?hl=en&gl=US), the [Apple App Store](https://www.apple.com/uk/app-store/), or the [Samsung Galaxy Store](https://www.samsung.com/uk/apps/galaxy-store/).
+* For Android devices, make sure that [Google’s Play Protect service](https://support.google.com/android/answer/2812853) is enabled. Some Huawei devices provide a [similar tool to scan devices for viruses](https://consumer.huawei.com/en/support/content/en-us00317497/). This will ensure that any malware on your device can be detected and removed.
+* [Set up two-step verification (2SV)](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/activate-2-step-verification-on-your-email) wherever possible, particularly on your most important accounts.
+
+---
+
+## What is ‘banking trojan’ malware
+
+The type of malware described on this page is known as a ‘banking trojan’. The most notorious of these is called [FluBot, as described in this BBC Technology article](https://www.bbc.co.uk/news/technology-56859091). The scam works because users believe they are installing ‘official’ versions of apps on their phones. In fact, they are being tricked into unwittingly installing malware that secretly monitors their online activity, and steals passwords (and other personal details). This stolen information can be used to commit online crime, including financial crime.
+
+If you encounter a suspicious website that you think contains malware, of any kind, you can [report this directly to the NCSC](https://www.ncsc.gov.uk/section/about-this-website/report-scam-website). You can also report suspicious emails by forwarding them to **[\[email protected\]](https://www.ncsc.gov.uk/cdn-cgi/l/email-protection#681a0d18071a1c281800011b0001060f460f071e461d03)** as part of the NCSC's [Suspicious Email Reporting Service (SERS)](https://www.ncsc.gov.uk/information/report-suspicious-emails).  
+
+#### Share and print this article
+
+[  Download & print article PDF ](https://www.ncsc.gov.uk/sites/default/files/pdfs/publication/scam-missed-parcel-sms-messages.pdf)
+
+[  Download & print article PDF ](https://www.ncsc.gov.uk/sites/default/files/pdfs/publication/scam-missed-parcel-sms-messages.pdf)
+
+ Share 
+
+Share 
+
+ Close share options 
+
+[ Share onFacebook ](http://www.facebook.com/share.php?u=https://www.ncsc.gov.uk/guidance/scam-missed-parcel-sms-messages) [ Share onLinkedIn ](https://www.linkedin.com/shareArticle?mini=true&url=https://www.ncsc.gov.uk/guidance/scam-missed-parcel-sms-messages&title=) [ Share onX ](https://twitter.com/intent/tweet?text=&url=https://www.ncsc.gov.uk/guidance/scam-missed-parcel-sms-messages) 
+
+Copy Link 
+
+#### Published
+
+### Publish date
+
+23 April 2021
+
+#### Reviewed
+
+15 December 2023
+
+#### Version
+
+ 3.0
+
+#### Written for
+
+### Written for
+
+[You & your family](https://www.ncsc.gov.uk/section/advice-guidance/you-your-family) [Self employed & sole traders](https://www.ncsc.gov.uk/section/advice-guidance/self-employed-sole-traders)
+
+##  Was this article helpful?
+
+* [ Yes the article was helpful ](https://www.ncsc.gov.uk/feedback-form/webform/ajax/ennerdale%5Fwebform/feedback%5Fwebform?page=/guidance/scam-missed-parcel-sms-messages&was%5Fthis%5Fpage%5Fhelpful=Yes)
+* [ No the article was not helpful ](https://www.ncsc.gov.uk/feedback-form/webform/ajax/ennerdale%5Fwebform/feedback%5Fwebform?page=/guidance/scam-missed-parcel-sms-messages&was%5Fthis%5Fpage%5Fhelpful=No)
+
+ Close Feedback Form 
+
+ Back to top 
+
+Share 
+
+ Close share options 
+
+[ Share onFacebook ](http://www.facebook.com/share.php?u=https://www.ncsc.gov.uk/guidance/scam-missed-parcel-sms-messages) [ Share onLinkedIn ](https://www.linkedin.com/shareArticle?mini=true&url=https://www.ncsc.gov.uk/guidance/scam-missed-parcel-sms-messages&title=) [ Share onX ](https://twitter.com/intent/tweet?text=&url=https://www.ncsc.gov.uk/guidance/scam-missed-parcel-sms-messages) 
+
+Copy Link 
+
+## Also see
+
+[ ![](https://www.ncsc.gov.uk/sites/default/files/styles/3_4_media_md/public/images/advisory-logo-night-purple%402x.png?h=a5ae579a&itok=Hc0OdXjK) News Publish date 18 Sep 2024NCSC and partners issue advice to counter China-linked campaign targeting thousands of devices Joint advisory highlights the risk of malicious cyber actors exploiting internet-connected devices and gives mitigation advice. ](https://www.ncsc.gov.uk/news/ncsc-and-partners-issue-advice-to-counter-china-linked-campaign-targeting-thousands-of-devices)
+
+[ ![](https://www.ncsc.gov.uk/sites/default/files/styles/3_4_media_md/public/images/recovering-hacked-accounts-image.png?h=3a636955&itok=86BMiSzU) Guidance Publish date 17 Dec 2018Recovering a hacked account A step by step guide to recovering online accounts. ](https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account)
+
+[ ![a close up of a computer circuit board with a central microchip surrounded by electrical components](https://www.ncsc.gov.uk/sites/default/files/styles/3_4_media_md/public/2026-07/Forenstic-obersvability-blog.jpg?h=84071268&itok=ETz-bIM-) Blog Post Publish date 29 Jul 2026Making forensic observability the norm for network devicesProgress is being made, but too many network devices still remain difficult to investigate after compromise ](https://www.ncsc.gov.uk/blogs/making-forensic-observability-the-norm-for-network-devices)
+
+```json
+{"@context": "https://schema.org","@graph": [{"@type": "Report","headline": "Scam \u0027missed parcel\u0027 SMS messages: advice on avoiding malware","description": "How to avoid malware sent using scam ‘missed parcel’ SMS messages, and what to do if your phone is already infected.","image": {"@type": "ImageObject","url": "https://www.ncsc.gov.uk/sites/default/files/styles/large/public/images/iStock-1493935115.jpg?itok=xmJMALCj"},"datePublished": "23 April 2021","dateModified": "12 March 2025","publisher": {"@type": "Organization","name": "National Cyber Security Centre","url": "https://www.ncsc.gov.uk/"},"mainEntityOfPage": "https://www.ncsc.gov.uk/guidance/scam-missed-parcel-sms-messages"},{"@type": "Organization","url": "https://www.ncsc.gov.uk/","name": "National Cyber Security Centre"}]
+}
+```

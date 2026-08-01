@@ -1,0 +1,146 @@
+🛡️ Cyber Scam Check
+
+FREE Home Blog About Contact
+
+☀️
+
+Home › Blog › WhatsApp Scams Guide
+
+📱 WHATSAPP FRAUD
+
+# WhatsApp Scams — Complete Safety Guide 2026
+
+📅 April 2026 ⏱️ 7 min read 🛡️ CyberScamCheck Team
+
+With over **500 million WhatsApp users in India** , the platform has become the #1 channel for fraud. From OTP theft and fake lottery messages to sophisticated investment groups — scammers know exactly how to exploit WhatsApp's trust. This complete guide covers every scam and gives you the exact settings to protect yourself.
+
+📋 What You'll Learn
+
+* 01 OTP & Account Takeover Scams
+* 02 Fake Lottery & Prize Messages
+* 03 Fake Investment / Stock Tip Groups
+* 04 "Family Emergency" Impersonation
+* 05 Malicious Links & Fake APK Downloads
+* 06 WhatsApp Privacy Settings to Enable Now
+
+## 01 OTP & Account Takeover Scams
+
+A scammer calls posing as WhatsApp support, a friend, or a telecom company. They claim to have "accidentally" sent an OTP to your number and ask you to share it. That 6-digit code is actually **your own WhatsApp login OTP** — sharing it hands over your entire account.
+
+### 🚩 How the Scam Plays Out
+
+* "Hi, I'm from WhatsApp support — we sent a verification code to verify your account"
+* A contact's account is already hacked — they message asking for an OTP "by mistake"
+* Scammer impersonates telecom company saying "OTP needed for KYC renewal"
+* Once they have the OTP, your account is transferred to their device
+* They then message all your contacts asking for money as "you"
+
+🚫
+
+**Absolute Rule:** Never share a WhatsApp OTP with anyone — not friends, not family, not "WhatsApp support." WhatsApp will never call you asking for an OTP.
+
+## 02 Fake Lottery & Prize Messages
+
+You receive a message: "Congratulations! You've won ₹25 lakh in the KBC / Amazon / Government lottery. Click the link to claim." These messages are pure fraud. No legitimate lottery contacts winners via WhatsApp, and India's prize lotteries require purchase of a ticket.
+
+### ⚠️ Common Fake Prize Scenarios
+
+* KBC (Kaun Banega Crorepati) prize winner — KBC only contacts via official Sony TV
+* Amazon / Flipkart lucky draw winner — these companies use app notifications, not WhatsApp
+* Government scheme beneficiary — tax refund, PM scheme money
+* International lottery winner (UK, USA, Canada lottery) — you can't win a lottery you didn't enter
+
+✅
+
+**Simple Truth:** You cannot win a lottery you didn't enter. All "you've won!" WhatsApp messages are 100% scams.
+
+## 03 Fake Investment / Stock Tip Groups
+
+You receive a WhatsApp message from an unknown number: "Join our expert investment group — our members made 40% returns last month." The group shows fake screenshots of profits and members sharing fake success stories. This is a "pig butchering" scam — they fatten you with small wins, then steal everything.
+
+### 🚩 How This Scam Works
+
+* You're added to a group with an "investment expert" and "satisfied members" (all fake)
+* They share "hot tips" on stocks or crypto — early ones work to build trust
+* You're directed to a fake investment app or website to deposit money
+* Initial "profits" are shown in the app — but you can't withdraw them
+* When you try to withdraw, they demand taxes/fees — which disappear too
+
+🚫
+
+**SEBI Rule:** Legitimate investment advisors in India are registered with SEBI. Never invest based on unsolicited WhatsApp tips. Verify advisors at sebi.gov.in.
+
+## 04 "Family Emergency" Impersonation
+
+A message from an unknown number: "Hi Mummy/Papa, it's me. I lost my phone and got a new number. I'm in trouble and need ₹10,000 urgently. Please don't call, just send via UPI." This exploits family trust and urgency to bypass your judgment.
+
+### ⚠️ Variations of This Scam
+
+* Child claiming to be stuck somewhere and needs money for bail/hospital
+* Elderly parent claiming new number and needing emergency funds
+* Friend "abroad" claiming lost wallet and needing wire transfer
+* Boss/colleague asking for urgent gift card purchase (CEO fraud)
+
+✅
+
+**Always:** Call your family member on their last known number to verify any emergency money request — even if they say not to. If they truly can't call, they can still text on their original number.
+
+## 05 Malicious Links & Fake APK Downloads
+
+Scammers send links to fake websites or APK files disguised as bank apps, TRAI apps, government portals, or viral videos. Installing these gives hackers full access to your phone — messages, calls, banking apps, and camera.
+
+### 🚩 Common Malicious Links
+
+* Fake TRAI "telecom app" for "stopping SIM block" — often called DoT/TRAI tool
+* Fake bank update APK — "Your SBI app is outdated, click to update"
+* Viral video links that ask app permission to "play the video"
+* Fake government welfare scheme portals with Aadhaar/bank detail forms
+* Fake delivery tracking links — "Your package is held, pay customs fee"
+
+🚫
+
+**Never:** Install APKs from WhatsApp. Only download apps from Google Play Store or Apple App Store. No government or bank distributes apps via WhatsApp.
+
+## 06 WhatsApp Privacy Settings to Enable Now
+
+### ✅ Do This Right Now
+
+* **Enable Two-Step Verification:** Settings → Account → Two-step verification → Enable (adds a 6-digit PIN to prevent account takeover)
+* **Hide Last Seen:** Settings → Privacy → Last seen → Nobody (prevents scammers profiling your activity)
+* **Restrict Profile Photo:** Settings → Privacy → Profile photo → My contacts only
+* **Block Unknown Callers:** Settings → Privacy → Calls → Silence unknown callers → On
+* **Disable Auto-Download:** Settings → Storage and data → Turn off auto-download for all media on cellular and Wi-Fi
+* **Enable Security Notifications:** Settings → Account → Security → Show security notifications → On
+* Never share your 6-digit WhatsApp OTP or 6-digit two-step PIN with anyone
+
+## 📊 Quick Reference — WhatsApp Scam Types
+
+OTP / Account Takeover
+
+Fake Lottery Messages
+
+Investment Fraud Groups
+
+Family Emergency Scam
+
+Malicious APK Downloads
+
+Fake Job Offers via WA
+
+UPI Collect Request
+
+Fake Customer Support
+
+## 🔍 Got a Suspicious WhatsApp Message?
+
+Paste the phone number, link, or message into our free AI checker for an instant scam risk analysis.
+
+🛡️ Check for Free Now
+
+Cyber Scam Check
+
+Free AI-Powered Scam Detector Trusted Worldwide • Always Free, No Login Required
+
+Home About Blog Privacy Policy Terms of Use Contact [Report Cybercrime](https://cybercrime.gov.in)
+
+Disclaimer: AI-based analysis for awareness only. Always verify with official sources.
