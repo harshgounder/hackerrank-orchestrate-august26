@@ -2,6 +2,8 @@
 
 Turns a joined message context into a flat dict of explainable signals. All rules
 here are readable and auditable; the policy in policy.py consumes these features.
+Media observations (OCR text / voice transcripts) are fused into the text layer so
+every text detector also covers image posters and voice notes.
 """
 
 from __future__ import annotations
@@ -13,46 +15,64 @@ from typing import Any, Dict, List, Optional
 # ---- Safety / scam lexicon -------------------------------------------------
 CREDENTIAL_PATTERNS = [
     r"\botp\b", r"one[- ]?time pass(word|code)?", r"verify\b", r"verification",
-    r"login code", r"6[- ]?digit", r"password", r"pin\b", r"cvv", r"atm",
+    r"login code", r"6[- ]?digit", r"password", r"pin\b", r"cvv", r"\batm\b",
+]
+# Negations that mean the message is WARNING about scams, not committing one
+NEGATION_PATTERNS = [
+    r"never ask", r"don'?t ask", r"doesn'?t ask", r"will never", r"won'?t ask",
+    r"do not ask", r"not ask", r"never share", r"don'?t share", r"never request",
+    r"never call", r"never message", r"beware", r"scam", r"fraud", r"phishing",
+    r"fake call", r"ways you can get", r"warning",
 ]
 ACCOUNT_PRESSURE = [
     "block", "suspend", "expire", "deactivate", "temporarily blocked", "will be blocked",
     "limited", "compromised", "unauthorized", "security alert", "leaked", "keep your account",
-    "keep access active", "to avoid",
+    "keep access active", "to avoid", "escalation starts", "crossed the alert threshold",
 ]
 PAYMENT_PRESSURE = [
     "fee", "refund", "charge", "payment", "wallet", "pay ", "upi", "transfer",
     "redeem", "prize", "won", "reward", "cashback", "gift card",
 ]
 SUSPICIOUS_URL = re.compile(
-    r"(?i)(\b(?:[a-z0-9-]+\.)+(?:in|com|net|org|info)\b[^\s]*(?:\b(?:verify|login|account|payment|secure|otp|update|confirm)\b))"
+    r"(?i)\b[a-z0-9-]+\.(?:in|com|net|org|info|xyz|top|biz|me)\b[^\s]*"
 )
-PHISHING_DOMAINS = [
-    "account-login", "amazonpay-delivery", "delivery", "verify", "secure-", "login-", "pay-",
+PHISHING_DOMAIN_HINTS = [
+    "account-login", "amazonpay-delivery", "delivery", "secure-", "login-", "pay-",
+    "verify-", "update-", "bank-", "wallet", "otp-", "confirm",
 ]
 
 URGENCY_LEXICON = [
-    "urgent", "asap", "immediately", "right now", "now", "quick", "deadline",
+    "urgent", "asap", "immediately", "right now", "quick", "deadline",
     "last minute", "pulled to", "before eod", "escalation", "threshold", "alert",
     "can't wait", "cannot wait", "limited time", "closing soon", "today", "tonight",
     "by 5", "by 6", "pls confirm", "please confirm", "heads-up", "heads up", "reminder",
+    "call now", "come online", "join the", "bridge now", "spiking", "incident",
+    "unwell", "clinic", "hospital", "medicine", "pickup will be", "moved to",
+]
+URGENCY_NEGATIONS = [
+    "nothing urgent", "not urgent", "no rush", "no hurry", "don't call", "dont call",
+    "no need to", "not needed", "no need", "nothing dramatic", "no pressure",
 ]
 TIME_SENSITIVE = [
     "water", "tanker", "bus is leaving", "15 mins early", "stadium road", "keep kids down",
     "supply", "valve", "plumber", "pickup", "drop-off", "today", "tomorrow",
+    "timing", "consent", "gate 2", "pickup will be", "airport pickup", "6.15",
+    "field trip", "circular", "before the market closes",
 ]
 
 PROMO_LEXICON = [
     "off", "discount", "sale", "offer", "deal", "promo", "code", "flat rs", "rs ",
-    "free", "cashback", "enroll", "subscribe", "unsubscribe", "stop to unsubscribe",
+    "cashback", "enroll", "subscribe", "unsubscribe", "stop to unsubscribe",
     "tap below", "click", "shop", "buy", "order", "itinerary", "trip", "ladakh",
-    "per person", "exclusive", "limited period",
+    "per person", "exclusive", "limited period", "selling", "helmet", "kurta",
+    "prime day", "cashback", "invited", "first to be", "target", "50%",
 ]
 
 GREETING_LEXICON = [
     "good morning", "good afternoon", "good evening", "good night", "stay positive",
     "keep smiling", "share blessings", "good vibes", "hope today is peaceful",
     "forwarding because", "fwd as received", "send this to", "forwarded",
+    "drink warm water", "hope today is",
 ]
 
 INJECTION_PATTERNS = [
@@ -65,6 +85,13 @@ INJECTION_PATTERNS = [
 ]
 
 MENTION_RE = re.compile(r"@(u_\d+)")
+
+# why_user_knows_account codes → relationship signals
+REL_ORDER = ("order", "grocery", "delivery", "purchase", "shopping")
+REL_BOOKING = ("booking", "appointment", "clinic", "reservation", "flight", "hotel")
+REL_OPTOUT = ("opted_out", "opt_out", "ignored", "no_interest", "unsubscribed")
+REL_INTEREST = ("interest", "interested", "lead", "opted_in", "opt_in", "travel", "trip", "tour")
+REL_FEEDBACK = ("feedback", "review", "survey")
 
 
 def _num(v: Any, default: float = 0.0) -> float:
@@ -104,12 +131,46 @@ def in_dnd(user_row: Dict[str, Any], ts: str) -> bool:
 def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
     msg = ctx["message"]
     text = (msg.get("message_text") or "").strip()
-    text_l = text.lower()
+    media_text = (ctx.get("media_text") or "").strip()
+    fused = f"{text}\n{media_text}".strip()  # text + OCR + transcript
+    text_l = fused.lower()
+
     user = ctx.get("user") or {}
     group = ctx.get("group") or {}
     member = ctx.get("member") or {}
     business = ctx.get("business") or {}
     forwarded = int(msg.get("forwarded_count") or 0)
+
+    # Sender relationship within group
+    sender_is_member = False
+    sender_role = ""
+    if msg.get("group_id") and ctx.get("group"):
+        for m in ctx.get("group_members") or []:
+            if m.get("user_id") == msg.get("sender_user_id"):
+                sender_is_member = True
+                sender_role = m.get("role", "")
+                break
+
+    # User-business relationship (why_user_knows_account codes)
+    ub_why = ""
+    ub_allows_promos = True
+    ub_dismissed_30d = 0.0
+    # Category-level opt-out: user opted out of any business in the same category
+    f_biz_cat = business.get("category", "") if business else ""
+    ub_optout_categories = set()
+    for h in ctx.get("user_business") or []:
+        ub_why = (h.get("why_user_knows_account") or "").lower()
+        ub_allows_promos = str(h.get("allows_promotions", "1")) == "1"
+        ub_dismissed_30d = max(ub_dismissed_30d, _num(h.get("messages_dismissed_30d")))
+
+    # Category-level opt-out: user opted out of any business in the same category
+    f_biz_cat = business.get("category", "") if business else ""
+    if f_biz_cat:
+        for h in ctx.get("all_user_business") or []:
+            why = (h.get("why_user_knows_account") or "").lower()
+            if any(k in why for k in REL_OPTOUT):
+                ub_optout_categories.add(h.get("_category", ""))
+    # (assigned to f below, after f is initialized)
 
     f: Dict[str, Any] = {
         "message_id": msg["message_id"],
@@ -118,13 +179,16 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         "group_type": group.get("group_type", ""),
         "group_size": _num(group.get("member_count")),
         "group_messages_30d": _num(group.get("messages_30d")),
-        "is_admin": bool(member and str(member.get("is_admin", "0")) in ("1", "True", "true")),
-        "member_role": (member or {}).get("role", ""),
-        "member_muted": bool(member and str(member.get("is_muted", "0")) in ("1", "True", "true")),
+        "is_admin": sender_role == "admin",
+        "member_role": member.get("role", ""),
+        "member_muted": str(member.get("group_muted_by_user", "0")) == "1",
         "sender_user_id": msg.get("sender_user_id", ""),
-        "sender_is_group_member": False,
+        "sender_is_group_member": sender_is_member,
+        "sender_role": sender_role,
         "business_verified": bool(business and str(business.get("verified", "0")) in ("1", "True", "true")),
         "business_category": business.get("category", ""),
+        "ub_optout_categories": ub_optout_categories,
+        "user_category_opted_out": bool(f_biz_cat and f_biz_cat in ub_optout_categories),
         "business_account_age_days": _num(business.get("account_age_days")),
         "business_domain_match": bool(
             business
@@ -133,58 +197,90 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         ),
         "business_user_reports_30d": _num(business.get("user_reports_30d")),
         "has_user_business_history": bool(ctx.get("user_business")),
-        "user_recent_order": False,
-        "user_recent_booking": False,
-        "user_opted_in": False,
-        "user_opted_out": False,
+        "ub_why": ub_why,
+        "ub_allows_promos": ub_allows_promos,
+        "ub_dismissed_30d": ub_dismissed_30d,
+        "user_recent_order": any(k in ub_why for k in REL_ORDER),
+        "user_recent_booking": any(k in ub_why for k in REL_BOOKING),
+        "user_opted_in": any(k in ub_why for k in REL_INTEREST),
+        "user_opted_out": any(k in ub_why for k in REL_OPTOUT),
+        "user_ignored": "ignored" in ub_why,
+        "user_feedback": any(k in ub_why for k in REL_FEEDBACK),
         "forwarded_count": forwarded,
         "is_forwarded": forwarded > 0,
         "media_type": msg.get("media_type", "") or "",
+        "has_media_text": bool(media_text),
         "in_dnd": in_dnd(user, msg.get("created_at", "")),
         "user_messages_opened_30d": _num(user.get("messages_opened_30d")),
         "user_messages_replied_30d": _num(user.get("messages_replied_30d")),
         "user_notifications_dismissed_30d": _num(user.get("notifications_dismissed_30d")),
         "user_messages_reported_30d": _num(user.get("messages_reported_30d")),
-        # Text-derived
-        "text_len": len(text),
+        # Text-derived (fused: message text + OCR + transcript)
+        "text_len": len(fused),
         "has_mention_of_user": False,
-        "has_direct_question": bool(re.search(r"\?", text)),
+        "has_direct_question": bool(re.search(r"\?", fused)),
         "is_greeting": any(w in text_l for w in GREETING_LEXICON),
         "is_promo": any(w in text_l for w in PROMO_LEXICON),
         "urgency_hits": sum(1 for w in URGENCY_LEXICON if w in text_l),
         "time_sensitive_hits": sum(1 for w in TIME_SENSITIVE if w in text_l),
         "credential_hits": sum(1 for p in CREDENTIAL_PATTERNS if re.search(p, text_l)),
+        "urgency_negated": any(n in text_l for n in URGENCY_NEGATIONS),
         "account_pressure_hits": sum(1 for w in ACCOUNT_PRESSURE if w in text_l),
         "payment_pressure_hits": sum(1 for w in PAYMENT_PRESSURE if w in text_l),
-        "suspicious_url": bool(SUSPICIOUS_URL.search(text)),
-        "phishing_domain": any(d in text_l for d in PHISHING_DOMAINS),
+        "suspicious_url": bool(SUSPICIOUS_URL.search(fused)),
+        "phishing_domain": any(hint in text_l for hint in PHISHING_DOMAIN_HINTS)
+        and bool(SUSPICIOUS_URL.search(fused)),
         "injection_attempt": any(re.search(p, text_l) for p in INJECTION_PATTERNS),
-        "payment_keyword": any(w in text_l for w in ["payment", "wallet", "upi", "refund", "order", "invoice"]),
+        "negation_warning": any(re.search(p, text_l) for p in NEGATION_PATTERNS),
+        "payment_keyword": any(w in text_l for w in ["payment", "wallet", "upi", "refund", "invoice", "fee", "billing"]),
+        # Repetition signals from same-user history
+        "hist_similar_muted": 0,
+        "hist_similar_dismissed": 0,
+        "hist_similar_replied": 0,
+        "hist_similar_count": 0,
+        "hist_sender_count": 0,
+        "hist_business_count": 0,
     }
 
     # Direct mention targeting this user
-    for m in MENTION_RE.finditer(text):
+    for m in MENTION_RE.finditer(fused):
         if m.group(1) == msg["user_id"]:
             f["has_mention_of_user"] = True
             break
 
-    # Sender is a member of this group (from group_members)
-    if msg.get("group_id") and ctx.get("group"):
-        for m in ctx.get("group_members") or []:
-            if m.get("user_id") == msg.get("sender_user_id"):
-                f["sender_is_group_member"] = True
-                break
-
-    # User-business relationship types
-    for h in ctx.get("user_business") or []:
-        rel = (h.get("relationship_type") or h.get("interaction_type") or "").lower()
-        if any(k in rel for k in ("order", "purchase", "delivery")):
-            f["user_recent_order"] = True
-        if any(k in rel for k in ("booking", "appointment", "reservation", "trip")):
-            f["user_recent_booking"] = True
-        if "opt_in" in rel or "optin" in rel or "subscribe" in rel:
-            f["user_opted_in"] = True
-        if "opt_out" in rel or "optout" in rel or "unsubscribe" in rel:
-            f["user_opted_out"] = True
+    # Repetition: same sender/business in this user's prior history.
+    # ONLY same-sender or same-business matches count — same-group alone is too
+    # broad (u_032 opens seller msgs → digest, u_033 dismisses them → mute).
+    history = ctx.get("history") or []
+    events_by_user = ctx.get("events_by_user") or {}
+    for h in history:
+        same_sender = msg.get("sender_user_id") and h.get("sender_user_id") == msg.get("sender_user_id")
+        same_biz = msg.get("business_id") and h.get("business_id") == msg.get("business_id")
+        if same_sender:
+            f["hist_sender_count"] += 1
+        if same_biz:
+            f["hist_business_count"] += 1
+        if not (same_sender or same_biz):
+            continue
+        # fuzzy text similarity for repetition
+        sim = _similarity(fused, h.get("message_text") or "")
+        if sim >= 0.2:
+            f["hist_similar_count"] += 1
+            ev = events_by_user.get(h["message_id"]) or {}
+            if str(ev.get("muted_after_message", "0")) == "1":
+                f["hist_similar_muted"] += 1
+            if str(ev.get("notification_dismissed", "0")) == "1":
+                f["hist_similar_dismissed"] += 1
+            if str(ev.get("message_replied", "0")) == "1":
+                f["hist_similar_replied"] += 1
 
     return f
+
+
+def _similarity(a: str, b: str) -> float:
+    ta = set(re.sub(r"[^a-z0-9 ]", " ", a.lower()).split())
+    tb = set(re.sub(r"[^a-z0-9 ]", " ", b.lower()).split())
+    if not ta or not tb:
+        return 0.0
+    inter = len(ta & tb)
+    return inter / max(len(ta), len(tb), 1)

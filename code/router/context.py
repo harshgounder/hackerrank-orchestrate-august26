@@ -85,16 +85,21 @@ def build_message_context(ds: Dataset, msg: Dict[str, Any]) -> Dict[str, Any]:
         "member": None,
         "business": None,
         "user_business": [],
+        "all_user_business": [],
         "history": [],
         "event": None,
         "image": None,
         "voice": None,
         "daily": [],
+        "media_text": "",
+        "events_by_user": ds.message_events.get(user_id, {}),
+        "group_members": [],
     }
 
     if msg.get("group_id") and msg["group_id"] in ds.groups:
         ctx["group"] = ds.groups[msg["group_id"]]
         members = ds.group_members.get(msg["group_id"], [])
+        ctx["group_members"] = members
         ctx["member"] = next((m for m in members if m.get("user_id") == user_id), None)
 
     if msg.get("business_id") and msg["business_id"] in ds.businesses:
@@ -104,12 +109,36 @@ def build_message_context(ds: Dataset, msg: Dict[str, Any]) -> Dict[str, Any]:
             if r.get("business_id") == msg["business_id"]
         ]
 
+    # All user-business history with category attached (for category-level opt-outs)
+    for r in ds.user_business_history.get(user_id, []):
+        b = ds.businesses.get(r.get("business_id") or "")
+        rr = dict(r)
+        rr["_category"] = b.get("category", "") if b else ""
+        ctx["all_user_business"].append(rr)
+
     ctx["history"] = ds.history_for(user_id, before_ts=msg.get("created_at"))
 
     if msg.get("media_type") == "image" and msg.get("media_id") in ds.images:
         ctx["image"] = ds.images[msg["media_id"]]
+        ctx["media_text"] = _media_observation(ds, ds.images[msg["media_id"]].get("file_path"), "image")
     elif msg.get("media_type") == "voice" and msg.get("media_id") in ds.voice_notes:
         ctx["voice"] = ds.voice_notes[msg["media_id"]]
+        ctx["media_text"] = _media_observation(ds, ds.voice_notes[msg["media_id"]].get("file_path"), "voice")
 
     ctx["daily"] = ds.daily_summary.get(user_id, [])
     return ctx
+
+
+def _media_observation(ds: Dataset, rel_path: Optional[str], kind: str) -> str:
+    """Look up the cached media observation (OCR/transcript) for a file."""
+    if not rel_path:
+        return ""
+    from .perception import _load_cache, sha256
+    full = os.path.join(ds.root, rel_path)
+    if not os.path.exists(full):
+        return ""
+    h = sha256(full)
+    obs = _load_cache().get(h)
+    if not obs:
+        return ""
+    return obs.get("ocr") or obs.get("transcript") or ""

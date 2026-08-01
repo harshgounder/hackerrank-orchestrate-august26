@@ -1,0 +1,125 @@
+"""Media perception — offline OCR + ASR with a SHA-256-verified cache.
+
+Images: tesseract OCR (text layer of posters/screenshots/circulars).
+Voice: faster-whisper transcription (local, no API keys).
+
+Observations are cached in code/router/data/media_observations.json keyed by file
+hash so re-runs are deterministic and fast. The cache is a reviewable artifact,
+NOT a place for labels — it only stores what the media says.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import subprocess
+import tempfile
+from typing import Dict, Optional
+
+CACHE_PATH = os.path.join(os.path.dirname(__file__), "data", "media_observations.json")
+
+
+def sha256(path: str) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _load_cache() -> Dict:
+    if os.path.exists(CACHE_PATH):
+        with open(CACHE_PATH, encoding="utf-8") as fh:
+            return json.load(fh)
+    return {}
+
+
+def _save_cache(cache: Dict) -> None:
+    os.makedirs(os.path.dirname(CACHE_PATH), exist_ok=True)
+    with open(CACHE_PATH, "w", encoding="utf-8") as fh:
+        json.dump(cache, fh, indent=2, ensure_ascii=False)
+
+
+def ocr_image(path: str) -> Optional[str]:
+    """Return OCR text for an image, or None if unavailable."""
+    if not os.path.exists(path):
+        return None
+    try:
+        res = subprocess.run(
+            ["tesseract", path, "stdout", "--psm", "6"],
+            capture_output=True, text=True, timeout=60,
+        )
+        text = (res.stdout or "").strip()
+        return text if text else None
+    except (FileNotFoundError, subprocess.TimeoutExpired):
+        return None
+
+
+def transcribe_audio(path: str) -> Optional[str]:
+    """Transcribe an mp3 with faster-whisper (local). Returns None on failure."""
+    if not os.path.exists(path):
+        return None
+    try:
+        from faster_whisper import WhisperModel
+        model = WhisperModel("small", device="cpu", compute_type="int8")
+        segments, _ = model.transcribe(path, language="en", beam_size=5)
+        text = " ".join(s.text.strip() for s in segments).strip()
+        return text if text else None
+    except Exception:
+        return None
+
+
+def observe(media_path: str, kind: str, force: bool = False) -> Dict:
+    """Perception with caching. kind in {image, voice}."""
+    if not os.path.exists(media_path):
+        return {"path": media_path, "error": "missing"}
+    h = sha256(media_path)
+    cache = _load_cache()
+    if not force and h in cache:
+        return cache[h]
+
+    if kind == "image":
+        text = ocr_image(media_path)
+        obs = {"path": media_path, "sha256": h, "kind": kind, "ocr": text}
+    elif kind == "voice":
+        text = transcribe_audio(media_path)
+        obs = {"path": media_path, "sha256": h, "kind": kind, "transcript": text}
+    else:
+        obs = {"path": media_path, "sha256": h, "kind": kind, "text": None}
+
+    cache[h] = obs
+    _save_cache(cache)
+    return obs
+
+
+def build_media_index(dataset_root: str) -> Dict:
+    """One-shot: observe every image and voice note in the dataset."""
+    index: Dict[str, Dict] = {}
+    imgs_csv = os.path.join(dataset_root, "images.csv")
+    voices_csv = os.path.join(dataset_root, "voice_notes.csv")
+
+    import csv
+    if os.path.exists(imgs_csv):
+        with open(imgs_csv, newline="", encoding="utf-8-sig") as fh:
+            for r in csv.DictReader(fh):
+                p = os.path.join(dataset_root, r["file_path"])
+                index[r["image_id"]] = observe(p, "image")
+    if os.path.exists(voices_csv):
+        with open(voices_csv, newline="", encoding="utf-8-sig") as fh:
+            for r in csv.DictReader(fh):
+                p = os.path.join(dataset_root, r["file_path"])
+                index[r["voice_note_id"]] = observe(p, "voice")
+    return index
+
+
+if __name__ == "__main__":
+    import sys
+    root = sys.argv[1] if len(sys.argv) > 1 else "dataset"
+    idx = build_media_index(root)
+    n_ocr = sum(1 for v in idx.values() if v.get("ocr"))
+    n_tr = sum(1 for v in idx.values() if v.get("transcript"))
+    print(f"observed {len(idx)} media files: {n_ocr} OCR'd, {n_tr} transcribed")
+    for k, v in idx.items():
+        txt = v.get("ocr") or v.get("transcript") or ""
+        print(f"  {k}: {txt[:80]!r}")

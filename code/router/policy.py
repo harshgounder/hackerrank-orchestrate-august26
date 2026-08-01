@@ -1,7 +1,8 @@
-"""Safety-first personalized routing policy.
+"""Safety-first personalized routing policy (v2).
 
 Decision cascade (in priority order):
 1. RISK     — scam/credential/account-takeover/payment-fraud/prompt-injection → mute
+               (negation-aware: warnings ABOUT scams don't count as scams)
 2. URGENCY  — direct mention, time-sensitive admin notice, work deadline → notify
 3. TRUST    — verified business with matching user relationship → notify
 4. VALUE    — useful-but-later (promo opt-in, events, casual) → digest
@@ -13,9 +14,9 @@ conceal an actual credential request.
 
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, Optional
 
-from .features import extract_features, in_dnd
+from .features import extract_features
 from .retrieval import retrieve_evidence
 
 ACTIONS = ("notify", "digest", "mute")
@@ -29,8 +30,11 @@ DECISION_KEYS = ("action", "message_type", "reason", "confidence")
 
 def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     """Return a mute decision if the message is risky; else None."""
-    text = f.get("_text", "").lower()
-    reasons = []
+    credential = f["credential_hits"] > 0
+    account_pressure = f["account_pressure_hits"] > 0
+    payment_pressure = f["payment_pressure_hits"] > 0
+    suspicious = f.get("suspicious_url") or f.get("phishing_domain")
+    is_warning = f.get("negation_warning", False)
 
     # Prompt injection is ALWAYS treated as hostile content
     if f.get("injection_attempt"):
@@ -40,69 +44,86 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
             "confidence": 0.9,
         }
 
-    credential = f["credential_hits"] > 0
-    account_pressure = f["account_pressure_hits"] > 0
-    payment_pressure = f["payment_pressure_hits"] > 0
-    suspicious = f.get("suspicious_url") or f.get("phishing_domain")
+    reasons = []
 
-    # First message from an unknown sender + asks for credentials
-    if credential and (f["sender_is_group_member"] is False or f["conversation_type"] == "personal"):
+    # An explicit credential ASK is a scam regardless of negation elsewhere
+    explicit_ask = bool(
+        credential
+        and re_search(r"(share|send|reply|enter|provide|confirm|give)\b.{0,30}\b(otp|code|password|pin|verification)\b", f)
+    )
+
+    if explicit_ask:
+        return {
+            "action": "mute", "message_type": "scam",
+            "reason": "The message explicitly asks for a credential/OTP; safety risk.",
+            "confidence": 0.9,
+        }
+
+    # Generic risk — but a message WARNING about scams is not itself a scam
+    if credential and not is_warning:
         if account_pressure or suspicious:
-            return {
-                "action": "mute", "message_type": "scam",
-                "reason": "Suspicious credential/OTP request with account pressure; safety risk.",
-                "confidence": 0.87,
-            }
-
-    if credential and payment_pressure:
-        reasons.append("requests sensitive verification or payment details")
-
-    if account_pressure and (credential or suspicious):
-        reasons.append("uses account-blocking pressure to push action")
-
-    if suspicious:
+            reasons.append("requests sensitive verification with account pressure")
+        elif payment_pressure:
+            reasons.append("requests sensitive verification or payment details")
+        else:
+            reasons.append("asks for sensitive credentials")
+    if account_pressure and (credential or suspicious) and not is_warning:
+        reasons.append("uses account-blocking pressure")
+    if suspicious and not is_warning:
         reasons.append("contains a suspicious/impersonation link")
 
     if reasons:
         return {
             "action": "mute", "message_type": "scam",
             "reason": " ".join(reasons) + "; muted as a safety risk.",
-            "confidence": 0.85,
+            "confidence": 0.86,
         }
     return None
+
+
+def re_search(pattern: str, f: Dict[str, Any]) -> bool:
+    import re
+    return bool(re.search(pattern, f.get("_text", "").lower()))
 
 
 def _score_urgency(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     """Return a notify decision if the message is urgent; else None."""
     # Direct mention of this user is the strongest interrupt signal
     if f.get("has_mention_of_user"):
-        return {
-            "action": "notify", "message_type": "urgent",
-            "reason": "The sender directly asks this user for a response or action.",
-            "confidence": 0.87,
-        }
-
-    if f["conversation_type"] == "group" and f.get("group_type") in ("society", "school_group", "coworker", "family"):
-        # Time-sensitive operational update from an admin
-        if f.get("is_admin") and (f["time_sensitive_hits"] >= 1 or f["urgency_hits"] >= 1):
+        if f["urgency_hits"] >= 1 or f["conversation_type"] == "personal":
             return {
                 "action": "notify", "message_type": "urgent",
-                "reason": "A trusted group admin sent a time-sensitive update that should interrupt the user.",
-                "confidence": 0.85,
+                "reason": "The sender directly asks this user for a response or action with urgency.",
+                "confidence": 0.87,
             }
-        if f["time_sensitive_hits"] >= 2 or f["urgency_hits"] >= 2:
+        return {
+            "action": "notify", "message_type": "personal",
+            "reason": "The sender directly asks this user for a response or action.",
+            "confidence": 0.85,
+        }
+
+    if f["conversation_type"] == "group" and f.get("group_type") in ("society", "school_group", "coworker", "family", "extended_family"):
+        # Time-sensitive operational update from an admin
+        if f.get("is_admin") and (f["time_sensitive_hits"] >= 1 or f["urgency_hits"] >= 1) and not f.get("urgency_negated"):
+            mtype = "event" if f.get("group_type") == "school_group" else "urgent"
+            return {
+                "action": "notify", "message_type": mtype,
+                "reason": "A trusted group admin sent a time-sensitive update that should interrupt the user.",
+                "confidence": 0.87,
+            }
+        if (f["time_sensitive_hits"] >= 2 or f["urgency_hits"] >= 2) and not f.get("urgency_negated"):
             return {
                 "action": "notify", "message_type": "urgent",
                 "reason": "Time-sensitive operational information the user likely needs immediately.",
-                "confidence": 0.83,
+                "confidence": 0.84,
             }
 
     if f["conversation_type"] == "personal":
-        if f["urgency_hits"] >= 2 or (f["urgency_hits"] >= 1 and f.get("has_direct_question")):
+        if (f["urgency_hits"] >= 2 or (f["urgency_hits"] >= 1 and f.get("has_direct_question"))) and not f.get("urgency_negated"):
             return {
                 "action": "notify", "message_type": "urgent",
                 "reason": "The message carries a direct deadline, escalation, or urgent request.",
-                "confidence": 0.84,
+                "confidence": 0.85,
             }
 
     return None
@@ -117,30 +138,59 @@ def _score_business(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str
     verified = f.get("business_verified")
     domain_ok = f.get("business_domain_match")
 
-    has_order = f.get("user_recent_order")
-    has_booking = f.get("user_recent_booking")
-
-    # Delivery/order update matching recent history → notify
-    if verified and domain_ok and (has_order or has_booking):
-        if f.get("payment_keyword") or "order" in text or "delivery" in text or "appointment" in text or "booking" in text:
-            mtype = "payment" if f.get("payment_keyword") and "order" in text else ("event" if has_booking else "business_update")
-            return {
-                "action": "notify", "message_type": mtype,
-                "reason": "A verified business sent an update matching the user's recent order/booking history.",
-                "confidence": 0.89,
-            }
-
-    # Opted out → mute promos
-    if f.get("user_opted_out"):
+    # Relationship-code driven
+    if f.get("user_recent_order"):
+        mtype = "payment" if f.get("payment_keyword") else "business_update"
         return {
-            "action": "mute", "message_type": "promotion",
-            "reason": "The user has opted out of or repeatedly dismissed similar marketing messages.",
-            "confidence": 0.83,
+            "action": "notify", "message_type": mtype,
+            "reason": "A verified business sent an update matching the user's recent order history.",
+            "confidence": 0.9,
         }
+    if f.get("user_recent_booking"):
+        return {
+            "action": "notify", "message_type": "event",
+            "reason": "A verified business sent a reminder matching the user's recent booking/appointment.",
+            "confidence": 0.89,
+        }
+    if f.get("user_feedback"):
+        return {
+            "action": "digest", "message_type": "business_update",
+            "reason": "A verified business sent a legitimate but non-urgent update (e.g. feedback request).",
+            "confidence": 0.8,
+        }
+
+    if f.get("user_opted_out") or f.get("user_ignored") or (not f.get("ub_allows_promos") and f.get("is_promo")) or f.get("user_category_opted_out"):
+        mtype = "spam" if not verified else "promotion"
+        return {
+            "action": "mute", "message_type": mtype,
+            "reason": "The user has opted out of or repeatedly dismissed similar marketing messages.",
+            "confidence": 0.85,
+        }
+    if f.get("user_opted_in") and f.get("is_promo"):
+        return {
+            "action": "digest", "message_type": "promotion",
+            "reason": "The message is promotional but matches a topic the user has engaged with.",
+            "confidence": 0.8,
+        }
+
+    # Repetition: same business promo dismissed/muted before → mute
+    if f["hist_similar_dismissed"] >= 1 or f["hist_similar_muted"] >= 1:
+        if f.get("is_promo"):
+            return {
+                "action": "mute", "message_type": "promotion",
+                "reason": "Similar historical messages were ignored, dismissed, or muted by this user.",
+                "confidence": 0.85,
+            }
 
     # Verified but non-urgent → digest
     if verified and domain_ok:
-        if f.get("is_promo") or "unsubscribe" in text or "tap below" in text or "offer" in text:
+        if f.get("negation_warning"):
+            return {
+                "action": "digest", "message_type": "business_update",
+                "reason": "A verified business sent a legitimate safety advisory; no immediate action needed.",
+                "confidence": 0.8,
+            }
+        if f.get("is_promo") or "unsubscribe" in text:
             return {
                 "action": "digest", "message_type": "promotion",
                 "reason": "Legitimate promotional message that does not need immediate attention.",
@@ -175,22 +225,34 @@ def _score_group(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str, A
 
     text = f.get("_text", "").lower()
 
+    # School circular → notify/event when admin posts same-day operational info
+    if f.get("group_type") == "school_group" and f.get("is_admin"):
+        if any(w in text for w in ("circular", "consent", "timing", "pickup", "drop", "field trip", "today")):
+            return {
+                "action": "notify", "message_type": "event",
+                "reason": "A school admin sent a same-day operational update the user is likely to need immediately.",
+                "confidence": 0.87,
+            }
+
     # Repeated forwards from a sender with a forward pattern → mute
     if f.get("is_forwarded") and f["forwarded_count"] >= 3:
+        mtype = "forward" if ("fwd as received" in text or text.startswith("fwd")) else ("greeting" if f.get("is_greeting") else "forward")
         return {
-            "action": "mute", "message_type": "forward",
-            "reason": "The sender has a pattern of repeated forwards that the user usually ignores.",
+            "action": "mute", "message_type": mtype,
+            "reason": "The sender has a pattern of repeated forwards or greetings that the user usually ignores.",
             "confidence": 0.83,
         }
 
+    # Repetition signal: similar historical messages dismissed/muted → mute
+    if f["hist_similar_dismissed"] >= 1 or f["hist_similar_muted"] >= 1:
+        mtype = "promotion" if f.get("is_promo") else "personal"
+        return {
+            "action": "mute", "message_type": mtype,
+            "reason": "Similar historical messages were ignored, dismissed, or muted by this user.",
+            "confidence": 0.84,
+        }
+
     if f.get("is_greeting"):
-        # Greetings from an admin in a family group are fine as digest; repeated → mute
-        if f.get("is_admin"):
-            return {
-                "action": "digest", "message_type": "greeting",
-                "reason": "A harmless greeting that can be read later.",
-                "confidence": 0.8,
-            }
         return {
             "action": "digest", "message_type": "greeting",
             "reason": "A harmless greeting or forwarded feel-good message; digest it.",
@@ -205,31 +267,32 @@ def _score_group(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str, A
             "confidence": 0.82,
         }
 
-    # Event/notice info → digest (sample: cultural night form, school circular → notify if admin+same-day)
-    if "circular" in text or "form" in text or "notice" in text or "sheet" in text or "register" in text:
-        if f.get("is_admin"):
-            return {
-                "action": "digest", "message_type": "event",
-                "reason": "Useful group information from an admin; not urgent enough to interrupt.",
-                "confidence": 0.82,
-            }
+    # Event/notice info → digest
+    if any(w in text for w in ("circular", "form", "notice", "sheet", "register", "event")):
         return {
             "action": "digest", "message_type": "event",
             "reason": "Useful group information that can be read later.",
             "confidence": 0.8,
         }
 
-    # Casual chat → digest
-    if f.get("has_direct_question") and f.get("sender_is_group_member"):
-        if f.get("urgency_hits") >= 1:
+    # Casual chat / question from a member → digest (broadcast questions are NOT
+    # interrupts; only direct asks or strong urgency notify)
+    if f.get("sender_is_group_member"):
+        if f.get("has_direct_question"):
+            if f["urgency_hits"] >= 2:
+                return {
+                    "action": "notify", "message_type": "personal",
+                    "reason": "A group member asks something with clear time pressure.",
+                    "confidence": 0.8,
+                }
             return {
-                "action": "notify", "message_type": "personal",
-                "reason": "A group member directly asks this user something with a time element.",
-                "confidence": 0.8,
+                "action": "digest", "message_type": "personal",
+                "reason": "Casual group chat with a question; safe to digest.",
+                "confidence": 0.78,
             }
         return {
             "action": "digest", "message_type": "personal",
-            "reason": "Casual group chat with a question; safe to digest.",
+            "reason": "Casual group chat from a known member; safe to digest.",
             "confidence": 0.78,
         }
 
@@ -243,20 +306,22 @@ def _score_personal(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str
 
     text = f.get("_text", "").lower()
     sender = f.get("sender_user_id", "")
+    # Trusted = this exact sender appears in the user's prior history
+    sender_known = f["hist_sender_count"] >= 1
 
     # Unknown sender, no risk → digest/unknown
-    if not sender or not f.get("sender_known"):
+    if not sender_known:
         return {
             "action": "digest", "message_type": "unknown",
             "reason": "The sender is unfamiliar, but the message shows no urgency or safety risk.",
             "confidence": 0.8,
         }
 
-    # Trusted sender, casual → digest
-    if f.get("urgency_hits") >= 2:
+    # Trusted sender, urgent → notify
+    if (f["urgency_hits"] >= 2 or (f["urgency_hits"] >= 1 and f.get("has_direct_question"))) and not f.get("urgency_negated"):
         return {
             "action": "notify", "message_type": "urgent",
-            "reason": "The message is from a work context with a direct deadline or dependency.",
+            "reason": "The message is from a trusted sender with a direct deadline or urgent request.",
             "confidence": 0.85,
         }
 
@@ -271,13 +336,9 @@ def decide(ctx: Dict[str, Any]) -> Dict[str, Any]:
     """Route one message. Returns the full output row dict."""
     f = extract_features(ctx)
     f["_text"] = ctx["message"].get("message_text") or ""
-
-    # Sender-relationship signals used by personal/group policy
-    f["sender_known"] = bool(
-        f["sender_user_id"]
-        and (f["conversation_type"] == "group" and f.get("sender_is_group_member"))
-        or (f["conversation_type"] == "personal" and bool(ctx.get("history")))
-    )
+    media_text = ctx.get("media_text") or ""
+    if media_text:
+        f["_text"] = f["_text"] + "\n" + media_text
 
     # 1. Safety first — always
     risk = _score_risk(f)
