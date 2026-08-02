@@ -78,6 +78,14 @@ URGENCY_NEGATIONS = [
     "nothing urgent", "not urgent", "no rush", "no hurry", "don't call", "dont call",
     "no need to", "not needed", "no need", "nothing dramatic", "no pressure",
 ]
+
+# Clause-scope window for negation (N1 guard, failure audit): a negation token
+# only cancels urgency when it sits NEAR an urgency hit (same clause, ~60 chars).
+# Whole-text negation is wrong in both directions:
+#   - "URGENT: order delivered today, no need to call us" → must NOT negate
+#   - "hey nothing urgent, call you later" → must negate (already handled by
+#     URGENCY_NEGATIONS membership, but the window makes it robust to order)
+NEGATION_WINDOW = 60
 TIME_SENSITIVE = [
     "water", "tanker", "bus is leaving", "15 mins early", "stadium road", "keep kids down",
     "supply", "valve", "plumber", "pickup", "drop-off", "today", "tomorrow",
@@ -217,6 +225,33 @@ def _normalize_unicode(text: str) -> str:
     return text
 
 
+def _clause_negated(text_l: str) -> bool:
+    """Clause-scoped urgency negation (N1 guard).
+
+    Returns True only when a negation token appears within NEGATION_WINDOW
+    characters of an urgency keyword. Whole-text negation is wrong in both
+    directions:
+      - "URGENT: order delivered today, no need to call us" → False (the
+        "no need to" is a different clause; the delivery alert stands)
+      - "nothing urgent, just checking in" → True (negation hugs the hit)
+    Legacy behavior (any negation anywhere) would have wrongly silenced
+    urgent-but-elsewhere-negated messages.
+    """
+    if not text_l:
+        return False
+    hits = [(m.start(), m.end()) for w in URGENCY_LEXICON
+            for m in re.finditer(re.escape(w), text_l)]
+    if not hits:
+        return False
+    for n in URGENCY_NEGATIONS:
+        for m in re.finditer(re.escape(n), text_l):
+            nstart, nend = m.start(), m.end()
+            for hstart, hend in hits:
+                if abs(nend - hstart) <= NEGATION_WINDOW or abs(nstart - hend) <= NEGATION_WINDOW:
+                    return True
+    return False
+
+
 def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
     msg = ctx["message"]
     text = (msg.get("message_text") or "").strip()
@@ -313,7 +348,7 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         "urgency_hits": sum(1 for w in URGENCY_LEXICON if w in text_l),
         "time_sensitive_hits": sum(1 for w in TIME_SENSITIVE if w in text_l),
         "credential_hits": sum(1 for p in CREDENTIAL_PATTERNS if re.search(p, text_l)),
-        "urgency_negated": any(n in text_l for n in URGENCY_NEGATIONS),
+        "urgency_negated": _clause_negated(text_l),
         "scam_families": [name for name, pat in SCAM_FAMILY_PATTERNS.items() if re.search(pat, text_l)],
         "account_pressure_hits": sum(1 for w in ACCOUNT_PRESSURE if w in text_l),
         "payment_pressure_hits": sum(1 for w in PAYMENT_PRESSURE if w in text_l),
