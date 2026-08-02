@@ -115,6 +115,46 @@ def predict_confidence(coef: Dict, action: str, mtype: str) -> float:
     return round(min(max(conf, 0.0), 1.0), 2)
 
 
+# Difficulty penalties (P1-8 guard, S4/S5 from failure audit). The ridge fit is
+# calibrated to the ORGANIZER's gold conf distribution, but it cannot see how
+# hard a particular decision was. A wrong "mute" presented at 0.9+ is a
+# dishonest near-certainty, and a fallback digest/unknown should never carry
+# the same confidence as a well-evidenced decision. Penalize inputs with weak
+# evidence; cap so nothing claims >0.95; floor fallbacks so they read as the
+# abstentions they are.
+DIFFICULTY_PENALTIES = {
+    "no_evidence": -0.06,      # evidence_message_ids == "none"
+    "unknown_sender": -0.04,   # personal/group sender not in user history
+    "empty_text": -0.04,       # no text at all (media-only or blank)
+    "fallback": -0.08,         # hit the catch-all digest/unknown fallback
+}
+CONF_CAP = 0.95
+CONF_FALLBACK_FLOOR = 0.70
+
+
+def adjust_confidence_for_difficulty(conf: float, f: Dict) -> float:
+    """Lower confidence when the decision was made on weak evidence.
+
+    Pure multiplicative-on-penalty (no floor lift): the fitted value is
+    already the anchor; difficulty only ever makes us MORE honest (lower).
+    Caps at CONF_CAP so no row claims near-certainty, and enforces the
+    fallback floor so a 'don't know' is never presented as confident.
+    """
+    penalties = 0.0
+    if not f.get("_has_evidence"):
+        penalties += DIFFICULTY_PENALTIES["no_evidence"]
+    if not f.get("_sender_known"):
+        penalties += DIFFICULTY_PENALTIES["unknown_sender"]
+    if not f.get("_text_len"):
+        penalties += DIFFICULTY_PENALTIES["empty_text"]
+    if f.get("_fallback"):
+        penalties += DIFFICULTY_PENALTIES["fallback"]
+    conf = min(conf + penalties, CONF_CAP)
+    if f.get("_fallback"):
+        conf = max(conf, CONF_FALLBACK_FLOOR)
+    return round(conf, 2)
+
+
 def loo_confidence_error(gold_rows: list, lam: float = 1.0) -> Dict:
     """Leave-one-out: fit on 29 rows, predict the held-out confidence."""
     import numpy as np

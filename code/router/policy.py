@@ -18,7 +18,7 @@ from typing import Any, Dict, Optional
 
 from .features import extract_features
 from .retrieval import retrieve_evidence
-from .calibration import get_calibration, predict_confidence
+from .calibration import get_calibration, predict_confidence, adjust_confidence_for_difficulty
 
 ACTIONS = ("notify", "digest", "mute")
 TYPES = (
@@ -428,6 +428,13 @@ def decide(ctx: Dict[str, Any]) -> Dict[str, Any]:
     if media_text:
         f["_text"] = f["_text"] + "\n" + media_text
 
+    # Difficulty flags for honest confidence (P1-8): computed ONCE here so
+    # _finalize can adjust confidence without re-deriving anything.
+    f["_text_len"] = len(f.get("_text", "") or "")
+    f["_sender_known"] = f.get("hist_sender_count", 0) >= 1 or bool(f.get("business_id")) or bool(f.get("group_id"))
+    f["_has_evidence"] = False  # refined after retrieval in _finalize; see note
+    f["_fallback"] = False
+
     # 1. Safety first — always
     risk = _score_risk(f)
     if risk is not None:
@@ -444,7 +451,9 @@ def decide(ctx: Dict[str, Any]) -> Dict[str, Any]:
         if decision is not None:
             return _finalize(ctx, f, decision)
 
-    # 4. Fallback
+    # 4. Fallback — flag for honest confidence (P1-8): the catch-all must read
+    # as an abstention, not a confident prediction.
+    f["_fallback"] = True
     return _finalize(ctx, f, {
         "action": "digest", "message_type": "unknown",
         "reason": "No strong signal; defaulting to digest.",
@@ -457,7 +466,13 @@ def _finalize(ctx: Dict[str, Any], f: Dict[str, Any], decision: Dict[str, Any]) 
     row.update({k: decision[k] for k in DECISION_KEYS})
     evidence = retrieve_evidence(ctx)
     row["evidence_message_ids"] = ";".join(evidence) if evidence else "none"
-    # Calibrated confidence: fitted to the public gold sample (LOO MAE 0.023)
+    f["_has_evidence"] = bool(evidence)  # honest-confidence flag (P1-8)
+    # Calibrated confidence: fitted to the public gold sample (LOO MAE 0.023),
+    # then adjusted for decision difficulty (P1-8): weak evidence, unknown
+    # sender, empty text, and fallback paths all LOWER confidence, and nothing
+    # claims >0.95. Honesty over optimism — a wrong mute at 0.9+ would be a
+    # misleading near-certainty.
     cal = get_calibration(ctx.get("_dataset", "dataset"))
-    row["confidence"] = predict_confidence(cal.get("coef", {}), row["action"], row["message_type"])
+    base = predict_confidence(cal.get("coef", {}), row["action"], row["message_type"])
+    row["confidence"] = adjust_confidence_for_difficulty(base, f)
     return row
