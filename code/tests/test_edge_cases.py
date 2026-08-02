@@ -869,7 +869,8 @@ EDGE_CASES = [
 
 def run_edge_cases():
     """Run all edge cases through the router and report results."""
-    ds = load_dataset("/home/liebert511/hackerrank-orchestrate-august26/dataset")
+    # Resolve dataset relative to this file (works on any machine / fresh clone)
+    ds = load_dataset(os.path.join(os.path.dirname(__file__), "..", "..", "dataset"))
     
     results = []
     passed = 0
