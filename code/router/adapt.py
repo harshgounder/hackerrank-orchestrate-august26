@@ -47,6 +47,13 @@ DECAY_HALFLIFE_DAYS = 30.0
 MAX_DELTA = 0.5
 MIN_DELTA = -0.5
 
+# R3 P0-4 (cumulative influence limits, poisoning guard): clipping a single
+# contribution does not stop an attacker (or a runaway sender) from poisoning
+# beliefs with repeated events. Enforce a per-day budget on TOP of the
+# per-event clamp: the total ABSOLUTE influence any one day may inject is
+# capped; reaching it makes further updates no-ops until the next day window.
+CUMULATIVE_DAY_BUDGET = 0.5
+
 
 def _bounded(delta: float) -> float:
     return max(MIN_DELTA, min(MAX_DELTA, delta))
@@ -62,6 +69,9 @@ class AdaptiveRouter:
         self.weights: Dict[str, float] = dict(DEFAULT_WEIGHTS)
         self._last_update: float = 0.0
         self._frozen: bool = False
+        # Cumulative-influence budget (R3 P0-4): day bucket + spent amount.
+        self._budget_day: int = -1
+        self._budget_spent: float = 0.0
         self._load()
 
     # ---- persistence ----
@@ -79,6 +89,8 @@ class AdaptiveRouter:
                 self.weights.update(data.get("weights", {}))
                 self._last_update = data.get("updated_at", 0.0)
                 self._frozen = data.get("frozen", False)
+                self._budget_day = data.get("budget_day", -1)
+                self._budget_spent = data.get("budget_spent", 0.0)
             except (json.JSONDecodeError, OSError):
                 self._last_update = 0.0
                 self._frozen = False
@@ -97,24 +109,38 @@ class AdaptiveRouter:
                 "weights": self.weights,
                 "updated_at": time.time(),
                 "frozen": getattr(self, "_frozen", False),
+                "budget_day": getattr(self, "_budget_day", -1),
+                "budget_spent": getattr(self, "_budget_spent", 0.0),
             }, fh, indent=1)
         os.chmod(tmp, 0o600)
         os.replace(tmp, self._path())
 
     # ---- learning ----
     def apply_feedback(self, event: str) -> Dict[str, float]:
-        """Update weights from one user reaction. Bounded deltas only."""
+        """Update weights from one user reaction. Bounded deltas only.
+
+        R3 P0-4: cumulative per-day budget on top of per-event clamping.
+        """
         if getattr(self, "_frozen", False):
             return dict(self.weights)
         deltas = EVENT_DELTAS.get(event)
         if not deltas:
             return dict(self.weights)
+        now = time.time()
+        day = int(now // 86400)
+        if day != self._budget_day:
+            self._budget_day = day
+            self._budget_spent = 0.0
         for k, d in deltas.items():
-            if k in self.weights:
-                # Clamp the DELTA, then add — never clamp the weight itself
-                # (urgency_scale lives around 1.0; clamping the weight to
-                # ±0.5 would destroy the baseline).
-                self.weights[k] = self.weights[k] + _bounded(d)
+            if k not in self.weights:
+                continue
+            clamped = _bounded(d)
+            # Budget check per weight: refuse if this day's influence on this
+            # weight is exhausted (poisoning guard).
+            if self._budget_spent + abs(clamped) > CUMULATIVE_DAY_BUDGET:
+                continue
+            self.weights[k] = self.weights[k] + clamped
+            self._budget_spent += abs(clamped)
         self._decay_if_stale()
         self._save()
         return dict(self.weights)

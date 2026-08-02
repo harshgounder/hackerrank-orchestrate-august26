@@ -108,3 +108,24 @@ loan_scam on an actual instant-loan fraud.
 - Guard 3 (burst dedup): dup_arrival feature (≥0.95 same-sender text in history) + mute in business/personal gates, NEVER when urgent/credential/warning. Gold-validated: 0 notify-violations, 0 digest→mute flips on 30-row sample; sample_msg_052 dup=True gold=mute PASS.
 - New research: ingested 'The White Space in AI Notification Routing' (82-impl landscape, 281 refs) + 'WhatsApp Notification Overload: 31 Real-User Findings' (177 refs). Red-team verified: repo claim (0-star whatsapp-notification-router, fellow participant) CONFIRMED via gh api.
 - Production: 0/110 rows changed. Eval 100%, edge 40/40, pytest 8/8, final_validate PASS.
+
+## 2026-08-02T09:00:00+05:30 — P1-8: honest confidence (S4/S5)
+- Change: difficulty-adjusted confidence. Penalties: no_evidence -0.06, unknown_sender -0.04, empty_text -0.04, fallback -0.08. Cap 0.95, fallback floor 0.70.
+- Choice: fitted ridge value is the anchor; difficulty only lowers (never raises).
+- Reasoning: gold-visible conf distribution [0.78-0.91] is the organizer's prior, but a wrong mute at 0.9+ is a dishonest near-certainty; fallback digest/unknown must read as abstention.
+- Alternatives rejected: raw LLM uncertainty (nondeterministic, violates determinism contract); per-cell (action,type) confidences (30 rows too sparse); no cap (old code allowed 1.0).
+- Risk: confidence no longer matches gold mean exactly (0.838 → 0.82) — accepted: honesty over cosmetic match; confidence is NOT a scored column (only action/type/evidence are per rubric).
+
+## 2026-08-02T09:25:00+05:30 — P1-9: evidence hardening (S7/S8)
+- Change: joint sender×content bonus (+0.3 at sim>=0.3), freshness half-life 60d anchored to incoming msg timestamp.
+- Choice: anchor = the message being routed (deterministic, leak-free); my first version used a fixed date — red-teamed and fixed.
+- Reasoning: gold recall must not regress (it didn't: 60.71%); production evidence now points at fresher, more relevant history.
+- Alternatives rejected: no freshness (ancient evidence equal to recent), wall-clock now() (nondeterministic, leaks), higher joint weight (would overtake sender-only relevance).
+- Risk: 74/110 rows changed evidence IDs; sampled 4 — all improvements; gold-unchanged is the safety gate.
+
+## 2026-08-02T09:45:00+05:30 — P1-11: sender-identity cross-check (B1/B2)
+- Change: business_impersonation_style feature (display≠brand + role-word suffix) → risk-gate: unverified+style+risk-ask = mute/scam; unverified+style alone = mute/spam.
+- Choice: gold-calibrated after a regression — sample_msg_043 (Loan Verification Desk, empty text) is gold mute/SPAM; my first version returned mute/scam (100→96.67). Content risk separates spam from scam.
+- Reasoning: verified businesses legitimately localize names (Amazon India); unverified + role-word costume is the phishing pattern.
+- Alternatives rejected: style+verified=scam (false positive on legit localization); style alone=scam (contradicted gold 043).
+- Risk: none visible (0/110 rows changed) — hidden-set insurance only.
