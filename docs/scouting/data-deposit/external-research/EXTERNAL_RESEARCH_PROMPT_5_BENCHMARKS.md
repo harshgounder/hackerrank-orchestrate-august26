@@ -1,9 +1,3 @@
-# EXTERNAL RESEARCH PROMPT 5 — Benchmark standards & scoring-contract validation
-
-Run in ANY capable LLM. Self-contained — no files needed. Goal: validate and
-sharpen the exact benchmark/scoring standards for a hidden-test message router
-submission, so our claims survive cross-examination.
-
 ## Context
 HackerRank Orchestrate (Aug 2026) — "Message Notification Router". We build a
 WhatsApp notify/digest/mute classifier. Submission = `output.csv` (110

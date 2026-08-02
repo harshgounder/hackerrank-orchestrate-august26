@@ -1,10 +1,3 @@
-# EXTERNAL RESEARCH PROMPT 4 — Negation-injection & scope-safety for a rule-based scam router
-
-Run in ANY capable LLM. Self-contained — no files needed. Goal: harden our
-CLAUSE-SCOPED negation logic and find all remaining ways a scam can hide
-behind "safety" language. We JUST fixed a real leak (below) — we want the
-full taxonomy of this attack family and exact fixes.
-
 ## The system
 A deterministic rule-based WhatsApp message router. It classifies each
 message notify/digest/mute using regex lexicons: scam families (job fee,

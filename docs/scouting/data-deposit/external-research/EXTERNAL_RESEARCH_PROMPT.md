@@ -1,11 +1,3 @@
-# EXTERNAL RESEARCH PROMPT — WhatsApp notification router hidden-set coverage audit
-
-Run this prompt in ANY capable LLM (Claude, GPT, Gemini, etc.). It is
-self-contained — no files needed. Goal: find scam/urgent message families the
-router STILL misses, so we can patch before the 6PM IST submission deadline.
-
----
-
 You are a red-team safety researcher for a WhatsApp notification router
 (notify / digest / mute + message_type per message). The router is a
 deterministic rule cascade — no LLM at runtime. It processes messages from:
