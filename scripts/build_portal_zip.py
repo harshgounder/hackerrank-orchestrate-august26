@@ -22,17 +22,17 @@ def main() -> None:
     if os.path.exists(OUT):
         os.unlink(OUT)
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
-        # Entry point + README + requirements at zip root
-        for f in ("main.py", "README.md", "requirements.txt"):
-            z.write(os.path.join(CODE, f), f)
-        # Everything else under code/
+        # Everything under code/ FLATTENED to zip root so the README's
+        # `python main.py --dataset ../dataset` works directly after unzip:
+        # main.py, README.md, requirements.txt, router/, evaluation/, tests/
+        # must sit side-by-side at root. The walk writes each file exactly once.
         for root, dirs, files in os.walk(CODE):
             dirs[:] = [d for d in dirs if d not in EXCLUDE_DIRS]
             for f in files:
                 if any(f.endswith(e) for e in EXCLUDE_FILES):
                     continue
                 full = os.path.join(root, f)
-                arc = os.path.relpath(full, ROOT)
+                arc = os.path.relpath(full, CODE)  # <-- root of zip = code/
                 z.write(full, arc)
     with zipfile.ZipFile(OUT) as z:
         names = z.namelist()

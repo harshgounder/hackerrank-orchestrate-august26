@@ -126,6 +126,7 @@ Gold conf mean 0.840 vs ours 0.838; gold evidence 1.11/row vs ours 1.10
 | `my-research/The White Space in AI Notification Routing.md` | R4: **82-implementation market landscape** — exact match = 0-star repo (fellow participant, 2026-08-01), WhatsApp owns summaries not routing, Gmail = learning benchmark; interview white-space ammunition | 524 lines, 281 refs |
 | `my-research/WhatsApp Notification Overload_ 31 Real-User Findings.md` | R5: **31 real-user findings** (person≠urgency, group-member exceptions, delivery-health, miss-risk budget), all source-linked, honest Y=reported-not-durable hedging | 342 lines, 177 refs |
 | `failures/FAILURE_CASE_REPORT.md` | **Subagent failure-case audit** — 24 real incidents, 42 adversarial inputs, 22 structural modes, 18 ranked guards, top-10 | 217 lines, 40KB, code-grounded |
+| `past-editions/JUDGING_INTEL.md` | **Official rubric + AI-Judge explainer + test-scoring mechanic** (staff-verified): 4 dimensions, deterministic cross-exam question, 3-file submission, <50MB zip, prizes | deep v2, staff-verbatim |
 | `taxonomy/ATTACK_TAXONOMY.md` | 42 scam types, 20 value types, U/T/S scales + C5 formula, 514-URL evidence | 453 lines |
 | `taxonomy/raw_search_corrected.jsonl` | 112 query records (attribution-bug corrected) | JSONL |
 | `platforms/PLATFORMS_FORUMS_REPORT.md` | ~35 real-user findings; "muting creates missed messages" gap | 225 lines |
@@ -329,15 +330,19 @@ need pressure signals; wrong-number + income pitch = fraud seed. Warnings
 ## 7. SUBMISSION + INTERVIEW CHECKLIST
 
 - [ ] `output.csv` regenerated from current code (110 rows, validated).
-- [ ] `code.zip` rebuilt (`scripts/build_portal_zip.py`).
+- [ ] `code.zip` rebuilt (`scripts/build_portal_zip.py`) — **exclude dataset/,
+      .venv, artifacts; must be < 50 MB** (staff-confirmed); no API keys.
 - [ ] `log.txt` at `~/hackerrank_orchestrate_august26/log.txt` (outside repo,
       contains onboarding + every turn).
-- [ ] Interview prep read (`docs/INTERVIEW_PREP.md`); R2/R3 one-liners +
-      safe/unsafe claim split (this file §5) internalized.
+- [ ] Interview prep read (`docs/INTERVIEW_PREP.md` + **`docs/INTERVIEW_CROSS_EXAM.md`**);
+      R2/R3 one-liners + safe/unsafe claim split (this file §5) internalized.
+- [ ] Interview is MANDATORY (submission not successful without it) — submit
+      before Aug 2 6PM IST; interview open until Aug 3 6AM IST; camera on, voice.
 - [ ] Honest answers for: "is it personalized?" (prototype, not wired),
       "how is confidence computed?" (ridge fit on 30 rows),
       "what would you add?" (P0 guards §6).
-- [ ] Submit code.zip + output.csv on HackerRank platform before 6PM IST.
+- [ ] Submit code.zip + output.csv on HackerRank platform before 6PM IST
+      (`contests/hackerrank-orchestrate-august26/challenges/message-notification-router`).
 - [ ] Checkpoint final state: `./scripts/checkpoint.sh final-submission`.
 
 ---
