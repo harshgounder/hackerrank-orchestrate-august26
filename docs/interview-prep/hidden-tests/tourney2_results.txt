@@ -1,0 +1,103 @@
+candidates: 96
+==========================================================================
+TOURNAMENT 2.0 FINAL — 23 scored / 74 DNF
+==========================================================================
+  1   51.2% archiik04__message-notification-router__main           86/168
+  2   50.6% Zavvnr__Zavier-hackerrank-orchestrate-August-2026__m   85/168
+  3   50.0% Bitshank-2338__hackerrank-orchestrate-august26__main   84/168
+  4   48.2% Pranjal360Agarwal__hackerrank-orchestrate-august26__   81/168
+  5   48.2% anshurishabh__Hackerrank-orchestrate-august26__main    81/168
+  6   48.2% patilll83__hackerrank-orchestrate-august26__main       81/168
+  7   47.0% AarushVarma00__orchestrate-message-router__main        79/168
+  8   46.4% Shiva-Preetham__Message-Notification-Router__main      78/168
+  9   45.2% Aqureshi106__hackerrank-orchestrate-august26__main     76/168
+ 10   45.2% Yash-P29__hackerrank-orchestrate-august26__main        76/168
+ 11   40.5% Venkat-Kolasani__hackerrank-orchestrate-august26__ma   68/168
+ 12   39.3% Krishang-Zinzuwadia__hackerrank-orchestrate-august26   66/168
+ 13   38.7% pulkitgxrg__hackerrank-orchestrate-august26__main      65/168
+ 14   38.1% pmrinal2005__Doota__main                               64/168
+ 15   35.1% hassanirshad3315__hackerrank-orchestrate-august26__m   59/168
+ 16   34.5% DiyaVj__hackerrank-orchestrate-august26__main          58/168
+ 17   34.5% ankushmishra641__message-notification-router__main     58/168
+ 18   33.9% MiarinaCoder__hackerrank-orchestrate-august26__main    57/168
+ 19   31.5% haydenmlh__hackerrank-orchestrate-august26__main       53/168
+ 20   30.4% RashilKumar513__hackerrank_orchestrate_august26__mai   51/168
+ 21   26.2% DeepuKun__hackerrank-orchestrate-august26__main        44/168
+ 22   20.8% sushmacse__AI-Powered-WhatsApp-Message-Notification-   35/168
+ 23   13.1% lilre11__hackerrank-orchestrate-august26__main         22/168
+
+DNF (74):
+  5imyboy__hackerrank-orchestrate-august26__main         DNF
+  ANIRUDDH-001__hackerrank-orchestrate-august26__main    DNF
+  Abhilash5880__message-notification-router__main        DNF
+  Andrew-jose__HackerRank-Orchestrate__main              DNF
+  Balajee12__Message-Notification-Router__main           DNF
+  Bolajiomo99__Message-Notification-Router__main         DNF
+  CHUAIXU9804__hackerrank-orchestrate-august26__main     DNF
+  Chamalfernando__hackerrank-orchestrate-august26__mai   DNF
+  Devx2107__hackerrank-orchestrate-august26__main        DNF
+  Elsh22__hackerrank-orchestrate-august26__main          DNF
+  FerLpz55__hackerrank-orchestrate-august26__main        DNF
+  GodavarthiSudarsan-7__Hackerrank-Orchestrate-August2   DNF
+  GokulMithran__hackerrank-orchestrate-august26__main    DNF
+  Kalyan-Burada__hackerrank-orchestrate-august26__main   DNF
+  KarSri7694__hackerrank-orchestrate-august26__master    DNF
+  Mahee0117__hackerrank-orchestrate-august26__main       DNF
+  Manvi0408__Message-Notification-Router__main           DNF
+  OneLimeStudio__hackerrank-orchestrate-august26__main   DNF
+  ParasArya289__Message-Notification-Router__main        DNF
+  Prabhav-020108__HackerRank_Project__main               DNF
+  PrathamBhat-prog__Message-Notification-Router__main    DNF
+  RanFukazawa__hackerrank-orchestrate-august26__main     DNF
+  Rishav-Guha__hackerrank-orchestrate-august26__main     DNF
+  Rohan1105__hackerrank-orchestrate-august26__main       DNF
+  Rohit025005__Message-Notification-Router__main         DNF
+  Rudrasish__SynapseRoute__main                          DNF
+  Shirapti-nath__message-notification-router__main       DNF
+  ShubhamPrakash26__hackerrank-orchestrate-august26__m   DNF
+  TJCoppess__hackerrank-orchestrate-august26__main       DNF
+  Thesilentprogramer__hackerrank-orchestrate-august26_   DNF
+  aaryan2720__Whatsapp_notification_router__master       DNF
+  adarshcod30__Message-Notification-Router__main         DNF
+  aruneem-bhowmick__hackerrank-orchestrate-august26__m   DNF
+  arunkumar0398__hackerrank-orchestrate-august26__main   DNF
+  caleb-andersen__hackerrank-orchestrate-august26__mai   DNF
+  code-paul-creator__whatsapp-notification-router__mai   DNF
+  deepankarsingh106__hackerrank-orchestrate-august26__   DNF
+  emirtepedeldiren__message-notification-router__main    DNF
+  geethika1637__message-notification-router__main        DNF
+  gw1108__hackerrank-orchestrate-august26__main          DNF
+  haunteringj__orchestrate__main                         DNF
+  hoursgotviral-dev__Message-Notification-Router__main   DNF
+  ishanavasthi__hackerrank-orchestrate-august26__main    DNF
+  jeffreychu0__hackerrank-orchestrate-august26__main     DNF
+  krxthx__hackerrank-orchestrate-august26__main          DNF
+  mehedi-wsl__whatsapp-orchestrator__main                DNF
+  mehta-vedant__hackerrank-orchestrate-august26__main    DNF
+  minhpham1810__hackerrank-orchestrate-august26__main    DNF
+  mohithhariharan28-lab__signalsort__main                DNF
+  nikhileshsirohi__Whatsapp-Message-Notification-Route   DNF
+  nsky26__whatsapp-message-router__main                  DNF
+  oddeeksha__hackerrank-orchestrate-august26__main       DNF
+  palak-38__random__main                                 DNF
+  pratick29__whatsapp-message-notification-router__mai   DNF
+  ravithakur776__AI-powered-WhatsApp-Notification-Rout   DNF
+  rehaan-ahmad__hackerrank-orchestrate-august26__main    DNF
+  rohith-chitturi__hackerrank-orchestrate-august26__ma   DNF
+  ronaksarda__hackerrank-orchestrate-august__main        DNF
+  rsinghcodes__hackerrank-orchestrate-august26__main     DNF
+  s3raphsembrace__message-router__main                   DNF
+  sadnyd__Message-Notification-Router__main              DNF
+  sajjandaksha__Message-Notification-Router__main        DNF
+  sarvesh-official__whatsapp-notification-router__main   DNF
+  shiva-reddy-1001__whatsapp-notification-router__main   DNF
+  sidshivam625__hackerrank-orchestrate-august26__main    DNF
+  smishraa30__hackerrank-orchestrate-august26__main      DNF
+  surajbijjala1__hackerrank-orchestrate-august26__main   DNF
+  suren1013__hackerrank-orchestrate-august26__main       DNF
+  suryapradipta__hackerrank-orchestrate-august26__main   DNF
+  thanusreesomareddy__tower-message-router__main         DNF
+  user1-prajwal__hackerrank-orchestrate-august26__main   DNF
+  vidhi0999__message-notification-router__main           DNF
+  vikas27-web__Whatsapp_notification_router__main        DNF
+  xucenying__hackerrank-orchestrate-august26__main       DNF
