@@ -183,6 +183,19 @@ Every report converges on the same design philosophy — **safety-constrained de
   digest absorbs uncertainty, mute has the highest evidentiary burden, absence of evidence
   → digest not mute (DQS feature), preserve provenance.
 
+### 2.18 Defensible Privacy Claims for an Offline WhatsApp Router (344L)
+- **The privacy cross-exam report.** All 20 md + 4 chat logs + dup = **24 files now read to EOF**.
+- **[V] Legal name:** *Digital Personal Data Protection Act, 2023* + *DPDP Rules, 2025* — never "DPDP Act 2025".
+- **[V] Phased commencement:** core Sections 3-17 + Rules 3, 5-16 commence after 18 months from 13 Nov 2025 → **13 May 2027** on current timetable. Present work as *DPDP readiness*, not proof of in-force compliance.
+- **[C] Role gates the answer:** obligations attach to the Data Fiduciary (whoever determines purpose+means); a toggle is not consent from every message sender (Sections 5-6 + Rule 3 need itemized notice, purpose, withdrawal path).
+- **[V] Offline is processing, not exemption:** business deployment can't claim the personal/domestic exclusion (Sections 2-3).
+- **[V] WhatsApp E2EE ends at the endpoint:** Cloud API decrypts at Meta's business-facing endpoint before forwarding; our plaintext CSVs don't inherit transport E2EE. Never claim "WhatsApp E2EE protects our CSV".
+- **[V] Meta Private Processing is a different system:** cloud TEE for selected AI workloads; no integration/certification — "Meta aligned" / "Privacy Layer aligned" are unsupported claims.
+- **[C/U] Erasure covers a lifecycle:** OCR/ASR temp files, caches, logs, exports, backups — deleting one CSV is not sanitization (NIST SP 800-88).
+- **10 verbatim cross-exam answers** (data flow, OCR transcripts, device compromise, derived profiles, deletion, consent, Meta visibility, Private Processing, children, breach) — each scoped with [V]/[C]/[U] so follow-ups survive.
+- **Decision-ready position:** defend *"fully offline router processing with no router-originated network transfer"* as architectural fact; do NOT defend *"DPDP compliant" / "gold standard" / "Meta aligned" / "zero risk" / "fully erased by deleting one CSV"*.
+- Interview use: the judge asks about privacy → lead with the narrow testable fact (local-only, no egress), then the boundary (endpoint risk + DPDP role analysis), exactly as the report's final two-part position.
+
 ### 2.17-2.20 Chat logs (1,057 + 976 + 147 + 148 lines)
 - **Judging intel:** submissions = code.zip + output.csv + AI transcript log. The AI Judge
   (30-min VOICE interview, camera on) reads the code, the output, AND the transcript.
