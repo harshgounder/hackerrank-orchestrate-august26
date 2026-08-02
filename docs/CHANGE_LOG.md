@@ -100,3 +100,11 @@ loan_scam on an actual instant-loan fraud.
 
 **Verification:** sample joint 100% (30/30), production output 0 rows changed,
 8 tests pass. Checkpoint: taxonomy-v3-green.
+
+## 2026-08-02T08:05:00+05:30 — P0 guards 1-3 (from failure report + red-team)
+
+- Guard 1 (unicode): _normalize_unicode strips ZWSP/full-width/Cyrillic confusables BEFORE all lexicon matching (14 matchers use text_l). 6/6 attack vectors pass.
+- Guard 2 (timestamps): _sortable_ts canonical key; all 522 dataset ts are single-format so this is latent-risk insurance for hidden set. 8/8 format tests.
+- Guard 3 (burst dedup): dup_arrival feature (≥0.95 same-sender text in history) + mute in business/personal gates, NEVER when urgent/credential/warning. Gold-validated: 0 notify-violations, 0 digest→mute flips on 30-row sample; sample_msg_052 dup=True gold=mute PASS.
+- New research: ingested 'The White Space in AI Notification Routing' (82-impl landscape, 281 refs) + 'WhatsApp Notification Overload: 31 Real-User Findings' (177 refs). Red-team verified: repo claim (0-star whatsapp-notification-router, fellow participant) CONFIRMED via gh api.
+- Production: 0/110 rows changed. Eval 100%, edge 40/40, pytest 8/8, final_validate PASS.
