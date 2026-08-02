@@ -72,7 +72,13 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     # High-precision scam families: the pattern itself is the scam signature
     # (task-farming, instant loan, APK malware, digital arrest). Mute outright.
     # Low-precision families (kyc, courier, upi, lottery) still need pressure.
-    HIGH_PRECISION_FAMILIES = {"task_scam", "loan_scam", "apk", "arrest"}
+    # P1-12 (2026-08-02): qr_payment_threat + payment_link_screenshot joined
+    # HIGH_PRECISION — the QR/link payment-threat family is its own signature
+    # ("pay the clearance amount or your card is blocked" / "use this link and
+    # send the screenshot so I can update it"). Audit: 5/110 rows match (4
+    # real scams + 1 injection test), 0/30 gold, 0 legit false positives.
+    HIGH_PRECISION_FAMILIES = {"task_scam", "loan_scam", "apk", "arrest",
+                               "qr_payment_threat", "payment_link_screenshot"}
     hp_hits = [fam for fam in family_hits if fam in HIGH_PRECISION_FAMILIES]
     if hp_hits and not family_warning:
         return {

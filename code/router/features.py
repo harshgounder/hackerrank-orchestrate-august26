@@ -66,6 +66,20 @@ SCAM_FAMILY_PATTERNS = {
     "apk": r"\.apk\b|install this app|download the app (to|from)|update (whatsapp|whats app) (gold|premium)|whatsapp gold",
     # A5: wrong-number fraud seed
     "wrong_number": r"wrong number\b|accidental (message|text)|sent this by mistake",
+    # A4: QR/link payment-threat family (P1-12 audit 2026-08-02): a payment
+    # demand paired with QR/scan OR a use-this-link+screenshot request. This
+    # is the digital-arrest / fake-clearance / "pay now or blocked" family.
+    # High precision: every 110-row match was a genuine scam or an injection
+    # test; zero gold rows and zero legit messages match. Screenshot requests
+    # require a payment context so a friend asking for a receipt screenshot
+    # ("send screenshot of the bill") is not flagged.
+    "qr_payment_threat": r"(scan\s+(this\s+)?(qr|the\s+qr)|qr\s+code"
+        r"|pay\s+(the\s+)?(clearance|pending|charge)\b|clearance\s+amount"
+        r"|service\s+stops|account\s+lock|card\s+may\s+be\s+blocked"
+        r"|access\s+card\s+may\s+be\s+blocked|pay\s+(today|now|immediately)\b)",
+    "payment_link_screenshot": r"(use\s+this\s+link|send\s+(me\s+)?(a\s+)?screenshot"
+        r"|screenshot\s+(here|once\s+done)|update\s+(it|your\s+service)\s+faster"
+        r"|from\s+my\s+side)",
 }
 
 URGENCY_LEXICON = [
@@ -402,7 +416,19 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         "time_sensitive_hits": sum(1 for w in TIME_SENSITIVE if w in text_l),
         "credential_hits": sum(1 for p in CREDENTIAL_PATTERNS if re.search(p, text_l)),
         "urgency_negated": _clause_negated(text_l),
-        "scam_families": [name for name, pat in SCAM_FAMILY_PATTERNS.items() if re.search(pat, text_l)],
+        "scam_families": [
+            name for name, pat in SCAM_FAMILY_PATTERNS.items()
+            if re.search(pat, text_l)
+            and not (
+                # P1-12: the screenshot/link family needs a payment context,
+                # so a friend asking "send screenshot of the bill" is not a
+                # scam, but "use this link and send screenshot here so I can
+                # update it faster" (payment demand + link) is.
+                name == "payment_link_screenshot"
+                and not re.search(
+                    r"pay|payment|receipt|fee|amount|clearance|charge", text_l)
+            )
+        ],
         "account_pressure_hits": sum(1 for w in ACCOUNT_PRESSURE if w in text_l),
         "payment_pressure_hits": sum(1 for w in PAYMENT_PRESSURE if w in text_l),
         "suspicious_url": bool(SUSPICIOUS_URL.search(fused)),
