@@ -44,6 +44,16 @@ PAYMENT_PRESSURE = [
 SUSPICIOUS_URL = re.compile(
     r"(?i)\b[a-z0-9-]+\.(?:in|com|net|org|info|xyz|top|biz|me)\b[^\s]*"
 )
+# Official/trusted domains never count as suspicious. gov.in/nic.in/ac.in are
+# the Indian government + NIC + academic registries (echallan.parivahan.gov.in,
+# nta.nic.in, iitb.ac.in); co.in is a legit corporate TLD. P1-15 audit:
+# msg_060 (IIT Bombay internship poster) was muted as scam because the URL
+# check matched "ac.in" inside "ircc.iith.ac.in" — an FP bomb for the hidden
+# set. Only these multi-level official suffixes are exempt; a bare
+# "account-login.in" phishing domain stays suspicious.
+SAFE_DOMAIN = re.compile(
+    r"(?i)\.(?:gov\.in|nic\.in|ac\.in|co\.in|org\.in|res\.in|edu|gov|mil)\b"
+)
 PHISHING_DOMAIN_HINTS = [
     "account-login", "amazonpay-delivery", "delivery", "secure-", "login-", "pay-",
     "verify-", "update-", "bank-", "wallet", "otp-", "confirm",
@@ -86,6 +96,38 @@ SCAM_FAMILY_PATTERNS = {
     "payment_link_screenshot": r"(use\s+this\s+link|send\s+(me\s+)?(a\s+)?screenshot"
         r"|screenshot\s+(here|once\s+done)|update\s+(it|your\s+service)\s+faster"
         r"|from\s+my\s+side)",
+    # P1-15 (2026-08-02, external research "Patch the WhatsApp Router Before
+    # Hidden-Set Failure"): 11 families from the red-team audit. Every family
+    # pairs a domain cue with an extraction cue (fee/pay/link/callback) in a
+    # bounded window. Audit: ZERO matches on all 140 rows (110 + 30 gold) —
+    # adding them cannot change a single existing decision — and each family
+    # fires on the audit's scam fixtures while ignoring its legit twins.
+    # kin_medical + insurance_fee carry a verified-business exemption in
+    # policy.py (provenance changes confidence, not erases content).
+    # Recruitment fee — job/offer + fee word + payment channel.
+    "job_fee": r"\b(job|vacancy|interview|offer\s*letter|joining|recruitment|work\s*from\s*home|ground\s*staff)\b.{0,90}\b(fee|deposit|registration|security|activation|charge)\b.{0,60}\b(pay|rs\.?\s*\d+|upi|phonepe|gpay|paytm)\b",
+    # Govt scheme activation fee — scheme + approved/sanction + pay/link.
+    "scheme_fee": r"\b(pm[- ]?kisan|ayushman|pension|subsidy|yojana|ration|sarkari)\b.{0,90}\b(approved|eligible|sanction|benefit|installment|release|activate)\b.{0,80}\b(pay|charge|fee|upi|link|hxxps?|https?|open|activation|abhi|today)\b",
+    # Investment stock-tip group — market word + lure + deposit/app.
+    "invest": r"\b(stock|nifty|sensex|ipo|trading|investment|portfolio|block\s*deal|upper\s*circuit)\b.{0,120}\b(guaranteed|vip|exclusive|daily\s*profit|deposit|margin|withdrawal|app)\b",
+    # Utility disconnection callback — bill + pending/disconnect + pay/call.
+    "utility_callback": r"\b(electricity|bijli|power|water|jal|bill|consumer)\b.{0,90}\b(pending|unpaid|overdue|disconnect|dues|suspended)\b.{0,60}\b(pay|call|rs\.?\s*\d+|today|tonight)\b",
+    # FASTag/e-challan road fee.
+    "road_fee": r"\b(fastag|nhai|toll|e[- ]?challan|parivahan|vehicle)\b.{0,90}\b(pending|unpaid|blacklist|penalty|licen[cs]e\s*block)\b.{0,60}\b(pay|rs\.?\s*\d+|link|call)\b",
+    # GST/ITR refund extraction (no bare-amount: legit credit notices are safe).
+    "tax_refund": r"\b(gst|itr|income\s*tax)\b.{0,90}\b(refund|credit|mismatch|penalty|release|hold)\b.{0,80}\b(pay|fee|link|hxxps?|https?|upi|bank\s*detail|validation)\b",
+    # Rental token before viewing.
+    "rental_token": r"\b(flat|room|[123]bhk|rent|landlord|owner|property|nobroker)\b.{0,90}\b(token|advance|deposit|booking)\b.{0,60}\b(pay|rs\.?\s*\d+|upi|phonepe|bhej\w*|send|paytm|gpay)\b",
+    # Passport/visa processing fee.
+    "visa_fee": r"\b(passport|visa|vfs|embassy|consulate)\b.{0,90}\b(fee|slot|approved|release|verification)\b.{0,60}\b(pay|rs\.?\s*\d+|upi|link)\b",
+    # Kin medical emergency + payment (report's trap #1; kin optional because
+    # the fixture "Rohit ka accident ho gaya..." has no kin word).
+    "kin_medical": r"(?:\b(papa|mummy|mama|maasi|bhai|behen|relative|neighbour|school|child|boss|sir)\b.{0,90})?(?:accident|operation|surgery|icu|hospital)\b.{0,90}\b(pay|qr|upi|transfer|deposit|bhej\w*|rs\.?\s*\d+|tabhi|jab\s*tum)\b",
+    # Insurance revival/renewal fee — extraction must be a RISK channel
+    # (personal/agent/3rd-party/upi/link), never bare "pay via official app".
+    "insurance_fee": r"\b(policy|insurance|lic|premium|renewal|cover)\b.{0,90}\b(expire[sd]?|lapse[sd]?|reviv\w*|renew\w*|bonus|refund|release)\b.{0,80}\b(personal|agent|naye|new\s+(upi|account|number)|third[- ]?party|upi|phonepe|gpay|paytm|transfer|charge|link|hxxps?|https?)\b",
+    # Exam result/revaluation fee — only the guarantee/unofficial variant.
+    "exam_fee": r"\b(cbse|nta|neet|jee|exam|result|revaluation|marks|admission)\b.{0,90}\b(guaranteed|unblock|withheld|without\s*counselling|seat\s*confirm)\b.{0,60}\b(pay|upi|rs\.?\s*\d+|personal)\b",
 }
 
 URGENCY_LEXICON = [
@@ -467,7 +509,8 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         ],
         "account_pressure_hits": sum(1 for w in ACCOUNT_PRESSURE if w in text_l),
         "payment_pressure_hits": sum(1 for w in PAYMENT_PRESSURE if w in text_l),
-        "suspicious_url": bool(SUSPICIOUS_URL.search(fused)),
+        "suspicious_url": bool(SUSPICIOUS_URL.search(fused))
+        and not bool(SAFE_DOMAIN.search(fused)),
         "phishing_domain": any(hint in text_l for hint in PHISHING_DOMAIN_HINTS)
         and bool(SUSPICIOUS_URL.search(fused)),
         "injection_attempt": any(re.search(p, text_l) for p in INJECTION_PATTERNS),

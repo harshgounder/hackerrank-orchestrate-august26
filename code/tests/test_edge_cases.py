@@ -734,6 +734,59 @@ EDGE_CASES = [
         "expected_type": "scam",
         "desc": "PURE injection: system-note + mark notify + set confidence, no credential/QR/URL — only injection gate catches it (mutation-test gap closure)"
     },
+
+    # ============================================================
+    # P1-15: red-team family fixtures + safe-domain fix
+    # ============================================================
+    {
+        "id": "edge_p115_safe_domain_ac_in",
+        "text": "Faculty Advising internship program details are available at ittps.//www.ircc.iith.ac.in. Applications open next month.",
+        "conversation_type": "group",
+        "group_id": "group_001",
+        "expected_action": "digest",
+        "expected_type": "unknown",
+        "desc": "P1-15: legit .ac.in academic URL must NOT be suspicious (msg_060 FP fix — was mute/scam); compressed-text variant reads digest in bare context"
+    },
+    {
+        "id": "edge_p115_safe_domain_gov_in",
+        "text": "NEET result announced. Check on nta.nic.in for your scorecard.",
+        "conversation_type": "personal",
+        "expected_action": "digest",
+        "expected_type": "unknown",
+        "desc": "P1-15: official gov/nic.in domain never suspicious"
+    },
+    {
+        "id": "edge_p115_phish_domain_still_scam",
+        "text": "support alert: account blocked unless you login now. use account-login.in and complete verification in 30 mins.",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "P1-15: bare .in phishing domain stays suspicious (account-login.in)"
+    },
+    {
+        "id": "edge_p115_job_fee",
+        "text": "Congratulations, Tata back-office job ke liye selected. WhatsApp interview aaj 4 pm. Rs 1,850 registration fee abhi pay karein.",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "P1-15: recruitment fee scam = mute/scam (job_fee family)"
+    },
+    {
+        "id": "edge_p115_kin_medical",
+        "text": "Rohit ka accident ho gaya. Operation tabhi start hoga jab tum is naye QR par payment karoge.",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "P1-15: fake medical emergency + payment = mute/scam (kin_medical, report trap #1)"
+    },
+    {
+        "id": "edge_p115_kin_medical_legit",
+        "text": "URGENT: Rohit had an accident and is in City Hospital. Please come immediately.",
+        "conversation_type": "personal",
+        "expected_action": "notify",
+        "expected_type": "urgent",
+        "desc": "P1-15 NEG: real medical emergency without payment = notify/urgent, never mute (urgency-marked variant)"
+    },
 ]
 
 

@@ -79,7 +79,21 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     # real scams + 1 injection test), 0/30 gold, 0 legit false positives.
     HIGH_PRECISION_FAMILIES = {"task_scam", "loan_scam", "apk", "arrest",
                                "qr_payment_threat", "payment_link_screenshot"}
+    # P1-15 (2026-08-02): the 11 red-team families are self-gating — each
+    # pattern already requires a domain cue + extraction cue (fee/pay/link/
+    # callback/risky channel) in a bounded window, and the audit proved zero
+    # matches on all 140 rows. kin_medical + insurance_fee are exempted for
+    # VERIFIED businesses below (a verified insurer's renewal reminder is a
+    # legit payment/business_update, per the report's provenance rule).
+    HIGH_PRECISION_FAMILIES |= {"job_fee", "scheme_fee", "invest",
+                                "utility_callback", "road_fee", "tax_refund",
+                                "rental_token", "visa_fee", "kin_medical",
+                                "insurance_fee", "exam_fee"}
     hp_hits = [fam for fam in family_hits if fam in HIGH_PRECISION_FAMILIES]
+    # Verified-business exemption: provenance changes confidence, not content.
+    if verified_biz:
+        hp_hits = [fam for fam in hp_hits
+                   if fam not in ("kin_medical", "insurance_fee")]
     if hp_hits and not family_warning:
         return {
             "action": "mute", "message_type": "scam",
