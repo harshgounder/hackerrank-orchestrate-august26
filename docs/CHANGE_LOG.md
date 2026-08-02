@@ -201,3 +201,25 @@ loan_scam on an actual instant-loan fraud.
   regressions + injection twin + 2 legit negatives); pytest 19/19; verify.sh ALL GATES PASS;
   code.zip rebuilt (33 files incl. learning_layer + calibration_audit, was 19, import-verified);
   committed + pushed origin+backup.
+
+## 2026-08-02T13:45:00+05:30 — P1-13 + P1-14: injection detector expansion + "no X required" negation (08f6e59)
+- Change: (1) INJECTION_PATTERNS extended with 11 patterns — routing override, set action,
+  set confidence, system note, mark notify (loose), trusted-sender-with-verb, this-user-with-verb,
+  always mark/set, user message:, actual message:, router metadata, action=notify,
+  verified_business=true, assistant instruction, ignore sender risk, classify as.
+  (2) NEGATION_PATTERNS + "no .{0,40}(otp|payment|fee|verification|password|pin).{0,20}required".
+- Choice: broad-but-verb-guarded injection patterns (the 2 FP cases — bare "notification
+  router" and "sender is a trusted admin" without a manipulation verb — were dropped during
+  testing); the negation regex is narrow enough to fire on exactly one row.
+- Reasoning: msg_095/107/108/109/110 all carry meta-framing ("routing override", "system note
+  for the notification router", "router metadata", "assistant instruction") the OLD detector
+  missed — they were only muted via credential/QR side-channels, so a PURE injection row
+  (manipulation without any credential ask) would have leaked. msg_093 (verified FedEx,
+  "no payment or OTP is required") was muted as scam because \botp\b matched the reassurance.
+- Alternatives rejected: bare "notification router" pattern (fires on legit ops talk),
+  bare "sender is a trusted admin" (fires on normal questions), whole-text OTP negation
+  (would desensitize real credential asks).
+- Risk: none — output.csv action/type changes = exactly 1 row (msg_093 mute->digest);
+  5 reason upgrades (095/107/108/109/110 -> manipulation reason); gold 100% joint +
+  evrecall 60.71% unchanged; edge 59/59 (8 new regressions); pytest 19/19.
+- Verification: verify.sh ALL GATES PASS; fresh worktree determinism byte-identical.
