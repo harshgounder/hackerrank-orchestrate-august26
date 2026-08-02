@@ -266,3 +266,18 @@ loan_scam on an actual instant-loan fraud.
   extraction cue IS the risk gate; zero-FP proven on 140 rows rather than assumed.
 - Gates: edge 66/66 (6 new P1-15 cases), pytest 40/40, mutation 6/6, verify.sh ALL
   GATES PASS, output.csv has exactly 1 row changed (msg_060 FP fix).
+
+## 2026-08-02T15:15:00+05:30 — P1-16: unicode/zero-width hardening + M1 gate-precedence mutation (14b1a95)
+- Change: (1) dual-variant safety matching in features.py + re_search — zero-width chars
+  between letters (s\u200bh\u200ca\u200br\u200be otp) now caught while between-word
+  insertion still works; (2) CONFUSABLES extended: Cyrillic п/П, Greek ρ, Cyrillic ѕ,
+  Greek α ("shαre otp", "отп" → otp); (3) M1 mutation (risk/urgency gate swap) added
+  and killed by new edge_m1_risk_precedes_urgency — the prompt-3 rank-1 safety mutation.
+- Verified: 110-row output byte-identical (dual-variant is behavior-neutral on real
+  data), gold 100.00% joint + evrecall 60.71%, edge 74/74, pytest 40/40, mutation 7/7,
+  verify.sh ALL GATES PASS, code.zip rebuilt 36 files.
+- Read: Hidden-Test Defenses (403L) + Proving the WhatsApp Router Works (660L) to EOF.
+- Report verdicts vs our system: kurta twin = real user-context (5-dismissal user mutes,
+  0-dismissal digests) ✓; muted-group exact-mention → notify, other-user → digest ✓;
+  cascade risk→urgency→business→group ✓; NFKC full-width ✓; gov.in/nic.in/ac.in
+  safe-domain ✓ (msg_060 fixed earlier).
