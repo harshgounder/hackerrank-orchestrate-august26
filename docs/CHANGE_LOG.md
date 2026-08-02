@@ -146,3 +146,29 @@ loan_scam on an actual instant-loan fraud.
 - Alternatives rejected: (a) full S13 Phases 3-8 (bandit rollout/OPE) — impossible offline, would break determinism; (b) running rivals' code on the sample set — most need API keys, out of scope, agreement analysis is honest evidence; (c) gold-scoring rivals on the 110 rows — impossible: sample rows are text-twins (same body, different user/date/media), verified field-by-field.
 - Risk: S13 adds 6 tests + main.py --shadow flag (off by default); verify.sh gate updated 8→14 pytest. Rival data is static (zips as-downloaded). msg_048 QR-threat notified while 25/37 rivals mute = candidate P1, logged for user decision — NOT auto-changed (determinism + user mandate).
 - Verification: verify.sh ALL GATES PASS after S13 (eval 100/edge 44/pytest 14/determinism); fresh worktree @ df24d29 = 100% joint + shadow log 110 rows; S13 ad-hoc verify script PASS (6 unit tests, 0 invariant violations, shadow byte-identical, output byte-identical); rival matrices cross-checked (raw 4400 rows vs summary 40 rows consistent).
+
+## 2026-08-02T13:00:00+05:30 — Prompt-19 spec applied: confidence/evidence calibration audit (71be5cd)
+- Change: read `my-reseach/Calibrating Confidence and Ranking Defensible Message Evidence.md`
+  (689L, prompt-19 deliverable, target 19_CONFIDENCE_EVIDENCE_SPEC.md) to EOF; built
+  `code/evaluation/calibration_audit.py` implementing the spec's exact n=30 aggregate audit
+  (Wilson 95% interval, paired bootstrap gap, Brier/log loss, exact Poisson-binomial count
+  compatibility check with independence flag, two-bin equal-mass reliability display, spec §3
+  decision-strength label rule); 5 pytest tests; verify.sh pytest gate 14 -> 19.
+- Choice: replace the old "0.838 vs 0.840 scale match" calibration story with the honest
+  n=30 audit result.
+- Reasoning: the report proves (Roelofs <500 samples, Van Calster ≥200 events, Kumar
+  finite-binning bias) that n=30 cannot establish per-score calibration; our old story was
+  exactly the scale-alignment trap the report names. The audit shows we are systematically
+  UNDERCONFIDENT: acc 1.000 vs mean conf 0.8253 (gap +0.1747), and the exact count check puts
+  30/30 outside the 95% prediction interval [20,28] (p=0.012, independence plausible with 29
+  clusters) — our probabilities are too low in aggregate. Honest direction, but unvalidated.
+- Alternatives rejected: (a) claiming "0.80 means 80%" (indefensible at n=30); (b) 10-bin ECE
+  (spec §2.4 explicitly bans it at n=30); (c) keeping the scale-match story (a scale check
+  dressed as calibration — would fail hostile cross-exam).
+- Risk: the audit is a diagnostic, NOT in the submission path; output.csv untouched
+  (byte-identical verify). Evidence gaps named for future work: MMR diversification,
+  user-action evidence channel, counterevidence pool (spec §5-6).
+- Verification: `python code/evaluation/calibration_audit.py --dataset dataset` runs clean
+  (n=30, acc 1.000, Wilson95 [0.8865,1.0], Poisson p=0.0124, two-bin 0.799→1.0/0.851→1.0,
+  independence plausible, LABEL = difficulty-adjusted decision-strength score); pytest 19/19;
+  verify.sh ALL GATES PASS; committed + pushed origin+backup (71be5cd).
