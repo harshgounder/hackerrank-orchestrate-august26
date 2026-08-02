@@ -339,6 +339,43 @@ def confidence_from(pi: Dict[str, float], ensemble_var: float = 0.0,
 # ---------------------------------------------------------------------------
 # Feature builder: missingness triples + shrunk identity + interrelations
 # ---------------------------------------------------------------------------
+# Category-level engagement priors (prompt-12, 10/10 item): fitted from the
+# dataset by conversation category so thin-user histories pool toward the
+# right base rate. Filled in by fit_category_priors() at train time; the
+# defaults are neutral Beta(2,2).
+_CATEGORY_PRIORS: Dict[str, tuple] = {
+    "business": (2.0, 2.0), "group": (2.0, 2.0),
+    "personal": (2.0, 2.0), "unknown": (2.0, 2.0),
+}
+
+
+def fit_category_priors(ds: Any) -> None:
+    """v3.2: fit Beta(a_c, b_c) per conversation category from history events."""
+    import csv as _csv
+    import os as _os
+    from collections import defaultdict
+    counts: Dict[str, List[Tuple[int, int]]] = defaultdict(list)
+    ev_path = _os.path.join(getattr(ds, "root", ""), "message_events.csv")
+    ev_by_mid: Dict[str, Dict[str, int]] = defaultdict(lambda: dict(opened=0, replied=0))
+    if _os.path.exists(ev_path):
+        with open(ev_path, newline="", encoding="utf-8-sig") as fh:
+            for r in _csv.DictReader(fh):
+                e = ev_by_mid[r.get("message_id", "")]
+                e["opened"] |= int(str(r.get("message_opened", "0")) == "1")
+                e["replied"] |= int(str(r.get("message_replied", "0")) == "1")
+    # message_history is dict user -> [msgs]; conversation_type on each msg
+    for user_msgs in getattr(ds, "message_history", {}).values():
+        for m in user_msgs:
+            ev = ev_by_mid.get(m.get("message_id", ""), {})
+            acted = 1 if (ev.get("opened") or ev.get("replied")) else 0
+            n = 1
+            cat = str(m.get("conversation_type") or "unknown")
+            counts[cat].append((acted, n))
+    for cat, ucounts in counts.items():
+        if len(ucounts) >= 10:
+            _CATEGORY_PRIORS[cat] = fit_hyperprior(ucounts)
+
+
 def build_features(ctx: Dict[str, Any], f: Dict[str, Any]) -> Dict[str, Any]:
     """Quantize context+features into the v3 vector with (x,o,r) triples."""
     msg = ctx.get("message") or {}
@@ -383,6 +420,16 @@ def build_features(ctx: Dict[str, Any], f: Dict[str, Any]) -> Dict[str, Any]:
     # ---- promo + fatigue ----
     promo = 1.0 if f.get("is_promo") else 0.0
     eng_rate = beta_binomial(1.0, 1.0, n_good, n_bad)
+    # v3.2 (prompt-12, category priors): shrink toward the CATEGORY prior
+    # when the user's own history is thin — partial pooling across users
+    # in the same conversation category (e.g. business-promo vs group vs
+    # personal). Per-user n=2 with 100% opens is far less informative than
+    # n=20 with 60%.
+    cat_key = str(ctx.get("conversation_type") or "unknown")
+    cp = _CATEGORY_PRIORS.get(cat_key, (2.0, 2.0))  # (a_c, b_c) fitted below
+    if n_good + n_bad < 6:  # thin user history -> pool toward category
+        w_user = (n_good + n_bad) / 6.0
+        eng_rate = (1 - w_user) * (cp[0] / (cp[0] + cp[1])) + w_user * eng_rate
     tol_promo = _sigmoid(W_E * _logit(eng_rate) + W_R * _logit(0.3))
     promo_burden = promo * (1.0 - tol_promo)
     fatigue = 0.0  # live-only; no per-user notify timestamps in static data
@@ -613,6 +660,7 @@ def ece_score(p: np.ndarray, y: np.ndarray, bins: int = 4) -> float:
 
 
 def train_v3(ds, cutoff: str = "") -> Dict[str, Any]:
+    fit_category_priors(ds)  # v3.2: per-category Beta priors before build
     data = build_training_data(ds, cutoff=cutoff)
     if len(data["rows"]) < 20:
         return {"error": f"too few rows: {len(data['rows'])}"}

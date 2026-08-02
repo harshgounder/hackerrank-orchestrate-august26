@@ -1,100 +1,153 @@
-"""Dark-Triad sender profiling (Stream #2, integration table #6).
+"""Manipulation-tactic detector (Stream #2 — reframed per prompt-12 research).
 
-Grounding (research: OLD_PROJECT_INTEGRATION_RESEARCH.md Part B2, the user's
-deposition typology Dark dimension):
-- Psychopaths Online (Stanford, 2018): psychopathy leaves linguistic traces in
-  email/text — first-person pronoun suppression, emotion-word anomalies.
-- LIWC narcissism markers (Sage 2019/2020): first-person singular density,
-  self-referential phrasing.
-- Lawall (SECURWARE 2025) + Ferreira & Lenzini: persuasion structure in
-  phishing — authority/liking/urgency framing.
-- Hancock et al.: deception linguistics (word-count dips, pronoun shifts).
+CORRECTION (prompt-12, "Detect Tactics, Not Personalities"): the original
+Dark-Triad module inferred Mach/Narc/Psycho personality labels from message
+text. The SD3 is a 27-item SELF-REPORT — no validated single-message
+classifier exists; personality labels exceed the evidence and carry ethical
+risk. Per your research (rank 15/15 = 2/10 value as a person label; the
+auditable alternative is a sender-state VECTOR of tactic frequencies):
 
-Design: per-sender Dark-Triad exposure in [0,1]^3 (Mach/Narc/Psycho) computed
-from their message history text — a SENDER-level feature, distinct from the
-message-level Cialdini score. Feeds the trust/sender-history features. It is
-EVIDENCE, never a label; a sender with high Dark exposure gets their messages
-evaluated with lower trust, but each message still gets the full cascade.
+    Replace archetype identity inference with an auditable sender-state
+    vector: tactic frequencies, recent anomalies, relationship verification,
+    source reliability, and uncertainty. Use archetype names only as internal
+    qualitative design prompts, not model outputs.
 
-Deterministic, zero new deps, seeded nothing.
+This module therefore detects MANIPULATION TACTICS — message behaviors
+annotators can inspect — never a psychiatric/personality label:
+    authority | scarcity | liking | social proof | reciprocity | consistency
+    | unity | urgency | credential_request | threat | reward
+(Cialdini's official seven + urgency-as-operationalized + credential/threat/
+reward from scam guidance [PNC, Ferreira & Lenzini, Lawall]).
+
+Deterministic, zero new deps. Evidence, never a label.
 """
 from typing import Dict, List
 
-# --- Machiavellianism: strategic manipulation, reciprocity framing,
-#     long-term games, exploitation vocabulary ---
-_MACH = (
-    "trust me", "you can trust", "between us", "our little secret", "do me a favor",
-    "in return", "you owe", "quid pro quo", "be discreet", "keep this quiet",
-    "advantage", "opportunity for you", "exclusive chance", "don't tell anyone",
-    "help me help you", "win-win", "special arrangement", "privileged",
+# --- tactic lexicons (phrase-level, auditable, category-calibrated later) ---
+_AUTHORITY = (
+    "official", "authorized", "government", "bank", "department", "compliance",
+    "legal", "regulation", "headquarters", "head office", "manager", "director",
+    "executive", "officer", "ministry", "court", "police", "reserve bank",
+    "tax", "income tax", "sebi", "your bank", "we are calling from",
 )
-# --- Narcissism: self-focus, entitlement, grandiosity (LIWC markers) ---
-_NARC = (
-    "i am the", "i deserve", "i know best", "trust my judgment", "my expertise",
-    "unlike others", "ordinary people", "everyone wants", "i alone",
-    "my reputation", "i guarantee", "personally guarantee", "i am offering",
-    "you're lucky", "once in a lifetime", "genius", "perfection",
+_SCARCITY = (
+    "limited time", "expires", "last chance", "only today", "few seats",
+    "almost gone", "ending soon", "act fast", "hurry", "while stocks last",
+    "first come", "offer ends", "deadline today", "one-time", "final reminder",
 )
-# --- Psychopathy: emotional flatness, dominance, risk-taking, no remorse ---
-_PSYCH = (
-    "i don't care", "whatever it takes", "no consequences", "rules don't apply",
-    "everyone does it", "no one will know", "get over it", "stop worrying",
-    "don't overthink", "just do it", "nobody gets hurt", "easy money",
-    "risk nothing", "guaranteed win", "impossible to lose", "trust the process",
+_LIKING = (
+    "as a friend", "you're special", "we care about you", "valued customer",
+    "for you only", "you deserve", "our favourite", "we thought of you",
+    "just for you", "because we like you",
+)
+_SOCIAL_PROOF = (
+    "thousands", "millions", "everyone is", "your neighbours", "people like you",
+    "join the", "already joined", "verified by", "trusted by", "recommended by",
+    "community", "most popular", "number one", "best selling",
+)
+_RECIPROCITY = (
+    "free gift", "as a token", "in return", "you've won", "claim your",
+    "complimentary", "no cost", "gift for you", "reward for being",
+    "we're giving", "bonus for you",
+)
+_CONSISTENCY = (
+    "you agreed", "as promised", "you requested", "confirm your",
+    "complete your", "finalise", "you started", "continue where you left",
+    "as discussed", "per our conversation",
+)
+_UNITY = (
+    "our family", "our community", "fellow member", "one of us", "our team",
+    "brother", "sister", "from your", "your own", "belong to",
+)
+_URGENCY = (
+    "immediately", "right now", "urgent", "asap", "don't wait", "now or never",
+    "at once", "without delay", "respond now", "emergency", "critical",
+    "action required", "attention required",
+)
+_CREDENTIAL_REQUEST = (
+    "otp", "password", "pin", "verification code", "security code", "aadhaar",
+    "pan number", "card number", "cvv", "login details", "one time password",
+    "share your", "send your", "confirm your", "verify your account",
+    "update your kyc", "complete kyc",
+)
+_THREAT = (
+    "will be blocked", "will be suspended", "legal action", "penalty",
+    "fine", "arrest", "case filed", "freeze", "deactivated", "permanently",
+    "lose your", "forfeit", "criminal", "jail", "charge sheet",
+)
+_REWARD = (
+    "you won", "winner", "cash prize", "reward", "lottery", "jackpot",
+    "congratulations", "prize", "claim", "gift card", "discount", "cashback",
+    "refund", "payout",
 )
 
+_TACTIC_LEXICONS: Dict[str, tuple] = {
+    "authority": _AUTHORITY,
+    "scarcity": _SCARCITY,
+    "liking": _LIKING,
+    "social_proof": _SOCIAL_PROOF,
+    "reciprocity": _RECIPROCITY,
+    "consistency": _CONSISTENCY,
+    "unity": _UNITY,
+    "urgency": _URGENCY,
+    "credential_request": _CREDENTIAL_REQUEST,
+    "threat": _THREAT,
+    "reward": _REWARD,
+}
 
-def _exposure(text_l: str, lex: tuple, hits_for_1: float = 2.0) -> float:
+
+def tactic_exposure(text_l: str, hits_for_1: float = 2.0) -> Dict[str, float]:
+    """Multi-label tactic exposure in [0,1] per tactic for one text blob."""
     if not text_l:
-        return 0.0
-    n = sum(1 for w in lex if w in text_l)
-    return min(1.0, n / hits_for_1)
-
-
-def dark_exposure(text_l: str) -> Dict[str, float]:
-    """Per-sender Dark-Triad exposure in [0,1]^3 from one text blob."""
+        return {k: 0.0 for k in _TACTIC_LEXICONS}
     return {
-        "mach": _exposure(text_l, _MACH),
-        "narc": _exposure(text_l, _NARC),
-        "psycho": _exposure(text_l, _PSYCH),
+        k: min(1.0, sum(1 for w in lex if w in text_l) / hits_for_1)
+        for k, lex in _TACTIC_LEXICONS.items()
     }
 
 
-def dark_triad_score(text_l: str) -> float:
-    """Combined Dark-Triad load in [0,1] (max of dimensions — any one
-    elevated dimension is a signal; mean would dilute a psychopath who
-    scores 0 on mach)."""
-    e = dark_exposure(text_l)
+def manipulation_score(text_l: str) -> float:
+    """Combined manipulation load in [0,1] (max of tactic dims — any single
+    elevated tactic is a signal; mean would dilute one strong tactic)."""
+    e = tactic_exposure(text_l)
     return min(1.0, max(e.values()))
 
 
-def sender_dark_profile(history_texts: List[str]) -> Dict[str, float]:
-    """Aggregate a sender's history into one stable profile: per-dimension
-    max (a sender who EVER showed the pattern carries the risk forward),
-    plus a message count so callers can shrink toward the prior."""
-    agg = {"mach": 0.0, "narc": 0.0, "psycho": 0.0}
+def top_tactics(text_l: str, top: int = 3) -> List[str]:
+    """Dominant tactics (for evidence strings / sender-state vector)."""
+    e = tactic_exposure(text_l)
+    return sorted((k for k in e if e[k] > 0), key=lambda k: -e[k])[:top]
+
+
+def sender_tactic_profile(history_texts: List[str]) -> Dict[str, float]:
+    """Auditable sender-state vector (prompt-12 §manipulation): per-tactic
+    max over history + count so callers can shrink toward a prior."""
+    agg = {k: 0.0 for k in _TACTIC_LEXICONS}
     n = 0
     for t in history_texts:
         if not t:
             continue
         n += 1
-        e = dark_exposure(t.lower())
+        e = tactic_exposure(t.lower())
         for k in agg:
             agg[k] = max(agg[k], e[k])
     agg["n_messages"] = float(n)
-    agg["score"] = min(1.0, max(agg["mach"], agg["narc"], agg["psycho"]))
+    agg["score"] = min(1.0, max(agg[k] for k in _TACTIC_LEXICONS))
     return agg
 
 
 if __name__ == "__main__":
-    t1 = "i guarantee you'll win, easy money, no one will know, trust me"
-    t2 = "limited time offer, act now, don't miss this deal"
+    t1 = "official tax department: your account will be blocked, share your otp immediately"
+    t2 = "limited time offer, act fast, free gift, you're special"
     t3 = ""
     for t in (t1, t2, t3):
-        e = dark_exposure(t)
-        print(f"score={dark_triad_score(t):.3f} dims={ {k: round(v,2) for k,v in e.items()} } | {t[:40]}")
-        assert 0.0 <= dark_triad_score(t) <= 1.0
-    prof = sender_dark_profile([t1, t2, t3])
-    assert prof["score"] >= dark_triad_score(t1), "history max must dominate"
-    print(f"sender profile: { {k: round(v,3) for k,v in prof.items()} }")
-    print("Dark-Triad scorer self-test PASS")
+        e = tactic_exposure(t)
+        print(f"score={manipulation_score(t):.3f} top={top_tactics(t)} | {t[:45]}")
+        assert 0.0 <= manipulation_score(t) <= 1.0
+    prof = sender_tactic_profile([t1, t2, t3])
+    assert prof["n_messages"] == 2.0
+    assert prof["score"] >= manipulation_score(t1)
+    # C2 check: urgency is a tactic, not a Cialdini principle
+    assert "urgency" in _TACTIC_LEXICONS and len(_TACTIC_LEXICONS) == 11
+    print(f"sender-state vector: { {k: round(v,2) for k,v in prof.items() if v>0} }")
+    print("Tactic-detector self-test PASS")

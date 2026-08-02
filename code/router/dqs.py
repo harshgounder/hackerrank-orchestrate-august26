@@ -36,7 +36,10 @@ from __future__ import annotations
 import math
 from typing import Any, Dict, Optional
 
-# Degraded threshold (crypto spec: features below 0.70 are flagged)
+# Degraded threshold (LOCAL internal action boundary — prompt-12 correction:
+# no production stack (TFDV/Deequ/GX/whylogs/Evidently) establishes a standard
+# 0.70; `mostly`/comparators/drift thresholds have different semantics. This
+# value is a router policy to be shadow-calibrated, NOT an industry standard.)
 DQS_DEGRADED = 0.70
 # Reliability floor — a degraded stream is never "confident 0"
 R_FLOOR = 0.05
