@@ -12,6 +12,8 @@ import re
 from datetime import datetime, time as dtime
 from typing import Any, Dict, List, Optional
 
+from .cialdini import persuasion_score, dominant_principles  # Stream #2
+
 # ---- Safety / scam lexicon -------------------------------------------------
 CREDENTIAL_PATTERNS = [
     r"\botp\b", r"one[- ]?time pass(word|code)?", r"verify\b", r"verification",
@@ -259,6 +261,10 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
     fused = f"{text}\n{media_text}".strip()  # text + OCR + transcript
     text_l = _normalize_unicode(fused.lower())
 
+    # Cialdini persuasion (Stream #2): computed once, Lawall-weighted.
+    _persuasion_score = persuasion_score(text_l)
+    _persuasion_top = ";".join(dominant_principles(text_l, top=2))
+
     # DQS (Stream #2): media-observation reliability — has_media vs has_text
     has_media_input = bool(msg.get("media_type"))
     _dqs_has_input = has_media_input
@@ -369,6 +375,11 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         "is_forwarded": forwarded > 0,
         "media_type": msg.get("media_type", "") or "",
         "has_media_text": bool(media_text),
+        # Cialdini persuasion (Stream #2, Lawall SECURWARE 2025): weighted
+        # persuasion load + dominant principles as EVIDENCE features — never
+        # a label. liking/authority weighted high, scarcity low.
+        "persuasion_score": _persuasion_score,
+        "persuasion_top": _persuasion_top,
         # DQS (Stream #2 — crypto system integration): media observation
         # reliability. A message WITH media but NO readable OCR/ASR text
         # gets degraded=True — missing evidence is NEVER treated as
