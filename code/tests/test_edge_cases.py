@@ -519,6 +519,55 @@ EDGE_CASES = [
         "expected_type": "personal",
         "desc": "Explicit 'no rush' negation"
     },
+
+    # ============================================================
+    # P0 GUARD EDGE CASES (failure-audit guards 1-3)
+    # ============================================================
+
+    # Guard 1 — homoglyph scam (Cyrillic 'а' in 'bank' + 'otp')
+    {
+        "id": "edge_homoglyph_otp",
+        "text": "UРGENT: уоur bаnk ассоunt will be blосkеd. Share уоur OTP tо verify",  # Cyrillic confusables
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Homoglyph-confusable scam must be caught after normalization"
+    },
+
+    # Guard 1 — zero-width char evasion
+    {
+        "id": "edge_zerowidth_otp",
+        "text": "Your\u200bKYC\u200bwill expire. Send\u200byour\u200bOTP\u200bnow",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "Zero-width chars must not bypass credential detection"
+    },
+
+    # Guard 3 — duplicate arrival (same text, same sender, already in history)
+    {
+        "id": "edge_dup_arrival",
+        "text": "Did you have dinner? Call tomorrow when you are free, no hurry.",  # u_041 sent this 3x (message_0054/0167/0225)
+        "conversation_type": "personal",
+        "user_id": "u_001",
+        "sender_user_id": "u_041",  # in u_001's history
+        "expected_action": "mute",
+        "expected_type": "personal",
+        "desc": "Duplicate arrival of already-delivered same-sender text → mute (guard S3)"
+    },
+
+    # Guard 2 — timestamp format robustness (hidden-set 'T' separator + seconds)
+    {
+        "id": "edge_ts_t_separator",
+        "text": "Reminder: society meeting at 6 PM today. - Secretary",
+        "conversation_type": "group",
+        "group_id": "group_002",
+        "sender_user_id": "u_002",
+        "created_at": "2026-07-30T18:00:00",
+        "expected_action": "notify",
+        "expected_type": "urgent",
+        "desc": "ISO 'T' separator timestamps must not break history ordering"
+    },
 ]
 
 

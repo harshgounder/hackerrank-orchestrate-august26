@@ -163,9 +163,12 @@ def _normalize_unicode(text: str) -> str:
     """
     if not text:
         return text
-    # Zero-width chars and soft hyphens: invisible, pure evasion → drop
+    # Zero-width chars and soft hyphens: invisible, pure evasion. Replaced with
+    # a SPACE (not removed) because attackers insert them where a word
+    # separator belongs — stripping would glue words together and break
+    # \b word-boundary regexes (e.g. "send\u200byour" → "sendyour").
     for ch in ("\u200b", "\u200c", "\u200d", "\ufeff", "\u00ad"):
-        text = text.replace(ch, "")
+        text = text.replace(ch, " ")
     # Full-width forms (ＡＢＣ１２３) → ASCII (Kana/Kanji unaffected)
     out = []
     for ch in text:
