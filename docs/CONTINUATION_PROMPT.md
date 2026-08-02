@@ -85,7 +85,7 @@
 | `code/router/retrieval.py` | evidence_message_ids | same-user prior-only, max 2, score-gated |
 | `code/router/perception.py` | OCR (tesseract psm 6) + ASR (faster-whisper) | SHA-256 media cache; ⚠️ ASR `language="en"` hardcoded (S15) |
 | `code/router/calibration.py` | Ridge fit on 30 gold rows → confidence | output conf ≈ [0.78, 0.91]; ⚠️ S4/S5 over-calibration risk |
-| `code/router/adapt.py` | **Adaptive learning layer (PROTOTYPE)** | ⚠️ **S13: DEAD CODE — not imported in live path** (by design for determinism; interview honesty required) |
+| `code/router/adapt.py` | **Adaptive learning layer (PROTOTYPE)** | ⚠️ **S13: shadow-mode layer wired in `main.py --shadow` (Phases 0-2: eligibility controller + shadow log + posterior prefit) — cascade still authoritative; Phases 3-8 deferred** |
 | `code/evaluation/main.py` | 30-row sample scorer | action/type/joint + evidence recall |
 | `code/tests/test_router.py` | 6 smoke tests | pipeline/evidence/determinism |
 | `code/tests/test_adapt.py` | 2 adapt tests | prefit/decay/wipe |
@@ -207,15 +207,24 @@ require ≥0.7 for 2nd ID.
 **Risks (S6-S8):** timestamp string-compare can leak future evidence (mixed
 formats); same-business generic text can outrank same-sender specific.
 
-### D8. adapt.py kept OUT of output.csv (prototype, not wired)
+### D8. adapt.py = S13 shadow-mode learning layer (Phases 0-2)
 **Why:** submission must be deterministic; adapt is the *documented feature* —
 local-first, toggleable, wipe-right. R3 validates the design but demands
 hardening before wiring: no-implicit-learned-mute, hard/soft preference split,
 exposure-aware schema, cumulative ±0.5/sender-category/day caps, load-time
 decay, windowed prefit, risk-outcome exclusion, event rate-limits.
-**⚠️ INTERVIEW HONESTY:** docs must NOT claim live personalization. The
-adaptive layer is a working prototype + design, deliberately not wired.
-(S13 in failure report.)
+**S13 (2026-08-02, commit `df24d29`):** wired as a SHADOW layer — `main.py
+--shadow` runs the eligibility controller (mask derived from the cascade,
+invariant `cascade_action ∈ eligible` holds 0/110 violations), writes a
+deterministic counterfactual shadow log, and pre-fits per-user posteriors
+from message_events (u_032/u_033 contrast verified). Cascade output is
+byte-identical with/without shadow. Phases 3-8 (NP threshold, exploration,
+bandit rollout, learned mute, monitoring) documented in
+`docs/S13_LEARNING_LAYER.md` as deliberately not deployed — they require
+online feedback the single-pass judge run cannot provide.
+**⚠️ INTERVIEW HONESTY:** claim "shadow-mode personalization", NEVER "the
+router personalizes". The adaptive layer runs, learns, and logs — it does not
+route. (S13 in failure report.)
 
 ### D9. Private GitHub + backup repo + checkpoints
 **Why:** user convention (private), rollback safety (user request).
