@@ -125,4 +125,18 @@ Pause between units. Spell identifiers. Restate the decisive condition in plain 
 
 ---
 
-*Evidence trail: `docs/scouting/data-deposit/external-research/judge-recon-results/` (7-10 reports, ultra+ultra8x, VERIFIED-labeled) · `docs/interview-prep/JUDGE_RECON.md` · `docs/interview-prep/KNOWN_LIMITATIONS.md` · `docs/interview-prep/FILE_BY_FILE_ANALYSIS.md`*
+## 9. THE ARCHITECTURE-RISK PROBE (add to prep — verified May data)
+
+The official May-2026 architecture analysis (Behind-the-Scenes blog, VERIFIED): **deterministic rule pipelines had the WORST median rank (1002), best rank 17, and ZERO Top-10** of 1,349 complete submissions. Single-agent-with-tools dominated (7 of Top-10). Expect the judge to probe: **"This is a rule pipeline, not an agent — why is that a valid submission?"** (prob ~0.75).
+
+**The defense (script it):**
+1. **Task-fit**: May's task was corpus-RAG support triage (LLM-friendly). Ours is a safety-critical, offline, single-shot classifier where determinism + reproducibility are rubric-rewarded and the judge provides NO API keys.
+2. **Reframe, don't deny**: this is a decision-agent — the cascade's safety gates are its "tools", risk-first ordering is its escalation logic, output validation is its guardrail. No tool-calling loop because the task doesn't need one.
+3. **Evidence**: 100% gold joint · #1/97 on our distribution-shift hidden test · zero catastrophes · 4× byte-identical.
+4. **Honest concession** (scores the 15% honesty dim): the code-ZIP "agent architecture" 30% may penalize us; that tradeoff is deliberate because a wrong notify/mute in production is worse than a flashier architecture.
+
+Full question tree + drills: `PREDICTED_QUESTION_TREE.md`. Practice: `judge_simulator.py` (run cold once, then with these answers — target: 3+ strong drills per phase).
+
+---
+
+*Evidence trail: `docs/scouting/data-deposit/external-research/judge-recon-results/` (9+ reports, ultra+ultra8x, VERIFIED-labeled) · `docs/interview-prep/JUDGE_RECON.md` · `docs/interview-prep/KNOWN_LIMITATIONS.md` · `docs/interview-prep/FILE_BY_FILE_ANALYSIS.md` · `docs/interview-prep/PREDICTED_QUESTION_TREE.md` · `docs/interview-prep/judge_simulator.py`*
