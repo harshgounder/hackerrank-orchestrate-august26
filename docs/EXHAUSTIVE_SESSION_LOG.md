@@ -371,3 +371,19 @@ full read to EOF, [V]/[C]/[U]-grade, surgical patch + regression.
 5. **The suite IS the proof.** 59 tests + 74 edges + 7/7 mutants + 5 gates =
    the interview answer to "how do you know it works?" — and it caught a
    real leak (negation injection) the day of submission.
+
+## Final Phase (17:00–17:45 IST) — leaderboard deep-dive + submission
+
+- **P1-22 leaderboard gold-twin audit** — 18 disagreement rows → 9 real fixes
+  (active-relationship biz notify, transactional update notify, time-critical
+  group actions, account-number scam, sale-post/informational-forward
+  exemptions, personal deadlines) + 2 own over-fires caught (reward-scam,
+  promo-urgency) + stale test fixed. Gold 100% held. Commit 2145a18.
+- **LEADERBOARD_v2** — OURS judge #3/183 (0.957), consensus #3 (0.944),
+  safety/gold4/conf/cov #1. Commits 7e4a069, bf7314f.
+- **Submission prep** — official GitHub format researched (code.zip +
+  output.csv + transcript), 21/21 checklist, prompts/ added to zip, README
+  Approach section, abs-path leak fixed, bare-env fresh-extract determinism
+  proven, transcript completed to 1041 lines.
+- **SUBMITTED** — all three files uploaded together (interview trigger).
+  Interview open until Aug 3 06:00 IST.
