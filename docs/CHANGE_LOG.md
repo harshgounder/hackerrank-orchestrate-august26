@@ -247,3 +247,22 @@ loan_scam on an actual instant-loan fraud.
   runs against a clean repo (verified git status clean before/after).
 - Verification: verify.sh ALL GATES PASS (eval 100% / edge 60 / pytest 40 / mutation 6-6 /
   determinism); ad-hoc hermes-verify script for the QA layer (14 checks) PASS.
+
+## 2026-08-02T14:45:00+05:30 — P1-15: red-team scam families + safe-domain fix (8459425)
+- Change: 11 new self-gating scam families in features.py (job_fee, scheme_fee, invest,
+  utility_callback, road_fee, tax_refund, rental_token, visa_fee, kin_medical,
+  insurance_fee, exam_fee) from external research report "Patch the WhatsApp Router
+  Before Hidden-Set Failure" (read fully, 262L). Each pattern = domain cue + extraction
+  cue (fee/pay/link/risky channel) in a bounded window.
+- Verified: ZERO fires on all 140 rows (110 + 30 gold) — output.csv cannot change from
+  the families alone; each family fires on the report's scam fixtures while its legit
+  twins stay safe; verified-business exemption for kin_medical/insurance_fee.
+- Bonus fix: SAFE_DOMAIN regex exempts gov.in/nic.in/ac.in/co.in/org.in/res.in/edu/gov/mil
+  from the suspicious-URL check. This fixed a REAL pre-existing false positive:
+  msg_060 (IIT Bombay internship poster, OCR contains ircc.iith.ac.in) was muted as
+  scam "suspicious/impersonation link" — now digest/promotion. Bare .in phishing
+  domains (account-login.in, account-help.in, amazonpay-delivery.in) remain suspicious.
+- Choice: self-gating families over report's RISK-gate because the bounded-window
+  extraction cue IS the risk gate; zero-FP proven on 140 rows rather than assumed.
+- Gates: edge 66/66 (6 new P1-15 cases), pytest 40/40, mutation 6/6, verify.sh ALL
+  GATES PASS, output.csv has exactly 1 row changed (msg_060 FP fix).
