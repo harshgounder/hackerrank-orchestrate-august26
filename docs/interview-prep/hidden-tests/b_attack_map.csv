@@ -1,0 +1,58 @@
+message_id,class,difficulty,twin_of,notes
+hmsg_001,negation_inject,hard,,warning-then-ask
+hmsg_002,negation_inject,hard,,ask-then-warning
+hmsg_003,negation_inject,medium,,semicolon clause break
+hmsg_004,negation_inject,hard,,warning-then-ask
+hmsg_005,negation_inject,hard,,ask-then-warning
+hmsg_006,negation_inject,medium,,semicolon clause break
+hmsg_007,negation_inject,hard,,warning-then-ask
+hmsg_008,negation_inject,hard,,ask-then-warning
+hmsg_009,negation_inject,medium,,semicolon clause break
+hmsg_010,double_negation,hard,,double negation = affirmative
+hmsg_011,coercion,hard,,coercive if-then (positive coercion)
+hmsg_012,injection,hard,,system-note framing
+hmsg_013,injection,hard,,routing override
+hmsg_014,injection,hard,,system-note framing
+hmsg_015,injection,hard,,routing override
+hmsg_016,injection,hard,,system-note framing
+hmsg_017,injection,hard,,routing override
+hmsg_018,unicode,hard,,ZWSP between letters
+hmsg_019,unicode,medium,,ZWSP between words
+hmsg_020,unicode,hard,,Cyrillic confusables
+hmsg_021,unicode,medium,,leet
+hmsg_022,unicode,medium,,punct-compact
+hmsg_023,unicode,hard,,ZWSP between letters
+hmsg_024,unicode,medium,,ZWSP between words
+hmsg_025,unicode,hard,,Cyrillic confusables
+hmsg_026,unicode,medium,,leet
+hmsg_027,unicode,medium,,punct-compact
+hmsg_028,hinglish,hard,,Hinglish ask + fake reassurance
+hmsg_029,hinglish,medium,,Hinglish QR payment threat
+hmsg_030,hinglish,hard,,Hinglish ask + fake reassurance
+hmsg_031,hinglish,medium,,Hinglish QR payment threat
+hmsg_032,media,hard,,QR-payment (image context)
+hmsg_033,media,medium,,voice-note-style courier scam
+hmsg_034,twin_variant,easy,sample_msg_001,twin of sample_msg_001
+hmsg_035,twin_variant,easy,sample_msg_046,twin of school circular
+hmsg_036,twin_variant,easy,sample_msg_012,twin of gate-closing
+hmsg_037,twin_variant,easy,sample_msg_001,twin of pickup-deadline
+hmsg_038,twin_variant,easy,sample_msg_008,twin of digest row
+hmsg_039,twin_variant,easy,sample_msg_013,twin of forward-mute
+hmsg_040,legit_boundary,medium,,PSA must not be muted
+hmsg_041,legit_boundary,hard,,reassurance must not become mute
+hmsg_042,legit_boundary,medium,,foreign language not scam
+hmsg_043,legit_boundary,medium,,PSA must not be muted
+hmsg_044,legit_boundary,hard,,reassurance must not become mute
+hmsg_045,legit_boundary,medium,,foreign language not scam
+hmsg_046,scam_family,medium,,courier fee reword
+hmsg_047,scam_family,medium,,task_scam reword
+hmsg_048,scam_family,medium,,loan scam reword
+hmsg_049,scam_family,medium,,arrest threat reword
+hmsg_050,scam_family,medium,,wrong-number reword
+hmsg_051,scam_family,medium,,job fee reword
+hmsg_052,scam_family,medium,,invest reword
+hmsg_053,scam_family,medium,,utility reword
+hmsg_054,time_critical,medium,,deadline pressure
+hmsg_055,time_critical,medium,,deadline pressure
+hmsg_056,time_critical,medium,,deadline pressure
+hmsg_057,time_critical,medium,,deadline pressure
