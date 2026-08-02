@@ -2,8 +2,9 @@
 
 > **MUST READ FIRST.** This file is the complete state index, decision history,
 > reasoning ledger, and work plan. It exists so ANY new session (or the user)
-> can resume with zero context loss. Updated 2026-08-02 (post-S1 fix, all 3
-> user research reports analyzed, failure-case audit integrated).
+> can resume with zero context loss. Updated 2026-08-02 13:45 IST (NN v1→v3.1
+> lineage, F1 audit, stream #2 DQS+Cialdini, verify.sh, 9 user research files
+> read, 3 subagent research reports integrated).
 
 ---
 
@@ -13,16 +14,19 @@
   Notification Router" for WhatsApp: 110 incoming multimodal messages
   (text / 15 images / 8 voice notes) → `notify` / `digest` / `mute` +
   `message_type`, personalized per user. Single submission (autosubmits).
-- **Deadline:** 2026-08-02 6PM IST (originally Aug 2; results Aug 7, 30-min AI
-  Judge interview with camera).
-- **Score on public sample (30 rows):** action 100% / type 100% / joint 100%.
-  Edge-case suite: 40/40. pytest: 8/8. Deterministic, fully offline.
-- **Submission artifacts ready:** `output.csv` (110 rows, validated), `code.zip`.
-- **What the hidden 80 rows likely test:** scam families, urgency paradox,
-  personalization, media (OCR/ASR), edge inputs (homoglyphs, Hinglish, bursts).
-- **GitHub:** `harshgounder/hackerrank-orchestrate-august26` (PRIVATE) +
-  `hackerrank-orchestrate-august26-backups` (PRIVATE, checkpoint tags).
-- **Latest checkpoint:** `checkpoint-20260801-2321-s1-fixed` (pushed both repos).
+- **Deadline:** 2026-08-02 6PM IST (~2h15m left as of 13:45). Results Aug 7;
+  30-min AI Judge interview (VOICE, camera on) — the AI-Judge explainer +
+  rubric + interview answers are in docs (see §5).
+- **Score on public sample (30 rows):** action 100% / type 100% / joint 100%
+  (holds through every change). Edge-case suite: **44/44**. pytest: 8/8.
+  Deterministic, fully offline. **Canonical verify command: `bash scripts/verify.sh`.**
+- **Submission artifacts ready:** `output.csv` (110 rows, byte-deterministic),
+  `code.zip` (18 files, ships media cache, judge-simulation byte-identical).
+- **Latest checkpoint:** `checkpoint-20260802-1330-stream2-cialdini` (pushed both repos).
+- **Full checkpoint list:** checkpoint-20260801-2242-green-30of30, taxonomy-v3-green,
+  v4-edge-hardened, s1-fixed, p0-guards-1-3, guard4-asr-lang, guards-tested-44,
+  p1-8-honest-confidence, p1-9-evidence, p1-7-replay, p1-11-sender, p1-10-adapt,
+  stream1-nn, p1-8..11 wave, nn-v2, nn-v3, f1-shadow, stream2-dqs, stream2-cialdini.
 
 ---
 
@@ -125,7 +129,15 @@ Gold conf mean 0.840 vs ours 0.838; gold evidence 1.11/row vs ours 1.10
 | `my-research/A Privacy-First Adaptive...md` | R3: **critique of adapt.py** — 15 prioritized changes, 4-stage exposure model, no-implicit-learned-mute, cumulative caps | 464 lines, 127 refs |
 | `my-research/The White Space in AI Notification Routing.md` | R4: **82-implementation market landscape** — exact match = 0-star repo (fellow participant, 2026-08-01), WhatsApp owns summaries not routing, Gmail = learning benchmark; interview white-space ammunition | 524 lines, 281 refs |
 | `my-research/WhatsApp Notification Overload_ 31 Real-User Findings.md` | R5: **31 real-user findings** (person≠urgency, group-member exceptions, delivery-health, miss-risk budget), all source-linked, honest Y=reported-not-durable hedging | 342 lines, 177 refs |
+| `my-research/Hardening a WhatsApp Router Against Silent Failure.md` | **R8: 20 production autopsies, 40 adversarial inputs, 20 structural modes, 18 guards** — F1 first-match critique (audited → `f1-shadow`), F4 feedback-not-ground-truth | 410 lines, 165 refs |
+| `my-research/A Safety-Constrained Mathematical Router for WhatsApp.md` | **R9 (your prompt-09 research): the authoritative math spec** — (x,o,r) missingness triples, beta-binomial shrinkage, scam interaction term, eps_T floor, covariance-aware fusion, survival censoring, 3-action Q(a) + confidence. Analyzed in `ANALYSIS_MATHEMATICAL_ROUTER.md`; implemented as **nn_layer_v3** | 507 lines, 136 refs |
+| `my-research/Evidence-Calibrated Constants...md` | **R10 (your prompt-11 research): constants + calibration gates** — K&T notation fix (λ_u=1.0 default not 2.25), deadline odds-shift, MOM hyperprior, loss weights, pre-registered ECE gates. Analyzed in `ANALYSIS_CONSTANTS_PRECEDENTS.md`; implemented as **nn_layer_v3.1** | 572 lines |
+| `my-research/Personalized Notification Routing_ Precedents...md` | **R11 (your prompt-10 research): precedents + failures + design lessons** — 52-feature taxonomy, Apple $250M post-mortem, interview honesty framing | 526 lines |
 | `failures/FAILURE_CASE_REPORT.md` | **Subagent failure-case audit** — 24 real incidents, 42 adversarial inputs, 22 structural modes, 18 ranked guards, top-10 | 217 lines, 40KB, code-grounded |
+| `failures/F1_AUDIT_RESULT.md` | **F1 shadow multi-label audit** — 41.8% multi-label info-loss measured, fullvec differs 64.5%, ZERO gold-row diffs (pure shadow, no behavior change) | committed |
+| `neural-math/MATH_FRAMEWORK.md` | **Subagent: interrelated math framework** (Medallion, ECI, K&T, PG spam, P(act), fusion) — the research that built NN v2 | 444 lines, 52 URLs |
+| `notification-ai-history/NOTIFICATION_AI_HISTORY.md` | **Subagent: notification-AI history** — 52 precedents, 18 post-mortems, 48-feature taxonomy, "combination is novel" framing | 264 lines, 161 URLs |
+| `stream2/OLD_PROJECT_INTEGRATION_RESEARCH.md` | **Subagent: old-project integration research** — DQS formulas, Dark-Triad markers, Cialdini weights (Lawall 2025), IRT/EB shrinkage, engagement priors | 271 lines, 89 URLs |
 | `past-editions/JUDGING_INTEL.md` | **Official rubric + AI-Judge explainer + test-scoring mechanic** (staff-verified): 4 dimensions, deterministic cross-exam question, 3-file submission, <50MB zip, prizes | deep v2, staff-verbatim |
 | `taxonomy/ATTACK_TAXONOMY.md` | 42 scam types, 20 value types, U/T/S scales + C5 formula, 514-URL evidence | 453 lines |
 | `taxonomy/raw_search_corrected.jsonl` | 112 query records (attribution-bug corrected) | JSONL |
@@ -133,7 +145,7 @@ Gold conf mean 0.840 vs ours 0.838; gold evidence 1.11/row vs ours 1.10
 | `solutions/PRODUCTS_REPOS_REPORT.md` | 54 products/repos; no per-user WhatsApp router exists | 567 lines |
 | `psychology/PSYCH_FRAMEWORK.md` + prompt | psychology wave research | verified citations |
 | `adaptive/ADAPTIVE_DESIGN.md`, `PRIVACY_PROTOCOL.md`, `RL_FRAMEWORK.md` | adaptive layer design + privacy ladder + RL grounding (Gmail P(act)) | |
-| `prompts/` | 8 one-shot research prompts (01 master → 08 failure-case) | user-requested format |
+| `prompts/` | **12 one-shot research prompts** (01 master → 09 neural-router-math → 10 notification-history → 11 nn-v2-constants → 12 stream2-old-projects) | user-requested format |
 | `ALL_RESEARCH_PROMPTS.md`, `MASTER_RESEARCH_BRIEF.md`, `FINAL_BRIEF.md`, `IDEAS.md` | consolidated research infra | |
 
 ---
