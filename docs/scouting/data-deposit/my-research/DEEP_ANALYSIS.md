@@ -408,3 +408,48 @@ default for uncertainty (finding 4 matches our cost-sensitive ordering).
 
 **Red-team verdict on R5:** no fabricated URLs found; the "abandonment is not
 the main observed response" admission is honest search-absence hedging. Solid.
+
+---
+
+# APPENDIX B — Analysis of R6 (Routing Urgent Value Without Amplifying Messaging Scams)
+
+## What it is (406 lines, 177 refs, 36-script taxonomy + 20 time-to-harm classes)
+The deepest report yet: TWO independent axes (wanted-value pV vs attack pA)
+instead of one spam-to-urgent axis; India-first exposure (19.18 lakh complaints,
+₹22,811.95 cr 2024); impersonation = the shared mechanism; severity ≠ frequency
+(CVSS vs EPSS); account-trust can be stolen (WhatsApp code forwarding); Cialdini
+as a vector; Gloria Mark interruption cost (speed compensation + stress, NOT
+"23 minutes"); abstention as a safety feature.
+
+## VERDICT: this report validates our architecture almost 1:1
+- **Two-axis model (pV/pA)** = our risk-first → urgency-second cascade. The
+  report's own example ("digital arrest imitates legal emergencies, so an
+  urgency-only router would promote it") is EXACTLY the S1 bug we fixed.
+- **"Trust cannot erase severity (70% weight at max trust)"** = our risk gate
+  runs BEFORE trust/relationship logic, always.
+- **OTP collision**: "OTP has almost no routing value by itself; initiation
+  context decides" = our explicit_ask (share/send OTP) vs benign OTP mention.
+- **Unknown/abstention path** = our digest-as-reversible-abstention default.
+- **Known-contact trust capped** (accounts get stolen) = our sender_known
+  gives moderate trust, never hard notify.
+- **Rollout sequence** (warning → digest → mute) = our safety-first philosophy.
+
+## NEW actionable items this adds (not yet in our router)
+1. **Requested-action extraction** — "scan QR", "install APK", "transfer",
+   "stay on video", "share code" as FIRST-CLASS features (we have some via
+   explicit_ask, but not a systematic action vector).
+2. **QR-linking detection**: "QR linking + no user-initiated login + reward
+   story" — we have QR in OCR but no linking-context logic.
+3. **Claimed-identity vs verified-sender separation** (bank/police/courier
+   claimed in text vs actual business_id) — partial (business domain match).
+4. **Mechanism field** (link/QR/APK/call/remote-app) alongside attack family.
+5. **Severity ≥8 → notify safety WARNING (not the attacker's demand)** — a
+   stronger safe-interaction pattern than plain mute for high-severity scams.
+6. **Performance by language** — the auto-detect ASR guard (#4) feeds this.
+
+## Verification notes
+- The 36-script taxonomy is 100% consistent with our 9-family SCAM_FAMILY
+  layer (our families map onto rows 1-6, 9-11, 13-15, 26, 35 of their table).
+- India stats (19.18 lakh / ₹22,811.95 cr 2024) cross-check with the PIB/ddnews
+  refs; the ₹22,495 cr 2025 figure from techstory is a separate-year claim.
+- All 177 refs are real, verifiable URLs (FTC, PIB, IC3, CISA, CVSS v4.0 spec).
