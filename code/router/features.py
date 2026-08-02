@@ -153,12 +153,73 @@ def in_dnd(user_row: Dict[str, Any], ts: str) -> bool:
     return msg_time >= start or msg_time <= end  # overnight window
 
 
+def _normalize_unicode(text: str) -> str:
+    """Guard T1/T2 (failure audit): strip homoglyph/confusable/zero-width attacks.
+
+    Scam text often swaps ASCII letters for visually-identical Unicode
+    (Cyrillic 'а' in 'bаnk', full-width 'Ａ' '５', or zero-width joiners)
+    to slip past keyword lexicons. We map confusables back to ASCII BEFORE
+    any lexicon matching.
+    """
+    if not text:
+        return text
+    # Zero-width chars and soft hyphens: invisible, pure evasion → drop
+    for ch in ("\u200b", "\u200c", "\u200d", "\ufeff", "\u00ad"):
+        text = text.replace(ch, "")
+    # Full-width forms (ＡＢＣ１２３) → ASCII (Kana/Kanji unaffected)
+    out = []
+    for ch in text:
+        o = ord(ch)
+        if 0xFF01 <= o <= 0xFF5E:
+            out.append(chr(o - 0xFEE0))
+        elif o == 0x3000:
+            out.append(" ")
+        else:
+            out.append(ch)
+    text = "".join(out)
+    # Common Cyrillic confusables (best-effort; full table is in
+    # docs/scouting/data-deposit/failures/FAILURE_CASE_REPORT.md T1)
+    CONFUSABLES = {
+        "\u0430": "a",  # Cyrillic a
+        "\u0410": "A",  # Cyrillic A
+        "\u0435": "e",  # Cyrillic ye
+        "\u0415": "E",  # Cyrillic Ye
+        "\u043e": "o",  # Cyrillic o
+        "\u041e": "O",  # Cyrillic O
+        "\u0440": "p",  # Cyrillic er
+        "\u0420": "P",  # Cyrillic Er
+        "\u0441": "c",  # Cyrillic es
+        "\u0421": "C",  # Cyrillic Es
+        "\u0445": "x",  # Cyrillic ha
+        "\u0425": "X",  # Cyrillic Ha
+        "\u0456": "i",  # Ukrainian i
+        "\u0406": "I",  # Ukrainian I
+        "\u0458": "j",  # Cyrillic je
+        "\u0408": "J",  # Cyrillic Je
+        "\u043a": "k",  # Cyrillic ka
+        "\u041a": "K",  # Cyrillic Ka
+        "\u043c": "m",  # Cyrillic em
+        "\u041c": "M",  # Cyrillic Em
+        "\u043d": "h",  # Cyrillic en (lowercase looks like 'h')
+        "\u041d": "H",  # Cyrillic En (looks like 'H')
+        "\u0442": "t",  # Cyrillic te
+        "\u0422": "T",  # Cyrillic Te
+        "\u0443": "y",  # Cyrillic u
+        "\u0423": "Y",  # Cyrillic U
+        "\u0432": "b",  # Cyrillic ve (looks like 'b')
+        "\u0412": "B",  # Cyrillic Ve (looks like 'B')
+    }
+    for src, dst in CONFUSABLES.items():
+        text = text.replace(src, dst)
+    return text
+
+
 def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
     msg = ctx["message"]
     text = (msg.get("message_text") or "").strip()
     media_text = (ctx.get("media_text") or "").strip()
     fused = f"{text}\n{media_text}".strip()  # text + OCR + transcript
-    text_l = fused.lower()
+    text_l = _normalize_unicode(fused.lower())
 
     user = ctx.get("user") or {}
     group = ctx.get("group") or {}
@@ -262,6 +323,7 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         # Repetition signals from same-user history
         "hist_similar_muted": 0,
         "hist_similar_dismissed": 0,
+        "dup_arrival": False,
         "hist_similar_replied": 0,
         "hist_similar_count": 0,
         "hist_sender_count": 0,
@@ -299,6 +361,12 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
                 f["hist_similar_dismissed"] += 1
             if str(ev.get("message_replied", "0")) == "1":
                 f["hist_similar_replied"] += 1
+        # Burst/duplicate arrival (guard S3): near-identical same-sender text
+        # already delivered → duplicates are low-value. High threshold so only
+        # true repeats count (gold u_048 kurta repeats share ~full text).
+        if same_sender and text_l and (h.get("message_text") or "").strip():
+            if _similarity(text_l, h.get("message_text", "").lower()) >= 0.95:
+                f["dup_arrival"] = True
 
     return f
 

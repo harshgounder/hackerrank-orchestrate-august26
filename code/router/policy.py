@@ -249,6 +249,17 @@ def _score_business(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str
                 "confidence": 0.85,
             }
 
+    # Burst dedup (failure-audit guard S3/alert fatigue): identical same-sender
+    # text already delivered to this user in the past → the first arrival was
+    # shown; duplicates are low-value repetition. NEVER fires when the message
+    # is urgent, credential-bearing, or a warning — those escalate on purpose.
+    if f.get("dup_arrival") and not (f.get("urgency_hits") or f.get("credential_hits") or f.get("time_sensitive_hits") or f.get("negation_warning")):
+        return {
+            "action": "mute", "message_type": "forward" if f.get("is_forwarded") else "business_update",
+            "reason": "This message is a duplicate of an earlier message already delivered to the user; suppressing the repeat.",
+            "confidence": 0.8,
+        }
+
     # Verified but non-urgent → digest
     if verified and domain_ok:
         if f.get("negation_warning"):
@@ -390,6 +401,16 @@ def _score_personal(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str
             "action": "notify", "message_type": "urgent",
             "reason": "The message is from a trusted sender with a direct deadline or urgent request.",
             "confidence": 0.85,
+        }
+
+    # Burst dedup in personal chats: identical text from a known sender already
+    # delivered → the repeat is low-value (friend re-sending the same meme/photo
+    # caption). Urgency already handled above; this only fires on true repeats.
+    if f.get("dup_arrival"):
+        return {
+            "action": "mute", "message_type": "personal",
+            "reason": "This is a repeat of an earlier message from the same sender; suppressing the duplicate.",
+            "confidence": 0.8,
         }
 
     return {

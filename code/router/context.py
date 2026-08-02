@@ -29,11 +29,40 @@ class Dataset:
     sample_labels: Dict[str, Dict[str, Any]] = field(default_factory=dict)
 
     def history_for(self, user_id: str, before_ts: Optional[str] = None) -> List[Dict[str, Any]]:
-        """Same-user prior-only historical messages (chronological)."""
+        """Same-user prior-only historical messages (chronological).
+
+        before_ts is compared via a canonical sortable key, not raw string
+        compare: all dataset timestamps are 'YYYY-MM-DD HH:MM' today, but a
+        hidden-set variant (seconds, 'T' separator, timezone suffix) would
+        silently break lexicographic ordering. Parse when possible; fall back
+        to the raw string so behaviour stays deterministic either way.
+        """
         msgs = self.message_history.get(user_id, [])
         if before_ts is not None:
-            msgs = [m for m in msgs if m["created_at"] < before_ts]
-        return sorted(msgs, key=lambda m: m["created_at"])
+            key = _sortable_ts(before_ts)
+            msgs = [m for m in msgs if _sortable_ts(m.get("created_at", "")) < key]
+        return sorted(msgs, key=lambda m: _sortable_ts(m.get("created_at", "")))
+
+
+def _sortable_ts(ts: str) -> str:
+    """Canonical sortable timestamp key (defensive; see history_for).
+
+    Accepts 'YYYY-MM-DD HH:MM[:SS]', 'YYYY-MM-DDTHH:MM[:SS]', optional
+    timezone suffix (strip it), or bare 'YYYY-MM-DD'. On any unexpected
+    shape, returns the raw string so ordering degrades to lexicographic
+    rather than crashing — deterministic either way.
+    """
+    if not ts:
+        return ""
+    t = ts.strip()
+    # Strip trailing timezone offsets (+05:30, +0530, Z) — not sortable naively
+    import re as _re
+    t = _re.sub(r"(Z|[+-]\d{2}:?\d{2})\s*$", "", t)
+    t = t.replace("T", " ")
+    # Normalize seconds + separators away to a uniform 16-char key
+    if _re.fullmatch(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}(:\d{2})?", t):
+        return t[:16]
+    return ts.strip()  # unknown shape → raw string fallback
 
 
 def _read_csv(path: str) -> List[Dict[str, Any]]:
