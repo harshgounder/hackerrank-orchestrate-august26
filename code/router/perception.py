@@ -41,19 +41,59 @@ def _save_cache(cache: Dict) -> None:
         json.dump(cache, fh, indent=2, ensure_ascii=False)
 
 
-def ocr_image(path: str) -> Optional[str]:
-    """Return OCR text for an image, or None if unavailable."""
-    if not os.path.exists(path):
-        return None
+def _ocr_pass(path: str, psm: str, timeout: int = 60) -> Optional[str]:
+    """Single tesseract pass at a given page-segmentation mode."""
     try:
         res = subprocess.run(
-            ["tesseract", path, "stdout", "--psm", "6"],
-            capture_output=True, text=True, timeout=60,
+            ["tesseract", path, "stdout", "--psm", psm],
+            capture_output=True, text=True, timeout=timeout,
         )
         text = (res.stdout or "").strip()
         return text if text else None
     except (FileNotFoundError, subprocess.TimeoutExpired):
         return None
+
+
+def _ocr_rotated(path: str, timeout: int = 90) -> Optional[str]:
+    """180°-flipped pass for upside-down scans/posters (M1/M2 guard)."""
+    try:
+        import PIL.Image as Image
+        import io
+        with Image.open(path) as im:
+            buf = io.BytesIO()
+            im.rotate(180).save(buf, format="PNG")
+        tmp = tempfile.NamedTemporaryFile(suffix=".png", delete=False)
+        tmp.write(buf.getvalue())
+        tmp.close()
+        try:
+            return _ocr_pass(tmp.name, "6", timeout)
+        finally:
+            os.unlink(tmp.name)
+    except Exception:
+        return None
+
+
+def ocr_image(path: str) -> Optional[str]:
+    """Return OCR text for an image, or None if unavailable.
+
+    Multi-pass (M1/M2 guard, failure audit): psm 6 (uniform block) first;
+    if empty, psm 11 (sparse text — handles rotated posters, flyers, mixed
+    layouts); if still empty, a 180°-rotated pass for upside-down scans.
+    Returns the longest non-trivial result. The empty-transcript flag for
+    images-with-no-OCR is surfaced downstream (has_media_text=False).
+    """
+    if not os.path.exists(path):
+        return None
+    best: Optional[str] = None
+    for psm in ("6", "11"):
+        t = _ocr_pass(path, psm)
+        if t:
+            # prefer the richer pass (longer text = more signal)
+            if best is None or len(t) > len(best):
+                best = t
+    if best is None:
+        best = _ocr_rotated(path)
+    return best
 
 
 def transcribe_audio(path: str) -> Optional[str]:
