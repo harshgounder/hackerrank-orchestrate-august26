@@ -223,3 +223,27 @@ loan_scam on an actual instant-loan fraud.
   5 reason upgrades (095/107/108/109/110 -> manipulation reason); gold 100% joint +
   evrecall 60.71% unchanged; edge 59/59 (8 new regressions); pytest 19/19.
 - Verification: verify.sh ALL GATES PASS; fresh worktree determinism byte-identical.
+
+## 2026-08-02T14:15:00+05:30 — QA + testing layer built (93a9885) + official repo audit
+- Change: 4 new test modules (properties/fuzz/mutation/boundary) + verify.sh now 5 gates.
+- Choice: mutation testing as a standalone script (writes mutations to temp copies of real
+  files, restores in finally) rather than a pytest module — it needs file-level surgery.
+- Reasoning: the taxonomy the user supplied has layers we lacked — property-based invariants
+  (the router must ALWAYS satisfy action/type/confidence/evidence constraints), fuzz
+  robustness (never crash on malformed input), mutation testing (prove the suite actually
+  catches bugs), boundary-value (numeric thresholds at/around edges).
+- Mutation test found 2 REAL gaps: (1) no pure-injection test — a manipulation-framing
+  message with NO credential/QR/URL side-channel would leak if the injection gate broke;
+  fixed with edge_pure_injection_no_sidechannel. (2) pytest wasn't in the mutation harness,
+  so confidence-cap + evidence-padding mutations slipped — fixed by running pytest in the
+  harness. Kill rate 6/6.
+- Official repo audit: full tree via GitHub API — all 12 dataset CSVs byte-identical
+  (sha256 match), no organizer-only files, aug26 folds the hidden set into messages.csv
+  (june edition shipped a public images/test/ folder instead — so the aug26 "110 messages"
+  ARE the eval set, confirming our determinism + fresh-clone work was the right bet).
+- Alternatives rejected: Hypothesis (new dependency, PEP 668 pip broken); pytest-mutest
+  (dep, heavyweight); golden-file library (verify.sh determinism gate already covers it).
+- Risk: mutation script writes real files temporarily — mitigated by finally-restore + it
+  runs against a clean repo (verified git status clean before/after).
+- Verification: verify.sh ALL GATES PASS (eval 100% / edge 60 / pytest 40 / mutation 6-6 /
+  determinism); ad-hoc hermes-verify script for the QA layer (14 checks) PASS.
