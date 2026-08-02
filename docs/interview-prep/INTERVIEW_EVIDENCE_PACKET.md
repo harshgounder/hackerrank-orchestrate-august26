@@ -25,7 +25,17 @@ No runtime network/API deps — the failure mode Sristee hit (provider rate limi
 Terse 2-4 word operational messages collapse (no keyword density): "Bus leaves 15m early" → digest vs gold notify. Reworded scam families leak (Hinglish "UPI QR scan karke payment karo warna service band" → notify). Measured on our 192-row distribution-shift suite: **59.5% action-correct vs 100% on gold**. Fix recipes documented (terse-message gate, cue-cluster families) — deliberately not shipped because the frozen submission must stay byte-identical.
 
 ## 8 · The AI work we critically revised (the honesty + ownership proof)
-The AI suggested hardcoding an evidence id window (ids ≤56) to lift recall 17→27/28. We flagged it as benchmark overfitting (the sample concentrates in the seed; 38/38 rivals cite ids >56 from full history), rejected it, and kept only general improvements (context-match at zero similarity, lowest-id tie-break, business thematic fallback) → recall 17→21/28. We drove the architecture; the AI's fastest path to a higher sample score was the one we refused.
+**THE SEED-WINDOW REJECTION — full answer (Claim→Mechanism→Evidence→Boundary):**
+"The hardest decision was deleting a performance boost. My AI assistant suggested hardcoding an evidence-id window — retrieve only ids ≤56 — because on the public 28-row gauntlet it lifted recall from 17 to 27. It looked like the right call; the sample's evidence is concentrated inside that window. But I flagged it as benchmark overfitting: the window encoded row position as semantics, and I proved it wasn't a real signal — all 38 rivals I audited cite evidence beyond id 56 from full history, with no penalty. So I rejected the hardcode and kept only the general improvements it was masking: zero-similarity context match, lowest-id tie-break, and business-thematic fallback. Recall settled at 21 of 28 — still a net gain, now from real capability. And our 192-row distribution-shift benchmark later confirmed the principle: a general system scoring 59.5% honestly beats a sample-maxed one that can't survive contact with a different distribution. The AI's fastest path to a higher sample score was the one path I refused."
+
+**Probe tree + counters:**
+- "27/28 would've scored higher on the board?" → "The board isn't the deliverable — the evaluator runs hidden rows. Sample-maxing is exactly how the surface titans died in our offline tournament: 74/81 API-LLM repos couldn't even run."
+- "How do you know it was the AI's idea?" → "log.txt shows the proposal, my flag, the 38-rival verification, the rejection — the transcript the rubric reads."
+- "What did you keep from it?" → "Its general core — the retrieval improvements it hid. Rejected the mechanism, kept the intent."
+- "Would you ever hardcode a rule?" → "Yes, if it were a documented evaluator rule. We proved it wasn't — seed-concentration is a sample artifact (test_retrieval.py), and the hidden set proved the point."
+- "Did it cost you rank?" → "Still #3 of 183 publicly — the general path held up."
+
+*Facts: commit f6bf230 (16:30) · recall 17→27/28 (hardcode) → 21/28 (general only) · 38/38 rivals cite ids >56 · 3 kept improvements: context-match@0-sim, lowest-id tie-break, business-thematic fallback.*
 
 ## 9 · The trade-off ledger (rubric: trade-off awareness)
 - Determinism over ML (reproducibility is rubric-scored; ML can't learn from 30 rows)
