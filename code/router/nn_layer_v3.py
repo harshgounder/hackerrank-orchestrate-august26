@@ -43,8 +43,15 @@ import numpy as np
 # ---------------------------------------------------------------------------
 PRIOR = 0.4                    # neutral prior for unknowns (PG [V])
 KT_ALPHA = 0.88                # gains curvature (K&T 1992 [V])
-KT_GAMMA = 0.88                # losses curvature (K&T 1992 [V])
+KT_BETA = 0.88                 # losses curvature (K&T 1992 [V])
 KT_LAMBDA = 2.25               # loss aversion (K&T 1992 [V])
+# v3.1 (user prompt-11 research A1): lambda_u DEFAULT is 1.0 — a 2.25
+# default is a strong global urgency suppression (0.5->0.308, 0.9->0.754)
+# and is NOT defensible. 2.25 is an explicit sensitivity arm only.
+LAMBDA_U_DEFAULT = 1.0
+LAMBDA_U_SENSITIVE = 2.25
+GAMMA_U = 0.88                 # urgency-perception curvature (A1)
+B_DEADLINE = 0.693             # deadline odds shift: log(2) (A2, Young et al.)
 EPS_T = 0.25                   # urgency floor for unknown trust (P1-3)
 GAMMA_S = 1.2                  # scam-suppression exponent (INFERRED)
 BETA_T = 0.7                   # trust->urgency coupling (INFERRED)
@@ -60,10 +67,10 @@ LAM_E = 1.0                    # engagement loss weight
 LAM_S = 1.0                    # scam loss weight
 LAM_T = 0.5                    # type loss weight
 LAM_SURV = 0.5                 # survival loss weight
-LAM_CAL = 1.0                  # Brier calibration weight
-LAM_INT = 0.8                  # ECI cost weight
+LAM_CAL = 0.10                 # calibration weight (user A7: 0.10, Brier)
+LAM_INT = 0.25                 # ECI cost weight (user A7: 0.25)
 LAM_DELAY = 0.5                # delay cost weight
-LAM_REG = 1e-3                 # L2 weight
+LAM_REG = 1e-4                 # L2 weight (user A7: 1e-4)
 LAM_COV = 1e-2                 # modality covariance penalty
 SIGMA_Q = 0.25                 # ensemble variance scale for confidence
 T_ACTION = 0.25                # action softmax temperature (user §5, fitted)
@@ -109,6 +116,28 @@ def triple(value: Optional[float], observed: bool, reliability: float = 0.9) -> 
 # ---------------------------------------------------------------------------
 def beta_binomial(a: float, b: float, n_good: int, n_bad: int) -> float:
     return (a + n_good) / (a + b + n_good + n_bad)
+
+
+def fit_hyperprior(user_counts: List[Tuple[int, int]]) -> Tuple[float, float]:
+    """v3.1 (user A5): fit Beta(alpha0, beta0) by method-of-moments across
+    users. Fallback kappa=10 with pooled rate when data is too thin:
+    Beta(10*mu, 10*(1-mu)) — the user's exact fallback formula."""
+    xs = [x for x, _ in user_counts]
+    ns = [max(1, n) for _, n in user_counts]
+    if len(user_counts) < 5 or sum(ns) < 30:
+        mu = sum(xs) / max(1, sum(ns))
+        kappa = 10.0
+        return max(1e-3, kappa * mu), max(1e-3, kappa * (1.0 - mu))
+    # method of moments: p_hat = mean of rates; var_hat = variance of rates
+    rates = np.array([x / max(1, n) for x, n in zip(xs, ns)], dtype=np.float64)
+    p_hat = float(rates.mean())
+    v_hat = float(rates.var())
+    if v_hat <= 0:
+        v_hat = 1e-6
+    # Beta moments: a/(a+b) = p ; ab/((a+b)^2 (a+b+1)) = v
+    denom = p_hat * (1 - p_hat) / v_hat - 1.0
+    s = max(2.0, denom)  # a+b
+    return max(1e-3, p_hat * s), max(1e-3, (1 - p_hat) * s)
 
 
 # ---------------------------------------------------------------------------
@@ -184,7 +213,7 @@ def scam_interaction(f: Dict[str, Any]) -> float:
 #   U_psy(delta) = clip( w_gamma(q_loss) v_loss(L(delta)) / L_scale )
 #   U_eff = U_psy x [eps_T + (1-eps_T) T] x (1-S)^gamma_S
 # ---------------------------------------------------------------------------
-def w_gamma(p: float, gamma: float = KT_GAMMA) -> float:
+def w_gamma(p: float, gamma: float = KT_BETA) -> float:
     p = _clip(p)
     if p <= 0:
         return 0.0
@@ -194,12 +223,33 @@ def w_gamma(p: float, gamma: float = KT_GAMMA) -> float:
 
 
 def prospect_urgency(q_loss: float, loss_mag: float,
-                     lambda_l: float = KT_LAMBDA, alpha: float = KT_ALPHA,
+                     lambda_l: float = LAMBDA_U_DEFAULT, alpha: float = KT_ALPHA,
                      scale: float = 1.0) -> float:
-    """Prospect-weighted perceived urgency of a loss-framed delay."""
+    """Prospect-weighted perceived urgency of a loss-framed delay.
+
+    v3.1: lambda_l defaults to LAMBDA_U_DEFAULT (1.0) per user research A1;
+    pass LAMBDA_U_SENSITIVE explicitly for the sensitivity arm.
+    """
     wp = w_gamma(q_loss)
     v = lambda_l * (loss_mag ** alpha)
     return _clip(wp * v / scale if scale > 0 else 0.0)
+
+
+def urgency_perception(u: float, gamma_u: float = GAMMA_U,
+                       lambda_u: float = LAMBDA_U_DEFAULT) -> float:
+    """v3.1 (user A1): u_perceived = sigmoid(gamma_u * logit(u) - log(lambda_u)).
+
+    The router-form transform from the constants research — a calibrated
+    log-odds shift, NOT the raw value-function lambda (which would suppress
+    ALL urgency by default).
+    """
+    return _sigmoid(gamma_u * _logit(_clip(u)) - math.log(lambda_u))
+
+
+def deadline_shift(u: float, d: float, b: float = B_DEADLINE) -> float:
+    """v3.1 (user A2): u_deadline = sigmoid(logit(u) + b*d) — deadline
+    pressure is a SEPARATE monotone odds shift, not loss aversion."""
+    return _sigmoid(_logit(_clip(u)) + b * max(0.0, d))
 
 
 def effective_urgency(u_psy: float, trust: float, scam: float,
