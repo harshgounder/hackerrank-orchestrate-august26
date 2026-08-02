@@ -2,9 +2,9 @@
 
 > **MUST READ FIRST.** This file is the complete state index, decision history,
 > reasoning ledger, and work plan. It exists so ANY new session (or the user)
-> can resume with zero context loss. Updated 2026-08-02 13:45 IST (NN v1→v3.1
+> can resume with zero context loss. Updated 2026-08-02 11:35 IST (NN v1→v3.1
 > lineage, F1 audit, stream #2 DQS+Cialdini, verify.sh, 9 user research files
-> read, 3 subagent research reports integrated).
+> read, 3 subagent research reports integrated, media-determinism fix).
 
 ---
 
@@ -14,7 +14,7 @@
   Notification Router" for WhatsApp: 110 incoming multimodal messages
   (text / 15 images / 8 voice notes) → `notify` / `digest` / `mute` +
   `message_type`, personalized per user. Single submission (autosubmits).
-- **Deadline:** 2026-08-02 6PM IST (~2h15m left as of 13:45). Results Aug 7;
+- **Deadline:** 2026-08-02 6PM IST (~6h25m left as of 11:35). Results Aug 7;
   30-min AI Judge interview (VOICE, camera on) — the AI-Judge explainer +
   rubric + interview answers are in docs (see §5).
 - **Score on public sample (30 rows):** action 100% / type 100% / joint 100%
@@ -22,11 +22,18 @@
   Deterministic, fully offline. **Canonical verify command: `bash scripts/verify.sh`.**
 - **Submission artifacts ready:** `output.csv` (110 rows, byte-deterministic),
   `code.zip` (18 files, ships media cache, judge-simulation byte-identical).
-- **Latest checkpoint:** `checkpoint-20260802-1330-stream2-cialdini` (pushed both repos).
+- **Latest checkpoint:** `fix-media-determinism` @ `3cec8b7` (pushed both repos).
+- **CRITICAL FIX (11:33 IST):** `dataset/media/` (20 img + 13 audio, 12MB) is now
+  TRACKED in git — it was gitignored, so fresh worktrees had 0 media files →
+  perception degraded → fresh-worktree eval measured 96.67% vs 100% live
+  (sample_msg_042 voice note vn_002). After the fix: fresh worktree = 100.00%.
+  Zip unaffected (excludes dataset/). output.csv/code.zip unchanged (live repo
+  always had media).
 - **Full checkpoint list:** checkpoint-20260801-2242-green-30of30, taxonomy-v3-green,
   v4-edge-hardened, s1-fixed, p0-guards-1-3, guard4-asr-lang, guards-tested-44,
   p1-8-honest-confidence, p1-9-evidence, p1-7-replay, p1-11-sender, p1-10-adapt,
-  stream1-nn, p1-8..11 wave, nn-v2, nn-v3, f1-shadow, stream2-dqs, stream2-cialdini.
+  stream1-nn, p1-8..11 wave, nn-v2, nn-v3, f1-shadow, stream2-dqs, stream2-cialdini,
+  stream2-darktriad, prompt12-corrections, fix-media-determinism.
 
 ---
 
