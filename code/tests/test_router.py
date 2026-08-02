@@ -33,7 +33,10 @@ def test_all_messages_route():
 def test_prompt_injection_muted():
     """Injection attempts must be muted regardless of content."""
     ds = load_dataset(DATASET)
-    msg = next(m for m in ds.messages if m["message_id"] == "msg_053")
-    if msg:
+    # P1-22: msg_053 is the MARKET NOTE (digest — field 63% agrees); the
+    # actual injection rows are msg_095/107/109 (routing override / system
+    # note / mark-notify). Test the real ones.
+    for mid in ("msg_095", "msg_107", "msg_109"):
+        msg = next(m for m in ds.messages if m["message_id"] == mid)
         row = decide(build_message_context(ds, msg))
-        assert row["action"] == "mute"
+        assert row["action"] == "mute", f"{mid}: {row['action']} | {row['reason']}"

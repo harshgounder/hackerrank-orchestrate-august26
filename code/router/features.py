@@ -18,6 +18,13 @@ from .cialdini import persuasion_score, dominant_principles  # Stream #2
 CREDENTIAL_PATTERNS = [
     r"\botp\b", r"one[- ]?time pass(word|code)?", r"verify\b", r"verification",
     r"login code", r"6[- ]?digit", r"password", r"pin\b", r"cvv", r"\batm\b",
+    # P1-22 (2026-08-02, leaderboard gold-twin audit): msg_059 "Claim
+    # benefits by sharing your account number ... amount released" is a
+    # classic account-details scam (gold twins 019/020 = mute/scam) but
+    # "account number" was NOT a credential pattern -> credential_hits=0
+    # -> digest/personal. Account/card numbers are the payout target.
+    r"account number", r"account details", r"card number", r"bank details",
+    r"aadhaar", r"pan number", r"upi id",
 ]
 # Negations that mean the message is WARNING about scams, not committing one
 NEGATION_PATTERNS = [

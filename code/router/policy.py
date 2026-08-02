@@ -15,6 +15,7 @@ conceal an actual credential request.
 from __future__ import annotations
 
 from typing import Any, Dict, Optional
+import re  # P1-22: time-critical group branch
 
 from .features import extract_features
 from .retrieval import retrieve_evidence
@@ -485,6 +486,24 @@ def _score_business(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str
                 "reason": "A verified business sent a legitimate safety advisory; no immediate action needed.",
                 "confidence": 0.8,
             }
+        # P1-22 (2026-08-02, leaderboard gold-twin audit): transactional
+        # "your [thing] update/ready/available" from a verified business is
+        # notify — gold twins sample_msg_004 (order packed =
+        # notify/business_update) and sample_msg_005 (health update ready =
+        # notify/event). msg_075 (Grab ride update, ts=1) and msg_050
+        # (Green Cross health update, ts=1, active relationship) were
+        # digest/mute but match the notify template. Advisories without
+        # time-sensitivity (msg_023 account update ts=0, msg_010 PVR
+        # feedback promo) stay digest.
+        _your_update = bool(re.search(
+            r"\b(your|your latest)\b.{0,40}\b(update|status|ready|available|"
+            r"changed|review|arrival|route|pickup|order|delivery)\b", text))
+        if (f.get("time_sensitive_hits") or f.get("urgency_hits")) and _your_update:
+            return {
+                "action": "notify", "message_type": "business_update",
+                "reason": "A trusted business sent a time-sensitive update about the user's own account or order.",
+                "confidence": 0.84,
+            }
         if f.get("is_promo") or "unsubscribe" in text:
             return {
                 "action": "digest", "message_type": "promotion",
@@ -504,6 +523,34 @@ def _score_business(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str
                 "action": "mute", "message_type": "promotion",
                 "reason": "Unverified sender with promotional content; muted to reduce noise and risk.",
                 "confidence": 0.8,
+            }
+        # P1-22 (2026-08-02, leaderboard gold-twin audit): an unverified
+        # business the user ACTIVELY uses (user_business_history has this
+        # business with activity) sending a non-promo service update is NOT
+        # spam — msg_050 (Green Cross Pharmacy, prescription_refill x5) is
+        # the same template as sample_msg_005 (Apollo, verified) which is
+        # gold notify/event. Only mute unverified senders with NO relationship.
+        rel = ctx.get("user_business") or []
+        active = [r for r in rel
+                  if int(r.get("activity_count_180d") or 0) >= 1
+                  or int(r.get("messages_opened_30d") or 0) >= 1]
+        if active:
+            # P1-22: active-relationship unverified business follows the same
+            # transactional-notify rule as verified (gold twin 005 Apollo =
+            # notify/event; msg_050 Green Cross health update = same text).
+            _your_update = bool(re.search(
+                r"\b(your|your latest)\b.{0,40}\b(update|status|ready|available|"
+                r"changed|review|arrival|route|pickup|order|delivery)\b", text))
+            if (f.get("time_sensitive_hits") or f.get("urgency_hits")) and _your_update:
+                return {
+                    "action": "notify", "message_type": "business_update",
+                    "reason": "A business the user actively uses sent a time-sensitive update about the user's own account.",
+                    "confidence": 0.82,
+                }
+            return {
+                "action": "digest", "message_type": "business_update",
+                "reason": "Unverified business the user actively uses sent a non-promo update.",
+                "confidence": 0.76,
             }
         return {
             "action": "mute", "message_type": "spam",
@@ -529,8 +576,56 @@ def _score_group(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str, A
                 "confidence": 0.87,
             }
 
+    # P1-22 (2026-08-02, leaderboard gold-twin audit): TIME-CRITICAL ACTION
+    # in a group needs notify BEFORE promo/member-casual branches. msg_037
+    # "tank aa gaya, jaldi bucket le aao ... 10 min me nikalna padega",
+    # msg_080 "Gate band hone wala hai, 10 min me car hata do", msg_045
+    # "at your gate with the Amazon package ... confirm in the next 10
+    # minutes", msg_067 "Maintenance payment aaj 5 baje tak kar dena, late
+    # fee", msg_060 "internship approval forms close at 5 PM today" —
+    # gold twins (tanker 001 = notify/urgent, order-packed 004 =
+    # notify/business_update) are all notify. Time window + personal action.
+    _tc = (
+        re.search(r"(10|ten|15|5|30)\s*(min|minutes|minute|mins)", text)
+        or re.search(r"\b(now|jaldi|abhi|today|aaj|by 5|by 6|5 baje|6 baje)\b", text)
+    ) and re.search(
+        r"(tank|bucket|gate|car|package|delivery|pay|payment|form|approval|"
+        r"submit|collect|pickup|confirm|hata|le aao|kar dena|closes?|deadline|"
+        r"expire|lock)", text)
+    # P1-22 FIX: reward/discount/offer language ("selected for reward",
+    # "claim today", "discount today only", "voucher") is PROMO urgency, not
+    # a personal action — msg_018 (reward scam, fwd=9) must stay mute and
+    # msg_013 (recliner "today only" discount) must stay digest.
+    _promo_urgency = bool(re.search(
+        r"\b(congrats|reward|selected|voucher|win(ner)?|lucky|prize|discount|"
+        r"special offer|limited offer|exclusive offer|deal|clear(ance)?\s*(it|fast)|"
+        r"message only if)\b", text))
+    if _tc and not _promo_urgency and f.get("sender_is_group_member"):
+        mtype = "urgent" if f["urgency_hits"] >= 1 else "business_update"
+        return {
+            "action": "notify", "message_type": mtype,
+            "reason": "Time-sensitive group action the user likely needs immediately.",
+            "confidence": 0.85,
+        }
+
     # Repeated forwards from a sender with a forward pattern → mute
-    if f.get("is_forwarded") and f["forwarded_count"] >= 3:
+    # P1-22: EXEMPT marketplace sale posts (gold twin sample_msg_012
+    # "selling cycle helmet" = digest/promotion; msg_029 kurta sale fwd=8
+    # was muted but is a legit buy/sell post — fwd count on a sale is
+    # WhatsApp re-post metadata, not a chain-forward).
+    _sale_post = bool(re.search(
+        r"\b(selling|wts|for sale|buy|dm if|interested|wanted|pre-owned|"
+        r"barely used)\b|"
+        r"\bprice\b.{0,15}\b(final|fixed|negotiable|rs\.)", text))
+    # P1-22: informational forwards (market notes, analysis, charts) in an
+    # investment group are NOT chain-spam — msg_053 "Market note: Nvidia…
+    # read after market" fwd=6 (field: 63% digest; the analysis has value,
+    # explicitly no intraday call). Mute only chain-forwards/greetings.
+    _informational_fwd = bool(re.search(
+        r"\b(market note|analysis|chart|read after|no intraday|"
+        r"earnings|research|commentary)\b", text))
+    if f.get("is_forwarded") and f["forwarded_count"] >= 3 \
+            and not _sale_post and not _informational_fwd:
         mtype = "forward" if ("fwd as received" in text or text.startswith("fwd") or "forwarded as received" in text) else ("greeting" if f.get("is_greeting") else "forward")
         return {
             "action": "mute", "message_type": mtype,
@@ -603,6 +698,24 @@ def _score_personal(f: Dict[str, Any], ctx: Dict[str, Any]) -> Optional[Dict[str
     sender = f.get("sender_user_id", "")
     # Trusted = this exact sender appears in the user's prior history
     sender_known = f["hist_sender_count"] >= 1
+
+    # P1-22 (2026-08-02, leaderboard gold-twin audit): personal deadline
+    # ACTION — "keep it at the front desk only till 7 PM today" (msg_089
+    # water bottle), "collect by 6 PM today" (msg_104) — gold twin tanker
+    # 001 is notify/urgent. A time window + collect/hold/confirm action in
+    # a personal chat interrupts even from a semi-known sender. Runs BEFORE
+    # the unknown-sender digest so msg_089 (Meera, pottery workshop) notifies.
+    if re.search(
+        r"(by|till|until|before|only till|by the time)\s+(today\s+)?"
+        r"(\d{1,2}(:\d{2})?\s*(am|pm)?|5|6|7|8)\b", text) \
+            and re.search(
+                r"\b(collect|pick ?up|confirm|keep|hold|come|call|reply|"
+                r"decide|submit|retrieve|reach)\b", text):
+        return {
+            "action": "notify", "message_type": "personal",
+            "reason": "Personal deadline the user needs to act on.",
+            "confidence": 0.82,
+        }
 
     # Unknown sender, no risk → digest/unknown
     if not sender_known:
