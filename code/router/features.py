@@ -197,8 +197,8 @@ def _normalize_unicode(text: str) -> str:
         "\u0415": "E",  # Cyrillic Ye
         "\u043e": "o",  # Cyrillic o
         "\u041e": "O",  # Cyrillic O
-        "\u0440": "p",  # Cyrillic er
-        "\u0420": "P",  # Cyrillic Er
+        "\u0440": "p",  # Cyrillic er — glyph looks like Latin 'p' (confusables.txt 0440→0070)
+        "\u0420": "P",  # Cyrillic Er — glyph looks like Latin 'P' (confusables.txt 0420→0050); transliterates as R but is NOT an R-lookalike
         "\u0441": "c",  # Cyrillic es
         "\u0421": "C",  # Cyrillic Es
         "\u0445": "x",  # Cyrillic ha
