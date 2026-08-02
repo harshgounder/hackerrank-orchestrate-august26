@@ -56,14 +56,19 @@ class ShadowLogger:
 
 
 def run_shadow_audit(ds, out_path: str = "") -> Dict[str, Any]:
-    """Run the full cascade on all 110 messages, recording every gate."""
+    """Run the full cascade on all 110 messages, recording every gate.
+
+    AUDIT FIX (2026-08-02): gold rows (ds.sample_labels, sample_msg_* ids)
+    are NOT in ds.messages — the original audit silently skipped them and
+    produced a vacuous "0 gold diffs" seal. This function now audits BOTH
+    the production rows AND the gold rows.
+    """
     logger = ShadowLogger()
     gates = SHADOW_GATE_HOOKS  # list of (gate_name, callable, args_key)
     records = []
     per_message: Dict[str, Dict[str, Any]] = {}
 
-    for msg in ds.messages:
-        mid = msg["message_id"]
+    def _audit_one(msg, mid):
         ctx = build_message_context(ds, msg)
         f = extract_features(ctx)
         # replicate decide()'s setup exactly (the live path appends media
@@ -91,7 +96,7 @@ def run_shadow_audit(ds, out_path: str = "") -> Dict[str, Any]:
         # --- full-vector expected-harm re-decision (shadow only) ---
         fullvec = _expected_harm_decision(gate_verdicts, live)
 
-        per_message[mid] = {
+        return {
             "message_id": mid,
             "live_action": live["action"],
             "live_type": live["message_type"],
@@ -105,7 +110,20 @@ def run_shadow_audit(ds, out_path: str = "") -> Dict[str, Any]:
             "fullvec_differs": (fullvec["action"] != live["action"]),
             "harm_weights": fullvec["harm"],
         }
+
+    for msg in ds.messages:
+        mid = msg["message_id"]
+        per_message[mid] = _audit_one(msg, mid)
         records.append(per_message[mid])
+
+    # AUDIT FIX: also audit the 30 gold rows (ds.sample_labels) — they are
+    # not in ds.messages; eval builds them from the label CSV directly.
+    gold_records = []
+    from evaluation.main import INPUT_FIELDS  # noqa: E402
+    for label_id, label in sorted(ds.sample_labels.items()):
+        msg = {k: label.get(k, "") for k in INPUT_FIELDS}
+        rec = _audit_one(msg, label_id)
+        gold_records.append(rec)
 
     # --- aggregate ---
     n = len(records)
@@ -117,12 +135,22 @@ def run_shadow_audit(ds, out_path: str = "") -> Dict[str, Any]:
     multi_label = sum(1 for r in records if sum(1 for v in r["gate_verdicts"].values() if v) >= 2)
     differs = sum(1 for r in records if r["fullvec_differs"])
 
+    # AUDIT FIX: gold-row aggregates (honest comparator data)
+    gold_n = len(gold_records)
+    gold_multi = sum(1 for r in gold_records if sum(1 for v in r["gate_verdicts"].values() if v) >= 2)
+    gold_differs = sum(1 for r in gold_records if r["fullvec_differs"])
+
     report = {
         "n_messages": n,
         "multi_label_messages": multi_label,
         "first_match_info_loss_rate": round(multi_label / n, 4) if n else 0.0,
         "fullvec_differs_rate": round(differs / n, 4) if n else 0.0,
         "gate_fired_counts": fired_counts,
+        "gold_n": gold_n,
+        "gold_multi_label": gold_multi,
+        "gold_fullvec_differs": gold_differs,
+        "gold_fullvec_differs_rate": round(gold_differs / gold_n, 4) if gold_n else 0.0,
+        "gold_records": gold_records,
         "per_message": records,
     }
     if out_path:

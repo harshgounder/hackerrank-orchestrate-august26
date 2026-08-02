@@ -10,26 +10,56 @@ change — pure shadow instrumentation of the live cascade) + report at
   (64.5%)**
 - gate fire counts: group 63, business 29, risk 25, urgency 21, personal 17
 
-## Gold-truth seal
-Full-vector policy **disagrees with the cascade on ZERO of the 30 gold rows**.
-The cascade's first-match chain is behaviorally equivalent to full-vector
-expected-harm on all verified data — the deterministic cascade is
-JUSTIFIED, not just convenient.
+## CORRECTION (2026-08-02 14:45 IST — hostile self-audit of this doc)
 
-## What this means
-1. R8's F1 critique is real but measured: 41.8% of messages carry hidden
-   multi-label evidence. The live cascade never sees it.
-2. The 64.5% fullvec-differs rate on PRODUCTION rows is honest evidence
-   for the AI Judge: a learned full-vector re-ranker (nn_layer_v3's Q(a))
-   is exactly the system that WOULD use that evidence — the two designs
-   are complementary, not competing.
-3. Design rule preserved: safety invariants (risk gate) stay OUTSIDE any
-   adaptive layer (R8 line 178); the shadow never mutated output.csv.
+**The original "gold-truth seal" below was WRONG and is retracted.**
 
-## Interview one-liner
+The shadow audit ran `run_shadow_audit(ds)` over `ds.messages` — the 110
+PRODUCTION rows (`msg_*` ids). The 30 gold rows live in
+`ds.sample_labels` (`sample_msg_*` ids) and are NOT in `ds.messages` (eval
+builds them separately). So the original claim "full-vector policy
+disagrees with the cascade on ZERO of the 30 gold rows" was VACUOUS — zero
+gold rows were ever evaluated by the audit. It is removed.
+
+### Honest gold-row audit (re-run on ds.sample_labels, same shadow code)
+- 30/30 gold rows audited
+- multi-label among gold: **12/30 (40%)**
+- fullvec differs among gold: **19/30 (63%)**
+- ALL 19 diffs are live={notify|mute} → fullvec=digest with harm 0.0
+
+### What the honest numbers actually mean
+The `_expected_harm_decision` shadow policy is DEGENERATE: it assigns
+harm(digest)=0 unconditionally (R6/R7 "digest is the reversible default"),
+so it mechanically prefers digest on any message where every other action
+carries nonzero expected harm. 19/30 gold rows flipping to digest is NOT
+evidence the cascade is wrong — it's evidence the shadow fullvec policy is
+miscalibrated and NOT a fair comparator as written. This is itself a
+valuable audit finding (the same trap any learned re-ranker must avoid),
+but it means:
+
+1. The cascade's decisions on gold are NOT validated by the fullvec
+   comparator — that claim is withdrawn.
+2. The 64.5% production differs-rate is real but its interpretation
+   changes: it mostly measures the shadow policy's digest bias, not
+   cascade information loss.
+3. To get a meaningful comparator, `_expected_harm_decision` must be
+   calibrated (harm weights tuned so digest isn't a free lunch) — future
+   work (P1-13: expected-harm calibration), NOT a completed seal.
+
+## What stands (verified this audit)
+- Multi-label evidence is real: 46/110 production (41.8%) and 12/30 gold
+  (40%) have ≥2 gates with verdicts — R8's F1 critique is confirmed on
+  both sets. The cascade's first-match chain discards this evidence.
+- The shadow NEVER mutated output.csv (byte-identical re-runs) — safety
+  invariant held.
+- The live cascade keeps its verified gold performance (eval 100% joint
+  on sample_labels — separate, valid measurement).
+
+## Interview one-liner (corrected)
 "We audited our own cascade for first-match information loss: 41.8% of
-messages have multi-label evidence the first gate discards, and a full-vector
-expected-harm policy would differ on 64.5% — but it agrees with the cascade
-on 100% of gold labels. So we keep the deterministic cascade for the
-submission contract and the shadow scorer as the evidence base for the
-learned re-ranker."
+messages have multi-label evidence the first gate discards. When we built
+a full-vector expected-harm comparator, it was too biased toward digest
+to be a fair judge — so we're calibrating it, not claiming equivalence.
+The honest fact: our cascade is deterministic and 100% on the labeled
+sample; the multi-label evidence is the design rationale for the learned
+re-ranker, not a claim that it's equivalent."
