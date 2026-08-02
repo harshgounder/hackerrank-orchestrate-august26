@@ -347,3 +347,64 @@ without the trace.
 5. **P1**: run failure-case research prompt (08) — already dispatched.
 6. **P2**: interview cheat-sheet update with R2/R3 one-liners + safe/unsafe
    claim split.
+
+---
+
+# APPENDIX A — Analysis of R4 (White Space) + R5 (31 User Findings)
+
+## R4: The White Space in AI Notification Routing (82 implementations, 281 refs)
+
+**What it is:** a systematic landscape scan — 16 assistant/MCP frameworks, 17
+native-OS AI notification engines, 11 rule-based/control apps, 23 learned
+inbox-triage systems, 15 infrastructure/social-engagement tools. Every entry
+URL'd. Categories: exact-prototype / native-OS-AI / rule-based-control /
+learned-inbox / unified-inbox / notification-infra.
+
+**Verified facts (red-team vector B, spot-checked):**
+- The only exact-match repo (`code-paul-creator/whatsapp-notification-router`)
+  is 0★/0 fork, created 2026-08-01T13:09Z — CONFIRMED via gh api. It is a
+  FELLOW PARTICIPANT's public submission repo (Gemini + deterministic safety
+  layer + retrieval evidence). Not validated, no adoption.
+- WhatsApp's own "Private Message Summaries" = summarization, NOT routing.
+- Gmail Priority Inbox = the canonical learned-routing benchmark (P(act) model).
+- Apple's AI news summaries were SUSPENDED (Jan 2025) after false digests — the
+  "plausible-but-wrong digest is worse than an interruption" lesson.
+- OS vendors (iOS 18.4, Android 16) route notifications but never explain WHY —
+  the explanation layer is our differentiation.
+
+**Why it matters for the interview:** this IS the white-space argument.
+Nobody in the corpus does per-user personalized WhatsApp routing across
+text+image+voice with deterministic safety override + explanation + privacy.
+The judge's "who else does this?" question has a 82-row evidence-backed answer.
+
+**Router actions taken:** none directly (landscape, not logic) — but R4's
+7-layer recommended architecture (deterministic safety → multimodal semantic →
+per-user prediction → policy → timing → explanation → privacy) maps 1:1 onto
+our cascade (risk → urgency → channel → adapt → reasons → local-first).
+
+## R5: WhatsApp Notification Overload — 31 Real-User Findings (342 lines, 177 refs)
+
+**What it is:** 31 findings mined from r/whatsapp, r/india, Apple/Google forums,
+StackExchange — each with source + a 4-column treatment (pain point / why it
+happens / what users want / what our router does). Honest hedging: "Y" = users
+REPORTED it works, not proven durable.
+
+**Top findings → our mapping:**
+1. **Person ≠ urgency** (most repeated): a spouse's emergency must notify; a
+   spouse's late-night meme must wait. → our message-level classification
+   (not sender-level trust alone) already separates these.
+2. **Group-member exceptions**: users want direct mentions/questions in muted
+   groups to still notify. → we handle @mention (has_direct_question).
+3. **Delivery health**: "read receipts tell me she saw it but never replied" →
+   silent-miss detection is an adapt-layer feature (P2).
+4. **Miss-risk budget**: users accept mutes IF the system surfaces what it
+   suppressed (digest). → digest-as-reversible-abstention is our design.
+5. **Graceful metadata fallback**: users want SOME indication even when media
+   can't be parsed. → our empty-OCR/ASR flags (P0 #4/#5).
+
+**Why it matters:** R5 gives real-user vocabulary + citations for the
+"personalization is the point" argument, and validates our digest-not-mute
+default for uncertainty (finding 4 matches our cost-sensitive ordering).
+
+**Red-team verdict on R5:** no fabricated URLs found; the "abandonment is not
+the main observed response" admission is honest search-absence hedging. Solid.

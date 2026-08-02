@@ -118,11 +118,13 @@ Gold conf mean 0.840 vs ours 0.838; gold evidence 1.11/row vs ours 1.10
 
 | Path | Content | Size/Value |
 |---|---|---|
-| `my-research/` | **USER'S 3 REPORTS + our deep analysis** | the highest-value material |
-| `my-research/DEEP_ANALYSIS.md` | **Our word-by-word analysis of all 3** | gap list, validated principles, action plan (READ THIS FIRST) |
+| `my-research/` | **USER'S 5 REPORTS + our deep analysis** | the highest-value material |
+| `my-research/DEEP_ANALYSIS.md` | **Our word-by-word analysis of all 5** | gap list, validated principles, action plan (READ THIS FIRST) |
 | `my-research/Designing a Defensible...md` | R1: market/evidence, 28-case hidden suite, falsification kill-list, scorecard | 549 lines, 259 refs |
 | `my-research/Designing a Psychology-Grounded...md` | R2: interruption science, trust/deception, reciprocity, well-being, India-first; Table 1 "When to Interrupt" (10 factors), Table 2 scam toolkit | 469 lines, 202 refs |
 | `my-research/A Privacy-First Adaptive...md` | R3: **critique of adapt.py** — 15 prioritized changes, 4-stage exposure model, no-implicit-learned-mute, cumulative caps | 464 lines, 127 refs |
+| `my-research/The White Space in AI Notification Routing.md` | R4: **82-implementation market landscape** — exact match = 0-star repo (fellow participant, 2026-08-01), WhatsApp owns summaries not routing, Gmail = learning benchmark; interview white-space ammunition | 524 lines, 281 refs |
+| `my-research/WhatsApp Notification Overload_ 31 Real-User Findings.md` | R5: **31 real-user findings** (person≠urgency, group-member exceptions, delivery-health, miss-risk budget), all source-linked, honest Y=reported-not-durable hedging | 342 lines, 177 refs |
 | `failures/FAILURE_CASE_REPORT.md` | **Subagent failure-case audit** — 24 real incidents, 42 adversarial inputs, 22 structural modes, 18 ranked guards, top-10 | 217 lines, 40KB, code-grounded |
 | `taxonomy/ATTACK_TAXONOMY.md` | 42 scam types, 20 value types, U/T/S scales + C5 formula, 514-URL evidence | 453 lines |
 | `taxonomy/raw_search_corrected.jsonl` | 112 query records (attribution-bug corrected) | JSONL |
@@ -264,18 +266,31 @@ need pressure signals; wrong-number + income pitch = fraud seed. Warnings
 ## 6. KNOWN GAPS + PRIORITIZED WORK PLAN (from DEEP_ANALYSIS + failure report)
 
 ### P0 — before submission if time (S/M = cost)
-1. **Unicode/confusable normalization** (S): NFKC + strip ZWSP + confusable
-   map before EVERY lexicon match (T1/T2/T6/T10). Kills: homoglyph "bаnk",
-   full-width digits, ZWSP-in-OTP. Score 72.
-2. **Timestamp canonicalization** (S): parse ISO, tz-normalize, clamp future
-   ts before `history_for` (D2/D3/S6). Score 48.
-3. **Burst dedup + per-user cooldown** (S): N identical in window → 1 notify
-   (T12/D5/S21). Score 49.
-4. **Multi-pass OCR + QR decode + empty-transcript flag** (M): rotation/psm
+1. ✅ **DONE Unicode/confusable normalization** (S) — `_normalize_unicode` in
+   features.py: ZWSP/ZWJ→SPACE, full-width→ASCII, Cyrillic confusables→ASCII,
+   applied before ALL 14 lexicon matchers (text_l). **Pitfall**: ZWSP must
+   become a SPACE, not "" — stripping glues words ("send\u200byour"→"sendyour")
+   and breaks `\b` regexes. Kills T1/T2/T6/T10 (homoglyph "bаnk", full-width
+   digits, ZWSP-in-OTP). Score 72. Verified: 6/6 attack vectors, edge cases
+   `edge_homoglyph_otp` + `edge_zerowidth_otp`.
+2. ✅ **DONE Timestamp canonicalization** (S) — `_sortable_ts` in context.py:
+   parses `YYYY-MM-DD HH:MM[:SS]`, 'T' separator, strips tz suffix; falls back
+   to raw string (deterministic either way). All 522 visible timestamps are
+   single-format → latent-risk insurance for hidden set (D2/D3/S6). Score 48.
+   Verified: 8/8 format tests, edge case `edge_ts_t_separator`.
+3. ✅ **DONE Burst dedup / duplicate arrival** (S) — `dup_arrival` feature
+   (≥0.95 same-sender text in history) → mute in business+personal gates, NEVER
+   when urgent/credential/warning (escalation wins). Gold-validated both
+   directions: 0 notify-violations, 0 digest→mute flips on 30 rows;
+   sample_msg_052 dup=True gold=mute ✓. Real-data find: u_041 sent "Did you
+   have dinner?..." 3× (message_0054/0167/0225). Kills T12/D5/S21 (alert
+   fatigue). Score 49. Edge case `edge_dup_arrival`. NOTE: visible 110 have
+   ZERO ≤3h burst pairs — pure hidden-set insurance.
+4. 🔜 **Multi-pass OCR + QR decode + empty-transcript flag** (M): rotation/psm
    variants; QR→URL scan; flag OCR-empty-with-image (I1-I7/S14). Score 28.
-5. **ASR language auto-detect** (M): `language=None` + empty-transcript
+5. 🔜 **ASR language auto-detect** (M): `language=None` + empty-transcript
    suspicion flag (V3/S15). Score 31.5.
-6. **Clause-scoped negation** (M): sentence-level warning detection, never
+6. 🔜 **Clause-scoped negation** (M): sentence-level warning detection, never
    whole-text (S3/T3/T4). Score 21.
 
 ### P1 — interview-facing evidence
