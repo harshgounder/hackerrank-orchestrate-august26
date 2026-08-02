@@ -12,8 +12,11 @@ dist/
 .env.*
 !.env.example
 
-# --- Data (participant-provided, keep local only) ---
-dataset/media/
+# --- Data (participant-provided; CSVs tracked, media tracked for fresh-clone determinism) ---
+# dataset/media/ removed 2026-08-02: fresh worktrees had no media files -> perception
+# degraded -> sample_msg_042 flipped (96.67% vs 100% live). Media is 12MB, participant-facing
+# like the tracked CSVs, and zip EXCLUDES dataset/ so submission is unaffected.
+# (fixed 2026-08-02T11:35+05:30)
 
 # --- Artifacts / reports (generated) ---
 artifacts/
