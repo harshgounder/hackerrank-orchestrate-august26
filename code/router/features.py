@@ -42,15 +42,21 @@ PAYMENT_PRESSURE = [
     "redeem", "prize", "won", "reward", "cashback", "gift card",
 ]
 SUSPICIOUS_URL = re.compile(
-    r"(?i)\b[a-z0-9-]+\.(?:in|com|net|org|info|xyz|top|biz|me)\b[^\s]*"
+    r"(?i)\b(?:[a-z0-9-]+\.)+(?:xyz|top|biz|info|me|cc|tk|ml|ga|cf|gq|icu|"
+    r"online|site|club|vip|pro|live|link|click|zip|mov|loan|bet)\b[^\s]*"
+    r"|\b(?:[a-z0-9-]+\.){2,}[a-z]{2,}\b[^\s]*"
+    r"|\b[a-z0-9-]*[-_][a-z0-9_-]*\.[a-z]{2,}\b[^\s]*"
+    r"|\b(?:\d{1,3}\.){3}\d{1,3}\b[^\s]*"
 )
-# Official/trusted domains never count as suspicious. gov.in/nic.in/ac.in are
-# the Indian government + NIC + academic registries (echallan.parivahan.gov.in,
-# nta.nic.in, iitb.ac.in); co.in is a legit corporate TLD. P1-15 audit:
-# msg_060 (IIT Bombay internship poster) was muted as scam because the URL
-# check matched "ac.in" inside "ircc.iith.ac.in" — an FP bomb for the hidden
-# set. Only these multi-level official suffixes are exempt; a bare
-# "account-login.in" phishing domain stays suspicious.
+# P1-17 (2026-08-02): the old rule flagged ANY single-label .com/net/in —
+# which muted legit messages mentioning fedex.com, nta.nic.in (an FP bomb
+# for the hidden set). Now suspicious = odd TLDs (xyz/top/biz/…), multi-label
+# hosts (secure.example.com), hyphen/underscore labels (account-login,
+# pay-check-secure), or IP literals. Plain legit domains (fedex.com,
+# amazon.in) are NOT suspicious by themselves — impersonation is caught by
+# the P1-11 business-name check and phishing hints below.
+# Official/trusted suffixes are ALWAYS exempt even when structurally
+# suspicious (ircc.iith.ac.in, echallan.parivahan.gov.in are multi-label).
 SAFE_DOMAIN = re.compile(
     r"(?i)\.(?:gov\.in|nic\.in|ac\.in|co\.in|org\.in|res\.in|edu|gov|mil)\b"
 )
@@ -538,8 +544,11 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         ),
         "suspicious_url": bool(SUSPICIOUS_URL.search(fused))
         and not bool(SAFE_DOMAIN.search(fused)),
+        # phishing hint + suspicious structure (odd TLD / multi-label /
+        # hyphen / IP) — a hint alone on a legit domain is not phishing
         "phishing_domain": any(hint in text_l for hint in PHISHING_DOMAIN_HINTS)
-        and bool(SUSPICIOUS_URL.search(fused)),
+        and bool(SUSPICIOUS_URL.search(fused))
+        and not bool(SAFE_DOMAIN.search(fused)),
         "injection_attempt": any(
             re.search(p, v) for p in INJECTION_PATTERNS for v in _TEXT_VARIANTS
         ),

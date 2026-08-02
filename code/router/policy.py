@@ -29,6 +29,72 @@ TYPES = (
 DECISION_KEYS = ("action", "message_type", "reason", "confidence")
 
 
+def _ask_negated(text: str) -> bool:
+    """Clause-scoped check: does a negation protect EVERY credential ask?
+
+    Sentence-level evaluation. Each sentence containing a credential word is
+    protected only if its own asks are negated:
+      - "Never share your OTP with anyone" → True (PSA)
+      - "We never ask for OTP. Now share your OTP 482911" → False (sentence 2
+        has an un-negated ask verb "share" → scam)
+      - "Do not share your PIN or OTP. RBI will never call you." → True
+      - "No payment or OTP is required for this delivery" → True (noun-phrase
+        negation "no payment or otp")
+    Returns False when no credential words exist (nothing to protect).
+    """
+    import re as _re
+    t = (text or "").lower()
+    NEGS = ("never", "don't", "do not", "not", "no need", "won't", "will not",
+            "should not", "shouldn't", "must not", "mustn't")
+    NEG_VERB_WINDOW = 14
+    NEG_CRED_WINDOW = 14
+    negs = [(m.start(), m.end())
+            for n in NEGS for m in _re.finditer(_re.escape(n), t)]
+    cred_re = _re.compile(r"\b(otp|code|password|pin|verification)\b")
+    ask_re = _re.compile(
+        r"(share|send|reply|enter|provide|confirm|give|ask)\b.{0,30}?"
+        r"\b(otp|code|password|pin|verification)\b")
+
+    sentences = [s.strip() for s in _re.split(r"[.!?\n;]+", t) if s.strip()]
+    found_cred = False
+    for sent in sentences:
+        creds = [(m.start(), m.end()) for m in cred_re.finditer(sent)]
+        if not creds:
+            continue
+        found_cred = True
+        base = t.find(sent)
+        asks = list(ask_re.finditer(sent))
+        # (a0) any UN-NEGATED ask verb in this sentence → real ask → leak
+        for m in asks:
+            vstart = base + m.start(1)
+            if not any(nend <= vstart and vstart - nend <= NEG_VERB_WINDOW
+                       for _, nend in negs):
+                return False
+        protected = set()
+        # (a) negated ask verbs protect ALL credentials after them in this
+        # sentence (coordinate objects: "do not share your PIN or OTP")
+        for m in asks:
+            vstart = base + m.start(1)
+            for i, (cs, ce) in enumerate(creds):
+                if base + cs >= vstart:
+                    protected.add(i)
+        # (b) noun-phrase negation ("no otp", "no payment or otp")
+        for m in _re.finditer(
+                r"no\s+(?:payment\s+or\s+)?(?:otp|code|password|pin|verification)", sent):
+            ne = base + m.end()
+            for i, (cs, ce) in enumerate(creds):
+                if base + cs < ne + NEG_CRED_WINDOW:
+                    protected.add(i)
+        # (c) generic negation within window before a credential
+        for i, (cs, ce) in enumerate(creds):
+            if any(nend <= base + cs and base + cs - nend <= NEG_CRED_WINDOW
+                   for _, nend in negs):
+                protected.add(i)
+        if len(protected) != len(creds):
+            return False  # this sentence has an unprotected credential
+    return found_cred
+
+
 def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     """Return a mute decision if the message is risky; else None."""
     credential = f["credential_hits"] > 0
@@ -53,11 +119,16 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     family_warning = is_warning and bool(scam_fams)
 
     # An explicit credential ASK is a scam regardless of negation elsewhere
-    # BUT warnings about scams (e.g. "never ask for OTP") are NOT asks
+    # BUT warnings about scams (e.g. "never ask for OTP") are NOT asks.
+    # P1-17 (2026-08-02, adversarial campaign): negation must be CLAUSE-scoped,
+    # not whole-message. "We never ask for OTP. Now share your OTP 482911"
+    # contains a warning AND a real ask — whole-message negation suppressed
+    # the risk gate and leaked the scam to digest. Only a negation within
+    # ASK_NEG_WINDOW chars of the ask's credential word cancels it.
     explicit_ask = bool(
         credential
-        and not is_warning
         and re_search(r"(share|send|reply|enter|provide|confirm|give)\b.{0,30}\b(otp|code|password|pin|verification)\b", f)
+        and not _ask_negated(f.get("_text", "") + "\n" + f.get("_text_c", ""))
     )
 
     if explicit_ask:
@@ -154,16 +225,20 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
             }
 
     reasons = []
-    if credential and not is_warning:
+    # P1-17: use the clause-scoped ask-negation here too (whole-message
+    # negation misses "do not share the password" — "do not share" is not in
+    # NEGATION_PATTERNS, which only lists "do not ask").
+    ask_neg = _ask_negated(f.get("_text", "") + "\n" + f.get("_text_c", ""))
+    if credential and not ask_neg:
         if account_pressure or suspicious:
             reasons.append("requests sensitive verification with account pressure")
         elif payment_pressure:
             reasons.append("requests sensitive verification or payment details")
         else:
             reasons.append("asks for sensitive credentials")
-    if account_pressure and (credential or suspicious) and not is_warning:
+    if account_pressure and (credential or suspicious) and not ask_neg:
         reasons.append("uses account-blocking pressure")
-    if suspicious and not is_warning:
+    if suspicious and not ask_neg:
         reasons.append("contains a suspicious/impersonation link")
 
     if reasons:
