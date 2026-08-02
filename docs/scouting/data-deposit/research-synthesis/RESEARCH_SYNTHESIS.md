@@ -237,6 +237,53 @@ Every report converges on the same design philosophy — **safety-constrained de
 - **Decision-ready:** the most credible posture is to state the limitation FIRST (line 205);
   synthetic sets are [C] behavioral gates, never hidden-set estimates (line 181 three-sentence answer).
 
+### 2.20 Calibrating Confidence and Ranking Defensible Message Evidence (689L) — THE prompt-19 spec
+- **The confidence/evidence contract.** Read to EOF; applies DIRECTLY to our `confidence` +
+  `evidence_message_ids` fields. Target: `my-reseach/19_CONFIDENCE_EVIDENCE_SPEC.md`.
+- **[V] 0.838 vs 0.840 is a scale check, NOT calibration** (lines 38-58): comparing our mean
+  confidence to the gold annotator's mean confidence only proves scale alignment. Calibration
+  = `E[Y|P=p]=p` against a PREDECLARED binary outcome (route correct). Gold confidence can be
+  context, never ground truth. **We ran the exact n=30 audit (below) — the honest result
+  replaces our old "scale match" story.**
+- **[V] n=30 cannot establish per-score calibration** (lines 147-163): Roelofs <500 samples,
+  Van Calster ≥200 events+200 non-events, Kumar finite-binning bias. "0.80 means 80%" is
+  indefensible at n=30. Valid: aggregate stats + proper scores + exact count check + two-bin
+  plot (NOT 10-bin ECE — line 143 explicitly bans it).
+- **Naming rule (lines 165-180):** deterministic rules CAN output probabilities, but without
+  external validation the honest label is **"difficulty-adjusted decision-strength score"**.
+  Our `adjust_confidence_for_difficulty` (P1-8) IS a difficulty adjustment — the name aligns.
+- **Six signal families (lines 182-209):** sender history, same-thread/topic, same-type
+  template, user-action history (open/reply/dismiss/mute/report), relationship evidence,
+  recency+recurrence — plus a SEVENTH internal counterevidence pool (contradictory precedents
+  → lower confidence, never cherry-pick support). Our retrieval.py has sender/biz/group/
+  similarity/freshness but **no user-action channel, no counterevidence pool**.
+- **0-3 IDs, target 2, MMR diversification (lines 211-344):** base(c,t,r) = 0.20 semantic +
+  0.14 sender + 0.14 type + 0.08 thread + 0.22 route-support + 0.10 relationship + 0.07 recency
+  + 0.05 provenance − 0.25 contradiction; threshold 0.55; MMR marginal = 0.75·base −
+  0.25·max_sim + 0.10·new_facet; stop when marginal < 0.35. **Our evidence = 1-2 IDs (mean
+  1.61, max 2, 7 'none', zero padding) — already matches the sparsity contract; MMR is the gap.**
+- **Judge-facing eval (lines 346-402):** exact-ID recall 17/28 = 60.7% stays valid (matches
+  our eval evidence_recall 0.6071 exactly) but is NOT alternate-relevance proof. Add blinded
+  Precision@k, judged Recall@3, nDCG@3 (TREC pooling; label "pooled judged recall").
+- **Schemmer 200-person study (lines 396-400):** explanations raise reliance on correct advice
+  but do NOT improve rejecting wrong advice → counterevidence retrieval is a safety feature,
+  not a nicety.
+- **EXACT n=30 AUDIT WE RAN on our real output (all formulas per spec §2):**
+  accuracy 1.000, mean conf 0.8253, gap **+0.1747** (underconfident), Wilson95 [0.887, 1.000],
+  Brier 0.0317, LogLoss 0.193, gap bootstrap95 [+0.161, +0.174] (significantly positive),
+  **Poisson-binomial E[S]=24.76 vs S_obs=30, 95% PI [20,28], p=0.012 — 30 correct is OUTSIDE
+  the interval: our probabilities are too low in aggregate**, two-bin: 0.799→1.000 and
+  0.851→1.000 (both bins perfect).
+- **Interview verdict (verbatim answers lines 470-482):** "We do not claim 0.80 means 80%.
+  We predefine route correctness, report accuracy vs mean confidence with Wilson + paired
+  bootstrap intervals, proper scores, an exact count check, and a two-bin plot. Until a larger
+  untouched dataset supports conditional calibration, we describe the field as a
+  difficulty-adjusted decision-strength score." The 0.002 mean difference = scale check only.
+- **Decision-ready:** our underconfidence (+0.175 gap, Poisson p=0.012) is the HONEST
+  direction but still unvalidated → keep the decision-strength label, add the counterevidence
+  pool + user-action channel, and re-audit when untouched labels exist. 30 rows influenced
+  rule/confidence design → development-sample diagnostic, not external validation (line 50).
+
 ### 2.17-2.20 Chat logs (1,057 + 976 + 147 + 148 lines)
 - **Judging intel:** submissions = code.zip + output.csv + AI transcript log. The AI Judge
   (30-min VOICE interview, camera on) reads the code, the output, AND the transcript.
