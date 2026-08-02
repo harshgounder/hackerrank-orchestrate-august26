@@ -44,11 +44,11 @@ if [ "$FAST" != "--fast" ]; then
     gate "edge suite (74/74)" \
         bash -c '.venv/bin/python code/tests/test_edge_cases.py 2>&1 | grep -q "74 passed, 0 failed"'
 
-    # Gate 3: pytest (74 tests: router/adapt/learning-layer/calibration +
+    # Gate 3: pytest (79 tests: router/adapt/learning-layer/calibration +
     # 10 properties + 3 fuzz + 8 boundary + 5 stress + 15 P1-17 adversarial
-    # + 15 P1-19 P6 exploits)
-    gate "pytest (74 passed)" \
-        bash -c '.venv/bin/python -m pytest code/tests -q 2>&1 | grep -q "74 passed"'
+    # + 15 P1-19 P6 exploits + 5 P1-21 evidence retrieval)
+    gate "pytest (79 passed)" \
+        bash -c '.venv/bin/python -m pytest code/tests -q 2>&1 | grep -q "79 passed"'
 
     # Gate 3b: mutation testing — injected bugs must be caught (kill rate 7/7)
     gate "mutation (7/7 killed)" \
