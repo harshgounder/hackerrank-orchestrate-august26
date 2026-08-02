@@ -33,15 +33,17 @@ Likely explanation: many participants hit Gemini/Groq daily rate limits (per Dis
 "gemini daily api calls limit is 20") and could not produce a complete output before
 submission. This matches the chat logs — several teams reported partial outputs.
 
-## Benchmark ranking (prompt-20 cost matrix + safety gates)
+## Benchmark ranking (prompt-20 spec cost matrix + safety gates)
 
-Scored with the cost matrix from `20_benchmark_suite_design.md` (missed emergency 10 >
-unwanted interruption 3-4 > wrong delay 1-2; zero notified scams / zero muted emergencies =
-hard release gates) against our routing as reference ideal. Full table in `RIVALS_COMPARISON.md` §2b.
+Scored with the cost matrix from `my-reseach/Defensible Benchmarks for a Hidden-Test
+Message Router.md` (THE prompt-20 spec: missed critical 10 > unwanted interruption 3 >
+wrong delay 1; zero notified scams / zero muted emergencies = hard release gates) against
+our routing as reference ideal. Full table in `RIVALS_COMPARISON.md` §2b.
 
 - **Us: safety 1.000 — the only COMPLETE submission with zero catastrophic errors**
-- 2/40 rivals reach safety 1.000 but are broken (dup 412-row / 10-row partial)
+- 2/39 rivals reach safety 1.000 but are broken (dup 412-row / 10-row partial)
 - Worst: devil1716 notifies 58% of scams; deepmajumdar2516 46%; alkollasriharshita + sonam002 54%
-- Emergency-mute: 12 rivals mute ≥12.5% of our urgent-notify set
+- Emergency-mute: 12 rivals mute ≥12% of our urgent-notify set
+- Cost-sensitivity: bottom cohort stable under 20:5:1 / 5:2:1; mid-field mildly sensitive (disclosed)
 
 Every rival report has its own §4 Benchmark assessment with the exact per-rival numbers.

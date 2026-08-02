@@ -31,3 +31,8 @@ log.txt
 .DS_Store
 .idea/
 .vscode/
+
+# --- Rival/old-project zips (reference material; per-rival analysis committed instead) ---
+*.zip
+rivalprojectsandothersuchdata/
+oldprojectsthatcanbereferencedhere/

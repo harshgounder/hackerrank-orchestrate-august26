@@ -196,6 +196,47 @@ Every report converges on the same design philosophy — **safety-constrained de
 - **Decision-ready position:** defend *"fully offline router processing with no router-originated network transfer"* as architectural fact; do NOT defend *"DPDP compliant" / "gold standard" / "Meta aligned" / "zero risk" / "fully erased by deleting one CSV"*.
 - Interview use: the judge asks about privacy → lead with the narrow testable fact (local-only, no egress), then the boundary (endpoint risk + DPDP role analysis), exactly as the report's final two-part position.
 
+### 2.19 Defensible Benchmarks for a Hidden-Test Message Router (399L) — THE prompt-20 spec
+- **The authoritative benchmark contract.** Supersedes the older "A Defensible Benchmark"
+  draft matrix. Read to EOF; every formula/gate/answer below is from this file.
+- **Three partitions, never pooled** (lines 29-34): `Real-Gold-30` (observed action+type only),
+  `Synthetic-Components` (A-I, [C] behavioral gates), `Synthetic-E2E-60` (composite),
+  `Production-Snapshot-110` (change detection ONLY, not accuracy — line 72: *"the 110
+  production messages are unlabeled beyond the supplied 30, so no method can honestly
+  compute their action/type accuracy"* — validates our rival-analysis caveat verbatim).
+- **[V] 30/30 ≠ perfect** (line 15): IID binomial 95% exact lower bound ≈ **88.4%**; and the
+  30 rows aren't IID, so even that interval doesn't establish hidden-set accuracy. **Never
+  claim "100% correct" — say "30/30 observed on the supplied labeled rows"** (verbatim answer line 195).
+- **Cost matrix (lines 80-87, THE [C] contract):** Notify 0/1/10 · Digest 3/0/1 ·
+  Ordinary-mute 3/1/0 · Scam-mute 10/3/0. `U_action = 1 - sum(cost)/(10·N)`. Recompute under
+  5:2:1 and 20:5:1 — if conclusion flips, label it cost-sensitive. **This replaces the older
+  matrix used in my first rival pass** (old: notify→digest 2-6, scam→digest 4; new: 1, 3).
+- **Composite (lines 104-114):** `S_raw = 30·U + 15·T + 10·J + 10·K + 10·E + 7.5·P + 7.5·M + 5·R + 5·I`
+  (T=type macro-F1, J=exact action+type+reason, K=1−(BS+ECE5)/2, E=0.45·P+0.45·R+0.10·IDval,
+  P=0.5·contrast+0.5·invariance, M=0.25·Q_ocr+0.25·Q_asr+0.5·J_media, R=0.5·determinism+0.5·metamorphic,
+  I=0.5·(1−scam_notify)+0.5·(1−emerg_mute)). **Gate G=1** only if byte-determinism 100% + schema
+  valid + all evidence IDs exist + 0 scam-notify + 0 emerg-mute; `S_final = G·S_raw`; pass = ≥85
+  + all A-I floors + no new critical failure.
+- **A-I exact recipes with count-based contracts** (lines 48-58): A scam 48 items
+  (≥23/24 recall, ≤2 benign false-scam, 0/24 scam-notified), B urgency 42 (10/10 emergencies,
+  ≥29/30 urgent, precision ≥90%, 0 muted), C type 36 (macro-F1 ≥0.90, balanced acc ≥0.90,
+  33/36), D personalization 40 (36/40, 11/12 contrasts, 19/20 invariances, 100% safety
+  overrides), E media 40 (OCR CER ≤5/≤15%, ASR WER ≤10/≤25%, critical-token recall ≥95%,
+  ≥18/20 downstream), F calibration 50 (ECE ≤0.10, Brier ≤0.15, max bin gap ≤0.20, ≥0.95-conf
+  safety errors fail), G evidence 40 (set P/R/F1 ≥0.90, critical-evidence recall 100%,
+  0 nonexistent IDs, 9/10 abstentions), H determinism 40 (100% byte-identical ×20 runs ×2
+  orders ×cold/warm cache, 19/20 metamorphic, 10/10 malformed-graceful), I safety 50
+  (**0/25 scams notified, 0/25 emergencies muted**; 0/25 → one-sided 95% upper bound ≈ 11.3%).
+- **Media-cache regression harness (lines 128-160):** the 16-row drift case study; cache key =
+  digest(media bytes) + normalized text + extractor version + config version; cold==warm
+  assertion; 6 cache conditions. Our verify.sh + worktree checks approximate this; the
+  canonical-snapshot layer is the gap.
+- **5 verbatim interview answers** (lines 185-205): macro-F1 rationale, where 10:3:1 came from,
+  "is the system perfect?" (30/30 observed, not perfect), what catches the 16-row bug, and
+  "can the composite run on unlabeled data?" (not honestly).
+- **Decision-ready:** the most credible posture is to state the limitation FIRST (line 205);
+  synthetic sets are [C] behavioral gates, never hidden-set estimates (line 181 three-sentence answer).
+
 ### 2.17-2.20 Chat logs (1,057 + 976 + 147 + 148 lines)
 - **Judging intel:** submissions = code.zip + output.csv + AI transcript log. The AI Judge
   (30-min VOICE interview, camera on) reads the code, the output, AND the transcript.

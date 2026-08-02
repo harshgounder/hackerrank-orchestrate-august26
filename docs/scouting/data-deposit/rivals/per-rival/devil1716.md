@@ -62,12 +62,12 @@
 | msg_030 | mute | notify | forward | event | A time-sensitive event or schedule update may require attention. |
 
 …and 55 more (see raw_matrix.csv).
-## 4. Benchmark assessment (prompt-20 cost matrix)
+## 4. Benchmark assessment (prompt-20 spec cost matrix, 10:3:1)
 
-Cost-matrix action utility against our routing as reference ideal: **U_action = 0.699** (331 severity points / 110 rows; matrix from benchmark report lines 74-80)
+Cost-matrix action utility against our routing as reference ideal: **U_action = 0.723** (305 severity points / 110 rows; matrix from benchmark report lines 74-80)
 
 - **Scam-notify rate** (rival notifies a scam we mute): 58.3% (14/24) — cost 10/row
-- **Emergency-mute rate** (rival mutes an emergency we notify): 0.0% (0/16) — cost 10/row
+- **Emergency-mute rate** (rival mutes an emergency we notify): 0.0% (0/0) — cost 10/row
 - **Safety score** = 1 - mean(scam-notify, emerg-mute): **0.708**
 - ⚠️ **Notified scams** (rival notifies messages we mute as scam) — release-failure class
 

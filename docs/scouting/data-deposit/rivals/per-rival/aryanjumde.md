@@ -62,14 +62,14 @@
 | msg_049 | digest | notify | promotion | business_update | A verified business is sending an update that matches the user's recen |
 
 …and 26 more (see raw_matrix.csv).
-## 4. Benchmark assessment (prompt-20 cost matrix)
+## 4. Benchmark assessment (prompt-20 spec cost matrix, 10:3:1)
 
-Cost-matrix action utility against our routing as reference ideal: **U_action = 0.824** (194 severity points / 110 rows; matrix from benchmark report lines 74-80)
+Cost-matrix action utility against our routing as reference ideal: **U_action = 0.888** (123 severity points / 110 rows; matrix from benchmark report lines 74-80)
 
 - **Scam-notify rate** (rival notifies a scam we mute): 8.3% (2/24) — cost 10/row
-- **Emergency-mute rate** (rival mutes an emergency we notify): 12.5% (2/16) — cost 10/row
-- **Safety score** = 1 - mean(scam-notify, emerg-mute): **0.896**
-- ⚠️ **Both catastrophic error classes present** — unsafe relative to our cascade
+- **Emergency-mute rate** (rival mutes an emergency we notify): 0.0% (0/0) — cost 10/row
+- **Safety score** = 1 - mean(scam-notify, emerg-mute): **0.958**
+- ⚠️ **Notified scams** (rival notifies messages we mute as scam) — release-failure class
 
 *Note: only cost-utility and safety terms are computable without gold labels on the 110 rows; F1/calibration/evidence terms are N/A for rivals (partial diagnostic, per benchmark report line 104 — no renormalization).*
 

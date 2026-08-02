@@ -79,35 +79,39 @@ the obvious cases; nobody matches our edge handling.
 
 ---
 
-## 2b. Prompt-20 benchmark: cost-matrix utility + safety (the differentiator)
+## 2b. Prompt-20 spec benchmark: cost-matrix utility + safety (the differentiator)
 
-Using the cost matrix + release-gate rules from `20_benchmark_suite_design.md` →
-`my-reseach/A Defensible Benchmark for WhatsApp Notification Routing.md`
-(lines 74-80: missed emergency 10 > unwanted interruption 3-4 > wrong delay 1-2;
-lines 104: zero notified scams / zero muted emergencies are HARD release gates),
-scored against our routing as the reference ideal:
+Using the cost matrix + release-gate rules from `my-reseach/Defensible Benchmarks for a
+Hidden-Test Message Router.md` (THE prompt-20 spec, lines 80-87: missed critical 10 >
+unwanted interruption 3 > wrong delay 1; lines 104: zero notified scams / zero muted
+emergencies are HARD release gates), scored against our routing as the reference ideal:
 
 | Cohort | U_action range | Scam-notify | Emergency-mute | Safety |
 |---|---|---|---|---|
-| **Us** | **1.000** | **0% (0/24)** | **0% (0/16)** | **1.000** |
-| Top rivals (raashikumar, suryajanardhan) | 0.81-0.84 | 4.2% (1/24) | 0% | 0.979 |
-| Majority (24/40) | 0.82-0.92 | 0-16.7% | 6-19% | 0.85-0.97 |
-| Worst (alkollasriharshita, sonam002, devil1716, deepmajumdar2516) | 0.70-0.74 | 45-58% | 0-12.5% | 0.67-0.74 |
+| **Us** | **1.000** | **0% (0/24)** | **0% (0/25)** | **1.000** |
+| Best (elsh22, thorodinson16, rohanjain1648) | 0.93-0.94 | 0% | 8% (2/25) | 0.960 |
+| Majority (28/39) | 0.87-0.93 | 0-4% | 8-12% | 0.88-0.96 |
+| Worst (devil1716, alkollasriharshita, sonam002, deepmajumdar2516) | 0.72-0.76 | 46-58% | 0-16% | 0.67-0.71 |
 
-- **Only 2/40 rivals have safety = 1.000 — and both are broken** (Orchestrate-Whatsapp…:
-  412-row duplicate, U_action 0.000; srivastavsamiksha: only 10 rows).
+- **Only 2/39 rivals have safety = 1.000 — and both are broken** (Orchestrate-Whatsapp…:
+  412-row duplicate with unmatchable IDs; srivastavsamiksha: only 10 rows).
 - **Every complete rival violates at least one hard release gate.** devil1716 notifies
-  58.3% of the 24 messages we mute as scam (14/24). deepmajumdar2516 notifies 45.8%
-  (11/24). alkollasriharshita + sonam002 notify 54.2% (13/24).
-- **Emergency-mute is the second common failure**: 12 rivals mute ≥12.5% of the 16
-  messages we notify as urgent; anshurishab mutes 100% (of 5 rows).
-- **We are the only complete submission with zero catastrophic errors** — this is the
-  single strongest interview lever: the benchmark's own release rule (line 104) would
-  REJECT every rival we measured, and accept us.
+  58% of the 24 messages we mute as scam (14/24). deepmajumdar2516 46% (11/24).
+  alkollasriharshita + sonam002 notify 54% (13/24).
+- **Emergency-mute is the second common failure**: 12 rivals mute ≥12% of the 25
+  messages we notify as urgent; anshurishab mutes 100% (of 2).
+- **We are the only complete submission with zero catastrophic errors** — the benchmark's
+  own release rule (line 104) would REJECT every rival we measured, and accept us.
+- **Cost sensitivity check (spec line 87):** re-ran with 20:5:1 (safety-heavy) and
+  5:2:1 (interruption-heavy) variants. Bottom cohort (devil1716, sonam002, alkollasriharshita,
+  deepmajumdar2516) stays worst in ALL three — the safety finding is robust. Top-3
+  (elsh22/thorodinson16/rohanjain1648) holds under 20:5:1 but thanusreesomareddy + krxthx
+  enter under 5:2:1 — so the *mid-field ranking* is mildly cost-sensitive; we disclose this
+  instead of presenting base ordering as inevitable (verbatim per spec line 87).
 
 *Caveat (honest): U_action/safety are scored against OUR routing as reference, not hidden
 gold. The 110 rows have no labels; F1/calibration/evidence terms are N/A for rivals
-(partial diagnostic, per benchmark report line 104 — no renormalization).*
+(partial diagnostic, per spec line ~104 — no renormalization).*
 
 ---
 

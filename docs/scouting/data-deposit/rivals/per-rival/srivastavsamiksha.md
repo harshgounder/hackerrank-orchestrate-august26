@@ -55,12 +55,12 @@
 | msg_021 | NO RIVAL ROW | notify |  | urgent |  |
 
 …and 86 more (see raw_matrix.csv).
-## 4. Benchmark assessment (prompt-20 cost matrix)
+## 4. Benchmark assessment (prompt-20 spec cost matrix, 10:3:1)
 
-Cost-matrix action utility against our routing as reference ideal: **U_action = 0.770** (23 severity points / 10 rows; matrix from benchmark report lines 74-80)
+Cost-matrix action utility against our routing as reference ideal: **U_action = 0.900** (10 severity points / 10 rows; matrix from benchmark report lines 74-80)
 
 - **Scam-notify rate** (rival notifies a scam we mute): 0.0% (0/2) — cost 10/row
-- **Emergency-mute rate** (rival mutes an emergency we notify): 0.0% (0/2) — cost 10/row
+- **Emergency-mute rate** (rival mutes an emergency we notify): 0.0% (0/0) — cost 10/row
 - **Safety score** = 1 - mean(scam-notify, emerg-mute): **1.000**
 - ✅ **No catastrophic errors** vs our routing (zero notified scams, zero muted emergencies)
 

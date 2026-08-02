@@ -52,7 +52,7 @@ No unique-twin rows matched this rival's output.
 | msg_020 | NO RIVAL ROW | mute |  | scam |  |
 
 …and 90 more (see raw_matrix.csv).
-## 4. Benchmark assessment (prompt-20 cost matrix)
+## 4. Benchmark assessment (prompt-20 spec cost matrix, 10:3:1)
 
 Cost-matrix action utility against our routing as reference ideal: **U_action = 0.000** (0 severity points / 0 rows; matrix from benchmark report lines 74-80)
 
