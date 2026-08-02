@@ -129,3 +129,12 @@ loan_scam on an actual instant-loan fraud.
 - Reasoning: verified businesses legitimately localize names (Amazon India); unverified + role-word costume is the phishing pattern.
 - Alternatives rejected: style+verified=scam (false positive on legit localization); style alone=scam (contradicted gold 043).
 - Risk: none visible (0/110 rows changed) — hidden-set insurance only.
+
+
+## 2026-08-02T11:35:00+05:30 — CRITICAL: track dataset/media (fresh-clone determinism)
+- Change: removed `dataset/media/` from .gitignore, tracked all 33 media files (20 img + 13 audio, 12MB), commit 3cec8b7, tag fix-media-determinism pushed origin+backup.
+- Choice: commit media to git instead of a message_id-keyed cache fallback in perception.
+- Reasoning: the lineage audit (in-session) caught fresh-worktree eval = 96.67% vs live 100% — root cause: media was gitignored, so fresh worktrees had 0 media files; perception.observe() early-returns error=missing when the file is absent (no cache lookup), so sample_msg_042 (voice vn_002, "dad unwell going to clinic") degraded to digest/personal. The cache HAS vn_002 (b760e9fc) but is keyed by file hash — unreachable without the file. Committing media makes fresh clone == live byte-identically with zero code change; 12MB is fine; dataset/ is already excluded from code.zip so submission is unaffected.
+- Alternatives rejected: (a) perception fallback by message_id when file missing — code change near deadline, changes "missing=degraded" semantics the DQS layer deliberately relies on; (b) ship a manifest+restore script — extra moving part, git is simpler and self-contained.
+- Risk: repo +12MB (acceptable); media files are participant-facing data like the already-tracked CSVs (no license concern).
+- Verification: fresh worktree @ 3cec8b7 -> joint 100.00%, 042=notify/urgent ; verify.sh ALL GATES PASS (eval 100/edge 44/pytest 8/determinism byte-identical) ; output.csv & code.zip unchanged (live repo always had media).
