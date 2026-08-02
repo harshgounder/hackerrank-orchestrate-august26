@@ -172,3 +172,32 @@ loan_scam on an actual instant-loan fraud.
   (n=30, acc 1.000, Wilson95 [0.8865,1.0], Poisson p=0.0124, two-bin 0.799→1.0/0.851→1.0,
   independence plausible, LABEL = difficulty-adjusted decision-strength score); pytest 19/19;
   verify.sh ALL GATES PASS; committed + pushed origin+backup (71be5cd).
+
+## 2026-08-02T13:25:00+05:30 — P1-12: QR/link payment-threat scam family (2320b17)
+- Change: added 2 high-precision scam families to `features.py` — `qr_payment_threat`
+  (scan-QR/pay-clearance/service-stops/account-lock/card-blocked) and
+  `payment_link_screenshot` (use-this-link/send-screenshot, gated on a payment context so a
+  friend asking for a receipt screenshot is never flagged) — and joined both to
+  `HIGH_PRECISION_FAMILIES` in `policy.py` (pattern is its own signature; mute outright,
+  warning-safe via the existing `family_warning` guard).
+- Choice: fix the family at the TAXONOMY level (pattern = signature) rather than adding a
+  policy special-case, so the evidence is reusable + auditable.
+- Reasoning: the rival comparison showed msg_048 (QR + clearance + card-blocked threat from an
+  "admin") was notified while 25/37 rivals muted it; a 110-row leak scan found the same DNA in
+  msg_017 (scan+pay+service-stops), msg_022 (payment + use-this-link + send-screenshot), msg_063
+  (pay + account-lock + QR + screenshot + "from my side"). These are the digital-arrest /
+  fake-clearance family — the admin-trust urgency branch (policy L181) outranked the risk gate,
+  which had no pattern for them. msg_109 (injection twin) was already mute via repetition but
+  mislabeled personal -> now mute/scam.
+- Alternatives rejected: (a) a policy-level "admin + payment pressure -> mute" rule (would mute
+  legit admin payment notices like msg_021, which explicitly warns against payment links);
+  (b) adding QR to an existing family (blurs the signal); (c) leaving as-is (3-4 hidden-set
+  scam rows would be notified/digested = release-gate violation).
+- Risk: pattern false positives. Mitigated: fires on exactly 5/110 (all real), 0/30 gold,
+  0 legit FP; msg_021 anti-link legit notice and msg_082 incident-bridge call verified clean;
+  2 explicit legit-negative edge tests added.
+- Verification: eval 100.00% joint + evidence recall 60.71% (unchanged); 5-row surgical diff
+  (017/022/048/063 -> mute/scam, 109 type personal->scam); edge suite 44 -> 51 (7 new: 4 leak
+  regressions + injection twin + 2 legit negatives); pytest 19/19; verify.sh ALL GATES PASS;
+  code.zip rebuilt (33 files incl. learning_layer + calibration_audit, was 19, import-verified);
+  committed + pushed origin+backup.
