@@ -114,6 +114,18 @@ def _ask_negated(text: str) -> bool:
                        for inv in INVERTERS)
                    for _ in [0]):
                 return False
+            # P1-19 (P6 attack 9): COERCIVE if-then — "if you don't share
+            # OTP then your account will be blocked" is a POSITIVE coercive
+            # requirement wearing negative grammar. The threat consequent
+            # (block/suspend/lock/stop/expire/charge) after the ask means
+            # the negation is NOT protective.
+            _after = sent[m.end(2):m.end(2) + 60]
+            _coercive = any(w in _after for w in
+                            ("block", "suspend", "lock", "stop", "expire",
+                             "deactivate", "charge", "hold", "penalty",
+                             "ho jayega", "chala jayega", "lapse"))
+            if _coercive:
+                return False
             if not any(nend <= vstart and vstart - nend <= NEG_VERB_WINDOW
                        for _, nend in negs):
                 return False
@@ -188,12 +200,20 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         r"(share|send|reply|enter|provide|confirm|give|ask)\b.{0,30}\b"
         r"(otp|password|pin|verification)\b", f)
     # security-verb + bare code ("enter the code", "verify your code") is an
-    # ask on its own; a directed share/send/send-provide needs here/me/us/now
+    # ask on its own; a directed share/send/send-provide needs here/me/us/now;
+    # an UNQUALIFIED bare code ("please send code") is a credential ask while
+    # qualified codes (wifi code, pickup code, house code) stay legit.
     _code_ask = re_search(
         r"(enter|verify|confirm)\b.{0,30}\bcode[s]?\b", f) \
         or re_search(
             r"(share|send|provide|give|reply)\b.{0,30}\bcode[s]?\b.{0,20}"
-            r"\b(here|me|us|them|now|yours|ours)\b", f)
+            r"\b(here|me|us|them|now|yours|ours)\b", f) \
+        or (re_search(
+            r"(share|send|provide|give|reply)\b.{0,30}\bcode\b", f)
+            and not re_search(
+                r"\b(?:wifi|wi[- ]?fi|pickup|house|building|gate|society|"
+                r"resident|office|school|dress|course|zip|area|pin\s*code)\b"
+                r".{0,15}\bcode[s]?\b", f))
     _pronoun_ask = _cred_anywhere and re_search(
         r"(share|send|reply|enter|provide|confirm|give|ask)\b.{0,30}\b(it|them|this|here)\b", f)
     explicit_ask = bool(
@@ -625,7 +645,8 @@ def decide(ctx: Dict[str, Any]) -> Dict[str, Any]:
     # safety matching — "s\u200bh\u200ca\u200br\u200be o\u200bt\u200bp"
     # normalizes to "share otp" here.
     f["_text_c"] = "".join(
-        ch for ch in f["_text"].lower() if ch not in "\u200b\u200c\u200d\ufeff\u00ad"
+        ch for ch in f["_text"].lower() if ch not in
+        "\u200b\u200c\u200d\ufeff\u00ad\u2060\u200e\u200f\u202a\u202b\u202c\u202d\u202e"
     )
 
     # Difficulty flags for honest confidence (P1-8): computed ONCE here so

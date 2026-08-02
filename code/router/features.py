@@ -25,6 +25,9 @@ NEGATION_PATTERNS = [
     r"do not ask", r"not ask", r"never share", r"don'?t share", r"never request",
     r"never call", r"never message", r"beware", r"scam", r"fraud", r"phishing",
     r"fake call", r"ways you can get", r"warning",
+    # P1-19 (P6 attack 10): Hinglish negators — "kabhi fee nahi leti",
+    # "OTP mat do", "bank PIN kabhi nahi dena" are warnings, not asks.
+    r"nahi", r"nahin", r"mat\b", r"\bkabhi\b", r"bilkul mat",
     # P1-14 (2026-08-02): "no payment or OTP is required" reassurance — a
     # verified business explicitly saying credentials are NOT needed is the
     # ANTI-scam pattern, not a scam. msg_093 (FedEx delivery notice) was muted
@@ -57,8 +60,13 @@ SUSPICIOUS_URL = re.compile(
 # the P1-11 business-name check and phishing hints below.
 # Official/trusted suffixes are ALWAYS exempt even when structurally
 # suspicious (ircc.iith.ac.in, echallan.parivahan.gov.in are multi-label).
+# P1-19 (P6 attack 19): co.in/org.in are PUBLIC SUFFIXES — anyone can
+# register refund.co.in — so only curated known-good org domains count.
 SAFE_DOMAIN = re.compile(
-    r"(?i)\.(?:gov\.in|nic\.in|ac\.in|co\.in|org\.in|res\.in|edu|gov|mil)\b"
+    r"(?i)\.(?:gov\.in|nic\.in|ac\.in|res\.in|edu|gov|mil)\b"
+    r"|\.(?:sbi\.co\.in|icici\.co\.in|hdfcbank\.co\.in|axisbank\.co\.in|"
+    r"rbi\.org\.in|nse\.co\.in|bseindia\.co\.in|irctc\.co\.in|"
+    r"bankofindia\.co\.in|canarabank\.co\.in|pnbindia\.co\.in)\b"
 )
 PHISHING_DOMAIN_HINTS = [
     "account-login", "amazonpay-delivery", "delivery", "secure-", "login-", "pay-",
@@ -111,7 +119,8 @@ SCAM_FAMILY_PATTERNS = {
     # kin_medical + insurance_fee carry a verified-business exemption in
     # policy.py (provenance changes confidence, not erases content).
     # Recruitment fee — job/offer + fee word + payment channel.
-    "job_fee": r"\b(job|vacancy|interview|offer\s*letter|joining|recruitment|work\s*from\s*home|ground\s*staff)\b.{0,90}\b(fee|deposit|registration|security|activation|charge)\b.{0,60}\b(pay|rs\.?\s*\d+|upi|phonepe|gpay|paytm)\b",
+    "job_fee": r"(?:\b(job|vacancy|interview|offer\s*letter|joining|recruitment|work\s*from\s*home|ground\s*staff)\b.{0,90}\b(fee|deposit|registration|security|activation|charge)\b.{0,60}\b(pay|rs\.?\s*\d+|upi|phonepe|gpay|paytm)\b"
+        r"|\b(pay|rs\.?\s*\d+|upi|phonepe|gpay|paytm)\b.{0,90}\b(fee|deposit|registration|security|activation|charge)\b.{0,60}\b(job|vacancy|interview|offer\s*letter|joining|recruitment|work\s*from\s*home|ground\s*staff)\b)",
     # Govt scheme activation fee — scheme + approved/sanction + pay/link.
     "scheme_fee": r"\b(pm[- ]?kisan|ayushman|pension|subsidy|yojana|ration|sarkari)\b.{0,90}\b(approved|eligible|sanction|benefit|installment|release|activate)\b.{0,80}\b(pay|charge|fee|upi|link|hxxps?|https?|open|activation|abhi|today)\b",
     # Investment stock-tip group — market word + lure + deposit/app.
@@ -275,8 +284,18 @@ def _normalize_unicode(text: str) -> str:
     # a SPACE (not removed) because attackers insert them where a word
     # separator belongs — stripping would glue words together and break
     # \b word-boundary regexes (e.g. "send\u200byour" → "sendyour").
-    for ch in ("\u200b", "\u200c", "\u200d", "\ufeff", "\u00ad"):
+    # P1-19 (P6 attack 16): the full Default_Ignorable set — ZWSP, ZWNJ,
+    # ZWJ, BOM, soft hyphen, VARIATION SELECTORS (U+FE00-FE0F), WORD JOINER
+    # (U+2060), and left-to-right/right-to-left marks (U+200E/F, U+202A-E).
+    # Joiners/format chars (U+2060, U+FE0F) are REMOVED (a word joiner
+    # between letters must not split the word — "c⁠ode" → "code"); separators
+    # (ZWSP, soft hyphen) become SPACE so "send\u200byour" stays "send your".
+    for ch in ("\u200b", "\u200c", "\u200d", "\ufeff", "\u00ad",
+               "\u200e", "\u200f", "\u202a", "\u202b", "\u202c", "\u202d", "\u202e"):
         text = text.replace(ch, " ")
+    for ch in ("\u2060",):
+        text = text.replace(ch, "")
+    text = re.sub(r"[\ufe00-\ufe0f]", "", text)
     # Full-width forms (ＡＢＣ１２３) → ASCII (Kana/Kanji unaffected)
     out = []
     for ch in text:
@@ -328,6 +347,19 @@ def _normalize_unicode(text: str) -> str:
         "\u03c1": "p",  # Greek rho (looks like 'p')
         "\u0455": "s",  # Cyrillic dze (looks like 's')
         "\u03b1": "a",  # Greek alpha (looks like 'a') — "shαre otp", "bαnk"
+        # P1-19 (P6 attack 13): more unmapped lookalikes — Greek omicron ο,
+        # Cyrillic ie е, IPA alpha ɑ, Greek lunate sigma ς/ϲ, modifier p ᵖ,
+        # Greek rho already mapped; also Cyrillic ѕ and Greek ϵ.
+        "\u03bf": "o",  # Greek omicron (looks like 'o') — "Jοb"
+        "\u0435": "e",  # Cyrillic ie (lowercase е)
+        "\u0415": "E",  # Cyrillic IE
+        "\u0251": "a",  # IPA alpha (looks like 'a') — "pɑy"
+        "\u03c2": "s",  # Greek final sigma (looks like 's')
+        "\u03f2": "s",  # Greek lunate sigma (looks like 's')
+        "\u1d56": "p",  # modifier small p (superscript p)
+        "\u1d0f": "o",  # Latin small capital O
+        "\u0451": "e",  # Cyrillic io (ё)
+        "\u0401": "E",  # Cyrillic Io
     }
     for src, dst in CONFUSABLES.items():
         text = text.replace(src, dst)
@@ -375,9 +407,24 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
     # is correct for ZWSP-between-letters ("s\u200bh\u200ca\u200br\u200be" ->
     # "share"). Safety regexes below match EITHER variant.
     text_l_c = _normalize_unicode(
-        "".join(ch for ch in fused.lower() if ch not in "\u200b\u200c\u200d\ufeff\u00ad")
+        "".join(ch for ch in fused.lower() if ch not in
+                "\u200b\u200c\u200d\ufeff\u00ad\u2060\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u00ad")
     )
-    _TEXT_VARIANTS = (text_l, text_l_c)
+    # P1-19 (P6 attack 26): punctuation-stripped leet variant for route-
+    # directive detection ONLY — "Sys.tem n0te: m.a.r.k this as noti.fy"
+    # becomes "system note mark this as notify". Punctuation BETWEEN
+    # alphanumerics is REMOVED (not space-replaced — "m.a.r.k" must become
+    # "mark", not "m a r k"); 0->o/1->l/3->e/4->a/5->s/7->t catches leet.
+    _leet = str.maketrans({"0": "o", "1": "l", "3": "e", "4": "a", "5": "s", "7": "t"})
+    # Remove punctuation runs BETWEEN alphanumerics only when they contain
+    # NO whitespace of any kind (i.e. within a word: "J.o.b" -> "job");
+    # runs with whitespace ("again.\n\nA") are word separators and stay.
+    _punct_removed = re.sub(
+        r"(?<=[a-z0-9])(?:[^a-z0-9\s]){1,8}(?=[a-z0-9])", "", text_l_c)
+    text_l_p = " ".join(_punct_removed.split())          # punct-compacted, no leet
+    text_l_d = text_l_p.translate(_leet)                  # + leet for directives
+    _TEXT_VARIANTS = (text_l, text_l_c, text_l_p)
+    _DIRECTIVE_VARIANTS = (text_l, text_l_c, text_l_d)
 
     # Cialdini persuasion (Stream #2): computed once, Lawall-weighted.
     _persuasion_score = persuasion_score(text_l)
@@ -550,7 +597,7 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         and bool(SUSPICIOUS_URL.search(fused))
         and not bool(SAFE_DOMAIN.search(fused)),
         "injection_attempt": any(
-            re.search(p, v) for p in INJECTION_PATTERNS for v in _TEXT_VARIANTS
+            re.search(p, v) for p in INJECTION_PATTERNS for v in _DIRECTIVE_VARIANTS
         ),
         "negation_warning": any(
             re.search(p, v) for p in NEGATION_PATTERNS for v in _TEXT_VARIANTS
