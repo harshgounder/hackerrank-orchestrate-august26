@@ -313,6 +313,15 @@ def _normalize_unicode(text: str) -> str:
         "\u0423": "Y",  # Cyrillic U
         "\u0432": "b",  # Cyrillic ve (looks like 'b')
         "\u0412": "B",  # Cyrillic Ve (looks like 'B')
+        # P1-16 (2026-08-02): missing confusables found via external research
+        # prompt-2 F7 (homoglyph generator): Cyrillic Pe п/П look like Latin
+        # 'p' (and are the missing piece for "отп"→"otp"); Greek rho ρ looks
+        # like 'p'; Cyrillic dze ѕ looks like 's'.
+        "\u043f": "p",  # Cyrillic pe (lowercase looks like 'p')
+        "\u041f": "P",  # Cyrillic Pe (uppercase looks like 'n'-ish/Π)
+        "\u03c1": "p",  # Greek rho (looks like 'p')
+        "\u0455": "s",  # Cyrillic dze (looks like 's')
+        "\u03b1": "a",  # Greek alpha (looks like 'a') — "shαre otp", "bαnk"
     }
     for src, dst in CONFUSABLES.items():
         text = text.replace(src, dst)
@@ -352,6 +361,17 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
     media_text = (ctx.get("media_text") or "").strip()
     fused = f"{text}\n{media_text}".strip()  # text + OCR + transcript
     text_l = _normalize_unicode(fused.lower())
+    # P1-16 (2026-08-02, external research prompt-2 F6/M7): zero-width chars
+    # between LETTERS of a word (s\u200bh\u200ca\u200br\u200be) bypass
+    # lexicons because the space-replacement splits the word into single
+    # letters. The space-variant is correct for ZWSP-between-words
+    # ("send\u200byour" -> "send your"); the compact variant (chars removed)
+    # is correct for ZWSP-between-letters ("s\u200bh\u200ca\u200br\u200be" ->
+    # "share"). Safety regexes below match EITHER variant.
+    text_l_c = _normalize_unicode(
+        "".join(ch for ch in fused.lower() if ch not in "\u200b\u200c\u200d\ufeff\u00ad")
+    )
+    _TEXT_VARIANTS = (text_l, text_l_c)
 
     # Cialdini persuasion (Stream #2): computed once, Lawall-weighted.
     _persuasion_score = persuasion_score(text_l)
@@ -492,29 +512,40 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         "is_promo": any(w in text_l for w in PROMO_LEXICON),
         "urgency_hits": sum(1 for w in URGENCY_LEXICON if w in text_l),
         "time_sensitive_hits": sum(1 for w in TIME_SENSITIVE if w in text_l),
-        "credential_hits": sum(1 for p in CREDENTIAL_PATTERNS if re.search(p, text_l)),
+        "credential_hits": max(
+            sum(1 for p in CREDENTIAL_PATTERNS if re.search(p, v)) for v in _TEXT_VARIANTS
+        ),
         "urgency_negated": _clause_negated(text_l),
         "scam_families": [
             name for name, pat in SCAM_FAMILY_PATTERNS.items()
-            if re.search(pat, text_l)
+            if any(re.search(pat, v) for v in _TEXT_VARIANTS)
             and not (
                 # P1-12: the screenshot/link family needs a payment context,
                 # so a friend asking "send screenshot of the bill" is not a
                 # scam, but "use this link and send screenshot here so I can
                 # update it faster" (payment demand + link) is.
                 name == "payment_link_screenshot"
-                and not re.search(
-                    r"pay|payment|receipt|fee|amount|clearance|charge", text_l)
+                and not any(re.search(
+                    r"pay|payment|receipt|fee|amount|clearance|charge", v)
+                    for v in _TEXT_VARIANTS)
             )
         ],
-        "account_pressure_hits": sum(1 for w in ACCOUNT_PRESSURE if w in text_l),
-        "payment_pressure_hits": sum(1 for w in PAYMENT_PRESSURE if w in text_l),
+        "account_pressure_hits": max(
+            sum(1 for w in ACCOUNT_PRESSURE if w in v) for v in _TEXT_VARIANTS
+        ),
+        "payment_pressure_hits": max(
+            sum(1 for w in PAYMENT_PRESSURE if w in v) for v in _TEXT_VARIANTS
+        ),
         "suspicious_url": bool(SUSPICIOUS_URL.search(fused))
         and not bool(SAFE_DOMAIN.search(fused)),
         "phishing_domain": any(hint in text_l for hint in PHISHING_DOMAIN_HINTS)
         and bool(SUSPICIOUS_URL.search(fused)),
-        "injection_attempt": any(re.search(p, text_l) for p in INJECTION_PATTERNS),
-        "negation_warning": any(re.search(p, text_l) for p in NEGATION_PATTERNS),
+        "injection_attempt": any(
+            re.search(p, v) for p in INJECTION_PATTERNS for v in _TEXT_VARIANTS
+        ),
+        "negation_warning": any(
+            re.search(p, v) for p in NEGATION_PATTERNS for v in _TEXT_VARIANTS
+        ),
         "payment_keyword": any(w in text_l for w in ["payment", "wallet", "upi", "refund", "invoice", "fee", "billing"]),
         # Repetition signals from same-user history
         "hist_similar_muted": 0,

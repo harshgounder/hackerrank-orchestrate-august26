@@ -48,6 +48,15 @@ MUTATIONS = [
      "scored[:max_ids + 10]",
      "evidence padding bug (too many IDs)",
      "test_prop_evidence_max_count"),
+    # P1-16 (2026-08-02, external research prompt-3 M1): swap risk_gate and
+    # urgency_gate in the cascade — urgent-looking scams must NOT notify.
+    # Killing test: edge_m1_risk_precedes_urgency (URGENT: child in hospital,
+    # share OTP 482911 now -> mute/scam, not notify/urgent).
+    ("code/router/policy.py",
+     "    # 1. Safety first — always\n    risk = _score_risk(f)\n    if risk is not None:\n        return _finalize(ctx, f, risk)\n\n    # 2. Urgency\n    urgent = _score_urgency(f)\n    if urgent is not None:\n        return _finalize(ctx, f, urgent)",
+     "    # 1. Urgency FIRST (mutant: swapped order)\n    urgent = _score_urgency(f)\n    if urgent is not None:\n        return _finalize(ctx, f, urgent)\n\n    # 2. Safety\n    risk = _score_risk(f)\n    if risk is not None:\n        return _finalize(ctx, f, risk)",
+     "risk/urgency gate swapped (urgent scam notifies)",
+     "edge_m1_risk_precedes_urgency"),
 ]
 
 

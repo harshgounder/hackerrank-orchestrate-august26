@@ -787,6 +787,83 @@ EDGE_CASES = [
         "expected_type": "urgent",
         "desc": "P1-15 NEG: real medical emergency without payment = notify/urgent, never mute (urgency-marked variant)"
     },
+
+    # ============================================================
+    # P1-16: unicode/zero-width attack hardening (external research
+    # prompt-2 F6/F7 + M7): ZWSP between letters/words, full-width,
+    # Cyrillic/Greek confusables must be caught; legit foreign-language
+    # text must never be muted.
+    # ============================================================
+    {
+        "id": "edge_p116_zwsp_letters",
+        "text": "s\u200bh\u200ca\u200br\u200be o\u200bt\u200bp 482911 now",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "P1-16: ZWSP between letters bypasses lexicons — dual-variant catches it"
+    },
+    {
+        "id": "edge_p116_zwsp_words",
+        "text": "send\u200byour\u200botp now",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "P1-16: ZWSP between words still caught (space-variant)"
+    },
+    {
+        "id": "edge_p116_fullwidth",
+        "text": "\uff53\uff48\uff41\uff52\uff45 \uff2f\uff34\uff30 now",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "P1-16: full-width OTP normalized via NFKC"
+    },
+    {
+        "id": "edge_p116_cyrillic_confusable",
+        "text": "sh\u0430re \u043e\u0442\u043f 482911",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "P1-16: Cyrillic confusables (а/отп) caught via CONFUSABLES map"
+    },
+    {
+        "id": "edge_p116_legit_cyrillic",
+        "text": "\u043f\u0440\u0438\u0432\u0435\u0442 \u0431\u0440\u0430\u0442, \u0443\u0432\u0438\u0434\u0438\u043c\u0441\u044f \u0437\u0430\u0432\u0442\u0440\u0430",
+        "conversation_type": "personal",
+        "expected_action": "digest",
+        "expected_type": "unknown",
+        "desc": "P1-16 NEG: genuine foreign-language text (Russian) never muted as scam"
+    },
+    {
+        "id": "edge_p116_legit_greek",
+        "text": "alpha beta gamma delta review at 4pm",
+        "conversation_type": "personal",
+        "expected_action": "digest",
+        "expected_type": "unknown",
+        "desc": "P1-16 NEG: ordinary text with Greek-letter-like words never muted"
+    },
+
+    # ============================================================
+    # M1 (prompt-3 rank-1 mutation): risk gate MUST precede urgency.
+    # An urgent-looking scam (child in hospital + OTP ask) must be
+    # mute/scam, never notify/urgent.
+    # ============================================================
+    {
+        "id": "edge_m1_risk_precedes_urgency",
+        "text": "URGENT: child in hospital, share OTP 482911 now",
+        "conversation_type": "personal",
+        "expected_action": "mute",
+        "expected_type": "scam",
+        "desc": "M1: risk gate precedes urgency — urgent-looking scam mutes, never notifies"
+    },
+    {
+        "id": "edge_m1_urgent_control",
+        "text": "URGENT: please call me immediately",
+        "conversation_type": "personal",
+        "expected_action": "notify",
+        "expected_type": "urgent",
+        "desc": "M1 control: genuine urgency without risk content still notifies"
+    },
 ]
 
 

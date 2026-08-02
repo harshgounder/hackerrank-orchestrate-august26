@@ -177,7 +177,12 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
 
 def re_search(pattern: str, f: Dict[str, Any]) -> bool:
     import re
-    return bool(re.search(pattern, f.get("_text", "").lower()))
+    if re.search(pattern, f.get("_text", "").lower()):
+        return True
+    # P1-16: dual-variant — also match the compact text (zero-width chars
+    # removed) so "s\u200bh\u200ca\u200br\u200be o\u200bt\u200bp" catches.
+    c = f.get("_text_c", "")
+    return bool(c) and bool(re.search(pattern, c))
 
 
 def _score_urgency(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
@@ -470,6 +475,12 @@ def decide(ctx: Dict[str, Any]) -> Dict[str, Any]:
     media_text = ctx.get("media_text") or ""
     if media_text:
         f["_text"] = f["_text"] + "\n" + media_text
+    # P1-16: compact variant (zero-width chars removed) for dual-variant
+    # safety matching — "s\u200bh\u200ca\u200br\u200be o\u200bt\u200bp"
+    # normalizes to "share otp" here.
+    f["_text_c"] = "".join(
+        ch for ch in f["_text"].lower() if ch not in "\u200b\u200c\u200d\ufeff\u00ad"
+    )
 
     # Difficulty flags for honest confidence (P1-8): computed ONCE here so
     # _finalize can adjust confidence without re-deriving anything.
