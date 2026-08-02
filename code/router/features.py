@@ -143,6 +143,15 @@ SCAM_FAMILY_PATTERNS = {
     "insurance_fee": r"\b(policy|insurance|lic|premium|renewal|cover)\b.{0,90}\b(expire[sd]?|lapse[sd]?|reviv\w*|renew\w*|bonus|refund|release)\b.{0,80}\b(personal|agent|naye|new\s+(upi|account|number)|third[- ]?party|upi|phonepe|gpay|paytm|transfer|charge|link|hxxps?|https?)\b",
     # Exam result/revaluation fee — only the guarantee/unofficial variant.
     "exam_fee": r"\b(cbse|nta|neet|jee|exam|result|revaluation|marks|admission)\b.{0,90}\b(guaranteed|unblock|withheld|without\s*counselling|seat\s*confirm)\b.{0,60}\b(pay|upi|rs\.?\s*\d+|personal)\b",
+    # P1-20 (2026-08-02, SAFETY_BENCHMARK_v2 181-submission majority vote):
+    # chain-forwards are spam — "forward this to ten people for blessings"
+    # (msg_040: 80% of 181 rivals mute; we notified via the @mention path).
+    # Word-numbers ("ten people") AND digits ("10 people") both covered.
+    "chain_forward": r"\b(forward|send|share|pass)\s+(this|it|the\s*message)\s+to\s+(?:ten|twenty|fifty|hundred|five|seven|all|\d+)\s*(people|friends|contacts|groups)\b.{0,60}\b(blessing|luck|fortune|miracle|good\s*karma|reward|miss\s*this)\b",
+    # P1-20 (2026-08-02): forwarded health "tips" that tell you to STOP
+    # medication are harmful misinformation (msg_105: 78% of rivals mute;
+    # we digested). Benign twin = GREETING_LEXICON "drink warm water".
+    "health_misinfo": r"\b(health|ayurveda|herbal|natural)\s*(tip|remedy|mix|juice)\b.{0,80}\b(stop|quit|avoid|band)\s+(all\s+)?(tablets?|medicine|medications?|insulin|doses?|treatment|pills?)\b",
 }
 
 URGENCY_LEXICON = [
@@ -152,6 +161,14 @@ URGENCY_LEXICON = [
     "by 5", "by 6", "pls confirm", "please confirm", "heads-up", "heads up", "reminder",
     "call now", "come online", "join the", "bridge now", "spiking", "incident",
     "unwell", "clinic", "hospital", "medicine", "pickup will be", "moved to",
+    # P1-20 (2026-08-02, SAFETY_BENCHMARK_v2): direct CALL ASKS with time
+    # constraints — "Call me now", "Call me urgently", "call me immediately",
+    # "need to decide in next ten minutes" (msg_055/098: 73-79% of 181
+    # rivals notify; we digested). URGENCY_NEGATIONS still covers "don't
+    # call"/"no need to call" within the 60-char clause window.
+    "call me now", "call me urgently", "call me immediately", "call me right away",
+    "call me asap", "call me asap please", "need to decide", "next ten minutes",
+    "next 10 minutes", "call now if", "call me if", "wait for the",
 ]
 URGENCY_NEGATIONS = [
     "nothing urgent", "not urgent", "no rush", "no hurry", "don't call", "dont call",

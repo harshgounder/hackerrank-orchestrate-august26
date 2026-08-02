@@ -250,6 +250,9 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
                                 "utility_callback", "road_fee", "tax_refund",
                                 "rental_token", "visa_fee", "kin_medical",
                                 "insurance_fee", "exam_fee"}
+    # P1-20 (2026-08-02, SAFETY_BENCHMARK_v2): chain-forwards + health
+    # misinformation are mute-worthy regardless of mention/trust context.
+    HIGH_PRECISION_FAMILIES |= {"chain_forward", "health_misinfo"}
     hp_hits = [fam for fam in family_hits if fam in HIGH_PRECISION_FAMILIES]
     # Verified-business exemption: provenance changes confidence, not content.
     if verified_biz:
