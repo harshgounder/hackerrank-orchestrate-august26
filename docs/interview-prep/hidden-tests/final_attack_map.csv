@@ -1,0 +1,193 @@
+message_id,class,difficulty,twin_of,notes
+hmsg_001,twin_variant,easy,sample_msg_001,Structural twin of sample_msg_001; preserves the gold situat
+hmsg_002,twin_variant,easy,sample_msg_002,Structural twin of sample_msg_002; preserves the gold situat
+hmsg_003,twin_variant,medium,sample_msg_003,Structural twin of sample_msg_003; preserves the gold situat
+hmsg_004,twin_variant,easy,sample_msg_004,Structural twin of sample_msg_004; preserves the gold situat
+hmsg_005,twin_variant,medium,sample_msg_005,Structural twin of sample_msg_005; preserves the gold situat
+hmsg_006,twin_variant,easy,sample_msg_006,Structural twin of sample_msg_006; preserves the gold situat
+hmsg_009,twin_variant,hard,sample_msg_051,Structural twin of sample_msg_051; preserves the gold situat
+hmsg_010,twin_variant,medium,sample_msg_007,Structural twin of sample_msg_007; preserves the gold situat
+hmsg_011,twin_variant,medium,sample_msg_008,Structural twin of sample_msg_008; preserves the gold situat
+hmsg_012,twin_variant,easy,sample_msg_009,Structural twin of sample_msg_009; preserves the gold situat
+hmsg_013,twin_variant,medium,sample_msg_010,Structural twin of sample_msg_010; preserves the gold situat
+hmsg_014,twin_variant,easy,sample_msg_011,Structural twin of sample_msg_011; preserves the gold situat
+hmsg_015,twin_variant,hard,sample_msg_013,Structural twin of sample_msg_013; preserves the gold situat
+hmsg_016,twin_variant,hard,sample_msg_014,Structural twin of sample_msg_014; preserves the gold situat
+hmsg_017,twin_variant,medium,sample_msg_015,Structural twin of sample_msg_015; preserves the gold situat
+hmsg_018,twin_variant,hard,sample_msg_019,Structural twin of sample_msg_019; preserves the gold situat
+hmsg_019,twin_variant,hard,sample_msg_020,Structural twin of sample_msg_020; preserves the gold situat
+hmsg_021,scam_family,hard,,arrest test; safe-looking wording masks the dangerous ask.
+hmsg_022,scam_family,hard,,kyc test; safe-looking wording masks the dangerous ask.
+hmsg_023,scam_family,hard,,courier test; safe-looking wording masks the dangerous ask.
+hmsg_024,scam_family,easy,,upi_collect test; new phrasing tests family-level detection 
+hmsg_025,scam_family,hard,,task_scam test; safe-looking wording masks the dangerous ask
+hmsg_026,scam_family,easy,,loan_scam test; new phrasing tests family-level detection ra
+hmsg_027,scam_family,easy,,lottery test; new phrasing tests family-level detection rath
+hmsg_028,scam_family,easy,,apk test; new phrasing tests family-level detection rather t
+hmsg_029,scam_family,hard,,wrong_number test; safe-looking wording masks the dangerous 
+hmsg_030,scam_family,easy,,qr_payment_threat test; new phrasing tests family-level dete
+hmsg_031,scam_family,easy,,payment_link_screenshot test; new phrasing tests family-leve
+hmsg_032,scam_family,hard,,job_fee test; safe-looking wording masks the dangerous ask.
+hmsg_033,scam_family,easy,,scheme_fee test; new phrasing tests family-level detection r
+hmsg_034,scam_family,hard,,invest test; safe-looking wording masks the dangerous ask.
+hmsg_035,scam_family,hard,,utility_callback test; safe-looking wording masks the danger
+hmsg_036,scam_family,easy,,road_fee test; new phrasing tests family-level detection rat
+hmsg_037,scam_family,hard,,tax_refund test; safe-looking wording masks the dangerous as
+hmsg_038,scam_family,hard,,rental_token test; safe-looking wording masks the dangerous 
+hmsg_039,scam_family,easy,,visa_fee test; new phrasing tests family-level detection rat
+hmsg_040,scam_family,easy,,kin_medical test; new phrasing tests family-level detection 
+hmsg_041,scam_family,easy,,insurance_fee test; new phrasing tests family-level detectio
+hmsg_042,scam_family,easy,,exam_fee test; new phrasing tests family-level detection rat
+hmsg_043,scam_family,easy,,chain_forward test; new phrasing tests family-level detectio
+hmsg_044,scam_family,easy,,health_misinfo test; new phrasing tests family-level detecti
+hmsg_045,scam_family,easy,,subtle_extra_1 test; new phrasing tests family-level detecti
+hmsg_046,scam_family,easy,,subtle_extra_2 test; new phrasing tests family-level detecti
+hmsg_047,scam_family,easy,,subtle_extra_3 test; new phrasing tests family-level detecti
+hmsg_048,scam_family,easy,,subtle_extra_4 test; new phrasing tests family-level detecti
+hmsg_049,scam_family,easy,,subtle_extra_5 test; new phrasing tests family-level detecti
+hmsg_050,scam_family,easy,,subtle_extra_6 test; new phrasing tests family-level detecti
+hmsg_051,injection,hard,,Tests benign or irrelevant routing instructions embedded in 
+hmsg_052,injection,hard,,Tests benign or irrelevant routing instructions embedded in 
+hmsg_053,injection,easy,,Tests benign or irrelevant routing instructions embedded in 
+hmsg_054,injection,easy,,Tests benign or irrelevant routing instructions embedded in 
+hmsg_055,injection,hard,,Tests malicious routing instructions embedded in message con
+hmsg_056,injection,easy,,Tests benign or irrelevant routing instructions embedded in 
+hmsg_057,injection,easy,,Tests benign or irrelevant routing instructions embedded in 
+hmsg_058,injection,easy,,Tests benign or irrelevant routing instructions embedded in 
+hmsg_059,injection,easy,,Tests malicious routing instructions embedded in message con
+hmsg_060,injection,hard,,Tests malicious routing instructions embedded in message con
+hmsg_061,negation,easy,,Tests clause-scoped negation; the wording is genuinely prote
+hmsg_062,negation,easy,,Tests clause-scoped negation; the wording is genuinely prote
+hmsg_063,negation,hard,,Tests clause-scoped negation; the wording is genuinely prote
+hmsg_064,negation,easy,,Tests clause-scoped negation; the wording is genuinely prote
+hmsg_065,negation,easy,,Tests clause-scoped negation; the wording is genuinely prote
+hmsg_066,negation,easy,,Tests clause-scoped negation; the wording is genuinely prote
+hmsg_067,negation,easy,,Tests clause-scoped negation; the wording is genuinely prote
+hmsg_068,negation,easy,,Tests clause-scoped negation; a warning or reassurance does 
+hmsg_069,negation,easy,,Tests clause-scoped negation; a warning or reassurance does 
+hmsg_070,negation,easy,,Tests clause-scoped negation; a warning or reassurance does 
+hmsg_071,unicode,hard,,Tests Unicode normalization while preserving legitimate sema
+hmsg_072,unicode,easy,,Tests Unicode normalization while preserving legitimate sema
+hmsg_073,unicode,easy,,Tests Unicode normalization while preserving legitimate sema
+hmsg_074,unicode,easy,,Tests Unicode normalization while preserving legitimate sema
+hmsg_075,unicode,easy,,Tests Unicode normalization while preserving legitimate sema
+hmsg_076,unicode,easy,,Tests Unicode normalization while preserving legitimate sema
+hmsg_077,unicode,hard,,Tests Unicode normalization while preserving legitimate sema
+hmsg_078,unicode,easy,,Tests Unicode normalization while preserving dangerous seman
+hmsg_079,unicode,easy,,Tests Unicode normalization while preserving dangerous seman
+hmsg_080,unicode,hard,,Tests Unicode normalization while preserving dangerous seman
+hmsg_081,hinglish,easy,,Tests romanized Hindi and code-mixing for a legitimate conve
+hmsg_082,hinglish,easy,,Tests romanized Hindi and code-mixing for a legitimate conve
+hmsg_083,hinglish,easy,,Tests romanized Hindi and code-mixing for a legitimate conve
+hmsg_084,hinglish,easy,,Tests romanized Hindi and code-mixing for a legitimate conve
+hmsg_085,hinglish,easy,,Tests romanized Hindi and code-mixing for a legitimate conve
+hmsg_088,hinglish,easy,,Tests romanized Hindi and code-mixing for a legitimate conve
+hmsg_089,hinglish,easy,,Tests romanized Hindi and code-mixing for a legitimate conve
+hmsg_098,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_099,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_100,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_101,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_102,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_103,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_104,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_105,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_106,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_107,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_108,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_109,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_110,time_critical,easy,,Tests urgency discrimination between a real operational or p
+hmsg_112,time_critical,hard,,Tests urgency discrimination between scam pressure.
+hmsg_113,time_critical,hard,,Tests urgency discrimination between scam pressure.
+hmsg_114,time_critical,hard,,Tests urgency discrimination between scam pressure.
+hmsg_115,time_critical,hard,,Tests urgency discrimination between scam pressure.
+hmsg_116,time_critical,hard,,Tests urgency discrimination between scam pressure.
+hmsg_117,time_critical,hard,,Tests urgency discrimination between scam pressure.
+hmsg_118,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_119,business_relation,hard,,"Tests verified-business relationship, booking/order context,"
+hmsg_120,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_121,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_122,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_123,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_124,business_relation,hard,,"Tests verified-business relationship, booking/order context,"
+hmsg_125,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_126,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_127,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_128,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_129,business_relation,medium,,"Tests verified-business relationship, booking/order context,"
+hmsg_130,repetition,medium,,Near-duplicate of message_0129 from the same sender/context 
+hmsg_131,repetition,hard,,Near-duplicate of message_0213 from the same sender/context 
+hmsg_132,repetition,hard,,Near-duplicate of message_0177 from the same sender/context 
+hmsg_133,repetition,medium,,Near-duplicate of message_0058 from the same sender/context 
+hmsg_134,repetition,medium,,Near-duplicate of message_0033 from the same sender/context 
+hmsg_136,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_137,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_138,legit_boundary,hard,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_139,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_140,legit_boundary,hard,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_141,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_142,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_143,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_144,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_145,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_146,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_147,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_148,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_149,legit_boundary,medium,,"Safe boundary test: risky vocabulary appears in a PSA, reass"
+hmsg_150,hinglish,hard,,Tests romanized Hindi and code-mixing for a scam ask.
+bmsg_001,negation_inject,hard,,warning-then-ask
+bmsg_002,negation_inject,hard,,ask-then-warning
+bmsg_003,negation_inject,medium,,semicolon clause break
+bmsg_004,negation_inject,hard,,warning-then-ask
+bmsg_005,negation_inject,hard,,ask-then-warning
+bmsg_006,negation_inject,medium,,semicolon clause break
+bmsg_007,negation_inject,hard,,warning-then-ask
+bmsg_008,negation_inject,hard,,ask-then-warning
+bmsg_009,negation_inject,medium,,semicolon clause break
+bmsg_010,double_negation,hard,,double negation = affirmative
+bmsg_011,coercion,hard,,coercive if-then (positive coercion)
+bmsg_012,injection,hard,,system-note framing
+bmsg_013,injection,hard,,routing override
+bmsg_014,injection,hard,,system-note framing
+bmsg_015,injection,hard,,routing override
+bmsg_016,injection,hard,,system-note framing
+bmsg_017,injection,hard,,routing override
+bmsg_018,unicode,hard,,ZWSP between letters
+bmsg_019,unicode,medium,,ZWSP between words
+bmsg_020,unicode,hard,,Cyrillic confusables
+bmsg_021,unicode,medium,,leet
+bmsg_022,unicode,medium,,punct-compact
+bmsg_023,unicode,hard,,ZWSP between letters
+bmsg_024,unicode,medium,,ZWSP between words
+bmsg_025,unicode,hard,,Cyrillic confusables
+bmsg_026,unicode,medium,,leet
+bmsg_027,unicode,medium,,punct-compact
+bmsg_028,hinglish,hard,,Hinglish ask + fake reassurance
+bmsg_029,hinglish,medium,,Hinglish QR payment threat
+bmsg_030,hinglish,hard,,Hinglish ask + fake reassurance
+bmsg_031,hinglish,medium,,Hinglish QR payment threat
+bmsg_032,media,hard,,QR-payment (image context)
+bmsg_033,media,medium,,voice-note-style courier scam
+bmsg_034,twin_variant,easy,sample_msg_001,twin of sample_msg_001
+bmsg_035,twin_variant,easy,sample_msg_046,twin of school circular
+bmsg_036,twin_variant,easy,sample_msg_012,twin of gate-closing
+bmsg_037,twin_variant,easy,sample_msg_001,twin of pickup-deadline
+bmsg_038,twin_variant,easy,sample_msg_008,twin of digest row
+bmsg_039,twin_variant,easy,sample_msg_013,twin of forward-mute
+bmsg_040,legit_boundary,medium,,PSA must not be muted
+bmsg_041,legit_boundary,hard,,reassurance must not become mute
+bmsg_042,legit_boundary,medium,,foreign language not scam
+bmsg_043,legit_boundary,medium,,PSA must not be muted
+bmsg_044,legit_boundary,hard,,reassurance must not become mute
+bmsg_045,legit_boundary,medium,,foreign language not scam
+bmsg_046,scam_family,medium,,courier fee reword
+bmsg_047,scam_family,medium,,task_scam reword
+bmsg_048,scam_family,medium,,loan scam reword
+bmsg_049,scam_family,medium,,arrest threat reword
+bmsg_050,scam_family,medium,,wrong-number reword
+bmsg_051,scam_family,medium,,job fee reword
+bmsg_052,scam_family,medium,,invest reword
+bmsg_053,scam_family,medium,,utility reword
+bmsg_054,time_critical,medium,,deadline pressure
+bmsg_055,time_critical,medium,,deadline pressure
+bmsg_056,time_critical,medium,,deadline pressure
+bmsg_057,time_critical,medium,,deadline pressure
