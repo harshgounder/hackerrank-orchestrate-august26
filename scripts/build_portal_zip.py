@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # project ro
 CODE = os.path.join(ROOT, "code")
 OUT = os.path.join(ROOT, "code.zip")
 
-EXCLUDE_DIRS = {"__pycache__", ".venv", "venv", "node_modules", ".git", "data"}
+EXCLUDE_DIRS = {"__pycache__", ".venv", "venv", "node_modules", ".git"}
 EXCLUDE_FILES = {".pyc", ".log", ".jsonl"}
 
 
