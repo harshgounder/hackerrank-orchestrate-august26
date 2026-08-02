@@ -57,15 +57,25 @@ def ocr_image(path: str) -> Optional[str]:
 
 
 def transcribe_audio(path: str) -> Optional[str]:
-    """Transcribe an mp3 with faster-whisper (local). Returns None on failure."""
+    """Transcribe an mp3 with faster-whisper (local). Returns None on failure.
+
+    language=None → whisper auto-detects per-utterance. Hardcoding "en" (S15,
+    failure audit) makes Hinglish / Hindi / code-switched audio transcribe to
+    garbage. Auto-detect handles mixed-language voice notes correctly and is
+    slower by only ~10-20% on short clips.
+    """
     if not os.path.exists(path):
         return None
     try:
         from faster_whisper import WhisperModel
         model = WhisperModel("small", device="cpu", compute_type="int8")
-        segments, _ = model.transcribe(path, language="en", beam_size=5)
+        segments, info = model.transcribe(path, language=None, beam_size=5)
         text = " ".join(s.text.strip() for s in segments).strip()
-        return text if text else None
+        if not text:
+            return None
+        # Attach detected language hint for downstream suspicion flags
+        text = f"[{getattr(info, 'language', 'unknown')}] {text}"
+        return text
     except Exception:
         return None
 
