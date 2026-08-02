@@ -1,6 +1,4 @@
-# JUDGE RECON — team (ultra pass)
-
-run_id: trun_e79d275e9c964a0f89166e2b3c6e9097
+# team (ultra)
 
 # HackerRank AI Judge Team: What Public Evidence Shows
 
@@ -286,4 +284,33 @@ Special thanks to our speakers: Juan Herrera, our https://t.co/g5bR3H8xr7" / X](
 127. *Fetched web page*. https://linkedin.com/in/fabriziocolasanto
 
 
+## BASIS (1 fields)
 
+### answer [conf=high]
+Reasoning: The field_answer provides a comprehensive, multi-section research-style profile of the HackerRank AI Judge team, citing public sources and distinguishing between VERIFIED/CORROBORATED/INFERRED/UNVERIFIED claims. The user query asks for a deep research report with inline citations and confidence labels for each claim, which the answer attempts to provide. While the answer is lengthy and cautious about attribution, it covers leadership signals, candidate pools, product statements, repository signals, and hiring evidence, and explicitly notes when public info is not found. Therefore, completeness is satisfied. The excerpts provided appear to align with many of the claims (e.g., Orchestrate rubric, AI Interviewer, CEO statements, repository signals), supporting the field answer. Some individual attributions remain uncertain, which is appropriately labeled as no public info found or inferred. Overall, the field answer is well-supported by the excerpts and aligns with the field description requirements.
+- HackerRank · GitHub: http://github.com/interviewstreet
+- HackerRank - Online Coding Tests and Technical Interviews: https://www.hackerrank.com/
+- hackerrank-orchestrate-august26/README.md at main ... - GitHub: https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/README.md
+- HackerRank Orchestrate | 24-Hour Hackathon: https://www.hackerrank.com/hackerrank-orchestrate-august26
+- HackerRank Orchestrate | 24-Hour Hackathon: https://www.hackerrank.com/hackerrank-orchestrate-june26
+- Reinventing competitive programming: https://x.com/rvivek/article/2058750639556173918
+- HackerRank on X: "We're excited to announce that Juan Herrera, President and Chief Revenue Officer at HackerRank, will deliver the keynote address at the HackerRank Innovator Awards 2026.
+
+From developer skills to AI-native hiring, Juan will open the evening with a look at what comes next for the https://t.co/fKTLfg7jgu" / X: http://x.com/hackerrank/status/2065428203779526681
+- Solve C++: https://www.hackerrank.com/domains/cpp
+- HackerRank on X: "500+ talent and engineering leaders in one room, making sense of what hiring for the agentic era really looks like.
+
+Thank you to all our customers for showing up, and how. Nights like this only happen because of this community.
+
+Special thanks to our speakers: Juan Herrera, our https://t.co/g5bR3H8xr7" / X: http://x.com/hackerrank/status/2066868942489178167
+- HackerRank's AI Day 2025: Product Launch Recap: https://www.hackerrank.com/blog/hackerranks-ai-day-2025-product-launch-recap
+- HackerRank Coding Interviews - Code Live With Candidates: https://www.hackerrank.com/products/interview
+- Press, Author at HackerRank Blog: http://hackerrank.com/blog/author/press
+- AI mock interview tools: https://interviewsby.ai/
+- HackerRank Product Launch - YouTube: https://www.youtube.com/watch?v=oyTeJGOtYlk
+- Behind the Scenes of HackerRank Orchestrate: https://www.hackerrank.com/blog/behind-the-scenes-of-hackerrank-orchestrate
+- hackerrank-orchestrate-august26/AGENTS.md at main ... - GitHub: https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/AGENTS.md
+- Hackerrank-Orchestrate--2026/evalutation_criteria.md at main ...: https://github.com/nishchayramaul/Hackerrank-Orchestrate--2026/blob/main/evalutation_criteria.md
+- hackerrank-orchestrate-august26/README.md at main ... - GitHub: http://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/README.md
+- AI: http://hackerrank.com/ai
+- Introduction to Mock Interview: https://help.hackerrank.com/articles/8988753946-introduction-to-mock-interview

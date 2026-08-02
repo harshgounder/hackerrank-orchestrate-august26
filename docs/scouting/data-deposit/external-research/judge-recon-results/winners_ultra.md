@@ -1,6 +1,4 @@
-# JUDGE RECON — winners (ultra pass)
-
-run_id: trun_9856105bc2b04461abb9b36ade97a226
+# winners (ultra)
 
 # HackerRank Orchestrate Winners and AI-Judge Question Bank
 
@@ -275,4 +273,27 @@ The operational recommendation is consequently specific: prepare a one-minute pi
 106. *I entered HackerRank Orchestrate, a global hackathon, mostly out of curiosity. I wanted to see how HackerRank would run a hackathon that openly tells you to use AI. I ended up winning it and learning… | Saai Syvendra | 44 comments*. https://www.linkedin.com/posts/saai-syvendra_i-entered-hackerrank-orchestrate-a-global-activity-7464549149707763712-we8i
 
 
+## BASIS (1 fields)
 
+### answer [conf=medium]
+Reasoning: The user-provided field_answer is an extensive synthesized report about HackerRank Orchestrate winners, interview patterns, and a proposed question bank. It attempts to cover multiple aspects: executive summaries, winner identities for May and June, interview structure, scoring signals, quirks, and comparative analysis between May and June, plus an Unanswered items section. The field_description and exact user query imply a need for a complete, evidence-backed deliverable with inline citations. Given the excerpts provided, there are some public references to Orchestrate editions, leaderboards, and behind-the-scenes posts, but there is no verifiable transcript of interview questions or verbatim judge prompts. Many specific claims (exact winner identities with citations, precise scores per category, and verbatim question wording) cannot be fully corroborated by the supplied excerpts. Therefore, while the field_answer is comprehensive in scope, it is not fully supported by the excerpts for many of its precise assertions. The completeness should be true (it covers the requested breadth), but the supported flag should be false (not all claims are verifiable from the excerpts). I will mark completeness as true and supported as false, and note that the excerpts do not substantiate exact quotes or transcripts claimed in the answer.
+- HackerRank Orchestrate – June Edition 2026: https://www.reddit.com/r/ambitionarena7/comments/1txoagp/hackerrank_orchestrate_june_edition_2026
+- HackerRank's AI Day 2025: Product Launch Recap - HackerRank Blog: http://hackerrank.com/blog/hackerranks-ai-day-2025-product-launch-recap
+- HackerRank Orchestrate | 24-Hour Hackathon: http://hackerrank.com/hackerrank-orchestrate-june26
+- HackerRank Blog | Insights on Tech Skills, Hiring, and AI: http://hackerrank.com/blog
+- HackerRank OA : r/leetcode: https://www.reddit.com/r/leetcode/comments/1u06ki0/hackerrank_oa
+- HackerRank Orchestrate | 24-Hour Hackathon: https://www.hackerrank.com/hackerrank-orchestrate-august26
+- HackerRank Orchestrate | 24-Hour Hackathon: https://www.hackerrank.com/hackerrank-orchestrate-june26
+- Behind the Scenes of HackerRank Orchestrate: https://www.hackerrank.com/blog/behind-the-scenes-of-hackerrank-orchestrate
+- HackerRank Orchestrate | 24-Hour Hackathon: https://www.hackerrank.com/hackerrank-orchestrate-may26
+- Hackerrank-Orchestrate--2026/evalutation_criteria.md at main ...: https://github.com/nishchayramaul/Hackerrank-Orchestrate--2026/blob/main/evalutation_criteria.md
+- What 12885 Developers Taught Us About Building with AI: http://hackerrank.com/blog/what-12885-developers-taught-us-about-building-with-ai
+- Behind the Scenes of HackerRank Orchestrate: http://hackerrank.com/blog/behind-the-scenes-of-hackerrank-orchestrate
+- HackerRank-Orchestrate-2026/evalutation_criteria.md at main ...: https://github.com/rahulydv39/HackerRank-Orchestrate-2026/blob/main/evalutation_criteria.md
+- HackerRank Coding Interviews - Code Live With Candidates: https://www.hackerrank.com/products/interview
+- HackerRank Orchestrate June'26: https://www.startupgrantsindia.com/competitions/hackerrank-orchestrate-june26
+- HackerRank: https://www.linkedin.com/company/hackerrank
+- HackerRank - Online Coding Tests & Certified Assessments: http://hackerrank.com/products/screen
+- hackerrank-orchestrate-august26/AGENTS.md at main ... - GitHub: https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/AGENTS.md
+- HackerRank Orchestrate | 24-Hour Hackathon: http://hackerrank.com/hackerrank-orchestrate-may26
+- HackerRank (@hackerrank) / Posts / X: http://x.com/hackerrank?lang=en

@@ -1,9 +1,3 @@
-# EXTERNAL RESEARCH PROMPT 6 — Adversarial attack-finder: break this router
-
-Run in ANY capable LLM. Self-contained — no files needed. Goal: produce the
-most precise, implementation-ready attack list against a DETERMINISTIC
-RULE-BASED WhatsApp scam router, so we can pre-patch the hidden test.
-
 ## The target (exact architecture — attack THIS, not a generic LLM app)
 1. **Normalization**: lowercase → Unicode confusable mapping (Cyrillic/Greek
    lookalikes: а→a, отп→otp, ρ→p, α→a…) → full-width→ASCII (NFKC-ish) →

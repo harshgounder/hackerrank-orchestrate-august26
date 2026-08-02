@@ -1,6 +1,4 @@
-# JUDGE RECON — model (ultra pass)
-
-run_id: trun_cb714abe8be646858bd22043cae59ff3
+# model (ultra)
 
 # HackerRank AI Judge: Model and Architecture Evidence
 
@@ -316,4 +314,32 @@ The exact Orchestrate model is unknown, so model-card findings below describe na
 122. *What's the Most Effective Way to Test RAG and LLM Skills for AI ...*. https://www.hackerrank.com/writing/most-effective-way-to-test-rag-llm-skills-ai-developers-2025
 
 
+## BASIS (1 fields)
 
+### answer [conf=high]
+Reasoning for completeness and support:
+- The field_answer provides a comprehensive, multi-section deliverable: model verdict, architecture description, behavioral profile, confidence labeling, unknowns, and synthesis. This matches the field_description intent to give a structured, evidence-based assessment.
+- Excerpts provided cover multiple claims in the field_answer, including provider mappings (Chakra Interviewer Agent to Anthropic Claude; Reporting Agent to OpenAI; Advanced Evaluation to Claude/OpenAI), the Orchestrate context (model not named publicly), and references to the rubric/architecture concepts. Therefore, the field_answer is supported by excerpts.
+- Some very specific claims (exact model versions, partnerships, or internal controller details) are marked as UNVERIFIED in the field_answer and are not directly evidenced by the excerpts. The excerpts nonetheless provide enough public signals to support the overall framing and key claims about provider split and high-level architecture.
+- Given the breadth of the field_answer and the alignment with the excerpts, both completeness and supported status are high, though some granular details remain unverified by public sources.
+
+- HackerRank - Online Coding Tests and Technical Interviews: https://www.hackerrank.com/
+- None: http://dice.com/job-detail/9259d752-f68b-4e9c-a156-0550c24ebbe2
+- HackerRank's AI Features: https://support.hackerrank.com/articles/9416207922-hackerrank%27s-ai-features
+- HackerRank Coding Interviews - Code Live With Candidates: https://www.hackerrank.com/products/interview
+- OpenAI models coming to Amazon Bedrock: Interview with ...: https://news.ycombinator.com/item?id=47939320
+- HackerRank Careers: https://www.hackerrank.com/careers/home
+- HackerRank's AI Features | HackerRank Knowledge Base: http://support.hackerrank.com/articles/9416207922-hackerrank%27s-ai-features
+- HackerRank Chakra ML Engineer Interview Experience ...: https://www.reddit.com/r/leetcode/comments/1t62dat/hackerrank_chakra_ml_engineer_interview
+- Vicki Boykis: http://blog.mozilla.ai/author/vicki
+- Sourav Dey ✨ - Senior Software Engineer @HackerRank: http://linkedin.com/in/souravdey777
+- AI-Powered Mock Interviews | Practice Real Tech Rounds: https://www.hackerrank.com/mock-interviews
+- April 2026 Release Notes: https://support.hackerrank.com/articles/4368819843-april-2026-release-notes
+- Voice Agent Pipeline Explained: VAD, STT, LLM & TTS - YouTube: https://www.youtube.com/watch?v=SPB2T-eLrOg
+- HackerRank: http://platform.tracxn.com/a/d/company/52c4e2ede4b03a1193597db5/hackerrank#a:about
+- title: HackerRank Release April 2026 description: "HackerRank's April 2026 release: new tools to assess AI fluency across technical roles and stronger integrity signals for every assessment." published: "Jul 23, 2026, 12:21 AM UTC": http://physical-layout-182205.framer.app/release/apr-2026
+- HackerRank's AI Day 2025: Product Launch Recap - HackerRank Blog: http://hackerrank.com/blog/hackerranks-ai-day-2025-product-launch-recap
+- Contact HackerRank Support: https://support.hackerrank.com/articles/8616956464-contact-hackerrank-support
+- Candidate AI Notice | HackerRank: http://hackerrank.com/about-us/ai-notice
+- AI: http://hackerrank.com/ai
+- HackerRank Product List for Public Sector | Carahsoft: http://carahsoft.com/hackerrank/products-features

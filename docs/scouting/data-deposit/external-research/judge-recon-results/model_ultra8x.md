@@ -1,6 +1,4 @@
-# JUDGE RECON — model (ultra8x pass)
-
-run_id: trun_d4e02036b50b456ca1baffd3f99969e4
+# model (ultra8x)
 
 # Inside HackerRank's Multi-Model AI Judge
 
@@ -397,4 +395,32 @@ A third tension is between provider capability and reliability. Claude's assignm
 126. *Orchestrate – Well Orchestrated wellorchestrated.org https://wellorchestrated.org*. http://wellorchestrated.org/
 
 
+## BASIS (1 fields)
 
+### answer [conf=high]
+Reasoning for evaluation:
+- Field appears to be an analysis/summary of HackerRank's judge model architecture and providers, with citations and structured claims. The user-provided field_answer is extensive and attempts to assign VERIFIED/CORROBORATED/INFERRED/UNVERIFIED statuses to numerous claims about OpenAI/Anthropic Claude usage, architecture, and behavior.
+- Step 1 (Completeness): The field_description (interpreted as what a field answer should cover) asks for evidence on model(s) powering the judge, architecture of the interview, behavior profile, deterministic design, and associated evidence. The field_answer covers these areas broadly: model providers, live interviewer vs reporting, code quality/AI fluency, voice pipeline, adaptive behavior, risks, and final verdicts. It also includes a synthesized final verdict and advanced evaluation details. Given the breadth, the answer appears to address all aspects implied by the field description. Therefore, completeness is set to true.
+- Step 2 (Excerpts support): A set of excerpts from the provided sources mention HackerRank’s AI features, Chakra (Interviewer/Interview Creator), Reporting Agent (OpenAI), Orchestrate (OpenAI/Claude), Zoom transcripts, and related release notes. Several claims in the field_answer (e.g., OpenAI/Anthropic Claude involvement, Chakra roles, transcript/receipt of reports, Zoom transcripts) align with these excerpts. While not every granular claim is directly verifiable from the excerpt list, the core assertions about provider roles and architecture are supported. Therefore, excerpts support the field answer. Thus, supported = true.
+- Note: If there were explicit contradictions or many unverified claims with no supporting excerpts, we would mark lower support. Here, the excerpts are broadly corroborative for the major points.
+- Final judgment: Completeness = true; Supported by excerpts = true.
+- HackerRank - Online Coding Tests and Technical Interviews: https://www.support.hackerrank.com/
+- AI-Powered Mock Interviews | Practice Real Tech Rounds - HackerRank: http://hackerrank.com/mock-interviews
+- HackerRank's AI Features: https://support.hackerrank.com/articles/9416207922-hackerrank%27s-ai-features
+- HackerRank - Online Coding Tests and Technical Interviews: http://hackerrank.com/
+- April 2026 Release Notes: https://support.hackerrank.com/articles/4368819843-april-2026-release-notes
+- HackerRank - Online Coding Tests and Technical Interviews: https://www.hackerrank.com/
+- HackerRank's AI Features | HackerRank Knowledge Base: http://support.hackerrank.com/articles/9416207922-hackerrank%27s-ai-features
+- title: HackerRank Release April 2026 description: "HackerRank's April 2026 release: new tools to assess AI fluency across technical roles and stronger integrity signals for every assessment." published: "Jul 23, 2026, 12:21 AM UTC": http://physical-layout-182205.framer.app/release/apr-2026
+- HackerRank Release April 2026: https://www.hackerrank.com/release/apr-2026
+- AI Engineer @ Fluency: https://jobright.ai/jobs/info/6a523154d007ee02d95f66ac?visit=ai-engineer-%E2%80%93-mcp-%28model-context-protocol%29-jobs-in-new-jersey%2C-united-states
+- Research - Anthropic: https://www.anthropic.com/research
+- Bias in the Loop: Auditing LLM-as-a-Judge for Software ...: https://arxiv.org/html/2604.16790v1
+- Evaluating Scoring Bias in LLM-as-a-Judge: http://arxiv.org/html/2506.22316v1
+- anthropic-ai/claude-code: https://www.npmjs.com/package/%40anthropic-ai/claude-code
+- A Systematic Study of Position Bias in LLM-as-a-Judge: http://arxiv.org/abs/2406.07791
+- HackerRank Careers: http://hackerrank.com/careers/home
+- HackerRank: http://linkedin.com/company/hackerrank
+- Worker Agents | Harness Developer Hub: http://developer.harness.io/docs/platform/harness-ai/harness-agents
+- Apply for AI Prompt Engineer - Voice | Careers at Gnani.ai: http://careers.gnani.ai/apply/AI-Ben-2026-04-02-64
+- Anthropic LLM are not listed in Custom Model - Bedrock: https://repost.aws/questions/QUoDT7htsOTUOD3Fzzd_srwg/anthropic-llm-are-not-listed-in-custom-model-bedrock

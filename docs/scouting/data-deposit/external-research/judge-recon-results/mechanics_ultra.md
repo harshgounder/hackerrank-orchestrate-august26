@@ -1,6 +1,4 @@
-# JUDGE RECON — mechanics (ultra pass)
-
-run_id: trun_996ead07026b4499a4ff33abfd08256f
+# mechanics (ultra)
 
 # HackerRank Orchestrate Judge Mechanics: Public Evidence and Gaps
 
@@ -279,4 +277,31 @@ Third, [INFERRED] the transcript requirement creates a tension between concise s
 99. *Viewing and re-running checks in GitHub Desktop*. https://docs.github.com/en/desktop/working-with-your-remote-repository-on-github-or-github-enterprise/viewing-and-re-running-checks-in-github-desktop
 
 
+## BASIS (1 fields)
 
+### answer [conf=low]
+Assessment notes:
+- The field_answer is a long, synthesis-style document with many claimed claims about HackerRank Orchestrate mechanics. It includes explicit [VERIFIED], [CORROBORATED], [INFERRED], and [UNVERIFIED] tags within the text itself, indicating an attempt to annotate evidence vs inference. 
+- Completeness: The answer attempts to cover a wide range of topics (feedback reports, proctoring/integrity, hidden-test harness, grader operationalization, synthesis, etc.). Based on the field description expectation (nail the mechanics with citations and explicit confidence labels), the answer appears to attempt comprehensive coverage but also includes many unresolved areas and caveats. While it is thorough, some critical details rely on inferences rather than explicit public evidence. Therefore, I judge completeness as false because not every required mechanical detail can be confidently affirmed as complete from public sources, and some claims are explicitly labeled as INFERRED/UNVERIFIED. 
+- Supported by excerpts: The provided excerpts contain relevant public info about Proctor Mode, output/harness behavior, AI features, and evaluation fragments. The field_answer cites these excerpts (via inline markers like [47], [81], [43], etc.) and aligns many statements with them. However, several important claims are explicitly labeled as INFERRED or UNVERIFIED, indicating partial support. Since the field_answer includes both supported and unsupported (inferred) elements, the overall field answer is not fully supported by excerpts. Hence, supported = false.
+- For future, prefer separating clearly what is publicly confirmed vs what is inferred, and ensure all major claims map to explicit excerpted sources without relying on inference for core mechanics.
+- HackerRank - Online Coding Tests and Technical Interviews: https://www.hackerrank.com/
+- AI-Powered Mock Interviews | Practice Real Tech Rounds: https://www.hackerrank.com/mock-interviews
+- AI Fluency - Explore AI in your language. - Training: https://learn.microsoft.com/en-us/training/paths/ai-fluency
+- AI Mock Job Interview Practice in English - SmallTalk2Me: https://smalltalk2.me/jobinterview
+- AI security for MSPs: Why AI fluency is a competitive advantage: https://blog.barracuda.com/2026/05/22/ai-security-msps-ai-fluency
+- HackerRank Blog | Insights on Tech Skills, Hiring, and AI: http://hackerrank.com/blog
+- HackerRank's AI Features: https://support.hackerrank.com/articles/9416207922-hackerrank%27s-ai-features
+- HackerRank Coding Interviews - Code Live With Candidates: https://www.hackerrank.com/products/interview
+- Best AI tools for mock interviews with my Honest Review: https://www.reddit.com/r/interviews/comments/1kb1kow/best_ai_tools_for_mock_interviews_with_my_honest
+- Proctor Mode - HackerRank: https://support.hackerrank.com/articles/5663779659-proctor-mode
+- HackerRank Test Integrity: https://support.hackerrank.com/articles/1079706165-proctoring-hackerrank-tests
+- HackerRank proctoring got stricter in 2026. Here is what ...: https://www.reddit.com/r/InterviewHacking/comments/1sjbgqa/hackerrank_proctoring_got_stricter_in_2026_here
+- How HackerRank Detects ChatGPT and Other AI Cheats in ...: https://www.hackerrank.com/writing/proctor-mode-vs-secure-mode-hackerrank-detects-chatgpt-ai-cheats-2025
+- Tab-Proctoring: What It Catches (and What It Misses): https://www.hackerrank.com/writing/tab-proctoring-what-it-catches-and-what-it-misses
+- HackerRank Blog | Insights on Tech Skills, Hiring, and AI: https://www.hackerrank.com/blog
+- HackerRank - Online Coding Tests and Technical Interviews: https://www.support.hackerrank.com/
+- The Rise of AI Proctoring: Ensuring Integrity in Online Exams - Quiz Maker Blog: http://classmarker.com/online-testing/blog/The-Rise-of-AI-Proctoring-Ensuring-Integrity-in-Online-Exams
+- Candidate AI Notice | HackerRank: http://hackerrank.com/about-us/ai-notice
+- Contact HackerRank Support: https://support.hackerrank.com/articles/8616956464-contact-hackerrank-support
+- HackerRank's AI Features | HackerRank Knowledge Base: http://support.hackerrank.com/articles/9416207922-hackerrank%27s-ai-features

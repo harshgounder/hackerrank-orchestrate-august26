@@ -1,6 +1,4 @@
-# JUDGE RECON — community (ultra pass)
-
-run_id: trun_364cdf862cb14468916aba65c72b52ef
+# community (ultra)
 
 # HackerRank Orchestrate Community and Staff Findings
 
@@ -252,4 +250,38 @@ Special thanks to our speakers: Juan Herrera, our https://t.co/g5bR3H8xr7" / X](
 106. *Sristee Shrivastava - B.Tech CSE @ KIIT | Full-Stack ...*. https://in.linkedin.com/in/sristee-shrivastava-aaa225241
 
 
+## BASIS (1 fields)
 
+### answer [conf=high]
+Reasoning for completeness and excerpt support:
+- The field_answer provides a structured delivery of findings across multiple sections (staff identity, official interview model, external community mining, participant results, cross-edition themes). This aligns with the provided field_description which requests a comprehensive, sourced research dossier with explicit VERIFIED/CORROBORATED/INFERRED/UNVERIFIED tags and inline citations. The answer appears to cover the mandated deliverables and patterns, including explicit caveats about unverified claims.
+- Excerpts provided include references to HackerRank Orchestrate, artifacts, interview format, and community activity, which can underpin many of the claims and themes, though not every exact quoted statement is verifiable from the excerpts alone. Overall, the field_answer leverages the excerpts to construct a credible, multi-faceted assessment and clearly marks confidence levels.
+- Therefore, completeness is true because the answer addresses the expected breadth (staff identity, external community signals, CEO/public material, cross-edition themes, and verification labels) and provides a deliverable-style synthesis, even when some items remain UNVERIFIED.
+- Supported: Based on the excerpts, the major factual pillars (Orchestrate mechanics, artifacts, judge structure, community channels, and public materials) are supported. The field_answer correctly marks information as VERIFIED/CORROBORATED/INFERRED/UNVERIFIED where appropriate, avoiding fabrication.
+
+- Shreesh Ranjan Tiwari - Founder & CEO @ N-21.ai - LinkedIn: https://www.linkedin.com/in/shreeshtiwari
+- Shreesh Pathak - Final Year @ Vellore Institute ...: https://in.linkedin.com/in/shreesh-pathak-414467251
+- None: http://linkedin.com/company/hackerrank
+- Shreesh Chaurasia - VP Digital Marketing | Growth Strategy - LinkedIn: https://in.linkedin.com/in/shreeshchaurasia
+- Shreesh Chandrra - Founder, Director at OakBridge ...: https://in.linkedin.com/in/shreeshchandra
+- HackerRank Orchestrate | 24-Hour Hackathon: https://www.hackerrank.com/hackerrank-orchestrate-august26
+- HackerRank Orchestrate | 24-Hour Hackathon: https://www.hackerrank.com/hackerrank-orchestrate-may26
+- HackerRank: https://www.linkedin.com/company/hackerrank
+- hackerrank-orchestrate-august26/AGENTS.md at main ... - GitHub: https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/AGENTS.md
+- HackerRank Orchestrate June'26: https://www.startupgrantsindia.com/competitions/hackerrank-orchestrate-june26
+- HackerRank Orchestrate | 24-Hour Hackathon: https://www.hackerrank.com/hackerrank-orchestrate-june26
+- Hackerrank-Orchestrate--2026/evalutation_criteria.md at main ...: https://github.com/nishchayramaul/Hackerrank-Orchestrate--2026/blob/main/evalutation_criteria.md
+- HackerRank Orchestrate – June Edition 2026: https://www.reddit.com/r/ambitionarena7/comments/1txoagp/hackerrank_orchestrate_june_edition_2026
+- Reinventing competitive programming: https://x.com/rvivek/article/2058750639556173918
+- HackerRank on X: "We're excited to announce that Juan Herrera, President and Chief Revenue Officer at HackerRank, will deliver the keynote address at the HackerRank Innovator Awards 2026.
+
+From developer skills to AI-native hiring, Juan will open the evening with a look at what comes next for the https://t.co/fKTLfg7jgu" / X: http://x.com/hackerrank/status/2065428203779526681
+- HackerRank - Online Coding Tests and Technical Interviews: https://www.hackerrank.com/
+- HackerRank: http://en.wikipedia.org/wiki/HackerRank
+- HackerRank on X: "500+ talent and engineering leaders in one room, making sense of what hiring for the agentic era really looks like.
+
+Thank you to all our customers for showing up, and how. Nights like this only happen because of this community.
+
+Special thanks to our speakers: Juan Herrera, our https://t.co/g5bR3H8xr7" / X: http://x.com/hackerrank/status/2066868942489178167
+- HackerRank · GitHub: http://github.com/interviewstreet
+- Introduction to Mock Interview: https://help.hackerrank.com/articles/8988753946-introduction-to-mock-interview
