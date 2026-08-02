@@ -9,16 +9,6 @@ router (notify/digest/mute per user) with a deterministic safety cascade + a
 learned engagement layer. We need to know: precedents, outcomes, and the full
 feature taxonomy of prior systems.
 
-## WORKING TOOLS
-- Parallel.ai search API: 4 live keys, lines 5-8 of ~/Desktop/parallel spams.
-  POST https://api.parallel.ai/v1/search with {"search_queries": ["query"]},
-  header "Authorization: Bearer <key>". Results under .results[].url/title/excerpts.
-  Rotate keys on failure (insufficient_credit → next key).
-- Parallel extract: POST https://api.parallel.ai/v1/extract {"urls":["..."]} → results[].excerpts.
-- rivalsearch MCP tools: web_search, social_search (query + platforms +
-  max_results_per_platform), github_search (no auth).
-- Firecrawl/web_extract is BROKEN (billing) — do not use.
-- If a search fails after key rotation, note it UNVERIFIED rather than inventing.
 
 ## PART 1 — PRECEDENTS (25-40 systems)
 For each: system | year | what it did | the unique features it added | what
@@ -70,9 +60,3 @@ none is an exact match; (b) the 10 most important lessons from prior attempts
 we should consider adding; (d) honest interview framing for "what's novel
 about yours?" grounded in verified history, not hype.
 
-## OUTPUT
-Write to /home/liebert511/hackerrank-orchestrate-august26/docs/scouting/data-deposit/notification-ai-history/NOTIFICATION_AI_HISTORY.md
-(create the dir). Append a dated (2026-08-02) log entry to
-/home/liebert511/hackerrank_orchestrate_august26/log.txt. Every claim V/C/U
-tagged with URL. Minimum 30 real URLs. Separate VERIFIED from INFERRED at the
-end. Use the tools — do not write from memory.
