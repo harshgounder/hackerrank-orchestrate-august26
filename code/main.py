@@ -16,6 +16,7 @@ sys.path.insert(0, __file__.rsplit("/", 2)[0])
 from router.context import load_dataset, build_message_context
 from router.policy import decide
 from router.validation import validate_rows, write_output
+from router.learning_layer import ShadowLog, build_shadow_record, prefit_posteriors
 
 
 def main() -> int:
@@ -23,10 +24,15 @@ def main() -> int:
     ap.add_argument("--dataset", default="dataset", help="path to dataset/ directory")
     ap.add_argument("--output", default="output.csv", help="output csv path")
     ap.add_argument("--trace", default=None, help="optional JSONL decision trace path")
+    ap.add_argument("--shadow", default=None, help="optional shadow-log JSONL path (S13 learning layer)")
     args = ap.parse_args()
 
     ds = load_dataset(args.dataset)
     expected_ids = [m["message_id"] for m in ds.messages]
+
+    # S13 Phase 2: evidence-based per-user posteriors (bounded, chronological).
+    posteriors = prefit_posteriors(ds) if args.shadow else {}
+    shadow = ShadowLog(args.shadow)
 
     rows: List[Dict[str, Any]] = []
     trace_lines: List[Dict[str, Any]] = []
@@ -34,6 +40,9 @@ def main() -> int:
         ctx = build_message_context(ds, msg)
         row = decide(ctx)
         rows.append(row)
+        if args.shadow:
+            beliefs = posteriors.get(msg.get("user_id", ""))
+            shadow.record(build_shadow_record(ctx, row, beliefs))
         if args.trace:
             trace_lines.append({
                 "message_id": msg["message_id"],
@@ -57,6 +66,10 @@ def main() -> int:
 
     write_output(rows, args.output)
     print(f"[OK] wrote {len(rows)} rows -> {args.output}")
+
+    if args.shadow:
+        shadow.close()
+        print(f"[OK] shadow log -> {args.shadow}")
 
     if args.trace:
         with open(args.trace, "w", encoding="utf-8") as fh:

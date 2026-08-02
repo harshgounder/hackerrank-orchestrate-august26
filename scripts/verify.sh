@@ -41,9 +41,9 @@ if [ "$FAST" != "--fast" ]; then
     gate "edge suite (44/44)" \
         bash -c '.venv/bin/python code/tests/test_edge_cases.py 2>&1 | grep -q "44 passed, 0 failed"'
 
-    # Gate 3: pytest smoke (8 tests)
-    gate "pytest (8 passed)" \
-        bash -c '.venv/bin/python -m pytest code/tests -q 2>&1 | grep -q "8 passed"'
+    # Gate 3: pytest smoke (14 tests: 6 router + 2 adapt + 6 S13 learning layer)
+    gate "pytest (14 passed)" \
+        bash -c '.venv/bin/python -m pytest code/tests -q 2>&1 | grep -q "14 passed"'
 
     # Gate 4: determinism — two runs must produce byte-identical output
     echo "── determinism (output.csv byte-identical)"
