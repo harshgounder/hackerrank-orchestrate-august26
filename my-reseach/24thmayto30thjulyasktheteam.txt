@@ -1,0 +1,976 @@
+==============================================================
+Guild: HackerRank Orchestrate
+Channel: Organizer Space / ask-the-team
+Topic: Got a question? Ask here.
+
+**Could be:**
+• Rules
+• Submission process
+• Tools / setup
+• Anything unclear
+
+We’ll keep an eye on this and respond as quickly as we can.
+After: 24/05/2026, 00:00
+Before: 30/07/2026, 00:00
+==============================================================
+
+[05/06/2026, 12:40] raidbrigade_098
+Will the June edition of HackerRank orchestrate have a different problem statement than the previous one?
+
+
+[05/06/2026, 13:32] lee_rj
+yes wanted to ask this too. Can past participant join again?
+
+
+[05/06/2026, 20:13] shloka0603
+Yes you can join again
+
+The problem statement will be different
+
+
+[07/06/2026, 11:12] uxzaid
+Hello just wanted to know Is that problem will came through the email then we have to solve ? On that particular date
+
+
+[07/06/2026, 11:36] shloka0603
+Yes it will come via email
+
+
+[07/06/2026, 20:57] sueshibaka
+Hi HackerRank team, when are we expecting to have certifications for participation? Just want to sure the date range so I can watch out for the email confirmation
+
+
+[08/06/2026, 09:58] rj01385
+Can we expect the problem statement to be about MLOps/LLMOps, or could it be a deep-learning problem?
+
+
+[10/06/2026, 12:37] safss2909
+Hello. Should we have to build a chatbot to solve the problem?
+
+
+[10/06/2026, 18:38] shreya062705
+Can we expect the problem statement to be about MLOps/LLMOps, or could it be a deep-learning problem?
+
+{Reactions}
+⏫ (2)
+
+[11/06/2026, 18:39] mahammadaftab
+https://hack2skill.com/event/india_runs?utm_source=hack2skill&utm_medium=teamdashboard&utm_campaign=india_runs&utm_term=referral-1&utm_content=68bbbbb46540415c9919b6b7
+
+{Embed}
+https://hack2skill.com/event/india_runs?utm_source=hack2skill&utm_medium=teamdashboard&utm_campaign=india_runs&utm_term=referral-1&utm_content=68bbbbb46540415c9919b6b7
+India Runs by Redrob AI — Build what next India runs on
+Join India Runs by Redrob AI — open hackathon with ₹50L+ prizes across Data & AI, Ideathon, and Social Media. Any city, any background.
+https://images-ext-1.discordapp.net/external/zV1IvH7I2HezUf9v4mhSBT25FA2dOi5LDb1bWuIBs08/https/h2svision.github.io/publicAssets/india_runs/og_image-min.webp
+
+
+[15/06/2026, 22:58] lulu_pranav9488
+Hello team, Just a quick question during the challenge can we use different AI tools to research and make the agent or is it compulsory to use a single AI tool as the  conversation will be submitted as well.
+
+
+[17/06/2026, 11:50] nishk_41409
+Good point, but there should be more than one window to submit the conversation of all the used AIs. Because, it is obvious that using only one AI for whole the task, will absolutly exhaust all the tokens. One way is to use a single AI strategically for the best evaluation, while on other hand we can submit the AI with most accurate conversation for the evaluation.
+
+
+[17/06/2026, 14:58] 5162140135
+What to do now?
+
+
+[18/06/2026, 20:15] apats24
+Hi team, is it possible to open the registration for 30 mins?
+
+
+[18/06/2026, 20:47] muhammadaliyumuazu
+Hello team how is the hackerton works
+
+
+[18/06/2026, 22:25] gv__19
+Can i register now
+
+
+[18/06/2026, 22:26] gv__19
+Is it possible
+
+
+[18/06/2026, 22:53] sky_007.
+Hi
+
+
+[18/06/2026, 23:00] sudoanirudh
+Hi
+
+
+[18/06/2026, 23:04] zoya00854
+Can I join the hackathon a Lil later (at 2 maybe ) and  submit before the deadline ?
+
+
+[18/06/2026, 23:06] shreesh_dev
+Yes, you can
+
+{Reactions}
+👍
+
+[18/06/2026, 23:06] mathlover25
+Wait is the hackathon in person?
+
+
+[18/06/2026, 23:06] luca_aaa.
+hi
+
+
+[18/06/2026, 23:06] crypto619
+Uhh just a question is there a method to export our AI Chat ? or we just copy paste the entire conversation?
+
+
+[18/06/2026, 23:07] shreesh_dev
+You can start whenever after 11 AM IST, and must submit before 20th 11 AM IST
+
+
+[18/06/2026, 23:07] zoya00854
+Alr cool !
+
+
+[18/06/2026, 23:08] shreesh_dev
+Those things will be done automatically by the agent, the Agent.md contains those instructions, you just need to submit the transcript, you will be provided with a starter git repo, you must use that repo format, it contains all the things
+
+{Reactions}
+👍
+
+[18/06/2026, 23:09] arcane_arcade
+Hello guyzz i'm dhawaj from India
+
+
+[18/06/2026, 23:11] mandadikusumithareddy
+How can we follow the channel
+
+
+[18/06/2026, 23:11] shreesh_dev
+This is how the AI Transcript Log file will be stored!
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517222857539719339/image.png?ex=6a6f8165&is=6a6e2fe5&hm=885e94e808eaf1d6f544efe7d1a41e420fe26a03a2524fba369e07cdf9b30e54&
+
+
+[18/06/2026, 23:12] mandadikusumithareddy
+Can you please help me out
+
+
+[18/06/2026, 23:12] aawaiz0103
+Hello all.
+
+
+[18/06/2026, 23:14] crypto619
+Ahh so I will have to explicitly tell my coding agent to do it for me
+
+
+[18/06/2026, 23:15] ritwick06
+What do you have to build? Do we get the problem statements?
+
+
+[18/06/2026, 23:15] ritwick06
+or open innovation
+
+
+[18/06/2026, 23:15] shreesh_dev
+No ,  You clone the starter repo and you'll start to work on it, those things will be done automatically done by the agent in the BG, you dont have to worry
+
+
+[18/06/2026, 23:16] vanshpahwa007
+<@1207248110879768620> can u explain a bit more about how this hack
+
+
+[18/06/2026, 23:18] shreesh_dev
+A real-world problem that needs an agent built from scratch. Architecture, retrieval strategy, model choice, prompt design, all yours to figure out., The problem Statement will be released at tomo 11 AM IST during the start of the Hackathon
+
+
+[18/06/2026, 23:18] shreesh_dev
+Sure
+
+
+[18/06/2026, 23:18] ritwick06
+so you vibe code? they give subscriptions?
+
+
+[18/06/2026, 23:20] shreesh_dev
+Yes, you do vibe code the platform fully, better prompting ----> Best Agent that you'' build
+
+
+[18/06/2026, 23:21] shreesh_dev
+No, Subscriptions will be provided in prior to the Hackathon, if you win, you'll be rewarded with Claude Code Max 5x
+
+
+[18/06/2026, 23:22] ritwick06
+best Agent? so we will be building Agents.. ahh okay
+
+
+[18/06/2026, 23:22] ritwick06
+what about compute
+
+
+[18/06/2026, 23:22] tez_5169
+Can someone confirm CST time please ?
+
+
+[18/06/2026, 23:22] shreesh_dev
+If you are using JIO Sim in India, you can claim Google AI Pro Subscription for 18 months and with that you can use Google Antigravity!
+
+
+[18/06/2026, 23:23] shreesh_dev
+12:30 AM CST
+
+
+[18/06/2026, 23:23] tez_5169
+How come ?
+
+
+[18/06/2026, 23:23] tez_5169
+<@1207248110879768620>
+
+
+[18/06/2026, 23:23] tez_5169
+Do you have any steps ?
+
+
+[18/06/2026, 23:23] shreesh_dev
+Central Standard Time Right?
+
+
+[18/06/2026, 23:24] shreesh_dev
+Can you elaborate your ques?
+
+
+[18/06/2026, 23:24] tez_5169
+If you are using JIO Sim in India, you can claim Google AI Pro Subscription for 18 months and with that you can use Google Antigravity! <@1207248110879768620>
+
+
+[18/06/2026, 23:24] tez_5169
+Regarding this
+
+
+[18/06/2026, 23:24] crypto619
+Umm are we allowed to use multiple tools like Claude code , Codex because sometimes you hit limits very fast?
+
+
+[18/06/2026, 23:24] mandadikusumithareddy
+Any participation certificate?
+
+
+[18/06/2026, 23:25] ritwick06
+ahh
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517226216527233195/image.png?ex=6a6f8486&is=6a6e3306&hm=afefc9bcbc30c8d78df1c684f0bb1fabb19e46d85ebd15d3975003a254440187&
+
+
+[18/06/2026, 23:26] mandadikusumithareddy
+.
+
+
+[18/06/2026, 23:26] shreesh_dev
+Steps to Claim Google AI Pro through My Jio App
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517226460241461298/image.png?ex=6a6f84c0&is=6a6e3340&hm=0e33753b87889279d9f4a40469bb2a579971c4a8654b12a23a8192e356f8debe&
+
+
+[18/06/2026, 23:26] shreesh_dev
+Yes, you'll be provided with participation certificates!
+
+
+[18/06/2026, 23:27] tez_5169
+Thanks for answering <@1207248110879768620>
+
+{Reactions}
+💚
+
+[18/06/2026, 23:27] mandadikusumithareddy
+When?
+
+
+[18/06/2026, 23:27] ritwick06
+bhai iska kya karein?
+
+
+[18/06/2026, 23:27] mandadikusumithareddy
+Tommorow itself?
+
+
+[18/06/2026, 23:27] shreesh_dev
+Yes, but follow the Starter Repo and the Same work directory, while switching
+
+
+[18/06/2026, 23:27] mandadikusumithareddy
+.
+
+
+[18/06/2026, 23:28] shreesh_dev
+Once After, the results are published, Tentatively on June 29th
+
+
+[18/06/2026, 23:28] mandadikusumithareddy
+Thank you 😊
+
+
+[18/06/2026, 23:28] crypto619
+Thank you so much
+
+{Reactions}
+💚
+
+[18/06/2026, 23:28] mandadikusumithareddy
+Do we have this hackthon group? Or seperately
+
+
+[18/06/2026, 23:29] shreesh_dev
+It is a Individual Hackathon, no teams!
+
+
+[18/06/2026, 23:29] ankitjangir0210_58733
+My  project title is data intelligence agent build
+
+
+[18/06/2026, 23:30] mandadikusumithareddy
+Oh okay thanks.
+
+{Reactions}
+💚
+
+[18/06/2026, 23:30] mandadikusumithareddy
+What will be the concept about? No idea yet?
+
+
+[18/06/2026, 23:31] shreesh_dev
+The base concept is to build a CLI based agent for the given problem statement, that agent will be tested against the Sample dastsets for expected accuracy of answers!
+
+
+[18/06/2026, 23:32] mandadikusumithareddy
+Thank you so much
+
+
+[18/06/2026, 23:32] mandadikusumithareddy
+How shall we join the channel
+
+
+[18/06/2026, 23:32] mandadikusumithareddy
+It is showing something to server
+
+
+[18/06/2026, 23:33] mandadikusumithareddy
+What's that
+
+
+[18/06/2026, 23:33] shreesh_dev
+Hey everyone! 👋 Just dropping a quick breakdown of the HackerRank Orchestrate June edition since the May one we hyped up was such a hit.
+
+Registration literally just closed a few hours ago, and the 24-hour build kicks off tomorrow at 11:00 AM IST.
+
+Here’s the deal:
+This isn't your standard competitive programming sprint. They drop a real-world problem that needs an agent built from scratch. Architecture, retrieval strategy, model choice, prompt design, all yours to figure out.
+
+Honestly, this is a massive playground if you’re into clean, zero-bloat engineering. It’s less about picking the smartest, most expensive LLM and more about building a rock-solid, deterministic system around it. It's the perfect excuse to spin up some scalable AWS serverless infra for routing and memory!
+
+The crazy part is the grading. They don't just check if your code compiles. They grade four things end-to-end:
+
+The Code: How lean and purposeful your architecture is.
+
+Agent Output: Does it actually resolve the tickets without hallucinating?
+
+AI Transcript: They read how you directed your own coding assistants (Cursor, Claude Code, etc.) during the build.
+
+The AI Judge: Immediately after submitting, you have a 30-minute live voice defense with an AI judge to explain your architectural tradeoffs, fallback paths, and safety checks.
+
+Prizes are huge (up to ~$1.2k in Claude Max 5x credits + tech opportunities), but even just participating gets you 10 HackerRank AI Mock Interview credits.
+
+
+[18/06/2026, 23:33] mandadikusumithareddy
+In this app.
+
+
+[18/06/2026, 23:34] shreesh_dev
+You're already in the HackerRank Channel, thats a different option to stream the incoming messages from hackerrank's channel to your own channel, you wont be having a need to do that, so dont worry about that 🙂
+
+{Reactions}
+❤️
+
+[18/06/2026, 23:34] mandadikusumithareddy
+Oh okay thank you.
+
+{Reactions}
+💚
+
+[18/06/2026, 23:38] diegosh_34893
+Hi there, could someone please confirm the official start date and time for the hackathon? Thanks!!
+
+
+[18/06/2026, 23:39] shreesh_dev
+June 19th 11 AM IST /  05:30 AM UTC
+
+{Reactions}
+👍
+
+[18/06/2026, 23:40] mandadikusumithareddy
+Last date?
+
+
+[18/06/2026, 23:40] mandadikusumithareddy
+For the hackton submission
+
+
+[18/06/2026, 23:42] shreesh_dev
+Read the whole blog by our HackerRank's CEO Vivek for clear understanding on about how the Hackthon Evaluvation and ground level scoring works
+
+https://x.com/rvivek/status/2058750639556173918?s=20
+
+{Embed}
+rvivek (@rvivek)
+https://twitter.com/rvivek/status/2058750639556173918?s=20
+Reinventing competitive programming
+https://images-ext-1.discordapp.net/external/YvobKFnG9b11yPrqqJ9_CEjkyjtCSskLMMLjZCOuXmA/https/pbs.twimg.com/media/HJIK-UKaYAAy_B5.jpg%3Alarge
+X
+
+
+[18/06/2026, 23:43] shreesh_dev
+June 20th 11AM, You'll have a whole 24 Hrs to Complete and Submit your Agent!
+
+
+[18/06/2026, 23:43] mandadikusumithareddy
+Thank you 😊
+
+{Reactions}
+💚
+
+[18/06/2026, 23:47] shreesh_dev
+After your submission, you will be having an 30 mins interview with the AI Judge, then your submission for the hackathon will be successful!
+
+
+[19/06/2026, 00:01] pratibha_15
+Thank you
+
+{Reactions}
+💚
+
+[19/06/2026, 00:05] pratibha_15
+My doubts are clear after reading this
+
+
+[19/06/2026, 00:06] shreesh_dev
+Glad it helps, All the best! 💚
+
+
+[19/06/2026, 00:07] pratibha_15
+Thank you sir 🙂
+
+{Reactions}
+💚
+
+[19/06/2026, 00:07] deeptansukumarpatra
+Thanks
+
+{Reactions}
+💚
+
+[19/06/2026, 00:12] shreesh_dev
+Hi Guys, got y'all with quick overview of how the AI Judge works
+
+
+[19/06/2026, 00:12] shreesh_dev
+Here is exactly what it is, what it does, and how it evaluates you based on the HackerRank Orchestrate guidelines:
+
+What It Is
+It is a conversational AI agent designed specifically to conduct technical interviews. Once your 24-hour build is done and you hit submit, you immediately hop onto a voice call with this judge.
+
+What It Does
+The judge's primary goal is to prove that you actually understand the system you just orchestrated and didn't just blindly copy-paste heavy, bloated framework templates. It wants to evaluate your reasoning as an engineer. It will actively question you on:
+
+Your Architecture: Why did you structure the agent the way you did? If you used a lightweight, zero-bloat setup with custom AWS serverless routing instead of a massive LangChain monolith, you need to explain why that tradeoff makes sense for the problem.
+
+Safety and Hallucinations: How did you design your fall-back paths? The judge will ask how your system handles edge cases and knows when to escalate an issue rather than guessing.
+
+Code-Level Details: It will ask specific questions about the code you submitted, including your memory management and retrieval strategies.
+
+How It Works
+The Pitch: You start by walking the AI through your solution and the overall flow of your agent.
+
+The Cross-Examination: The AI will ask follow-up questions based on your submission and your pitch. For example, if you claim your multi-agent system is completely deterministic, the judge will ask you to explain the exact circuit-breakers or risk-gating you implemented to guarantee that.
+
+The Scoring: The judge evaluates how well you articulate your engineering decisions. This score is then combined with the evaluation of your code quality, the actual output of your agent, and the transcript of how you interacted with your AI coding tools during the build.
+
+Ultimately, it’s measuring true agentic engineering: can you design the loop, orchestrate the pieces cleanly, and confidently defend your tradeoffs?
+
+{Reactions}
+👍 (5)
+
+[19/06/2026, 00:26] utkarshsingh0303
+hackthon topic ?nwhat to build i am unable to see previous message , can anyone send me  topic/theme
+
+
+[19/06/2026, 01:32] syedmustajar
+I am a bit confused whether I am registered for this hackathon or not. Someone please 🙏 guide me how to verify ?
+
+{Reactions}
+👍 (2)
+
+[19/06/2026, 03:33] nahinhoque
+I am a beginner, working on mern, can I make an agent? Can anyone tell me about this?
+
+
+[19/06/2026, 03:36] rein4899
+Can anyone I can approach on how to register? I can’t see a register button on the site
+
+
+[19/06/2026, 03:36] rein4899
+is it closed now? it says in ph time its gonna close later
+
+
+[19/06/2026, 03:36] rein4899
+can I still join?
+
+
+[19/06/2026, 04:26] Deleted User#0000
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517301907155321082/photo_2026-05-26_15-16-48.jpg?ex=6a6fcb04&is=6a6e7984&hm=3edc37747970c56459dab33a098515b63d7455d5237b0a8a03ae2117a3972bfb&
+https://cdn.discordapp.com/attachments/1494301499130515527/1517301907872419960/1779603966279.jpg?ex=6a6fcb04&is=6a6e7984&hm=29e973eff23c325347c0f836f479fc0b04b2c0b822de30e398a984d7c78d89e1&
+https://cdn.discordapp.com/attachments/1494301499130515527/1517301908493172897/1780911878744.jpg?ex=6a6fcb05&is=6a6e7985&hm=6e5f3083a4f99218df0ec81b2fad2bb62cc1cc68123d82991986eaff9fe216a7&
+https://cdn.discordapp.com/attachments/1494301499130515527/1517301908950356039/20260530_183047.jpg?ex=6a6fcb05&is=6a6e7985&hm=a5f96578fa675e42f0d901e5da206893230ab5114ef40d51685091af1b767aa0&
+
+
+[19/06/2026, 04:58] cheka2776
+Same here, could i still register?
+
+
+[19/06/2026, 06:37] logeshpieee
+You can't try the your level best all the best do not try copy right
+
+
+[19/06/2026, 07:56] v1shal_m1shra
+Hey How can i register ?
+
+
+[19/06/2026, 08:12] sahithi_12490
+hello. im not sure what to build. can someone clarify it? Thank you
+
+
+[19/06/2026, 08:26] levelingup_ghostie
+I think the registrations closed at 8PM on 18th June (yesterday)
+
+
+[19/06/2026, 09:27] adiii4120
+<@1421747516067680368>  Task will go live at 11AM IST.
+
+
+[19/06/2026, 09:33] sahithi_12490
+<@496347970208530453> oh ok. any setup environment required?
+
+
+[19/06/2026, 09:49] mandadikusumithareddy
+Where is the question?
+
+
+[19/06/2026, 09:50] mandadikusumithareddy
+When will it begin??
+
+
+[19/06/2026, 09:50] mandadikusumithareddy
+There isn't any
+
+
+[19/06/2026, 09:50] mandadikusumithareddy
+Question given?
+
+
+[19/06/2026, 09:53] zee04696
+Starts in an hour
+
+
+[19/06/2026, 09:54] akr7042
+Hello all! Is this a team event?
+
+
+[19/06/2026, 09:54] zee04696
+Nope solo
+
+{Reactions}
+👍
+
+[19/06/2026, 09:54] mandadikusumithareddy
+11?
+
+
+[19/06/2026, 09:55] zee04696
+Are you in IST? If so, yes at 11 AM
+
+
+[19/06/2026, 09:55] mandadikusumithareddy
+Didn't start at 12amntoday.
+
+
+[19/06/2026, 09:55] shreesh_dev
+The Hackathon will begin @ 11 AM IST, Problem Statement wil also be released on 11 AM IST
+
+{Reactions}
+👍
+
+[19/06/2026, 09:55] shreesh_dev
+11 AM* not PM
+
+
+[19/06/2026, 09:55] zee04696
+Sorry thank you!! I’m in PST so I can’t really remember hahah
+
+{Reactions}
+💚
+
+[19/06/2026, 09:55] mandadikusumithareddy
+Okay thank you.
+
+
+[19/06/2026, 09:56] zee04696
+No problem, best of luck!
+
+
+[19/06/2026, 09:56] mandadikusumithareddy
+Thank you.
+
+{Reactions}
+👍
+
+[19/06/2026, 09:59] bannuruthulaseswarareddy
+To build based on problem statement any live class how to build an agent and submission
+
+
+[19/06/2026, 10:02] cnc125
+What free agents can I use
+
+
+[19/06/2026, 10:08] saravana_bhava
+We built a multi-agent system for the hackathon... it spent 24 hours debugging my code, decided to quit, and submitted an application for a different job.
+
+{Reactions}
+😂
+
+[19/06/2026, 10:10] adiii4120
+I don't think so....
+
+{Reactions}
+👍
+
+[19/06/2026, 10:13] adiii4120
+All of them are free until you exhaust your credits. I would suggest you use as many as you can by keeping the context common.
+
+
+[19/06/2026, 10:15] hackerrank_orchestrate
+1 hour to go.
+
+Orchestrate June Edition kicks off at 11 AM. Your problem statement, resources, and everything you need drops then.
+
+Stay tuned.
+
+{Reactions}
+💚 (4)
+
+[19/06/2026, 10:17] brbsmbdy
+<@1494295757014958242> I am new to the hackathon so could you please let me know what the process of submitting the idea for evaluation. Forgive me if I sound dumb
+
+
+[19/06/2026, 10:19] ritwick06
+bet
+
+
+[19/06/2026, 10:27] jerrardburns
+Where to join in here itself or some link?
+
+
+[19/06/2026, 10:29] rafi_41742
+Is there any link prodive?
+
+
+[19/06/2026, 10:37] rushikesh_200u
+How to join hackathon
+
+
+[19/06/2026, 10:37] jananim006
+is there any specific theme
+
+
+[19/06/2026, 10:41] shadowog.
+do we have to do it solo?
+
+
+[19/06/2026, 10:41] shadowog.
+anyone?
+
+
+[19/06/2026, 10:41] .shubhr
+yes, i think so
+
+
+[19/06/2026, 10:41] shadowog.
+or can we have a team?
+
+
+[19/06/2026, 10:42] organicapplecidervinegar
+must be solo
+
+
+[19/06/2026, 10:43] shadowog.
+ok tx
+
+
+[19/06/2026, 10:43] kalyandakkili
+Hi
+
+
+[19/06/2026, 10:43] zen_blaster_71553
+How to start?
+
+
+[19/06/2026, 10:57] bed_shits
+The link 'problem statement' from the email goes to 404 page on hackerrank
+
+
+[19/06/2026, 10:57] shloka0603
+The link will be available in 3 minutes at 11 AM IST
+
+
+[19/06/2026, 10:58] bed_shits
+Oh ok
+
+
+[19/06/2026, 10:58] gnaneswarreddy_53724
+Can we use the AI tools!!
+
+
+[19/06/2026, 10:58] aaryan_28.
+yes
+
+
+[19/06/2026, 10:58] city6723
+late entry allowed?
+
+
+[19/06/2026, 10:58] v1shal_m1shra
+Hey i want to registerd is there any way , i m too passionate
+
+
+[19/06/2026, 10:59] joy_boy_05
+console.error('Page Not Found')
+not opening
+
+
+[19/06/2026, 11:00] shadowog.
+it will come in mail right?
+
+
+[19/06/2026, 11:00] city6723
+late entry?
+
+
+[19/06/2026, 11:00] city6723
+<@1494295757014958242>
+
+
+[19/06/2026, 11:00] city6723
+<@710034409214181396>
+
+
+[19/06/2026, 11:00] vanshpahwa007
+Hey i got the mail but link to problem Statment not working
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517401258548396162/Screenshot_2026-06-19-10-59-43-958_com.android.chrome.jpg?ex=6a6f7ecb&is=6a6e2d4b&hm=61919ea330142d0a3b7b9439cd92ec2387da92bd79c67d955fb6e3c2ddf307e9&
+
+
+[19/06/2026, 11:02] guptang06
+Didn't get the email yet
+
+
+[19/06/2026, 11:03] shadowog.
+same here
+
+
+[19/06/2026, 11:03] brbsmbdy
++1
+
+
+[19/06/2026, 11:05] vutlapavani
+Hi
+
+
+[19/06/2026, 11:07] _peenguinn_
+Hey, please make sure you're logged in with the same account that you used to register.
+
+
+[19/06/2026, 11:07] vis006
+everyone got mail??
+
+
+[19/06/2026, 11:07] divyaprabha_28767
+yess
+
+
+[19/06/2026, 11:07] log_loss
+not able to clone the repo shows error
+permission denied!!
+
+
+[19/06/2026, 11:08] sarvesh_2603
+No
+
+
+[19/06/2026, 11:08] vis006
+yeah just now received it
+
+
+[19/06/2026, 11:08] adyasha_mohanty
+Please check now. it's live: https://www.hackerrank.com/contests/hackerrank-orchestrate-june26/challenges/multi-modal-review
+
+{Embed}
+https://www.hackerrank.com/contests/hackerrank-orchestrate-june26/challenges/multi-modal-review
+HackerRank
+Join over 28 million developers in solving code challenges on HackerRank, one of the best ways to prepare for programming interviews.
+https://images-ext-1.discordapp.net/external/4ClpecWZwdZZ3OC8dhokfHXNAxa6bRv6Wo34DxrZZoA/https/hrcdn.net/og/default.jpg
+
+
+[19/06/2026, 11:09] log_loss
+<@625657223464615937> not able to clone
+
+
+[19/06/2026, 11:09] jenmheller
+The link doesn't work.
+
+
+[19/06/2026, 11:10] shloka0603
+can you send a screenshot of the error?
+
+
+[19/06/2026, 11:11] gowthamsiddharth189349
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517403982790922310/image.png?ex=6a6f8155&is=6a6e2fd5&hm=39687a9b3068528554e216a1205321aa56e9323ab31c1154bb4154dc06aee17a&
+
+
+[19/06/2026, 11:12] jenmheller
+It's a 404 error.
+
+
+[19/06/2026, 11:12] hari09277
+<@535542716130394123> - Are you logged in from the same account you signed up for the contest? Can you share a screenshot?
+
+
+[19/06/2026, 11:13] lesanta2324
+its saying error
+
+
+[19/06/2026, 11:13] jenmheller
+Yes.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517404509192589362/IMG_6312.jpg?ex=6a6f81d3&is=6a6e3053&hm=93e58740c1ba0cd9582959d93d5d978f62ec8a4d57eb576614af52a321e6c4ec&
+
+
+[19/06/2026, 11:15] mr_shivhare
+i guess we need to first clone the repo and and code on local
+
+
+[19/06/2026, 11:15] shloka0603
+yes
+
+
+[19/06/2026, 11:15] shloka0603
+can you share your email?
+
+
+[19/06/2026, 11:16] jenmheller
+jenmheller@gmail.com
+
+
+[19/06/2026, 11:16] mansisharma_42466
+yes same error 404 not found
+
+
+[19/06/2026, 11:16] ak12_07
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517405139885887609/Screenshot_20260619_111538.jpg?ex=6a6f8269&is=6a6e30e9&hm=74d530265fd2f7dac64965aff9467cd68327229d9ea8ff1f4a4e9a74536db658&
+
+
+[19/06/2026, 11:18] shloka0603
+Looks like you haven't registered from this email, can you register here https://www.hackerrank.com/register/hackerrank-orchestrate-june26
+
+{Embed}
+https://www.hackerrank.com/register/hackerrank-orchestrate-june26
+HackerRank
+Join over 30 million developers in solving code challenges on HackerRank, one of the best ways to prepare for programming interviews.
+https://images-ext-1.discordapp.net/external/4ClpecWZwdZZ3OC8dhokfHXNAxa6bRv6Wo34DxrZZoA/https/hrcdn.net/og/default.jpg
+
+
+[19/06/2026, 11:22] adnan052278
+Do we need to pay for by ourselves for models usage?? Or is there any model with token available for the duration of competition
+
+
+[19/06/2026, 11:24] shloka0603
+You will have to use your own AI credits/models
+
+
+[19/06/2026, 11:25] _peenguinn_
+Hey <@658248896782532618>, you'll need to use your own model/API.
+
+
+[19/06/2026, 11:25] adnan052278
+Ok thanks for the info.
+
+
+[19/06/2026, 11:26] log_loss
+<@639524005044420638> i resolved it on my own
+
+
+[19/06/2026, 11:26] .roots.
+git clone error ?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1517407614474911794/image.png?ex=6a6f84b7&is=6a6e3337&hm=ffa158f96416704c6d72bd7a255033a5f495d3c31b5db4a745db17b037e780a7&
+
+
+[19/06/2026, 11:26] log_loss
+fork n then clone
+
+{Reactions}
+👍
+
+[19/06/2026, 11:31] bhvyavaish
+the user_history.csv, evidence_requirements.csb and the image datasets is not in the zip file provided. where to download them from?
+
+
+[19/06/2026, 11:31] beautygupta_30
+hello guys  when will conduct exam ?
+
+
+[19/06/2026, 11:31] shloka0603
+https://github.com/interviewstreet/hackerrank-orchestrate-june26/tree/main/dataset
+
+{Embed}
+https://github.com/interviewstreet/hackerrank-orchestrate-june26/tree/main/dataset
+hackerrank-orchestrate-june26/dataset at main · interviewstreet/ha...
+Contribute to interviewstreet/hackerrank-orchestrate-june26 development by creating an account on GitHub.
+https://images-ext-1.discordapp.net/external/GKn3A0toL2ii5GjMBg8u2rALpmJ3PAVvB_DyPzLQXzM/https/opengraph.githubassets.com/59f4a5312b2891ded98581022f5595942264e674229c653c05cd09957f8da5ac/interviewstreet/hackerrank-orchestrate-june26
+
+
+[19/06/2026, 11:32] shloka0603
+You will have to setup your SSH key to clone
+
+
+[19/06/2026, 11:33] beautygupta_30
+can you guid me step wise
+
+
+[19/06/2026, 11:36] khumandhakad
+We need to use our own API ?
+
+
+==============================================================
+Exported 200 message(s)
+==============================================================

@@ -1,0 +1,147 @@
+==============================================================
+Guild: HackerRank Orchestrate
+Channel: Community Space / general-chat
+Topic: Connect with fellow participants, share ideas, and talk about all things Orchestrate.
+After: 02/08/2026, 02:45
+Before: 02/08/2026, 08:06
+==============================================================
+
+[02/08/2026, 03:00] darksnipe5075
+how many submissions can we expct
+
+
+[02/08/2026, 03:04] roybibek
+i don't have to give the interview right after submitting my code right ?
+I just have to complete my interview before 3rd Aug 6AM IST right ?
+
+
+[02/08/2026, 03:15] vinay0813_70918
+any one completed
+
+
+[02/08/2026, 03:18] liuh7
+just curious, is there any prize to that?
+
+
+[02/08/2026, 03:32] tangerine1558
+they gave claude code for an year last time
+
+
+[02/08/2026, 03:32] tangerine1558
+idk this time
+
+
+[02/08/2026, 03:32] tangerine1558
+yeah
+
+
+[02/08/2026, 03:34] adarsh5547
+Did you just completed meanwhile me who just started to work on this..?
+
+
+[02/08/2026, 03:35] adarsh5547
+btw whatsup gang
+I hope all are doing good..........
+
+{Reactions}
+😵‍💫 (2)
+
+[02/08/2026, 03:51] liuh7
+for each participant/winner ? How many winners can there be?
+
+
+[02/08/2026, 04:14] kartikey0288
+https://www.linkedin.com/in/kartikey-6a5854388
+
+
+[02/08/2026, 04:30] mokkie6134
+here we go again
+
+
+[02/08/2026, 06:23] jaunelia0048
+how are yall producing the output.csv file,gemini daily api calls limit is 20 ,are yall dividing it into various AIs or different accounts?
+
+
+[02/08/2026, 06:41] trackory_23
+i finally submitted guys
+
+{Reactions}
+🥳
+
+[02/08/2026, 07:15] hemanths_40820
+happy friendship day to all
+
+
+[02/08/2026, 07:26] ryyyn__
+Use different models for example from groq
+
+{Reactions}
+😭
+
+[02/08/2026, 07:29] jananim006
+hope u guys are doing well
+https://github.com/codebyjanani this is my github follow and star the repos
+
+{Embed}
+https://github.com/codebyjanani
+codebyjanani - Overview
+B.Tech IT | Aspiring Full Stack Developer | Java | SQL | Web Development | Passionate about building real-world applications - codebyjanani
+https://images-ext-1.discordapp.net/external/eQoVBhBNI2EZTj98GHN7A3XHncnQiSWGE093WYOIfqc/%3Fv%3D4%3Fs%3D400/https/avatars.githubusercontent.com/u/222448765
+
+
+[02/08/2026, 07:30] jananim006
+is there anyone still working on this task
+
+
+[02/08/2026, 07:33] hemanths_40820
+no able to submit
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1495494081206292580/1533294220654411846/Screenshot_2026-08-02_073310.png?ex=6a6ff705&is=6a6ea585&hm=69b4781371bf1f988b49ee19c6d806b828f4a1b3ea023322c18d2a62de3615fb&
+
+
+[02/08/2026, 07:34] hemanths_40820
+can anyone help me out
+
+
+[02/08/2026, 07:35] jananim006
+check whether its a zip file do not extract it
+
+
+[02/08/2026, 07:35] jananim006
+without extracting the zip file upload
+
+
+[02/08/2026, 07:38] monisha_natarajan
+question to experienced AI/ML ppl -> where and how did you learn the new technologies? any resources or courses you suggest?
+
+
+[02/08/2026, 07:49] ronaksarda0508
+Guys just for referenve what api are you using withoit getting rate limited every second
+
+
+[02/08/2026, 07:49] ronaksarda0508
+Broo damm
+
+
+[02/08/2026, 07:52] jaunelia0048
+what will happen if I dont submit my output.csv or only submit it with 10 rows?will I lose 30 marks?
+
+
+[02/08/2026, 07:53] jaunelia0048
+used gemini ,was only able to get output for 10 lines of code.
+dont know why but I cant sign in in groq.
+forgot the passwords of my other google accounts.
+
+
+[02/08/2026, 07:54] jaunelia0048
+sad life.
+
+
+[02/08/2026, 08:05] nici057
+Can we submit more than once?
+
+
+==============================================================
+Exported 29 message(s)
+==============================================================

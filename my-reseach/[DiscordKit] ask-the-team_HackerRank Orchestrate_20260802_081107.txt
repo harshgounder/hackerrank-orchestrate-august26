@@ -1,0 +1,148 @@
+==============================================================
+Guild: HackerRank Orchestrate
+Channel: Organizer Space / ask-the-team
+Topic: Got a question? Ask here.
+
+**Could be:**
+• Rules
+• Submission process
+• Tools / setup
+• Anything unclear
+
+We’ll keep an eye on this and respond as quickly as we can.
+After: 02/08/2026, 02:10
+Before: 02/08/2026, 08:10
+==============================================================
+
+[02/08/2026, 02:27] darthvadermaddy5509
+Hello, 
+My zip is only 74KB but I am unable to upload them on the website
+
+
+[02/08/2026, 02:28] shloka0603
+can you share the error you are facing
+
+
+[02/08/2026, 02:28] darthvadermaddy5509
+Upload failed. Please try again
+
+
+[02/08/2026, 02:37] shloka0603
+can you use this link? https://www.hackerrank.com/contests/hackerrank-orchestrate-august26/challenges/message-notification-router
+
+{Embed}
+https://www.hackerrank.com/contests/hackerrank-orchestrate-august26/challenges/message-notification-router
+HackerRank
+Join over 28 million developers in solving code challenges on HackerRank, one of the best ways to prepare for programming interviews.
+https://images-ext-1.discordapp.net/external/4ClpecWZwdZZ3OC8dhokfHXNAxa6bRv6Wo34DxrZZoA/https/hrcdn.net/og/default.jpg
+
+
+[02/08/2026, 02:47] aprameyachaubey
+The "dataset" is it training data or testing data or both(some part is training some part is testing)? if it is only one of them where is the other? also this evaluation part is for you right ? to evaluate our project?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1533222175371300914/image.png?ex=6a6fb3ec&is=6a6e626c&hm=037444665e2b8890a9dd175d5b96884657e715ecf8c5d8f41d61b38a323be3b2&
+
+
+[02/08/2026, 02:50] shloka0603
+it is both training and testing, you can check the README for the detailed instructions
+
+
+[02/08/2026, 03:00] mpmttn
+May i know the deadline for submissions? Interview & all
+
+
+[02/08/2026, 03:11] aprameyachaubey
+README doesnt have any instructions regarding what i asked
+
+
+[02/08/2026, 03:20] aprameyachaubey
+Since paid/external LLM APIs are allowed, will HackerRank provide participants with API keys or credits for any paid LLM providers, or are we expected to use our own API keys and cover the API costs ourselves? 
+
+If not being provided do you suggest i use free or paid?
+
+
+[02/08/2026, 03:22] shreesh_dev
+HackerRank will not provide any API keys, you can try this free alternatives 
+
+NVIDIA NIM – Offers free API access to several vision-capable models (e.g., Llama, Qwen VL, Mistral variants), though rate limits apply.
+Google AI Studio (Gemini Flash) – Probably the most generous free multimodal option (supports image, audio, and video inputs) with a permanent free tier.
+OpenRouter – Has multiple free multimodal models such as Gemma 4, Qwen VL, and NVIDIA Nemotron. You can switch between providers if one hits its limits.
+Groq – Great if your evaluation can use supported open-source models. It's extremely fast, although its multimodal model selection is more limited than Gemini.
+
+{Reactions}
+👍
+
+[02/08/2026, 03:23] aprameyachaubey
+thanks
+
+{Reactions}
+💚
+
+[02/08/2026, 03:25] aprameyachaubey
+The hackathon started on August 1 at 6:00 PM IST and runs for 24 hours, so the submission deadline should be August 2 at 6:00 PM IST. The 30-minute AI Judge interview opens immediately after you submit. but it also says Interview closes August 3, 2026, 6:00 AM IST which means u can submit anytime before the submission deadline
+
+
+[02/08/2026, 03:26] trackory_23
+How many people are participating in the hackathon?
+
+
+[02/08/2026, 03:26] trackory_23
+will we only know that after submissions are done?
+
+
+[02/08/2026, 03:44] gill_45_18
+Can anybody help me 
+When I am submitting the zip file i am getting an error that the upload failed.
+
+
+[02/08/2026, 03:47] trackory_23
+must be under 50 mb
+
+
+[02/08/2026, 03:49] gill_45_18
+Size is already very less
+
+{Attachments}
+https://cdn.discordapp.com/attachments/1494301499130515527/1533237669973463150/8f111bc8-e3e0-4df7-a2f6-be7f88cb5dfa.jpg?ex=6a6fc25a&is=6a6e70da&hm=b5623221a161767c46e151d3f73d68c409eaca047436f8bb0f6ab29a79fc8295&
+
+
+[02/08/2026, 03:50] trackory_23
+try from different browser
+
+
+[02/08/2026, 04:02] ishanavasthi
+Is there any convention for README.md at repo root?
+
+
+[02/08/2026, 04:12] gunnerop
+do we need to add our code folder as well ? its 1gb currently 🙁
+
+
+[02/08/2026, 04:24] sangeetha_73641
+Is there any rubric for judging ?
+
+
+[02/08/2026, 05:04] ryyyn__
+Are we allowed to upload our code to github ?
+
+
+[02/08/2026, 05:26] skelow.
+GOOD LUCK everyone. I hope you learned new things. Before this challenge i thought it would be easy but its actually not. Its hard to not if you are good or no with AI at least in algorithms the answers are deterministic and obvious in AI its not. The point is just to be very close to the truth but will never reach it
+
+
+[02/08/2026, 05:26] ryyyn__
+Just for portfolio sake
+
+
+[02/08/2026, 07:41] jaunelia0048
+what will happen if I dont submit my output.csv or only submit it with 10 rows?will I lose 30 marks?
+
+
+[02/08/2026, 07:48] jaunelia0048
+and the chat I had with claude and gemini should i add it myself in log.txt in same format?github copilot only pasted its chat which was just coding phase.
+
+
+==============================================================
+Exported 26 message(s)
+==============================================================
