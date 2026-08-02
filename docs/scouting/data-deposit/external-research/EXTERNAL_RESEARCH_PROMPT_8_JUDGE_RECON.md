@@ -1,57 +1,53 @@
-# EXTERNAL RESEARCH PROMPT 8 — JUDGE RECON (AI interviewer reverse-engineering)
+# EXTERNAL RESEARCH PROMPT 8 — JUDGE RECON (master, self-contained)
 
-**HackerRank Orchestrate Aug'26 · target: the AI judge that runs the 30-min interview + scores our submission**
-*Prepared 2026-08-02 19:45 IST · we already have the rubric + product docs (in-repo). This prompt fills the RESIDUAL gaps. Deliverables at the bottom.*
+**HackerRank Orchestrate Aug'26 · target: the AI judge that runs the 30-min interview + scores the submission**
+*You are an independent research agent with NO prior knowledge of this project. Everything you need is below. Nothing else exists. Do not assume access to any local files, repos, or chats.*
 
-## Context you need
+## FULL CONTEXT (all you need)
 
-HackerRank's "Orchestrate" contest series (May/June/Aug 2026) evaluates 3 files: code ZIP, output CSV, and a chat log.txt. After submission, a mandatory **30-minute voice interview with an "AI Judge"** (camera on) runs — then feedback, results ~1 week later. The AI judge is built on HackerRank's own AI stack (their "AI Add-on / Advanced Evaluation" + "AI-powered Mock Interview" products — we have these product docs). The contest is powered by an Anthropic partnership (prize = "Claude code for a year", may edition's corpus = Claude docs). The official contest: `hackerrank.com/contests/hackerrank-orchestrate-august26/challenges/message-notification-router`. Staff contact on Discord: shreesh_dev. Our submission: a deterministic, offline, rule-cascade WhatsApp message router (code/ in our repo).
+HackerRank runs a monthly "Orchestrate" AI-agent-building contest (May/June/August 2026). Each edition: participants build an agent, submit 3 files (code ZIP, output CSV for the challenge data, and a chat log.txt of their AI-assisted development), then must complete a MANDATORY 30-minute voice interview with an "AI Judge" (camera on). Results announced ~1 week later.
 
-## Your task — fill these 8 intelligence gaps. Use every channel: web search, LinkedIn, GitHub, HackerRank help center, Discord/community archives, blog posts, job postings, press releases, past-contest participants.
+August 2026 edition (current): "Message Notification Router" — classify ~110 WhatsApp-like messages: action ∈ {notify, digest, mute}, message_type ∈ {personal, urgent, event, payment, business_update, promotion, greeting, forward, spam, scam, unknown}, plus reason, confidence (0-1), evidence ids. A hidden test dataset is scored by running the submitted code.
 
-### G1. The Orchestrate product team — WHO built the judge
-- Who leads HackerRank's "Orchestrate" / AI-judge initiative? (product managers, engineers, the CEO — identify by name)
-- Their backgrounds (previous companies, experience with LLM evaluation systems)
-- GitHub org: `interviewstreet` (HackerRank's org) — who commits to the orchestrate starter repos? Any private/public activity hinting at the evaluation system?
-- LinkedIn posts / engineering blog posts about "Orchestrate" or the AI judge — ANY public statement from HackerRank about how the judge works
+The AI judge is built on HackerRank's own AI stack ("AI Add-on / Advanced Evaluation" + "AI-powered Mock Interview" products):
+- Code Quality graded A/B/C via the "time-debt" method (estimated fix time vs write time)
+- AI Fluency graded A/B/C by "LLMs and standard rubrics" over the candidate-AI conversation, on 3 axes: context quality, critical thinking, collaboration
+- The interview: voice-based, dynamic follow-ups based on your answers, ends with a feedback report (overall recommendation + strengths/improvements + recording/transcript)
 
-### G2. The AI Mock Interview's underlying model — WHICH LLM powers the judge
-- HackerRank AI Mock Interview product: which model provider (Anthropic Claude? OpenAI? Google?) — find evidence: engineering blog, support docs, job postings ("experience with Claude/OpenAI"), press, patents, product pages
-- The "AI Fluency" and "Advanced Evaluation" graders: same model? fine-tuned? prompted?
-- Any HackerRank technical talk / blog about their "AI Judge" or "interview intelligence" architecture (prompt design, rubric engine, guardrails)
-- CEO posts (the "Reinventing competitive programming" tweet, 114 likes) — full text + follow-ups
+Official rubric (4 dimensions, from the contest's evaluation criteria):
+1. **Agent Design** (reads code/): architecture & approach · escalation logic · determinism & reproducibility (seeded, pinned deps, runnable README) · engineering hygiene (secrets from env, no hardcoded keys)
+2. **AI Judge Interview**: depth of understanding · trade-off awareness (alternatives + why rejected) · failure-mode reasoning (where it breaks + fix) · honesty about AI assistance
+3. **Output CSV**: per-row scoring across all 5 columns
+4. **AI Fluency** (log.txt): clear scoped prompts · critiqued/verified/drove the AI · user visibly steering
 
-### G3. Past winners' interview experiences — THE GOLD
-- May 2026 and June 2026 Orchestrate winners / finalists: names (LinkedIn/GitHub), their writeups, ANY public account of the AI-judge interview (questions asked, flow, feedback report content)
-- HackerRank community forums / Discord archives / Reddit r/HackerRank / X: participants describing the interview ("the AI judge asked me about...", "it followed up on...")
-- The may26/june26 support-ticket / damage-claim challenges: what did the judge probe in those editions?
+Verified staff statements (official contest Discord, staff member "shreesh_dev"):
+- "No API keys provided — you will have to use your own AI credits/models"
+- "You will be provided with the Test Dataset and you have to run the agent you've built against the Test Dataset and must produce the Output CSV"
+- "Remove all API keys, don't keep any secrets in the final ZIP"; ZIP < 50 MB
+- "if you claim your system is completely deterministic, the judge will ask you to explain the exact circuit-breakers or risk-gating you implemented"
+- Interview mandatory; interview closes Aug 3 6AM IST; results Aug 7, 2026
 
-### G4. Sample AI Fluency interview questions
-- HackerRank's public AI Fluency Mock Interview: what questions does it ask (sample prompts, practice interviews, YouTube walkthroughs, blog examples)
-- The question taxonomy: AI concepts? project-specific? behavioral?
+Anthropic signals: May 2026 edition's support corpus = Claude help-center export; winner's prize = "Claude code for a year" (~$1.2k Claude Max credits); starter repo ships CLAUDE.md; "use your own AI credits/models". Many participants run Gemini/Groq API loops that hit rate limits.
 
-### G5. The feedback report — what it contains
-- Public screenshots/examples of the AI-interview feedback report (overall recommendation wording, strengths/improvements structure)
-- What the "overall recommendation" scale is (hire/no-hire? A/B/C? score?)
+OUR submission (the reason for this recon): a deterministic, fully offline rule-cascade router — no LLM/API calls at predict time, regex scam families, negation clause-scoping, priority decision cascade, offline OCR/ASR (tesseract/faster-whisper), numpy-only shadow-ML that never affects decisions. 100% joint on the public 30-row sample; #3/183 public leaderboard; beat 96 rival code submissions on a private hidden-test simulation (59.5% vs best rival 51.2%).
 
-### G6. Integrity & proctoring signals
-- January 2026 release notes mention: "object detection in webcam feeds, deleted code analysis, interpretable flags" — what proctoring runs during the interview? (eye tracking? tab switching? audio analysis?)
-- Any documented penalty for gaming attempts
+## YOUR TASK — fill these 8 intelligence gaps. Use every channel: web search, LinkedIn, GitHub, HackerRank help center, Discord/community archives, blogs, job postings, press, past-contest participants.
 
-### G7. The Discord staff
-- shreesh_dev (and any other staff in the Orchestrate Discord): real identity, role at HackerRank, other statements about the judge (post-history mining)
+- **G1 Team**: who leads HackerRank's "Orchestrate" / AI-judge initiative (names, backgrounds, GitHub org `interviewstreet` activity, LinkedIn, engineering blog posts, CEO statements — incl. the "Reinventing competitive programming" tweet, 114 likes)
+- **G2 Model**: which LLM powers the AI Mock Interview + AI Fluency + Code Quality graders (Anthropic Claude? OpenAI? Google?) — evidence from engineering blog, support docs, job postings, patents, press
+- **G3 Past winners**: May/June 2026 winners/finalists, their writeups, ANY public account of the AI-judge interview (questions asked, follow-ups, feedback) — Discord archives, Reddit r/HackerRank, X, YouTube, LinkedIn
+- **G4 Sample questions**: HackerRank's public AI Fluency Mock Interview — what questions it asks (practice guides, YouTube walkthroughs, blog examples), the question taxonomy
+- **G5 Feedback report**: public examples/screenshots of the AI-interview feedback report, the overall-recommendation scale, strengths/improvements structure
+- **G6 Proctoring**: Jan 2026 release notes mention "object detection in webcam feeds, deleted code analysis, interpretable flags" — what runs during the interview (proctor-mode docs), documented penalties
+- **G7 Staff**: identify shreesh_dev (real name, role) + other contest staff; their judge-related statements
+- **G8 Harness**: how HackerRank runs submitted code on the test dataset (sandbox, timeouts, offline enforcement); do they re-run code or grade only the submitted CSV? ZIP requirements
 
-### G8. The hidden-test harness
-- How HackerRank runs submitted code on the test dataset (sandbox? timeout? which runtimes?) — the "Test Dataset" mechanic quote: "you will be provided with the Test Dataset and you have to run the agent you've built against the Test Dataset and produce the Output CSV"
-- Do they re-run our code, or only grade our output.csv? (may26 README says submissions produce output.csv by running locally — evidence either way)
-
-## Deliverables (exact format)
-
-1. `judge_recon_findings.md` — per-gap answers, each with: finding, source URL, confidence (VERIFIED/CORROBORATED/INFERRED/UNVERIFIED), and the raw quote where possible. Number the gaps G1–G8.
-2. `judge_sample_questions.md` — every actual/sample AI-judge or AI-fluency interview question you found, categorized (architecture / safety / code-level / behavioral).
+## DELIVERABLES (exact format)
+1. `judge_recon_findings.md` — per-gap answers: finding, source URL, confidence (VERIFIED/CORROBORATED/INFERRED/UNVERIFIED), raw quote where possible. Number gaps G1-G8.
+2. `judge_sample_questions.md` — every actual/sample AI-judge or AI-fluency question found, categorized (architecture / safety / code-level / behavioral).
 3. `judge_model_evidence.md` — every scrap of evidence on WHICH model powers the judge, with URLs.
 
-## Rules
-- VERIFIED > CORROBORATED > INFERRED > UNVERIFIED. Label every claim. Never present speculation as fact.
-- If a gap has NO public info, say "no public info found" — do not fabricate.
-- Prioritize G1, G2, G3, G4 in that order (highest interview leverage).
+## RULES
+- Label every claim VERIFIED / CORROBORATED / INFERRED / UNVERIFIED. Never present speculation as fact.
+- If a gap has no public info: write "no public info found". NEVER fabricate.
+- Priority order: G1, G2, G3, G4 (highest interview leverage).
