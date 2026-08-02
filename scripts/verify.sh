@@ -37,10 +37,10 @@ gate "sample eval (100% joint)" \
     bash -c '.venv/bin/python code/evaluation/main.py --dataset dataset 2>&1 | grep -q "joint accuracy     : 100.00%"'
 
 if [ "$FAST" != "--fast" ]; then
-    # Gate 2: adversarial edge suite (51 cases — 44 original + 7 P1-12 QR/link
-    # payment-threat family: 4 leak regressions + injection twin + 2 legit negatives)
-    gate "edge suite (51/51)" \
-        bash -c '.venv/bin/python code/tests/test_edge_cases.py 2>&1 | grep -q "51 passed, 0 failed"'
+    # Gate 2: adversarial edge suite (59 cases — 44 original + 7 P1-12 QR/link
+    # payment-threat + 5 P1-13 injection framing + 3 P1-14 reassurance/metadata)
+    gate "edge suite (59/59)" \
+        bash -c '.venv/bin/python code/tests/test_edge_cases.py 2>&1 | grep -q "59 passed, 0 failed"'
 
     # Gate 3: pytest smoke (19 tests: 6 router + 2 adapt + 6 S13 learning layer + 5 calibration audit)
     gate "pytest (19 passed)" \
