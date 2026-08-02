@@ -73,14 +73,39 @@ def _ocr_rotated(path: str, timeout: int = 90) -> Optional[str]:
         return None
 
 
+def _ocr_qr(path: str, timeout: int = 20) -> Optional[str]:
+    """QR/barcode decode via system zbarimg (P0-4b guard, T8/T9).
+
+    Quishing (QR-phishing) is a fast-growing evasion: text-in-image scams
+    hide a malicious URL in a QR code that tesseract can never read. zbarimg
+    decodes the payload; if it's a URL it gets fused into media_text and the
+    existing SUSPICIOUS_URL / PHISHING_DOMAIN_HINTS matchers catch it.
+    """
+    try:
+        res = subprocess.run(
+            ["zbarimg", "--quiet", path],
+            capture_output=True, text=True, timeout=timeout,
+        )
+        out = (res.stdout or "").strip()
+        if not out:
+            return None
+        # zbarimg emits "QR-Code:https://..." lines; take the first payload
+        payload = out.splitlines()[0].split(":", 1)[-1].strip()
+        return payload if payload else None
+    except (FileNotFoundError, subprocess.TimeoutExpired):
+        return None
+
+
 def ocr_image(path: str) -> Optional[str]:
     """Return OCR text for an image, or None if unavailable.
 
     Multi-pass (M1/M2 guard, failure audit): psm 6 (uniform block) first;
     if empty, psm 11 (sparse text — handles rotated posters, flyers, mixed
     layouts); if still empty, a 180°-rotated pass for upside-down scans.
-    Returns the longest non-trivial result. The empty-transcript flag for
-    images-with-no-OCR is surfaced downstream (has_media_text=False).
+    QR/barcode payloads are decoded separately and APPENDED (P0-4b) so a
+    quishing URL never depends on pixel-text quality. Returns the longest
+    non-trivial result. The empty-transcript flag for images-with-no-OCR is
+    surfaced downstream (has_media_text=False).
     """
     if not os.path.exists(path):
         return None
@@ -93,6 +118,9 @@ def ocr_image(path: str) -> Optional[str]:
                 best = t
     if best is None:
         best = _ocr_rotated(path)
+    qr = _ocr_qr(path)
+    if qr:
+        best = (best + "\n" if best else "") + f"QR:{qr}"
     return best
 
 
