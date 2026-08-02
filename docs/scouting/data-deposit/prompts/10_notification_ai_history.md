@@ -9,6 +9,16 @@ router (notify/digest/mute per user) with a deterministic safety cascade + a
 learned engagement layer. We need to know: precedents, outcomes, and the full
 feature taxonomy of prior systems.
 
+## WORKING TOOLS
+- Parallel.ai search API: 4 live keys, lines 5-8 of ~/Desktop/parallel spams.
+  POST https://api.parallel.ai/v1/search with {"search_queries": ["query"]},
+  header "Authorization: Bearer ***". Results under .results[].url/title/excerpts.
+  Rotate keys on failure (insufficient_credit → next key).
+- Parallel extract: POST https://api.parallel.ai/v1/extract {"urls":["..."]} → results[].excerpts.
+- rivalsearch MCP tools: web_search, social_search (query + platforms +
+  max_results_per_platform), github_search (no auth).
+- Firecrawl/web_extract is BROKEN (billing) — do not use.
+- If a search fails after key rotation, note it UNVERIFIED rather than inventing.
 
 ## PART 1 — PRECEDENTS (25-40 systems)
 For each: system | year | what it did | the unique features it added | what
