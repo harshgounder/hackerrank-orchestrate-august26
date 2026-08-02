@@ -1,0 +1,463 @@
+Complete August 2026 Message Router Repository Inventory
+Executive Summary
+Verified Parent: The official source is [18], whose README identifies the Message Notification Router as the HackerRank Orchestrate 24-hour hackathon task -> use it as the canonical specification, not as a participant solution.
+Complete Fork Network: GitHub's repository API reported 424 public direct forks, and API pages 1-5 returned exactly 100 + 100 + 100 + 100 + 24 unique forks while page 6 returned none -> use the direct-fork table below as the complete public fork snapshot at research time.
+Standalone Coverage: The searches found 153 additional public repositories after removing the official parent and 0 overlaps with its direct-fork network -> review this list for independent implementations, manual copies, and renamed submissions.
+Total Public Inventory: The deduplicated snapshot contains 578 repositories: 1 official parent, 424 direct forks, and 153 standalone or renamed matches -> do not add the category counts without deduplicating.
+Broad Intent Matching: Inclusion covered the exact title, event slug, WhatsApp notification-router variants, and the distinctive notify/digest/mute plus text/image/voice intent -> branded names such as AegisRoute, PulseRoute-AI, and NexusNotify are not lost merely because their names differ.
+Scope Caveat: A related repository is not necessarily a finished or officially submitted entry; some are unchanged forks, starter copies, or sparse repositories -> inspect README, commit history, and code before evaluating implementation quality.
+Official Challenge Sources
+Source	Role	Link
+HackerRank starter repository	Canonical task repository and parent of the public fork network	[18]
+Problem statement	Defines the WhatsApp notify/digest/mute and multimodal task	problem_statement.md
+Contest challenge	Official HackerRank challenge page	[14]
+Repository metadata	Current parent metadata, including forks_count	[30]
+The official parent was created on 2026-07-02 and GitHub's metadata showed 424 forks when queried. The contest and repository pages tie the project to the August 2026 Orchestrate event and its personalized multimodal WhatsApp routing requirement.
+
+153 Standalone, Renamed, or Manually Copied Matches
+These are the deduplicated public matches outside the direct-fork network. The category is deliberately inclusive because the request asked for exact keywords or similar intent. It therefore includes explicit HackerRank submissions, exact or near-exact repository names, manually copied starter repositories, and renamed implementations returned by the distinctive behavior searches.
+
+Repository 1	Repository 2	Repository 3
+10-Mohan/whatsapp-notification-router	16A9DA/whatsapp-notification-router	23MH1A42B1/Message-Notification-Router
+24A31A05DZ/whatsapp-message-notification-router	25cs249-create/hackerrank-orchestrate-august26	35C4n0r/hackerrank-orchestrate-august26
+7NvN/ai-whatsapp-notification-router	7upcharge/Message-notification-router	Aadhi5699/message-notification-router
+AarushVarma00/orchestrate-message-router	Aarya05-rj/Multimodal-WhatsApp-Message-Notification-Router	aaryan2720/Whatsapp_notification_router
+Abhilash5880/message-notification-router	Abinash2648/messageNotificationHackerrank	[45]
+abishek-005/Message-Notification-Router	adarshcod30/Message-Notification-Router	AdityaShankarChowdhury/Message-Notification-Router
+ahmadrrrtx/AegisRoute	AjmalGit25/Message-Notification-Router	AmbujSingh012/Orchestrate-hackerrank
+Amitgupta0001/PulseRoute-AI	[44]	ankollasriharshitha-dev/hackerrank-message-notification-router
+ankushmishra641/message-notification-router	anoushka1717/hackerrank-orchestrate-august26	anshurishabh/Hackerrank-orchestrate-august26
+antrika02/hackerrank-orchestrate-ai-router	AnuragHarapanahalli/HROrchestrate-Message-Notification-Router	archiik04/message-notification-router
+arijit-msi/AI-based-message-notification-router	Arunanshu69/Message-Notification-Router	Arvind13s/Message-Notification-Router
+ARYANJUMDE/hackerrank-orchestrate-august26	Ashish5180/whatsapp-signal-router	ashmita710/ai-notification-router
+Ashraf0705/whatsapp-notification-router	Ayush341-24/Message_Notification_Router	Ayushkumar2212/Orchestrate-Whatsapp-Notification-Router
+Balajee12/Message-Notification-Router	balakoyyamani/hackerrank-orchestrate-august26-main	Bharadwaja-srk/Message-Notification-Router
+Bibek478/Message-Notification-Router	BigSmoke4/hackerrank-orchestrate-august26-solution	bilalraohamza/whatsapp-notification-router
+Bitshank-2338/hackerrank-orchestrate-august26	Bolajiomo99/Message-Notification-Router	[12]
+DakaraiMahisa/message-notification-router	deepmajumdar2516/1hackerrank-orchestrate-august26	desilva23/Message-Notification-Router
+devtejasx/HackerRank-Orchestrate-Message-Notification-Router	DiogoMotaMoreira/diogo-hackerrank-orchestrate-august26	Divyasree518/AI-WhatsApp-Notification-Router
+[10]	Elsh22/hackerrank-orchestrate-august26	emirtepedeldiren/message-notification-router
+gedarafi/hackerrank-orchestrate-august26-private	geethika1637/message-notification-router	GodavarthiSudarsan-7/Hackerrank-Orchestrate-August26
+Gowtham711/Message-Notification-Router	GuruPrasad-sr/message-notification-router	Harikarthik7124/Message-Notification-Router
+harsh6054/Message-Notification-Router	Harshika-KC9/WhatsApp-Notification-Router	harshitmishra24aiml-cyber/hackerrank-orchestrate-august26
+hasnainsharif1/HackerRank_Message_Notification_Router	hetarth-somani/Message-Notification-Router	Himanshu90909/hackerrank-orchestrate-august26
+Hmtgit7/hackerrank-orchestrate-august26	ishikabishnoi/hackerrank-orchestrate-august26	jasmndll/Message-Notification-Router
+KarSri7694/hackerrank-orchestrate-august26	KARTHIKEYAN124/Message-Notification-Router	Kingsterzgaming/whatsapp_notification_router
+krxthx/hackerrank-orchestrate-august26	kuldeep27396/ai-notification-router	kummithaananya-rgb/AI-Personalized-Message-Classifier
+LuckyCoder07/Message-Notification-Router	MahammadSoltanov/hackerrank-orchestrate-august26	MAHANTHESHVINU/NexusNotify
+Manvi0408/Message-Notification-Router	MEKALA-VIGNESHWAR/MessageNotificationRouter	MiarinaCoder/hackerrank-orchestrate-august26
+mimjk/hackerrank-orchestrate-august26	MK-KOUSHIK/hackerrank-orchestrate-august26	MohammadOmmar/Message-Notification-Router-Hackerrank
+mohithhariharan28-lab/signalsort	muhammadabdullahali05/whatsapp-notification-router-agent	nabnita/message-notification-router
+NagaSaiendra/AI-Message-Notification-Router	NaveenEnikepalli/Message-Notification-Router	Nayanankulkarni/ai-whatsapp-notification-router
+nikhileshsirohi/Whatsapp-Message-Notification-Router	NiteshSingh3228/message-notification-router-orchestrate-triage	omar2004khaled/hackerrank-orchestrate-august26
+ParasArya289/Message-Notification-Router	pc727645-ops/Message-Notification-Router	[11]
+pmrinal2005/Doota	Prakeya/Message-Notification-Router	Prakhar1Ojha/Whatsapp-notification-router
+Prateekm1996/Message-Notification-Router-AI-Project	PrathamBhat-prog/Message-Notification-Router	pratick29/whatsapp-message-notification-router
+RashilKumar513/hackerrank_orchestrate_august26	ravithakur776/AI-powered-WhatsApp-Notification-Router	rehaan-ahmad/hackerrank-orchestrate-august26
+RiteshBhardwaj999/Message-Notification-Router	riteshkoirala514/hackerrank-orchestrate-august26	Rohit025005/Message-Notification-Router
+rshamith777-cpu/messagepilot-ai	Rudrasish/SynapseRoute	rushipanchal2/Message-Notification-Router-
+SaiHemanth1106/Message-Notification-Router	saitejasviputta/Message-Notification-Router	sajjandaksha/Message-Notification-Router
+SameerKumarSahni/Message-Notification-Router	Samiksha09Srivastav/hackerrank-orchestrate-august26-whatsapp-notification-router	samiran78/hackerrank-orchestrate-august26
+santhoshkumar703/Message-Notification-Router	sarvesh-official/whatsapp-notification-router	ShArafat58/orchestrate-message-router
+Sharo-aiml/Whatsapp-notification-router	ShashankMk031/Message-Notification-Router	Shirapti-nath/message-notification-router
+Shiva-Preetham/Message-Notification-Router	shiva-reddy-1001/whatsapp-notification-router	shraddha-1210/Kairos
+ShubhamPrakash26/hackerrank-orchestrate-august26	shubharoydev/hackerrank-orchestrate-august26	Shwetabashetti16/Message-Notification-Router
+siddhihingne12/Message-Notification-Router	sjessicarachel4-cloud/smart-message-router	sonam002/hackerrank-orchestrate-august26
+Sophie-eve/orchestrate-aug	sorathiyalaksh37-lang/Message-Notification-Router	srushtibendbhar/MessageRouter
+SuryaJanardhan/Message-Notification-Router-Hackerrank-	sushmacse/AI-Powered-WhatsApp-Message-Notification-Router	tahmid20210204059/whatsapp-notification-router-ai
+[19]	thanusreesomareddy/tower-message-router	thorOdinson16/OrchestNotifRoute
+vgamush-user/hackerrank-orchestrate-august26	vidhi0999/message-notification-router	vikas27-web/Whatsapp_notification_router
+vinayux8055/hackerrank-orchestrate-august26-main	Vineshnayak/NotifyIQ	Vishallakshmikanthan/message-notification-router
+vishvaanbajagane-rgb/SmartNotify	Walter342/HackerRank-Project-Message-Notification-Router-	Wired-Navi0x17/message-notification-router
+This table should be treated as a discovery inventory, not a leaderboard. Repositories with explicit event descriptions or full notify/digest/mute behavior are high-confidence challenge matches; repositories found only through a matching name are still included because sparse GitHub projects may lack a description.
+
+424 Public Direct Forks of the Official Starter
+Every repository below came from the official parent's GitHub forks API and is therefore directly related even if its README or code was never changed. Names are alphabetized, and repositories already present in the standalone search results were removed from that earlier table to prevent double counting.
+
+Repository 1	Repository 2	Repository 3	Repository 4
+12fahed/hackerrank-orchestrate-august26	23f3001800/hackerrank-orchestrate-august26	23MH1A42B1/hackerrank-orchestrate-august26	25cs015-boop/hackerrank-orchestrate-august26
+5imyboy/hackerrank-orchestrate-august26	9046balaji/hackerrank-orchestrate-august26	Aadhi5699/hackerrank-orchestrate-august26	aadi347/cranberry
+AamishB/hackerrank-orchestrate-august26	aanchall911/hackerrank-orchestrate-august26	aanyabansal-22/hackerrank-orchestrate-august26	Aashi-AI-Designs/hackerrank-orchestrate-august26
+aayaancoder1/hackerrank-orchestate-august26	Aayush9-spec/hackerrank-orchestrate-august26	abhaygoel14/hackerrank-orchestrate-august26	abhi-pillai/hackerrank-orchestrate-august26
+Abhi0049k/hackerrank-orchestrate-august26	ABHIJEETH-V-N/hackerrank-orchestrate-august26	AbhijeetMukherjee-ML/hackerrank-orchestrate-august26	abhinav2156/hackerrank-orchestrate-august26
+Abhinav412/hackerrank-orchestrate-august26	abhinavohri/hackerrank-orchestrate-august26	Abhishek607214/hackerrank-orchestrate-august26	acg22sb/hackerrank-orchestrate-august26
+Adhityae-506/hackerrank-orchestrate-august26	adiancodes/hackerrank-orchestrate-august26	Aditee-18/hackerrank-orchestrate-august26	AditthyaSS/hackerrank-orchestrate-august26
+AdityaSharma6/hackerrank-orchestrate-august26	aishat-liasu/hackerrank-orchestrate-august26	AKabhishek9/hackerrank-orchestrate-august26	akashpn/hackerrank-orchestrate
+akashreddy21092005-114/hackerrank-orchestrate-august26	akshararavella/hackerrank-orchestrate-august26	AkshaykumarMonap/hackerrank-orchestrate-august26	akshayshrma13/hackerrank-orchestrate-august26
+aktrinh3/hackerrank-orchestrate-august26	akuma496/hackerrank-orchestrate-august26	AkV-0/hackerrank-orchestrate-august26	albertpsi/hackerrank-orchestrate-august26
+AmeersPersonal/hackerrank-orchestrate-august26	ANAMASGARD/hackerrank-orchestrate-august26	Anandb71/hackerrank-orchestrate-august26	andoriyaprashant/hackerrank-orchestrate-august26
+ANIRUDDH-001/hackerrank-orchestrate-august26	anjulbhatia/hackerrank-orchestrate-august26	Ankita-Nandkumar-Patil/hackerrank-orchestrate-august26	ankithar-06/hackerrank-orchestrate-august26
+annamalai199/hackerrank-orchestrate-august26	AnoushkaKanchan/hackerrank-orchestrate-august26	anshulchikhale30-p/hackerrank-orchestrate-august26	AnshuYadav0212/hackerrank-orchestrate-august26
+AntimaTiwari07/hackerrank-orchestrate-august26	anubhootipandey/hackerrank-orchestrate-august26	anucodes-hub/hackerrank-orchestrate-august26	april-hpxd/hackerrank-orchestrate-august26
+Aqureshi106/hackerrank-orchestrate-august26	archit2155/hackerrank-orchestrate-august26	arhs02/hackerrank-orchestrate-august26	arjunlohan/hackerrank-orchestrate-august26
+arnavsoni1/hackerrank-orchestrate-august26	aruneem-bhowmick/hackerrank-orchestrate-august26	arunkumar0398/hackerrank-orchestrate-august26	Aryan-Lade/hackerrank-orchestrate-august26
+aryanranade/hackerrank-orchestrate-august26	Asachdeva001/hackerrank-orchestrate-august26	Ashish-Soni08/hackerrank-orchestrate-challenge	ashwanijha1996/hackerrank-orchestrate-august26
+Ashwikha/hackerrank-orchestrate-august26	atharv7237/hackerrank-orchestrate-august26	Aulakh07-ux/hackerrank-orchestrate-august26	avadheshgithub/hackerrank-orchestrate-august26
+avinash24112007/hackerrank-orchestrate-august26	avmnu-sng/hackerrank-orchestrate-august26	ayushmaan3/hackerrank-orchestrate-august26	babyuppara/hackerrank-orchestrate-august26
+banerjeesoumya/hackerrank-orchestrate-august26	banya8/hackerrank-orchestrate-august26	Bhargav-P-Y/hackerrank-orchestrate-august26	Bhargavi-hash/hackerrank-orchestrate-august26
+BhaveshKukreja29/hackerrank-orchestrate-august26	bkd-dotcom/hackerrank-orchestrate-august26	blessedrishabh/hackerrank-orchestrate-august26	bnharikrishna90-2006/hackerrank-orchestrate-august26
+byjg/hackerrank-orchestrate-august26	caleb-andersen/hackerrank-orchestrate-august26	calebjohndan-hoop/hackerrank-orchestrate-august26	cds258/hackerrank-orchestrate-august26
+Chamalfernando/hackerrank-orchestrate-august26	charanjot27/whatsappRouter	cheetikeerthana/hackerrank-orchestrate-august26	ChintaTejaswini/hackerrank-orchestrate-august26
+chrisb9085/hackerrank-orchestrate-august26	CHUAIXU9804/hackerrank-orchestrate-august26	code-shado/hackerrank-orchestrate-august26	codebyjanani/hackerrank-orchestrate-august26
+codecraftpython-dev/hackerrank-orchestrate-august26	CoderIsSleeping/hackerrank-orchestrate-august26	Cometbuster4969/hackerrank-orchestrate-august26	ConfusedNeuron/hackerrank-orchestrate-august26
+CRYBABY8BHUVI/Whatsapp-Alert-system	deepak-datascience01/hackerrank-orchestrate-august26	deepankarsingh106/hackerrank-orchestrate-august26	DeepuKun/hackerrank-orchestrate-august26
+deshanekanayaka/hackerrank-orchestrate-august26	dev2703/Priority-Message-Inbox-AI-Agent	DevikShah07/hackerrank-orchestrate-august26	Devx2107/hackerrank-orchestrate-august26
+Dhairya1890/hackerrank-orchestrate-august26	Dhanush299/hackerrank-orchestrate-august26	dharshinisd06/hackerrank-orchestrate-august26	dhruvkjain/hackerrank-orchestrate-august26
+dishahd031/hackerrank-orchestrate-august26	dishasuvarna/hackerrank-orchestrate-august26	Divergent-Code/hackerrank-orchestrate-august26	DiyaVj/hackerrank-orchestrate-august26
+djorgeext/hackerrank-orchestrate-august26	dritibose/hackerrank-orchestrate-august26	Dushxn/hackerrank-orchestrate-august26	DynamiteC/hackerrank-orchestrate-august26
+elgemmy/whatsapp-message-routing-agent	estevaoabreupeixoto/hackerrank-orchestrate-august26	evinbrijesh/hackerrank-orchestrate-august26	Ewanjohndennis/hackerrank-orchestrate-august26
+FayaMan22/hackerrank-orchestrate-august26	fd-hsn/hackerrank-orchestrate-august26	FerLpz55/hackerrank-orchestrate-august26	FLASH2332/hackerrank-orchestrate-august26
+forhad-h/hackerrank-orchestrate-august26	G26karthik/hackerrank-orchestrate-august26	Gaurika-05/hackerrank-orchestrate-august26	gnasheris/hackerrank-orchestrate-august26
+GokulMithran/hackerrank-orchestrate-august26	gokulsaireddyb11-blip/hackerrank-orchestrate-august26	gourab-sinha/hackerrank-orchestrate-august26	gouravkishor/hackerrank-orchestrate-august26
+gp07-cmd/hackerrank-orchestrate-august26	GUd-BoYY/hackerrank-orchestrate-august26	gw1108/hackerrank-orchestrate-august26	gyanavardhana/hackerrank-orchestrate-whatsapp-agent
+h4r5h6l/hackerrank-orchestrate-august26	hafijulali/notyfd	hanielee/hackerrank-orchestrate-august26	haragam22/hackerrank-orchestrate-august26
+harinisri2007/hackerrank-orchestrate-august26	harshita-g/hackerrank-orchestrate-august26	harshtripathi6/hackerrank-orchestrate-august26	hassanirshad3315/hackerrank-orchestrate-august26
+haunteringj/orchestrate	haydenmlh/hackerrank-orchestrate-august26	henokytilahun/hackerrank-orchestrate-august26	hhadithya/hackerrank-orchestrate-august26
+hibahpatanwala/hackerrank-orchestrate-august26	HITESH-235/message-notification-router	HiwinsDaisin27/hackerrank-orchestrate-august26	hm32005/hackerrank-orchestrate-august26
+icein-cup/hackerrank-orchestrate-august26	ifshreyas/hackerrank-orchestrate-august26	Ilampoornan/hackerrank-orchestrate-august26	imadnan4/hackerrank-orchestrate-august26
+IndhuPriyaT/hackerrank-orchestrate-august26	isaactps/hackerrank-orchestrate-august26	ish1506/message-notification-router	ishanavasthi/hackerrank-orchestrate-august26
+IsuruAdikaram8U/hackerrank-orchestrate-august26	IzaelJ/hackerrank-orchestrate-august26	jais152/hackerrank-orchestrate-august26	jamespaek1/hackerrank-orchestrate-august26
+JarshinJS/hackerrank-orchestrate-august26	Jatan88/hackerrank-orchestrate-august26	javagovindsharma/hackerrank-orchestrate-august26	jeevanchiru17/hackerrank-orchestrate-august26
+jeffreychu0/hackerrank-orchestrate-august26	jerielabishek/hackerrank-orchestrate-august26	JJC3321/hackerrank-orchestrate-august26	JTHEPA/hackerrank-orchestrate-august26
+justhenix/hackerrank-orchestrate-august26	ka234388/hackerrank-orchestrate-august26	kabhinav24/hackerrank-orchestrate-august26	kaif0910/hackerrank-orchestrate-august26
+Kalyan-Burada/hackerrank-orchestrate-august26	karthikkalla25/hackerrank-orchestrate-august26	KarthikP-Mac/hackerrank-orchestrate-august26	keertansatish/hackerrank-orchestrate-august26
+keerthitn9/hackerrank-orchestrate-august26	kerrykearns/hackerrank-orchestrate-august26	Kes104/hackerrank-orchestrate-august26	kevinjyrgen/hackerrank-orchestrate-august26
+Kh9705/hackerrank-orchestrate-august26	Komal2008/Whatsapp-AI-Notification-Router	Konarksharma13/hackerrank-orchestrate-august26	kowshik-velaga/hackerrank-orchestrate-august26
+Kranthikumar06/hackerrank-orchestrate-august26	Krishang-Zinzuwadia/hackerrank-orchestrate-august26	krishna231122-del/hackerrank-orchestrate-august26	Kritika11052005/hackerrank-orchestrate-august26
+kushalomar/hackerrank-orchestrate-august26	l253010/hackerrank-orchestrate-august26	LakshnyaAdhikari/hackerrank-orchestrate-august26	lilre11/hackerrank-orchestrate-august26
+lionking911/hackerrank-orchestrate-august26	M-u-r-a-r-i/hackerrank-orchestrate-august26	ma-eswar/hackerrank-orchestrate-august26	madhaviai/hackerrank-orchestrate-august26
+mahajanvv/hackerrank-orchestrate-august26	Mahee0117/hackerrank-orchestrate-august26	maheshwarip1327/hackerrank-orchestrate-august26	mainak-debnath/hackerrank-orchestrate-august26
+malithjd/hackerrank-orchestrate-august26	manasvid-bit/hackerrank-orchestrate-august26	maneshkatthi/hackerrank-orchestrate-august26	ManthanTerse/hackerrank-orchestrate-august26
+Manvir5/hackerrank-orchestrate-august26	Manvith-M-Nayak/hackerrank-orchestrate-august26	MaqsudMallick/hackerrank-orchestrate-august26	mathamatigician/hackerrank-orchestrate-august26
+Maverick-Cup/hackerrank-orchestrate-august26	Mayank-Maurya/hackerrank-orchestrate-august26	mayankmikin/hackerrank-orchestrate-august26	MD-MEHBUB-UL-ISLAM/hackerrank-orchestrate-august26
+MdIbuA/hackerrank-orchestrate-august26	MeghanaKankanala/hackerrank-orchestrate-august26	mehedi-wsl/whatsapp-orchestrator	mehmetcagriekici/hackerrank-orchestrate-august26
+mehta-vedant/hackerrank-orchestrate-august26	merryHunter/hackerrank-orchestrate-august26	metanmai/hackerrank-orchestrate-august26	Miheera/hackerrank-orchestrate-august26
+minhpham1810/hackerrank-orchestrate-august26	mjt1/hackerrank-orchestrate-august26	mmuddinhamza/hackerrank-orchestrate-august26	Mo-lemi/hackerrank-orchestrate-august26
+MohamedYoussef06/hackerrank-orchestrate-august26	Mohammadtej/hackerrank-orchestrate-august26	Mohammedimad01/hackerrank-orchestrate-august26	moshifa10/hackerrank-orchestrate-august26
+MoulendraBalaji/hackerrank-orchestrate-august26	msaf9/hackerrank-orchestrate-august26	Namraa310806/hackerrank-orchestrate-august26	nandu-18126/hackerrank-orchestrate-august26
+navachaithanya-2/hackerrank-orchestrate-august26	Nehanowal/hackerrank-orchestrate-august26	Neverask1121/hackerrank-orchestrate-august26	nexpectArpit/hackerrank-orchestrate-august26
+NidhxGupta/hackerrank-orchestrate-august26	Nikhil-Kotte/hackerrank-orchestrate-august26	nikhilbajaj98/hackerrank-orchestrate-august26	Nithwin/hackerrank-orchestrate-august26
+nsakthivel-dev/hackerrank-orchestrate-august26	nsky26/whatsapp-message-router	nthabies-25/hackerrank-orchestrate-august26	oddeeksha/hackerrank-orchestrate-august26
+OneLimeStudio/hackerrank-orchestrate-august26	Open-nika/hackerrank-orchestrate-august26	osamabinIaggin/hackerrank-orchestrate-august26	palak-38/random
+PalakVerma-code/hackerrank-orchestrate-august26	PalaniappanC/hackerrank-orchestrate-august26	paliwal999harsh/hackerrank-orchestrate-august26	Parvm1102/hackerrank-orchestrate-august26
+patilll83/hackerrank-orchestrate-august26	PaulPio/hackerrank-orchestrate-august26	peruribalasurya-debug/hackerrank-orchestrate-august26	ppp1987/hackerrank-orchestrate-august26
+Prabh0608/hackerrank-orchestrate-august26	Prabhav-020108/HackerRank_Project	pragnapadamata/hackerrank-orchestrate-august26	Pranavsingh431/hackerrank-orchestrate-august26
+Praneel7015/hackerrank-orchestrate-august26	Pranjal360Agarwal/hackerrank-orchestrate-august26	pratiksoni1402/hackerrank-orchestrate-august26	preetham-18-developer/hackerrank-orchestrate-august26
+PRIYASH-SINGH/hackerrank-orchestrate-august26	pulkitgxrg/hackerrank-orchestrate-august26	purplemoon09/hackerrank-orchestrate-august26	qiqixie509/hackerrank-orchestrate-august26
+quannhi/hackerrank-orchestrate-august26	Radiaten/hackerrank-orchestrate-august26	Raghavbhola/hackerrank-orchestrate-august26	rajaryn/hackerrank-orchestrate-august26
+rajyavardhan26/hackerrank-orchestrate-august26	RakshitaBangera/AI-Smart-WhatsApp-Notification-Agent	RanFukazawa/hackerrank-orchestrate-august26	Raveendiran-G/hackerrank-orchestrate-august26
+ravencore06/hackerrank-orchestrate-august26	razorzac787/hackerrank-orchestrate-august26	RedHoven/hackerrank-orchestrate-august26	richardvan/hackerrank-orchestrate-august26
+RiddhiBose/hackerrank-orchestrate-august26	Ridham-Oza/hackerrank-orchestrate-august26	Rishav-Guha/hackerrank-orchestrate-august26	rishib09/hackerrank-orchestrate-august26
+RishikeshVepura/hackerrank-orchestrate-august26	riteshamrutkar-star/hackerrank-orchestrate-august26	Rohan1105/hackerrank-orchestrate-august26	Rohit025005/hackerrank-orchestrate-august26
+rohith-chitturi/hackerrank-orchestrate-august26	rohitkumarnaidu/hackerrank-orchestrate-august26	Ronaknowal/hackerrank-orchestrate-august26	ronaksarda/hackerrank-orchestrate-august
+Roshansingh9/hackerrank-orchestrate-august26	RPG-coder/hackerrank-orchestrate-august26	rsinghcodes/hackerrank-orchestrate-august26	rtnsht/hackerrank-orchestrate-august26
+rushikeshdhumal/whatsapp-notif-router	rushikeshgore/hackerrank-orchestrate-august26	Rvarsha14/hackerrank-orchestrate-august26	S-Aditya-72/hackerrank-orchestrate-august26
+s3raphsembrace/message-router	sabrullafathima/hackerrank-orchestrate-august26	Sabyasachidwivedi007/hackerrank-orchestrate-august26	sadnyd/Message-Notification-Router
+Sahand-rdl/WhatsApp-Message-Notifier	Saidev18/hackerrank-orchestrate-august26	samartthhiregoudar-droid/hackerrank-orchestrate-august26	sambaseness/hackerrank-orchestrate-august26
+samuelvinay91/hackerrank-orchestrate-august26	Samyra312007/hackerrank-orchestrate-august26	sancheegyanchan-create/hackerrank-orchestrate-august26	SangeethaKumari/hackerrank-orchestrate-august26
+Sanjay7127/hackerrank-orchestrate-august26	sankalphs/hackerrank-orchestrate-august26	SANSKRITI01717/hackerrank-orchestrate-august26	sansynx/hackerrank-orchestrate-august26
+Santhosh-p653/hackerrank-orchestrate-august26	saravana21-kd/hackerrank-orchestrate-august26	Sarvesh-107/AugOrchestrate	Sathvikar01/hackerrank-orchestrate-august26
+satya-2810/hackerrank-orchestrate-august26	satyam06050/hackerrank-orchestrate-august26	Saurabh16-s/hackerrank-orchestrate-august26	SeanRDC/hackerrank-orchestrate-SeanRDC
+ShailikaS/hackerrank-orchestrate-august26	Shantanu-Jambhale/hackerrank-orchestrate-august26	sheikh-mohammad-rakib/hackerrank-orchestrate-august26	shiinedev/hackerrank-orchestrate-august26
+Shivamrai2901/hackerrank-orchestrate-august26	Shreyas123-web/hackerrank-orchestrate-august26	shrutssss/hackerrank-orchestrate-august26	Shubham-Jain52/hackerrank-orchestrate-august26
+shubhamgupta24b-rgb/AI_Whatsapp-notification	shubhamojha1/hackerrank-orchestrate-august26	shubhamstudio/hackerrank-orchestrate-august26	shwetagaonkarcs-cell/hackerrank-orchestrate-august26
+shyamatripathi/hackerrank-orchestrate-august26	siddanth-6365/hackerrank-orchestrate-august26	siddhardh-7/hackerrank-orchestrate-august26	Siddharth-777/BEACON
+sidshivam625/hackerrank-orchestrate-august26	Siphosihlemorabe/hackerrank-orchestrate-august26	SK-P-BibiAyesha/hackerrank-orchestrate-august26	sladowska-ol/hackerrank-orchestrate-august26
+smishraa30/hackerrank-orchestrate-august26	sodium16/hackerrank-orchestrate-august26	sohitkumar7505/hackerrank-orchestrate-august26	Soquixx/hackerrank-orchestrate-august26
+sree845/hackerrank-orchestrate-august26	sreepathink/hackerrank-orchestrate-august26	sreesahithya/hackerrank-orchestrate-august26	sreyansu/hackerrank-orchestrate-august26
+Su-creator-spec/hackerrank-orchestrate-august26-Sumehara	subhasishsaha/hackerrank-orchestrate-august26	suchitchopade3110-arch/hackerrank-orchestrate-august26	sudo-anshul/hackerrank-orchestrate-august26
+sumyuck/hackerrank-orchestrate-august26	surajbijjala1/hackerrank-orchestrate-august26	suren1013/hackerrank-orchestrate-august26	Surveer686/hackerrank-orchestrate-august26
+Surya97141/hackerrank-orchestrate-august26	suryanshu-singh/hackerrank-orchestrate-august26	suryapradipta/hackerrank-orchestrate-august26	tahir-04/Message_Notification_Router
+TapasLenka/hackerrank-orchestrate-august26	Tarieret/hackerrank-orchestrate-august26	tej2815/hackerrank-orchestrate-august26	tejrai07/hackerrank-orchestrate-august26
+Thamizhmathi477/hackerrank-orchestrate-august26	ThanushJ46/hackerrank-orchestrate-august26	Thanushreehj/hackerrank-orchestrate-august26	Thebinary-bard/hackerrank-orchestrate-august26
+TheOppaStoppa2/hackerrank-orchestrate-august26	Thesilentprogramer/hackerrank-orchestrate-august26	thirza258/hackerrank-orchestrate-august26	tiagohgarcia/hackerrank-orchestrate-august26
+TJCoppess/hackerrank-orchestrate-august26	TobyMacDonald28/AgenticMessageClassifier	TradMod/Notifications-AI	tt5321/hackerrank-orchestrate-august26
+Tushar-goyal-25/hackerrank-orchestrate-august26	Tushar-Kosish/hackerrank-orchestrate-august26	Tusm11/hackerrank-orchestrate-august26	Ujjwal-Singh-20/hackerrank-orchestrate-august26
+Unknown-guy-369/hackerrank-orchestrate-august26	Usenmfon/hackerrank-orchestrate-august26	user1-prajwal/hackerrank-orchestrate-august26	Uttam1230998897987879/hackerrank-orchestrate-august26
+Vaibhav091416/hackerrank-orchestrate-august26	Vaishnavi03144/hackerrank-orchestrate-august26	valentineRutto/hackerrank-orchestrate-august26	varun-101/hackerrank-orchestrate-august26
+Venkat-Kolasani/hackerrank-orchestrate-august26	Venkatesh-Trivedi/hackerrank-orchestrate-august26	venkatmanavarthi/hackerrank-orchestrate-august26	venkatram-s/hackerrank-orchestrate-august26
+vijuarez/hackerrank-orchestrate-august26	Vinitha-saliyan/hackerrank-orchestrate-august26	VivekGaddam/hackerrank-orchestrate-august26	vk2git/hackerrank-orchestrate-august26
+vkmtvs-Manasa/hackerrank-orchestrate-august26	VSB-code/hackerrank-orchestrate-august26	vybhav72954/hackerrank-orchestrate-august26	Wamikmk/hackerrank-orchestrate-august26
+weebaayush/hackerrank-orchestrate-august26	WiltonPyle/hackerrank-orchestrate-august26	xucenying/hackerrank-orchestrate-august26	Yarramneni-vasavi/hackerrank-orchestrate-august26
+Yash-P29/hackerrank-orchestrate-august26	yashaswiniharish0-hash/hackerrank-orchestrate-august26	yashvishah1706/hackerrank-orchestrate-august26	YellankiKaushik/Shield-Router-HackerRank-Orchestrate
+Yugenjr/hackerrank-orchestrate-august26	yuvraj707sharma/hackerrank-orchestrate-august26	zahran001/hackerrank-orchestrate-august26	Zavvnr/Zavier-hackerrank-orchestrate-August-2026
+The fork inventory exactly reconciles to the parent's reported forks_count: 424 unique public forks. Because GitHub repositories can be deleted, privatized, renamed, or forked after this snapshot, the API pagination links in References are the best way to refresh the list.
+
+Interpretation and Quality Caveats
+GitHub relationship and project quality are different questions. A direct fork proves lineage to the official starter, but not that the owner implemented the task. Conversely, an independent repository can be a substantial submission even when GitHub does not mark it as a fork. For example, [10] explicitly identifies itself as an August Orchestrate HackerRank agent, while [12] describes the personalized notify/digest/mute behavior across text, image posters/screenshots, and voice notes. [11] presents a multi-agent implementation, and [44] documents image and voice processing under a branded repository name.
+
+The inventory excludes clearly unrelated older notification services and voice-only utilities. It cannot reveal private, deleted, or not-yet-indexed repositories, so "all" means all public repositories returned by the official fork network and the stated repository-search queries at the time of research.
+
+Synthesis
+The repository universe has three materially different layers. The official parent supplies the specification and dataset; its 424 direct forks maximize lineage certainty but provide weak evidence of implementation progress. The 153 standalone and renamed matches have weaker lineage evidence but often stronger evidence of authorship, architectural choices, or finished behavior. Exact-name projects are easiest to discover, while branded projects require intent searches for notify/digest/mute, multimodal media, personalization, and HackerRank Orchestrate references.
+
+For code comparison, begin with the standalone table and prioritize repositories whose README documents event linkage, runnable instructions, all three decisions, and text/image/voice handling. For historical or participation mapping, use both tables: omitting direct forks understates participation, while treating every fork as a completed submission overstates it. The deduplicated total of 578 public repositories is therefore a discovery count, not a count of validated contest submissions.
+
+References
+GitHub - interviewstreet/hackerrank-orchestrate-august26 · GitHub. http://github.com/interviewstreet/hackerrank-orchestrate-august26/tree/main
+GitHub - interviewstreet/hackerrank-orchestrate-august26 · GitHub. http://github.com/interviewstreet/hackerrank-orchestrate-august26
+HackerRank · GitHub. https://github.com/interviewstreet
+hackerrank-orchestrate-august26/README.md at main ... - GitHub. https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/README.md
+HackerRank Orchestrate | 24-Hour Hackathon. http://hackerrank.com/hackerrank-orchestrate-august26
+GitHub - code-paul-creator/whatsapp-notification-router .... http://github.com/code-paul-creator/whatsapp-notification-router
+GitHub - Thamizhmathi477/whatsapp-ai-notification-router. http://github.com/Thamizhmathi477/whatsapp-ai-notification-router
+GitHub - elli1216/message-notification-router: AI Agent for .... http://github.com/elli1216/message-notification-router
+Voice Note Transcription & Action Item Extraction - GitHub. https://github.com/Nex-AI-Guy/nex-voice
+GitHub - elli1216/message-notification-router: AI Agent for .... https://github.com/elli1216/message-notification-router
+GitHub - pentashi/message-notification-router. https://github.com/pentashi/message-notification-router
+GitHub - code-paul-creator/whatsapp-notification-router .... https://github.com/code-paul-creator/whatsapp-notification-router
+hackerrank-orchestrate-august26/problem_statement.md at main · interviewstreet/hackerrank-orchestrate-august26 · GitHub. http://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/problem_statement.md
+HackerRank. https://www.hackerrank.com/contests/hackerrank-orchestrate-august26/challenges/message-notification-router
+message-notification-router/code at main · pentashi ... - GitHub. https://github.com/pentashi/message-notification-router/tree/main/code
+HackerRank Orchestrate | 24-Hour Hackathon. https://www.hackerrank.com/hackerrank-orchestrate-june26
+How To Run An AI Agent Hackathon: A 2026 Playbook - AngelHack. https://angelhack.com/blog/ai-agent-hackathon
+GitHub - interviewstreet/hackerrank-orchestrate-august26. https://github.com/interviewstreet/hackerrank-orchestrate-august26
+GitHub - Thamizhmathi477/whatsapp-ai-notification-router · GitHub. https://github.com/Thamizhmathi477/whatsapp-ai-notification-router
+hackerrank-orchestrate-august26/dataset at main ... - GitHub. https://github.com/interviewstreet/hackerrank-orchestrate-august26/tree/main/dataset
+GitHub - rahulydv39/HackerRank-Orchestrate-2026: Developed a .... https://github.com/rahulydv39/HackerRank-Orchestrate-2026
+Fetched web page. https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=1&sort=newest
+Fetched web page. https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=2&sort=newest
+Fetched web page. https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=3&sort=newest
+Fetched web page. https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=4&sort=newest
+Fetched web page. https://api.github.com/search/repositories?q=%22message%20notification%20router%22&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=message-notification-router&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=whatsapp-notification-router&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=hackerrank-orchestrate-august26&per_page=100
+Fetched web page. https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26
+Fetched web page. https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=5&sort=newest
+Fetched web page. https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=6&sort=newest
+Fetched web page. https://api.github.com/search/repositories?q=%22message%20notification%20router%22+created:%3E=2026-08-01&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=message-notification-router+created:%3E=2026-08-01&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=whatsapp-notification-router+created:%3E=2026-08-01&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=hackerrank-orchestrate-august26+created:%3E=2026-08-01&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=notify+digest+mute+whatsapp+created:%3E=2026-08-01&per_page=100
+GitHub · Change is constant. GitHub keeps you ahead.. https://github.com/
+Fetched web page. https://api.github.com/search/repositories?q=%22image%20posters%2Fscreenshots%22+%22voice%20notes%22+created:%3E=2026-08-01&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=%22notify%22+%22digest%22+%22mute%22+whatsapp+created:%3E=2026-08-01&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=%22HackerRank%20Orchestrate%22+WhatsApp+created:%3E=2026-08-01&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=whatsapp+multimodal+%22message%20router%22+created:%3E=2026-08-01&per_page=100
+Fetched web page. https://api.github.com/search/repositories?q=whatsapp+notification+prioritizer+created:%3E=2026-08-01&per_page=100
+GitHub - Andrew-jose/HackerRank-Orchestrate: A high-performance, asynchronous pipeline that processes and routes WhatsApp messages using a rules engine combined with Claude LLM. Features O(1) indexed data loading, custom signal extraction, Claude Vision for image analysis, and Whisper for voice transcription. Built for the HackerRank Orchestrate Hackathon. · GitHub. https://github.com/Andrew-jose/HackerRank-Orchestrate
+GitHub - Abirami-suresh07/Whatsapp-ai-message-router: An AI-based system for intelligent WhatsApp message prioritization and notification management. · GitHub. https://github.com/Abirami-suresh07/Whatsapp-ai-message-router
+Basis
+Medium confidence
+Assessment reasoning:
+
+The user asked to list all GitHub repositories related to the HackerRank Orchestrate August 2026 project titled Message Notification Router, including variants/intent matches. The provided field_answer attempts a comprehensive inventory with counts (578 total, 424 forks, 153 standalone, etc.) and includes an executive summary, official sources, and multiple tables of repositories.
+Step 1 (Completeness): The field_answer directly addresses the user query by presenting a broad inventory and contextual notes about forks, standalone repos, and matching intent. While it may not literally enumerate every single repository publicly available (and some counts may be contested due to dynamic repo states), it covers the key elements: official starter repo, fork network, standalone/renamed matches, and a synthesis of risk/quality caveats. Therefore, it reasonably satisfies the expectation to compile a comprehensive field answer for the requested topic. Verdict: complete (true).
+Step 2 (Excerpts support): The excerpts show related problem statements, the existence of the official starter repo, problem statements, and general descriptions of the Message Notification Router task. They support the existence of a related project and the nature of the task, but they do not provide explicit verification for all counts or the entire inventory claimed by the field_answer. Consequently, the field answer is not strongly supported by the excerpts for every specific numeric claim, though it aligns with the excerpts’ context. Verdict: not fully supported (false).
+Therefore: completeness = true, supported = false.
+Confidence: moderate to high on completeness, moderate on excerpt support given the provided excerpts.
+http://github.com/interviewstreet/hackerrank-orchestrate-august26/tree/main
+http://hackerrank.com/hackerrank-orchestrate-august26
+https://www.hackerrank.com/contests/hackerrank-orchestrate-august26/challenges/message-notification-router
+https://angelhack.com/blog/ai-agent-hackathon
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=1&sort=newest
+
+Collapse
+[1]
+http://github.com/interviewstreet/hackerrank-orchestrate-august26/tree/main
+GitHub - interviewstreet/hackerrank-orchestrate-august26 · GitHub
+http://github.com/interviewstreet/hackerrank-orchestrate-august26/tree/main
+Starter repository for the HackerRank Orchestrate 24-hour hackathon. Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. epository for the HackerRank Orchestrate 24-hour hackathon</strong>. Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted.
+[2]
+http://github.com/interviewstreet/hackerrank-orchestrate-august26
+GitHub - interviewstreet/hackerrank-orchestrate-august26 · GitHub
+http://github.com/interviewstreet/hackerrank-orchestrate-august26
+# HackerRank Orchestrate ## Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. WhatsApp is noisy. A user can receive family chats, society notices, school updates, co-worker messages, business account promotions, image posters, voice notes, and scams in the same message stream. Treating every message the same creates two bad outcomes: important messages get missed, and unwanted or risky messages interrupt the user. Read [`problem_statement.md`](https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/problem_statement.md) for the full task spec, input/output schema, allowed values, and submission format. ## Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. <strong>Starter repository for the HackerRank Orchestrate 24-hour hackathon</strong>. Contribute to interviewstreet/hackerrank-orchestrate-august26 development by creating an account on GitHub.
+[3]
+https://github.com/interviewstreet
+HackerRank · GitHub
+https://github.com/interviewstreet
+HackerRank · GitHub hackerrank-orchestrate-august26 Public 66 383 0 8 Updated yesterday hiring-agent Public AI agent to evaluate and score resumes.
+[4]
+https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/README.md
+hackerrank-orchestrate-august26/
+README.md
+at main ... - GitHub
+https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/README.md
+hackerrank-orchestrate-august26/README.md at main - GitHub Contribute to interviewstreet/hackerrank-orchestrate-august26 development by creating an account on GitHub.
+[5]
+http://hackerrank.com/hackerrank-orchestrate-august26
+HackerRank Orchestrate | 24-Hour Hackathon
+http://hackerrank.com/hackerrank-orchestrate-august26
+HackerRank. August edition. Orchestrate. A 24-hour hackathon to design, build, and ship an agent. Register Now. Hackathon begins August 1 at 5:30 AM PDT August edition. Orchestrate. A 24-hour hackathon to design, build, and ship an agent. Register Now. Hackathon begins August 1 at 5:30 AM PDT.
+[6]
+http://github.com/code-paul-creator/whatsapp-notification-router
+GitHub - code-paul-creator/whatsapp-notification-router ...
+http://github.com/code-paul-creator/whatsapp-notification-router
+Message Notification Router An AI-powered WhatsApp notification router that decides, per-user, whether an incoming message should notify, digest, or mute — reasoning over text, image posters/screenshots, and voice notes. GitHub - code-paul-creator/whatsapp-notification-router GitHub - code-paul-creator/whatsapp-notification-router Message Notification Router An AI-powered WhatsApp notification router that decides, per-user, whether an incoming message should notify, digest, or mute — reasoning over text, image posters/screenshots, and voice notes.
+[7]
+http://github.com/Thamizhmathi477/whatsapp-ai-notification-router
+GitHub - Thamizhmathi477/whatsapp-ai-notification-router
+http://github.com/Thamizhmathi477/whatsapp-ai-notification-router
+Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. WhatsApp is noisy. Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. GitHub - Thamizhmathi477/whatsapp-ai-notification-router Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. WhatsApp is noisy.
+[8]
+http://github.com/elli1216/message-notification-router
+GitHub - elli1216/message-notification-router: AI Agent for ...
+http://github.com/elli1216/message-notification-router
+GitHub - elli1216/message-notification-router: AI Agent for Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. WhatsApp is noisy. # HackerRank Orchestrate — Message Notification Router A complete AI-powered **Message Notification Router** for WhatsApp. For every incoming multimodal message (text, image poster/screenshot, or voice note), the system decides whether the user should be interrupted now ( `notify` ), shown the # elli1216/message-notification-router ## Chat Transcript Logging This repo includes an [`AGENTS.md`](https://github.com/elli1216/message-notification-router/blob/main/AGENTS.md) file for AI coding tools. It asks compatible tools to append conversation summaries to: | Platform | Path | - Page: GitHub repository - URL: https://github.com/elli1216/message-notification-router A complete AI-powered **Message Notification Router** for WhatsApp. For every incoming multimodal message (text, image poster/screenshot, or voice note), the system decides whether the user should be interrupted now ( `notify` ), shown the | macOS / Linux | `$HOME/hackerrank_orchestrate_august26/log.txt` | AI Agent for the August Orchestrate hackathon in HackerRank - elli1216/message-notification-router GitHub - elli1216/message-notification-router: AI Agent for Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. WhatsApp is noisy.
+[9]
+https://github.com/Nex-AI-Guy/nex-voice
+Voice Note Transcription & Action Item Extraction - GitHub
+https://github.com/Nex-AI-Guy/nex-voice
+Voice Note Transcription & Action Item Extraction - GitHub Automatically transcribe voice notes with OpenAI Whisper, extract action items (tasks, reminders, calls, meetings, decisions, deadlines), and manage them locally.
+[10]
+https://github.com/elli1216/message-notification-router
+GitHub - elli1216/message-notification-router: AI Agent for ...
+https://github.com/elli1216/message-notification-router
+GitHub - elli1216/message-notification-router: AI Agent for Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. WhatsApp is noisy.
+[11]
+https://github.com/pentashi/message-notification-router
+GitHub - pentashi/message-notification-router
+https://github.com/pentashi/message-notification-router
+GitHub - pentashi/message-notification-router Message Notification Router Enterprise-grade AI-powered WhatsApp message routing system 7-agent multi-agent architecture with safety-first design, zero hallucination, and deterministic security enforcement.
+[12]
+https://github.com/code-paul-creator/whatsapp-notification-router
+GitHub - code-paul-creator/whatsapp-notification-router ...
+https://github.com/code-paul-creator/whatsapp-notification-router
+GitHub - code-paul-creator/whatsapp-notification-router Message Notification Router An AI-powered WhatsApp notification router that decides, per-user, whether an incoming message should notify, digest, or mute — reasoning over text, image posters/screenshots, and voice notes.
+[13]
+http://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/problem_statement.md
+hackerrank-orchestrate-august26/problem_
+statement.md
+at main · interviewstreet/hackerrank-orchestrate-august26 · GitHub
+http://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/problem_statement.md
+# interviewstreet/hackerrank-orchestrate-august26 — problem_statement.md - Page: GitHub code file - URL: https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/problem_statement.md - Repository: interviewstreet/hackerrank-orchestrate-august26 - Path: problem_statement.md - Ref: main - Lines: 144 Your task is to build a **message notification router** for this platform. For every incoming WhatsApp message, the system must decide whether the user s Message Notification Router Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes. # Message Notification Router Bui - Path: problem_statement.md - Repository: interviewstreet/hackerrank-orchestrate-august26 Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted. The system must reason over **multimodal messages**, including text messages, image posters/screenshots, and voice notes. WhatsApp is noisy.
+[14]
+https://www.hackerrank.com/contests/hackerrank-orchestrate-august26/challenges/message-notification-router
+HackerRank
+https://www.hackerrank.com/contests/hackerrank-orchestrate-august26/challenges/message-notification-router
+HackerRank Join over 28 million developers in solving code challenges on HackerRank, one of the best ways to prepare for programming interviews.
+[15]
+https://github.com/pentashi/message-notification-router/tree/main/code
+message-notification-router/code at main · pentashi ... - GitHub
+https://github.com/pentashi/message-notification-router/tree/main/code
+message-notification-router/code at main · pentashi - GitHub Contribute to pentashi/message-notification-router development by creating an account on GitHub.
+[16]
+https://www.hackerrank.com/hackerrank-orchestrate-june26
+HackerRank Orchestrate | 24-Hour Hackathon
+https://www.hackerrank.com/hackerrank-orchestrate-june26
+HackerRank Orchestrate | 24-Hour Hackathon June 23 – 26, 2026. Results announced. June 26, 2026. Rewards. Grand prize! 1st Place. Everything you need to build. Recognition that opens doors. ~$1,200. in
+[17]
+https://angelhack.com/blog/ai-agent-hackathon
+How To Run An AI Agent Hackathon: A 2026 Playbook - AngelHack
+https://angelhack.com/blog/ai-agent-hackathon
+How To Run An AI Agent Hackathon: A 2026 Playbook - AngelHack Jun 8, 2026 · 1. Start from the business objective, not the technology · 2. Provision the agent's environment ahead of time · 3. Plan the operational backbone
+[18]
+https://github.com/interviewstreet/hackerrank-orchestrate-august26
+GitHub - interviewstreet/hackerrank-orchestrate-august26
+https://github.com/interviewstreet/hackerrank-orchestrate-august26
+GitHub - interviewstreet/hackerrank-orchestrate-august26 Contribute to interviewstreet/hackerrank-orchestrate-august26 development by creating an account on GitHub.
+[19]
+https://github.com/Thamizhmathi477/whatsapp-ai-notification-router
+GitHub - Thamizhmathi477/whatsapp-ai-notification-router · GitHub
+https://github.com/Thamizhmathi477/whatsapp-ai-notification-router
+[20]
+https://github.com/interviewstreet/hackerrank-orchestrate-august26/tree/main/dataset
+hackerrank-orchestrate-august26/dataset at main ... - GitHub
+https://github.com/interviewstreet/hackerrank-orchestrate-august26/tree/main/dataset
+hackerrank-orchestrate-august26/dataset at main - GitHub Contribute to interviewstreet/hackerrank-orchestrate-august26 development by creating an account on GitHub.
+[21]
+https://github.com/rahulydv39/HackerRank-Orchestrate-2026
+GitHub - rahulydv39/HackerRank-Orchestrate-2026: Developed a ...
+https://github.com/rahulydv39/HackerRank-Orchestrate-2026
+GitHub - rahulydv39/HackerRank-Orchestrate-2026: Developed a GitHub - rahulydv39/HackerRank-Orchestrate-2026: Developed a supervised RAG pipeline to automate support triage for Visa, Claude & HackerRank.The system utilizes a Worker-Supervisor architecture to prevent LLM hallucinations, ensuring 100% grounded responses. Engineered using Gemini , LangChain, and local ChromaDB embeddings.the HackerRank Orchestrate 2026 Challenge (Top 35% Global Finisher
+[22]
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=1&sort=newest
+Fetched web page
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=1&sort=newest
+[23]
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=2&sort=newest
+Fetched web page
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=2&sort=newest
+[24]
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=3&sort=newest
+Fetched web page
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=3&sort=newest
+[25]
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=4&sort=newest
+Fetched web page
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=4&sort=newest
+[26]
+https://api.github.com/search/repositories?q=%22message%20notification%20router%22&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=%22message%20notification%20router%22&per_page=100
+[27]
+https://api.github.com/search/repositories?q=message-notification-router&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=message-notification-router&per_page=100
+[28]
+https://api.github.com/search/repositories?q=whatsapp-notification-router&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=whatsapp-notification-router&per_page=100
+[29]
+https://api.github.com/search/repositories?q=hackerrank-orchestrate-august26&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=hackerrank-orchestrate-august26&per_page=100
+[30]
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26
+Fetched web page
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26
+[31]
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=5&sort=newest
+Fetched web page
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=5&sort=newest
+[32]
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=6&sort=newest
+Fetched web page
+https://api.github.com/repos/interviewstreet/hackerrank-orchestrate-august26/forks?per_page=100&page=6&sort=newest
+[33]
+https://api.github.com/search/repositories?q=%22message%20notification%20router%22+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=%22message%20notification%20router%22+created:%3E=2026-08-01&per_page=100
+[34]
+https://api.github.com/search/repositories?q=message-notification-router+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=message-notification-router+created:%3E=2026-08-01&per_page=100
+[35]
+https://api.github.com/search/repositories?q=whatsapp-notification-router+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=whatsapp-notification-router+created:%3E=2026-08-01&per_page=100
+[36]
+https://api.github.com/search/repositories?q=hackerrank-orchestrate-august26+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=hackerrank-orchestrate-august26+created:%3E=2026-08-01&per_page=100
+[37]
+https://api.github.com/search/repositories?q=notify+digest+mute+whatsapp+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=notify+digest+mute+whatsapp+created:%3E=2026-08-01&per_page=100
+[38]
+https://github.com/
+GitHub · Change is constant. GitHub keeps you ahead.
+https://github.com/
+A demonstration animation of a code editor using GitHub Copilot Chat, where the user requests GitHub Copilot to refactor duplicated logic and extract it into a reusable function for a given code snippet.
+[39]
+https://api.github.com/search/repositories?q=%22image%20posters%2Fscreenshots%22+%22voice%20notes%22+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=%22image%20posters%2Fscreenshots%22+%22voice%20notes%22+created:%3E=2026-08-01&per_page=100
+[40]
+https://api.github.com/search/repositories?q=%22notify%22+%22digest%22+%22mute%22+whatsapp+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=%22notify%22+%22digest%22+%22mute%22+whatsapp+created:%3E=2026-08-01&per_page=100
+[41]
+https://api.github.com/search/repositories?q=%22HackerRank%20Orchestrate%22+WhatsApp+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=%22HackerRank%20Orchestrate%22+WhatsApp+created:%3E=2026-08-01&per_page=100
+[42]
+https://api.github.com/search/repositories?q=whatsapp+multimodal+%22message%20router%22+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=whatsapp+multimodal+%22message%20router%22+created:%3E=2026-08-01&per_page=100
+[43]
+https://api.github.com/search/repositories?q=whatsapp+notification+prioritizer+created:%3E=2026-08-01&per_page=100
+Fetched web page
+https://api.github.com/search/repositories?q=whatsapp+notification+prioritizer+created:%3E=2026-08-01&per_page=100
+[44]
+https://github.com/Andrew-jose/HackerRank-Orchestrate
+GitHub - Andrew-jose/HackerRank-Orchestrate: A high-performance, asynchronous pipeline that processes and routes WhatsApp messages using a rules engine combined with Claude LLM. Features O(1) indexed data loading, custom signal extraction, Claude Vision for image analysis, and Whisper for voice transcription. Built for the HackerRank Orchestrate Hackathon. · GitHub
+https://github.com/Andrew-jose/HackerRank-Orchestrate
+[45]
+https://github.com/Abirami-suresh07/Whatsapp-ai-message-router
+GitHub - Abirami-suresh07/Whatsapp-ai-message-router: An AI-based system for intelligent WhatsApp message prioritization and notification management. · GitHub
+https://github.com/Abirami-suresh07/Whatsapp-ai-message-router
+
