@@ -319,6 +319,24 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
             and business.get("official_domain")
             and business.get("official_domain") == business.get("domain_used_by_sender")
         ),
+        # P1-11 (B1/B2): impersonation-style display name — a business whose
+        # display name appends pressure/urgency role words ("Desk", "Center",
+        # "Helpdesk", "Rewards", "Secure", "Alert", "Verification", "Update")
+        # AND differs from its true brand_name is wearing a phishing costume
+        # ("PhonePe Cashback Desk" vs brand "PhonePe"). Verified businesses
+        # legitimately do this ("Amazon India" vs "Amazon") so the flag needs
+        # the unverified co-signal in the policy gate.
+        "business_impersonation_style": bool(
+            business
+            and business.get("display_name")
+            and business.get("brand_name")
+            and business.get("display_name").strip().lower() != business.get("brand_name").strip().lower()
+            and any(
+                w in business.get("display_name", "").lower()
+                for w in ("desk", "center", "helpdesk", "support", "reward", "secure",
+                          "alert", "verification", "verify", "update", "refund", "care")
+            )
+        ),
         "business_user_reports_30d": _num(business.get("user_reports_30d")),
         "has_user_business_history": bool(ctx.get("user_business")),
         "ub_why": ub_why,

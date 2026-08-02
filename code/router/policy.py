@@ -36,6 +36,7 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     payment_pressure = f["payment_pressure_hits"] > 0
     suspicious = f.get("suspicious_url") or f.get("phishing_domain")
     is_warning = f.get("negation_warning", False)
+    verified_biz = bool(f.get("business_verified"))
 
     # Prompt injection is ALWAYS treated as hostile content
     if f.get("injection_attempt"):
@@ -88,6 +89,28 @@ def _score_risk(f: Dict[str, Any]) -> Optional[Dict[str, Any]]:
             "action": "mute", "message_type": "scam",
             "reason": "Wrong-number opener pivoting to an income pitch; classic fraud seed.",
             "confidence": 0.88,
+        }
+
+    # P1-11 (B1/B2): unverified business wearing a phishing costume — display
+    # name appends pressure role-words AND differs from the true brand
+    # ("PhonePe Cashback Desk" vs "PhonePe"). The unverified co-signal is
+    # required because verified businesses legitimately localize names
+    # ("Amazon India" vs "Amazon").
+    # GOLD-CALIBRATED (sample_msg_043): impersonation-style name ALONE is
+    # mute/spam (gold label), NOT scam — scam requires an actual risk ask
+    # (credential/pressure/URL) in the content. Empty-text impersonators are
+    # spam, not scams.
+    if f.get("business_impersonation_style") and not verified_biz:
+        if credential or account_pressure or payment_pressure or suspicious:
+            return {
+                "action": "mute", "message_type": "scam",
+                "reason": "Unverified business with an impersonation-style name AND a credential/pressure ask; safety risk.",
+                "confidence": 0.85,
+            }
+        return {
+            "action": "mute", "message_type": "spam",
+            "reason": "Unverified business uses an impersonation-style display name with no legitimate purpose.",
+            "confidence": 0.8,
         }
 
     # Taxonomy family + pressure/credential signal → scam mute (warning-safe)
