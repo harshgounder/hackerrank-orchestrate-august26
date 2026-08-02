@@ -259,6 +259,23 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
     fused = f"{text}\n{media_text}".strip()  # text + OCR + transcript
     text_l = _normalize_unicode(fused.lower())
 
+    # DQS (Stream #2): media-observation reliability — has_media vs has_text
+    has_media_input = bool(msg.get("media_type"))
+    _dqs_has_input = has_media_input
+    if has_media_input and not media_text:
+        # media present but OCR/ASR produced nothing -> degraded (missing
+        # evidence is not evidence of safety)
+        _dqs_reliability = 0.05
+        _dqs_degraded = True
+    elif media_text:
+        _dqs_reliability = 0.84
+        _dqs_degraded = False
+    else:
+        # no media at all: not applicable -> reliability 1.0 (nothing to
+        # doubt), degraded False
+        _dqs_reliability = 1.0
+        _dqs_degraded = False
+
     user = ctx.get("user") or {}
     group = ctx.get("group") or {}
     member = ctx.get("member") or {}
@@ -352,6 +369,13 @@ def extract_features(ctx: Dict[str, Any]) -> Dict[str, Any]:
         "is_forwarded": forwarded > 0,
         "media_type": msg.get("media_type", "") or "",
         "has_media_text": bool(media_text),
+        # DQS (Stream #2 — crypto system integration): media observation
+        # reliability. A message WITH media but NO readable OCR/ASR text
+        # gets degraded=True — missing evidence is NEVER treated as
+        # evidence of safety (user's (x,o,r) research + R8 missingness).
+        "media_reliability": _dqs_reliability,
+        "media_degraded": _dqs_degraded,
+        "media_has_input": _dqs_has_input,
         "in_dnd": in_dnd(user, msg.get("created_at", "")),
         "user_messages_opened_30d": _num(user.get("messages_opened_30d")),
         "user_messages_replied_30d": _num(user.get("messages_replied_30d")),
