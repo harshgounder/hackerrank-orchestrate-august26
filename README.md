@@ -26,6 +26,8 @@ which is exactly the deterministic, on-device, explainable shape this router tak
 
 - Full evidence + verbatim user testimonies (Reddit, LocalCircles, Wikipedia, BBC, academic): `docs/research/WA_USER_PROBLEMS.md`
 - Market gap + how WhatsApp could productize this (7 proposals, honest limitations): `docs/research/WA_MARKET_GAP.md`
+- Why an LLM must never decide what reaches you (the deterministic-routing case, with receipts): `docs/research/WHY_NOT_LLM_DECISIONS.md`
+- Where the router plugs into the messaging stack (iOS NSE / Android in-app / Business API, with the code outline): `docs/research/INTEGRATION_POINTS.md`
 
 ---
 

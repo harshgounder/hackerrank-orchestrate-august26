@@ -1,0 +1,935 @@
+[
+ {
+  "field": "answer",
+  "citations": [
+   {
+    "title": "Meta - Transparency Center",
+    "url": "https://transparency.meta.com/",
+    "excerpts": [
+     "Meta regularly publishes reports to give our community visibility into Community standards enforcement, government requests and internet disruptions"
+    ]
+   },
+   {
+    "title": "Engineering at Meta - Engineering at Meta Blog",
+    "url": "https://engineering.fb.com/",
+    "excerpts": [
+     "Engineering at Meta is a technical news resource for engineers interested in how we solve large-scale technical challenges at Meta."
+    ]
+   },
+   {
+    "title": "WhatsApp's 2026 Spam Detection: What Developers Must Know",
+    "url": "https://www.techgig.com/news/cybersecurity/whatsapps-2026-spam-detection-what-developers-must-know/130257901",
+    "excerpts": [
+     "WhatsApp's 2026 Spam Detection: What Developers Must Know\nHighlights WhatsApp's spam detection system in 2026 utilizes a 4-layer algorithm designed to analyze registration data, user behavior, reports, and content patterns. New in 2026, WhatsApp introduced an Unanswered Message Counter, affecting both official and unofficial APIs by tracking messages without replies. Bots that proactively send messages to new contacts face significantly higher ban"
+    ]
+   },
+   {
+    "title": "WhatsApp's Fight Against Bulk Messaging Abuse | PDF ... - Scribd",
+    "url": "https://www.scribd.com/document/432849120/WA-StoppingAbuse-Whitepaper-020418-Update-pdf",
+    "excerpts": [
+     "WhatsApp's Fight Against Bulk Messaging Abuse | PDF ... - Scribd\nThe document discusses how WhatsApp uses a multi-pronged approach to detect and prevent abusive behavior like bulk messaging and automated accounts. It analyzes account activity at registration, during messaging, and in response to user reports to identify suspicious activity using machine learning."
+    ]
+   },
+   {
+    "title": "Stopping Abuse: How WhatsApp Fights Bulk Messaging and ...",
+    "url": "https://internetlab.org.br/wp-content/uploads/2019/10/WA_StoppingAbuse_Whitepaper_020618-Final-1.pdf",
+    "excerpts": [
+     "Stopping Abuse: How WhatsApp Fights Bulk Messaging and ...\nOur goal is to identify and stop abusive accounts as quickly as possible, which is why identifying these accounts manually is not realistic Instead, we have advanced machine learning systems that take action to ban accounts, 24 hours a day, 7 days a week"
+    ]
+   },
+   {
+    "title": "tensorflow/tensorflow/lite/tools/benchmark/android/README.md ...",
+    "url": "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/tools/benchmark/android/README.md",
+    "excerpts": [
+     "tensorflow/tensorflow/lite/tools/benchmark/android/README.md ...\nThis tailored behavior is most evident when enabling multi-threaded CPU execution with TensorFlow Lite. To that end, this app offers perhaps a more faithful view of runtime performance that developers can expect when deploying TensorFlow Lite with their application."
+    ]
+   },
+   {
+    "title": "Inference time using Interpreter API on Android ...",
+    "url": "https://github.com/tensorflow/tensorflow/issues/66025",
+    "excerpts": [
+     "Inference time using Interpreter API on Android ...\nInference time using Interpreter API on Android inconsistent and 10\u201350 times slower than same tflite , starting at about 3500ms per run and"
+    ]
+   },
+   {
+    "title": "TensorFlow Lite for Android",
+    "url": "https://android.googlesource.com/platform/external/tensorflow/%2B/main/tensorflow/lite/g3doc/android/index.md",
+    "excerpts": [
+     "TensorFlow Lite for Android\nLearn more about picking, modifying, building, and converting machine learning models for TensorFlow Lite in the Models section. A TensorFlow Lite model running inside an Android app takes in data, processes the data, and generates a prediction based on the model's logic."
+    ]
+   },
+   {
+    "title": "TensorFlow Lite Performance Benchmarks - OpenBenchmarking.org",
+    "url": "http://openbenchmarking.org/performance/test/pts/tensorflow-lite/c54f0992c37a5943d696b0042b8e19e02c23c54d",
+    "excerpts": [
+     "TensorFlow Lite Performance Benchmarks - OpenBenchmarking.org\nThis is a benchmark of the TensorFlow Lite implementation focused on TensorFlow machine learning for mobile, IoT, edge, and other cases. The current Linux support is limited to running on CPUs."
+    ]
+   },
+   {
+    "title": "Geekbench ML Results - Geekbench",
+    "url": "https://browser.geekbench.com/ml/v0/inference",
+    "excerpts": [
+     "Geekbench ML Results - Geekbench\nSystem HUAWEI NCO-AL00 ARM SM7325 1804 MHz (8 cores) Uploaded Jul 12, 2026 Platform Android Inference Framework TensorFlow Lite NNAPI Inference Score 823 System HUAWEI NCO-AL00 ARM SM7325 1804 MHz (8 cores) Uploaded Jul 10, 2026"
+    ]
+   },
+   {
+    "title": "Global\u00a0user\u00a0base &\u00a0growth\u00a0",
+    "url": "http://infobip.com/blog/whatsapp-statistics",
+    "excerpts": [
+     "**Business account users**: Over 200 million businesses actively use WhatsApp Business to communicate with customers, over 2.2 billion messages are exchanged daily between businesses and customers via WhatsApp (Source: [SQ Magazine](https://sqmagazine.co.uk/whatsapp-statistics/)) and 50 million businesses globally use WhatsApp for sales, marketing, and support\n**Conversational AI dominance**: 91% of all conversational AI interactions on the Infobip platform\nTitle: WhatsApp statistics 2026: Global usage & market overview URL: https://www.infobip.com/blog/whatsapp-statistics WhatsApp has established itself as the world's dominant messaging platform. It has more than 3.3 billion monthly users and handles over 150 billion messages every day. In this blog, we bring you the latest statistics and trends, including 2026 WhatsApp Business adoption insights that reveal how massive WhatsApp's impact has become. Global\u00a0user\u00a0base &\u00a0growth **Current global users:** WhatsApp has more than 3.3 billion monthly active users as of January 2026\nIts widespread adoption across regions, from India to Latin America, Africa, and Europe, shows how deeply integrated it has become in both personal and business communication. The platform now goes far beyond a simple messaging app, serving as a key channel for eCommerce, customer engagement, and real-time support.\nTitle: WhatsApp statistics 2026: Global usage & market overview URL: https://www.infobip.com/blog/whatsapp-statistics WhatsApp has established itself as the world's dominant messaging platform. It has more than 3.3 billion monthly users and handles over 150 billion messages every day."
+    ]
+   },
+   {
+    "title": "WhatsApp is now delivering roughly 100 billion messages ...",
+    "url": "https://techcrunch.com/2020/10/29/whatsapp-is-now-delivering-roughly-100-billion-messages-a-day",
+    "excerpts": [
+     "WhatsApp is now delivering roughly 100 billion messages ...\nOct 29, 2020 \u2014 \u201cWe are proud that WhatsApp is able to deliver roughly 100B messages every day and we're excited about the road ahead,\u201d said Cathcart."
+    ]
+   },
+   {
+    "title": "WhatsApp processes 140 billion messages daily",
+    "url": "https://www.facebook.com/groups/dullmensclub/posts/1474844573172079",
+    "excerpts": [
+     "WhatsApp processes 140 billion messages daily\nAs I sit here getting a WhatsApp from a company telling me my goods are on the way, it got me thinking about the digital messaging era...\n\nAnd... As"
+    ]
+   },
+   {
+    "title": "WhatsApp now has more than 3 billion users a month",
+    "url": "http://techcrunch.com/2025/05/01/whatsapp-now-has-more-than-3-billion-users",
+    "excerpts": [
+     "WhatsApp now has more than 3 billion users a month May 1, 2025 \u2014 WhatsApp now has more than 3 billion people using it every month, Meta CEO Mark Zuckerberg noted during the company's Q1 results conference call on Wednesday."
+    ]
+   },
+   {
+    "title": "WhatsApp delivers 100 billion messages every single day. With a ...",
+    "url": "https://www.instagram.com/p/DYXmvddE2nQ?img_index=4",
+    "excerpts": [
+     "WhatsApp delivers 100 billion messages every single day. With a ...\nWhatsApp delivers 100 billion messages every single day. With a team of only 50 engineers. No other platform in history has achieved this ratio"
+    ]
+   },
+   {
+    "title": "WhatsApp Encryption Overview: Signal Protocol | PDF ... - Scribd",
+    "url": "https://www.scribd.com/document/851820407/WhatsApp-Security-by-Akhilesh-Manda-Project-Whitepaper",
+    "excerpts": [
+     "WhatsApp Encryption Overview: Signal Protocol | PDF ... - Scribd\nWhatsApp Security - by Akhilesh Manda - Project Whitepaper - Free download as PDF File (.pdf), Text File (.txt) or read online for free. This document provides an overview of WhatsApp's encryption systems, focusing on the Signal Protocol that underpins its end-to-end encryption."
+    ]
+   },
+   {
+    "title": "WhatsApp Encryption Overview",
+    "url": "https://piazza.com/class_profile/get_resource/ixlc30gojpe5fs/ixr4wegnfz649b",
+    "excerpts": [
+     "WhatsApp Encryption Overview\nApr 5, 2016 \u2014 This end-to-end encryption protocol is designed to prevent third parties and WhatsApp from having plaintext access to messages or calls. Curve"
+    ]
+   },
+   {
+    "title": "WhatsApp Security Paper Analysis - Massachusetts Institute of ...",
+    "url": "https://courses.csail.mit.edu/6.857/2016/files/36.pdf",
+    "excerpts": [
+     "WhatsApp Security Paper Analysis - Massachusetts Institute of ...\nEstablishing an encrypted session is vital in the Signal Protocol, not just because it allows two parties to get in touch and communicate, but also because the details of the session setup allow for the communication between the parties to remain secure."
+    ]
+   },
+   {
+    "title": "About end-to-end encryption | WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/820124435853543",
+    "excerpts": [
+     "About end-to-end encryption | WhatsApp Help Center\nEnd-to-end encryption keeps your personal messages and calls between you and the person you're communicating with. No one outside of the chat, not even"
+    ]
+   },
+   {
+    "title": "WhatsApp Security Whitepaper [pdf] WhatsApp.com https://www.whatsapp.com \u203a security",
+    "url": "https://www.whatsapp.com/security/WhatsApp-Security-Whitepaper.pdf",
+    "excerpts": [
+     "WhatsApp Security Whitepaper [pdf]"
+    ]
+   },
+   {
+    "title": "Push Notifications not respecting the bypassDnd setting - GitHub",
+    "url": "https://github.com/expo/expo/issues/10889",
+    "excerpts": [
+     "Push Notifications not respecting the bypassDnd setting - GitHub\nIn my Notification settings on my device, MyChannel looks like - Push notification should be received just as it would with DND turned off. bypassDnd is only modifiable by the system (source)."
+    ]
+   },
+   {
+    "title": "Firebase Cloud Messaging - Wikipedia",
+    "url": "http://en.wikipedia.org/wiki/Firebase_Cloud_Messaging",
+    "excerpts": [
+     "Website | firebase .google .com /products /cloud-messaging / Firebase Cloud Messaging ( FCM ), formerly known as Google Cloud Messaging (GCM), is a cross-platform cloud service for messages and notifications for Android , iOS , and web applications , which as of April 2025 can be used at no cost. [ 2 ] Firebase Cloud Messaging allows third-party application developers to send notifications or messages from servers hosted by FCM to users of the platform or end users ."
+    ]
+   },
+   {
+    "title": "FirebaseMessagingService.java",
+    "url": "https://github.com/firebase/firebase-android-sdk/blob/main/firebase-messaging/src/main/java/com/google/firebase/messaging/FirebaseMessagingService.java",
+    "excerpts": [
+     "FirebaseMessagingService.java\n* Base class for receiving messages from Firebase Cloud Messaging. *. * <p>Extending this class is required to be able to handle downstream messages."
+    ]
+   },
+   {
+    "title": "How to Turn On Do Not Disturb (DND) Programmatically in ...",
+    "url": "https://www.w3tutorials.net/blog/android-how-to-turn-on-do-not-disturb-dnd-programmatically",
+    "excerpts": [
+     "How to Turn On Do Not Disturb (DND) Programmatically in ...\nThis guide will walk you through **enabling and managing DND programmatically** in Android. We\u2019ll cover prerequisites, DND modes, required permissions, step-by-step implementation, exception handling, and best practices to ensure a seamless user experience."
+    ]
+   },
+   {
+    "title": "Create and manage notification channels - Android Developers",
+    "url": "http://developer.android.com/develop/ui/compose/notifications/channels",
+    "excerpts": [
+     "This document explains how to implement notification channels, a feature introduced in Android 8.0 (API level 26), which requires all notifications to be assigned to a channel."
+    ]
+   },
+   {
+    "title": "New Year's Eve is WhatsApp's biggest ... Facebook\u00a0\u00b7\u00a0Meta Newsroom 2.4K+ reactions \u00b7 5 months ago",
+    "url": "https://www.facebook.com/MetaNewsroom/videos/wa-nye_socialmp4/1506721827100114",
+    "excerpts": []
+   },
+   {
+    "title": "WhatsApp confirms a record-breaking 100 billion private ... Telemedia Magazine https://www.telemediamagazine.com \u203a News",
+    "url": "https://www.telemediamagazine.com/whatsapp-confirms-a-record-breaking-100-billion-private-messages-were-sent-on-new-years-eve-worldwide",
+    "excerpts": [
+     "WhatsApp confirms a record-breaking 100 billion private"
+    ]
+   },
+   {
+    "title": "WhatsApp is Now Delivering Roughly 100 Billion ... Slashdot https://tech.slashdot.org \u203a story \u203a whatsapp-is-now-deli...",
+    "url": "https://tech.slashdot.org/story/20/10/30/1540234/whatsapp-is-now-delivering-roughly-100-billion-messages-a-day",
+    "excerpts": [
+     "WhatsApp is Now Delivering Roughly 100 Billion"
+    ]
+   },
+   {
+    "title": "Critical Alerts | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.usernotifications.critical-alerts",
+    "excerpts": [
+     "Critical Alerts | Apple Developer Documentation\nAn entitlement that permits an app to receive critical alert notifications. If your app has this entitlement, then it can request criticalAlert authorization to receive push notifications that cause the system to play a sound even when the app is locked, muted, or a person uses Do Not Disturb focus."
+    ]
+   },
+   {
+    "title": "Preventing Alert Fatigue in Network Monitoring and Observability | LogicMonitor",
+    "url": "http://logicmonitor.com/blog/network-monitoring-avoid-alert-fatigue",
+    "excerpts": [
+     "Automated triage evaluates context before sending alert notifications. It checks for duplicate alerts, correlated events, recent changes, and whether the issue resolves on its own within a defined suppression window.\nEscalation policies define what happens when alerts are not acknowledged or resolved within expected timeframes, typically defined by alert severity or SLA.\nIf alerts are still being missed, try adding escalation protocols and alert acknowledgment policies. When alerts escalate automatically after a set time, it builds accountability and helps prevent unresolved incidents from going unnoticed.\nMeasure alert quality, not just alert volume\nProactive teams review alert configurations monthly or quarterly, depending on system criticality and change frequency. Reviews should focus on whether alerts led to action, whether ownership and routing were correct, and whether thresholds and alert timing still make sense."
+    ]
+   },
+   {
+    "title": "Alert Management Tools Compared: What to Use in 2026 | Rootly",
+    "url": "http://rootly.com/sre/alert-management-tools-compared-what-to-use-in-2026",
+    "excerpts": [
+     "Alert fatigue starts when engineers receive too many repetitive or low-value notifications. Over time, they may ignore alerts that actually need"
+    ]
+   },
+   {
+    "title": "Alert triage: The complete guide for modern security ...",
+    "url": "https://www.exaforce.com/learning-center/alert-triage",
+    "excerpts": [
+     "Alert triage: The complete guide for modern security ...\nApr 17, 2026 \u2014 Alert triage is how SOC teams classify, validate, and prioritize security alerts. Learn the process, failure modes, metrics, and how AI transforms it."
+    ]
+   },
+   {
+    "title": "Alert Fatigue - AHRQ PSNet",
+    "url": "https://psnet.ahrq.gov/primer/alert-fatigue",
+    "excerpts": [
+     "Alert Fatigue - AHRQ PSNet\nAlert fatigue (alarm fatigue) is when healthcare workers become desensitized to electronic safety alerts. Alert fatigue can lead to medical errors and"
+    ]
+   },
+   {
+    "title": "View and respond to notifications on iPhone - Apple Support",
+    "url": "https://support.apple.com/guide/iphone/view-and-respond-to-notifications-iph6534c01bc/ios",
+    "excerpts": [
+     "View and respond to notifications on iPhone - Apple Support\nGo to Settings > Notifications > Scheduled Summary, then turn on Scheduled Summary. \u00b7 Set a time for your summary to appear. \u00b7 Select the apps to include in your"
+    ]
+   },
+   {
+    "title": "Change notification settings on iPhone - Apple Support",
+    "url": "https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios",
+    "excerpts": [
+     "Change notification settings on iPhone - Apple Support\nTo minimize interruptions from notifications throughout the day, you can schedule a notification summary that includes notifications for several apps at once.\n___Go to the Settings app on your iPhone.\n___Tap Notifications, then tap Scheduled Summary.\n___Turn on Scheduled Summary, then tap Continue (if it appears)."
+    ]
+   },
+   {
+    "title": "interruptionLevel | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications/unnotificationcontent/interruptionlevel",
+    "excerpts": [
+     "interruptionLevel | Apple Developer Documentation\nConstants that indicate the importance and delivery timing of a notification. The score the system uses to determine if the notification is the summary\u2019s featured notification. var filterCriteria: String? The criteria the system evaluates to determine if it displays the notification in the current Focus."
+    ]
+   },
+   {
+    "title": "Time Sensitive notifications not w\u2026 | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/thread/683630",
+    "excerpts": [
+     "Time Sensitive notifications not w\u2026 | Apple Developer Forums\nHello, we have updated our app to include the time sensitive notification entitlement and changed the payload sent to the APNS to include the \"interruption-level\": \"time-sensitive\" key."
+    ]
+   },
+   {
+    "title": "Sending notification requests to APNs",
+    "url": "http://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns",
+    "excerpts": [
+     "Overview. As a best-effort service, APNs may reorder notifications you send to the same device token. If APNs can't deliver a notification immediately,"
+    ]
+   },
+   {
+    "title": "WhatsApp now has more than 3 billion users a month",
+    "url": "https://finance.yahoo.com/news/whatsapp-now-more-3-billion-093553887.html",
+    "excerpts": [
+     "WhatsApp now has more than 3 billion users a month\nMay 1, 2025 \u2014 WhatsApp now has more than 3 billion people using it every month, Meta CEO Mark Zuckerberg noted during the company's Q1 results conference"
+    ]
+   },
+   {
+    "title": "WhatsApp User Statistics: How Many People Use WhatsApp?",
+    "url": "https://backlinko.com/whatsapp-users",
+    "excerpts": [
+     "WhatsApp User Statistics: How Many People Use WhatsApp?\nJan 16, 2026 \u2014 WhatsApp has over 3 billion monthly active users worldwide. WhatsApp has 100 million monthly active users in the US. WhatsApp is ranked as the"
+    ]
+   },
+   {
+    "title": "Monthly global unique WhatsApp users 2020-2025",
+    "url": "http://statista.com/statistics/1306022/whatsapp-global-unique-users",
+    "excerpts": [
+     "Aug 12, 2025 \u2014 The number of WhatsApp global monthly active users has grown in recent years, reaching almost 3.3 billion in 2025."
+    ]
+   },
+   {
+    "title": "UNNotificationInterruptionLevel.timeSensitive | Apple ...",
+    "url": "https://developer.apple.com/documentation/usernotifications/unnotificationinterruptionlevel/timesensitive",
+    "excerpts": [
+     "UNNotificationInterruptionLevel.timeSensitive | Apple ...\nTime Sensitive notifications are similar to active notifications, but can break through system controls such as Notification Summary and Focus. The user can turn off the ability for time sensitive notification interruptions."
+    ]
+   },
+   {
+    "title": "Managing notifications | Apple Developer Documentation",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/managing-notifications",
+    "excerpts": [
+     "Managing notifications | Apple Developer Documentation\nYou need to specify a system-defined interruption level for each noncommunication notification you send. The system uses the interruption level to help determine when to deliver the alert; when a communication notification arrives, the system uses the sender to determine when to deliver the alert."
+    ]
+   },
+   {
+    "title": "UNNotificationContentExtension",
+    "url": "https://developer.apple.com/documentation/usernotificationsui/unnotificationcontentextension",
+    "excerpts": [
+     "UNNotificationContentExtension\nYou create this type of extension to improve the way your notifications are presented, possibly by adding custom colors and branding, or by incorporating media"
+    ]
+   },
+   {
+    "title": "WhatsApp System Design: A Complete Architecture Deep Dive",
+    "url": "https://medium.com/%40yadavsatale/whatsapp-system-design-a-complete-architecture-deep-dive-8949f8d4eb2b",
+    "excerpts": [
+     "WhatsApp System Design: A Complete Architecture Deep Dive\nIn this comprehensive guide, we\u2019ll dissect WhatsApp\u2019s architecture from the ground up, exploring how it achieves massive scale while maintaining sub-second message delivery and military-grade"
+    ]
+   },
+   {
+    "title": "WhatsApp's End to End Encryption, How does it work? - Medium",
+    "url": "https://medium.com/%40panghalamit/whatsapp-s-end-to-end-encryption-how-does-it-work-80020977caa0",
+    "excerpts": [
+     "WhatsApp's End to End Encryption, How does it work? - Medium\nEvery message that you sent to your friend, is encrypted on your device, this encrypted message passes through network and a whole bunch of servers."
+    ]
+   },
+   {
+    "title": "Texas AG sues Meta over claims that WhatsApp doesn't provide end ...",
+    "url": "https://arstechnica.com/security/2026/05/texas-ag-sues-meta-over-claims-that-whatsapp-doesnt-provide-end-to-end-encryption",
+    "excerpts": [
+     "Texas AG sues Meta over claims that WhatsApp doesn't provide end ...\nAs it stands, we are not aware of any concrete evidence that WhatsApp has broken their promise of end-to-end encryption. The contents of the"
+    ]
+   },
+   {
+    "title": "WhatsApp Business Multi-Tenant Architecture: The Ultimate ...",
+    "url": "https://www.blog.brightcoding.dev/2026/01/15/whatsapp-business-multi-tenant-architecture-the-ultimate-guide-to-scaling-customer-communication-across-1000%2B-tenants-in-2026",
+    "excerpts": [
+     "WhatsApp Business Multi-Tenant Architecture: The Ultimate ...\nWhether you're building the next Zendesk for WhatsApp or scaling your agency across hundreds of clients, this guide reveals everything you need to dominate the multi-tenant game."
+    ]
+   },
+   {
+    "title": "Benchmark: Regex vs startsWith - MeasureThat.net",
+    "url": "https://benchmarklab.azurewebsites.net/Benchmarks/Show/18806/0/regex-vs-startswith",
+    "excerpts": [
+     "Benchmark: Regex vs startsWith - MeasureThat.net\nThe startsWith method is likely to be faster for simple string matching tasks, while regular expressions provide more flexibility for complex pattern matching."
+    ]
+   },
+   {
+    "title": "Catastrophic backtracking issue with large string using regular ...",
+    "url": "https://stackoverflow.com/questions/51590024/catastrophic-backtracking-issue-with-large-string-using-regular-expression",
+    "excerpts": [
+     "Catastrophic backtracking issue with large string using regular ...\nI am trying to capture everything between two strings, Problem is this string I want to capture can be as long as 3000 lines of numbers and"
+    ]
+   },
+   {
+    "title": "regex-performance.Rmd",
+    "url": "https://github.com/jonclayden/regex-performance/blob/master/regex-performance.Rmd",
+    "excerpts": [
+     "regex-performance.Rmd\nThe ` microbenchmark ` package is used to run each regex on each library ten times, in a randomised order, and calculate run-times to microsecond precision."
+    ]
+   },
+   {
+    "title": "Regex performance \u2014 avoiding ReDoS vulnerabilities #6",
+    "url": "https://github.com/theluckystrike/regex-tester-chrome-extension/discussions/6",
+    "excerpts": [
+     "Regex performance \u2014 avoiding ReDoS vulnerabilities #6\nWhat Is Catastrophic Backtracking? Most regex engines (including JavaScript's) use backtracking to handle quantifiers and alternation. When a pattern has"
+    ]
+   },
+   {
+    "title": "re2js/README.md at main",
+    "url": "https://github.com/le0pard/re2js/blob/main/README.md",
+    "excerpts": [
+     "re2js/README.md at main\nIn standard NFA engines (like JavaScript's native RegExp ), nested quantifiers can cause catastrophic backtracking. If a malicious user inputs a carefully"
+    ]
+   },
+   {
+    "title": "WhatsApp | Secure and Reliable Free Private Messaging and Calling",
+    "url": "https://whatsapp.com/",
+    "excerpts": []
+   },
+   {
+    "title": "Users report problems sending, receiving WhatsApp ... CBS 17 https://www.cbs17.com \u203a news \u203a national-news \u203a users-r...",
+    "url": "https://www.cbs17.com/news/national-news/users-report-problems-sending-receiving-whatsapp-messages",
+    "excerpts": [
+     "Users report problems sending, receiving WhatsApp"
+    ]
+   },
+   {
+    "title": "US Commerce Dept Probes Meta Staff Access to WhatsApp ...",
+    "url": "https://brighttimesnews.com/us-commerce-dept-probes-meta-staff-access-to-whatsapp-encrypted-messages",
+    "excerpts": [
+     "US Commerce Dept Probes Meta Staff Access to WhatsApp ...\nWASHINGTON \u2014 US Department of Commerce special agents investigated allegations that Meta Platforms employees and contractors accessed WhatsApp messages despite the company\u2019s end-to-end encryption claims, according to law enforcement records dated July 2025 that describe the inquiry as ongoing. The probe, codenamed \u201cOperation Sourced Encryption,\u201d examined claims from two former content"
+    ]
+   },
+   {
+    "title": "The WhatsApp Business Platform with Twilio",
+    "url": "https://www.twilio.com/docs/whatsapp/best-practices-and-faqs",
+    "excerpts": [
+     "The WhatsApp Business Platform with Twilio\nBest practices and FAQs on WhatsApp and the Twilio API for WhatsApp . Learn how to get started with a WhatsApp integration including samples."
+    ]
+   },
+   {
+    "title": "WhatsApp Encryption Overview v4 | PDF | Encryption - Scribd",
+    "url": "https://www.scribd.com/document/526347712/WhatsApp-Security-Whitepaper-V4-Preview",
+    "excerpts": [
+     "WhatsApp Encryption Overview v4 | PDF | Encryption - Scribd\nThe document describes WhatsApp's end-to-end encryption system. It uses the Signal Protocol to encrypt messages, calls, and synced data between devices. When linking a new companion device, the primary device signs the companion's public key and the companion signs the primary's public key to establish encrypted sessions between devices registered to the same account. The encryption prevents"
+    ]
+   },
+   {
+    "title": "DEVICE & ENERGY",
+    "url": "https://www.nemra.org/wp-content/uploads/2025/06/2025-BERT-Overview.pdf",
+    "excerpts": [
+     "DEVICE & ENERGY\nBERT provides enterprise level control of plugged-in devices while monitoring and verifying energy usage, threshold and temperature, and other building data, providing a simple, efficient means to drive energy savings and enabling compliance with regulatory and code requirements."
+    ]
+   },
+   {
+    "title": "Text classification with TensorFlow Lite Model Maker | Google ...",
+    "url": "https://developers.google.com/edge/litert/libraries/modify/text_classification",
+    "excerpts": [
+     "Text classification with TensorFlow Lite Model Maker | Google ...\nConvert the trained model to TensorFlow Lite model format with metadata so that you can later use in an on-device ML application. The label file and the vocab file are embedded in"
+    ]
+   },
+   {
+    "title": "Benchmark LLMs on-device with AI Edge Portal - Google Cloud",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/benchmark-llms-on-device-with-ai-edge-portal",
+    "excerpts": [
+     "Benchmark LLMs on-device with AI Edge Portal - Google Cloud\nBy letting developers test ML workloads across a fleet of over 120 representative Android device types, Google AI Edge Portal provides deep insight into latency and performance across all"
+    ]
+   },
+   {
+    "title": "GitHub - google-ai-edge/LiteRT-LM: LiteRT-LM is Google's ...",
+    "url": "https://github.com/google-ai-edge/LiteRT-LM",
+    "excerpts": [
+     "GitHub - google-ai-edge/LiteRT-LM: LiteRT-LM is Google's ...\nLiteRT-LM powers on-device GenAI experiences in Chrome, Chromebook Plus, Pixel Watch, and more. You can also try the Google AI Edge Gallery app to run models immediately on your device."
+    ]
+   },
+   {
+    "title": "[2004.02984] MobileBERT: a Compact Task-Agnostic BERT for ...",
+    "url": "https://arxiv.org/abs/2004.02984",
+    "excerpts": [
+     "[2004.02984] MobileBERT: a Compact Task-Agnostic BERT for ...\nLike the original BERT, MobileBERT is task-agnostic, that is, it can be generically applied to various downstream NLP tasks via simple fine-tuning. Basically, MobileBERT is a thin version of BERT_LARGE, while equipped with bottleneck structures and a carefully designed balance between self-attentions and feed-forward networks."
+    ]
+   },
+   {
+    "title": "Preventing Alert Fatigue in Network Monitoring and ...",
+    "url": "https://www.logicmonitor.com/blog/network-monitoring-avoid-alert-fatigue",
+    "excerpts": [
+     "Preventing Alert Fatigue in Network Monitoring and ...\nDec 4, 2025 \u2014 Reduce alert fatigue with smart strategies like dynamic thresholds, AI filtering, and role-based routing so IT teams can focus on critical issues."
+    ]
+   },
+   {
+    "title": "FDA Alerts Patients of Potential to Miss Critical Safety ...",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-alerts-patients-potential-miss-critical-safety-alerts-due-phone-settings-when-using-smartphone",
+    "excerpts": [
+     "FDA Alerts Patients of Potential to Miss Critical Safety ...\nFeb 5, 2025 \u2014 The FDA is alerting patients of a safety concern regarding diabetes devices that rely on a smartphone to deliver critical safety alerts."
+    ]
+   },
+   {
+    "title": "Alert Fatigue: What It Is and How to Prevent It",
+    "url": "https://www.datadoghq.com/blog/best-practices-to-prevent-alert-fatigue",
+    "excerpts": [
+     "Alert Fatigue: What It Is and How to Prevent It\nJan 4, 2024 \u2014 Identify noisy alerts that contribute to alert fatigue. Take preventive action to minimize future opportunity for alert fatigue. Reduce alert"
+    ]
+   },
+   {
+    "title": "FDA Alerts Patients to Check Diabetes Smartphone ...",
+    "url": "https://www.fda.gov/medical-devices/safety-communications/fda-alerts-patients-regularly-check-diabetes-related-smartphone-device-alert-settings-especially",
+    "excerpts": [
+     "FDA Alerts Patients to Check Diabetes Smartphone ...\nFeb 5, 2025 \u2014 A missed alert for a diabetes-related safety issue may lead to serious harm , including severe hypoglycemia (low blood sugar), severe"
+    ]
+   },
+   {
+    "url": "http://slack-chats.kotlinlang.org/t/16339763/hello-guys-i-am-trying-to-implement-firebase-push-notificati",
+    "excerpts": [
+     "The onMessageReceived, is for 'data messages' and not 'notification messages"
+    ]
+   },
+   {
+    "title": "Notification channels | API & SDK Documentation",
+    "url": "https://doc.batch.com/developer/sdk/android/advanced/notification-channels",
+    "excerpts": [
+     "Notification channels | API & SDK Documentation\nMar 24, 2025 \u2014 The main feature of channels is that users will be presented with options to control them, rather than toggling all of the app's notifications ."
+    ]
+   },
+   {
+    "title": "FirebaseMessaging is using \"src/main/proto\" for encoding ...",
+    "url": "https://github.com/firebase/firebase-android-sdk/issues/3628",
+    "excerpts": [
+     "FirebaseMessaging is using \"src/main/proto\" for encoding ...\nApr 8, 2022 \u2014 I see this on both Pixel 5 with Android 12 (S3B1. \u00b7 Happens every time when receiving a notification (I have both tried with data notifications"
+    ]
+   },
+   {
+    "title": "Firebase Android SDK",
+    "url": "https://github.com/firebase/firebase-android-sdk",
+    "excerpts": [
+     "Firebase Android SDK\nThis repository contains the source code for all Android Firebase SDKs except Analytics and Auth. Firebase is an app development platform with tools to help"
+    ]
+   },
+   {
+    "title": "Receive messages in Android apps \u00a0|\u00a0 Firebase Cloud Messaging",
+    "url": "https://firebase.google.com/docs/cloud-messaging/android/receive",
+    "excerpts": []
+   },
+   {
+    "title": "Firebase Cloud Messaging message types",
+    "url": "https://firebase.google.com/docs/cloud-messaging/customize-messages/set-message-type",
+    "excerpts": []
+   },
+   {
+    "title": "Create a notification \u00a0|\u00a0 Jetpack Compose \u00a0|\u00a0 Android Developers",
+    "url": "https://developer.android.com/develop/ui/views/notifications/build-notification",
+    "excerpts": []
+   },
+   {
+    "title": "Create and manage notification channels \u00a0|\u00a0 Jetpack Compose \u00a0|\u00a0 Android Developers",
+    "url": "https://developer.android.com/develop/ui/views/notifications/channels",
+    "excerpts": []
+   },
+   {
+    "title": "Modifying content in newly delivered notifications | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications/modifying-content-in-newly-delivered-notifications",
+    "excerpts": []
+   },
+   {
+    "title": "Sending notification requests to APNs | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns",
+    "excerpts": []
+   },
+   {
+    "title": "MobileBERT: a Compact Task-Agnostic BERT for Resource-Limited Devices A X",
+    "url": "https://arxiv.org/pdf/2004.02984",
+    "excerpts": []
+   },
+   {
+    "title": "Facebook to move WhatsApp workloads from IBM's cloud ...",
+    "url": "https://www.datacenterdynamics.com/en/news/facebook-to-move-whatsapp-workloads-from-ibms-cloud-to-its-own-data-centers",
+    "excerpts": [
+     "Facebook to move WhatsApp workloads from IBM's cloud ...\n13 Jun 2017 \u2014 Instant messaging platform WhatsApp is being moved from IBM's SoftLayer into Facebook's own data centers, a source told CNBC."
+    ]
+   },
+   {
+    "title": "The World's Data Centers by Country (2026) Data ... - Facebook",
+    "url": "https://www.facebook.com/Datainrace01/posts/the-worlds-data-centers-by-country-2026data-centers-form-the-backbone-of-the-dig/122222462528288433",
+    "excerpts": [
+     "The World's Data Centers by Country (2026) Data ... - Facebook\nThe UK (499), Germany (487), and France (321) lead the region, thanks in part to local data laws and privacy regulations that require companies"
+    ]
+   },
+   {
+    "title": "How WhatsApp moved 1.5B users across data centers - Code Sync",
+    "url": "https://codesync.global/media/how-whatsapp-oved-1-billion-users-across-data-centers",
+    "excerpts": [
+     "How WhatsApp moved 1.5B users across data centers - Code Sync\nFor the last 3 years WhatsApp was working on integration with Facebook infrastructure. A big part of work there was data migration to Facebook data centers."
+    ]
+   },
+   {
+    "title": "WhatsApp Business Cloud API and On-Premise API: Key Differences",
+    "url": "https://www.cm.com/en-us/blog/whatsapp-cloud-api-vs-whatsapp-on-premise-api",
+    "excerpts": [
+     "WhatsApp Business Cloud API and On-Premise API: Key Differences\nJun 16, 2023 \u00b7 Contrary to the On-Premise API, the Cloud API is hosted by Meta cloud servers, with data storage centers in the UK and the US. These servers"
+    ]
+   },
+   {
+    "title": "META Q1 2026 Earnings Call Transcript",
+    "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q1/META-Q1-2026-Earnings-Call-Transcript.pdf",
+    "excerpts": [
+     "META Q1 2026 Earnings Call Transcript\nApr 29, 2026 \u2014 ... revenue was $885 million, up 74%, driven primarily by WhatsApp paid messaging and subscriptions revenue. Within our Reality Labs segment, Q1"
+    ]
+   },
+   {
+    "title": "WhatsApp now has more than 3 billion users a month",
+    "url": "https://techcrunch.com/2025/05/01/whatsapp-now-has-more-than-3-billion-users",
+    "excerpts": [
+     "WhatsApp now has more than 3 billion users a month\nMay 1, 2025 \u2014 WhatsApp now has more than 3 billion people using it every month, Meta CEO Mark Zuckerberg noted during the company's Q1 results conference call on Wednesday."
+    ]
+   },
+   {
+    "title": "WhatsApp, which says it has more than 3 billion users ...",
+    "url": "https://www.facebook.com/pix11news/posts/whatsapp-which-says-it-has-more-than-3-billion-users-globally-has-until-now-allo/1561336378913975",
+    "excerpts": [
+     "WhatsApp, which says it has more than 3 billion users ...\nWHATSAPP'S BIGGEST PRIVACY UPDATE EVER WhatsApp is testing a new feature that lets users connect via usernames instead of phone numbers."
+    ]
+   },
+   {
+    "title": "Q1 2026 Earnings Call - Meta Investor Relations",
+    "url": "https://investor.atmeta.com/investor-events/event-details/2026/Q1-2026-Earnings-Call/default.aspx",
+    "excerpts": [
+     "Q1 2026 Earnings Call - Meta Investor Relations\nApr 29, 2026 \u2014 Q1 2026 Earnings Call \u00b7 Press Release (PDF) 151 KB \u00b7 Presentation (PDF) 234 KB \u00b7 Earnings Call Transcript (PDF) 129 KB \u00b7 Follow Up Call Transcript ("
+    ]
+   },
+   {
+    "title": "About suspicious messages and scams | WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/2286952358121083",
+    "excerpts": [
+     "About suspicious messages and scams | WhatsApp Help Center\nLearn more about suspicious files and suspicious links. If you\u2019re unsure of an unknown contact\u2019s identity, ask them personal questions to confirm their identity."
+    ]
+   },
+   {
+    "title": "Account Protect, Device Verification, Automatic Security Codes",
+    "url": "https://blog.whatsapp.com/new-security-features-account-protect-device-verification-automatic-security-codes",
+    "excerpts": [
+     "Account Protect, Device Verification, Automatic Security Codes\nWe're rolling out a security feature based on a process called \u201cKey Transparency\u201d that allows you to automatically verify that you have a secure connection."
+    ]
+   },
+   {
+    "title": "The WhatsApp Message That Pretends Someone Is Trying to ...",
+    "url": "https://www.softechalert.com/cyber-security-digital-safety/dangerous-apps/articles/whatsapp-account-access-scam-security-alerts",
+    "excerpts": [
+     "The WhatsApp Message That Pretends Someone Is Trying to ...\nFake WhatsApp security alerts are increasingly designed to create panic and trick users into revealing verification codes, credentials, or device access. Fake WhatsApp security alerts increasingly pressure users into sharing verification codes and account access details."
+    ]
+   },
+   {
+    "title": "Check If a Link Is Safe Before Clicking | Free URL Scanner",
+    "url": "http://cybercheck360.com/link-checker",
+    "excerpts": [
+     "Paste the link into our URL safety checker and you'll get an instant verdict based on domain reputation, blacklist status, domain age, and threat intelligence. CyberCheck360 Logo Product How It Works Why CyberCheck360 Solutions Tools Pricing Resources Company Request Demo Available Now Free \"Browser Extension\" : Protect every link you click in Chrome, Firefox & Edge O Phishing protection inside your inbox, before you click: free \"Outlook add-on\" Available Now and \"Gmail add-on\" Coming Soon Available Now Free \"Browser Extension\" : Protect every link you click in Chrome, Firefox & Edge O Phishing protection inside your inbox, before you click: free \"Outlook add-on\" Available Now and \"Gmail add-on\" Coming Soon Free URL Safety Check \u00b7 No Install Required Is this link safe? Check it before you click. Paste any suspicious link and get an instant verdict, a live screenshot, and the option to open it in a safe sandbox without putting your device at risk. \ud83d\udd0d Is This Link Safe? Link Checker \ud83e\uddea Open in Sandbox Open URL \ud83d\udcc4 Open File in Sandbox Open File \ud83d\udce1 Threat Intelligence Threat Intel Check Link ... Suspicious email links Received a link claiming to be from your bank, courier, or employer? Phishing emails now pass DMARC checks and look completely legitimate. Check the link before you click. \ud83d\udcac WhatsApp & SMS links Smishing via SMS is among the fastest-growing threats. 'Your package is ready', 'You've won a prize'. Paste the link here before opening. \ud83d\udd2c Security researchers Investigating a phishing campaign? Get domain intelligence, screenshot, redirect chain, and blacklist results instantly. Register free for full IOC data. \ud83c\udfe2 Corporate IT & security Your employees click links every day. This tool is just the beginning. Our Email Security Platform automates this across your entire organisation. For Security Analysts More than IOC lookup. A full analyst toolkit. Our Threat Intelligence Platform includes a full suite of security tools beyond URL lookup. DNS analysis, email header parsing, file hash checking, CIDR conversion, redirect tracking and more. All free. \ud83d\udd0e Indicator Extraction \ud83d\udce7 Email Header Analysis \ud83c\udf10 DNS & Reverse DNS \ud83d\udd01 URL Redirect Tracker \\#\ufe0f\u20e3 File Hash Calculator \ud83d\udd04 Reverse IP Lookup \ud83d\udd22 CIDR Conversion \ud83d\udd10 Encode / Decode [Explore All Analyst Tools \u2192](https://tip.cybercheck360.com/tools) tip.cybercheck360.com/tools \ud83d\udd0e IOC Extraction \ud83d\udce7 Email Headers \ud83c\udf10 DNS Lookup \ud83d\udd01 Redirect Track \\#\ufe0f\u20e3 File Hash \ud83d\udd22 IPv4 Convert \ud83d\udd04 Reverse IP \ud83d\udd10 Encode/Decode + More Tools All tools free to use \u00b7 [tip.cybercheck360.com/tools \u2192](https://tip.cybercheck360.com/tools) FAQ Frequently Asked Questions Everything you need to know about the tool. Not here? Talk to us. How do I know if a link is safe before clicking? The safest way is to check it before you click, not after. Paste the link into our URL safety checker and you'll get an instant verdict based on domain reputation, blacklist status, domain age, and threat intelligence. You can also view a live screenshot of where the link leads without your browser ever visiting the page. What does it mean when a link is marked suspicious? Suspicious means we found warning signs, like a very new domain, a small number of threat intelligence flags, or patterns that resemble phishing, but it hasn't been confirmed malicious yet. We recommend opening suspicious links in our sandbox rather than clicking them directly. Do not enter any credentials on a suspicious page. I already clicked a suspicious link. What should I do? Don't panic. Paste the link here to check its verdict. If it's malicious, disconnect from the internet, run an antivirus scan, and change any passwords you may have entered. Do not enter any personal information if you're still on the page. For work incidents, notify your IT security team immediately. How is this different from VirusTotal or URLScan? VirusTotal gives you a verdict. URLScan gives you a screenshot. Browserling gives you a sandbox. ... A domain registered this week sending you an 'urgent account verification' email is a major red flag. Our scanner checks domain registration date as one of the first signals. What a screenshot preview tells you Seeing is believing. A screenshot of the destination page tells you instantly if a link leads to a fake login form, a suspicious download page, or a legitimate website. You see exactly what the page looks like without your browser ever visiting it. CyberCheck360 Logo CyberCheck360 brings innovative and intelligence led protection to the modern enterprise. Securing users, containing threats, and transforming real-time insights into proactive defense. Product Safe Browsing [Integrations](https://tip.cybercheck360.com/custom-integration) Solutions Microsoft 365 SMEs MSPs & MSSPs Company About Us Contact Compliance ISO 27001:2022 ISO 27001 certification Follow us on [](https://www.youtube.com/@CyberCheck360) [](https://x. com/CyberCheck360) [](https://www.linkedin.com/company/cybercheck360) Disclaimer Privacy Policy Terms of Service Check If a Link Is Safe Before Clicking | Free URL Scanner"
+    ]
+   },
+   {
+    "title": "More",
+    "url": "https://www.reddit.com/r/whatsapp/comments/18djgty/linked_device_was_unexpectedly_and_automatically",
+    "excerpts": [
+     "C. Whatsapp should send a warning that you are to be forcibly logged out and you should back up your data on the main device to avoid the issue."
+    ]
+   },
+   {
+    "title": "Frequently Asked Questions about WhatsApp for Business WhatsApp for Business https://whatsappbusiness.com \u203a faq",
+    "url": "https://whatsappbusiness.com/resources/faq",
+    "excerpts": [
+     "Frequently Asked Questions about WhatsApp for Business"
+    ]
+   },
+   {
+    "title": "WhatsApp- FAQ - msg91.com",
+    "url": "https://msg91.com/help/whatsapp/whatsapp-faq",
+    "excerpts": [
+     "WhatsApp- FAQ - msg91.com\nWhatsApp messaging limits are applied at the business portfolio level (shared across all WhatsApp numbers under your business), not per phone number. Each business portfolio inherits the highest limit among its associated numbers."
+    ]
+   },
+   {
+    "title": "Whatsapp not sending or receiving messages after backup ...",
+    "url": "https://www.reddit.com/r/whatsapp/comments/r23pnv/whatsapp_not_sending_or_receiving_messages_after",
+    "excerpts": [
+     "Whatsapp not sending or receiving messages after backup ...\nEverything restored just fine, but there were some texts that said \u201cwait for this message bla bla\u201d, after more than 5 hours still could not send or receive"
+    ]
+   },
+   {
+    "title": "How to restore your chat history",
+    "url": "https://faq.whatsapp.com/618575946635920",
+    "excerpts": [
+     "How to restore your chat history\nAny messages sent and received after the latest backup can't be restored. The amount of space in your Android device must be larger than the backup you wish"
+    ]
+   },
+   {
+    "title": "WhatsApp Incoming Webhook Payload - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/reference/webhooks/whatsapp-incoming-webhook-payload",
+    "excerpts": [
+     "WhatsApp Incoming Webhook Payload - Meta for Developers\nEndpoint for receiving webhook payloads for diverse incoming WhatsApp message types. Webhook payload containing incoming WhatsApp messages. | wa_id | string | | WhatsApp user ID. Note that a WhatsApp user's ID and phone number may not always match. |."
+    ]
+   },
+   {
+    "title": "Conformalized classifiers with reject option",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666827026000034",
+    "excerpts": [
+     "Conformalized classifiers with reject option\nby U Johansson \u00b7 2026 \u2014 In this paper, we have presented conformalized classifiers with a reject option, leveraging the strong validity guarantees of conformal prediction to enhance"
+    ]
+   },
+   {
+    "title": "Optimal Strategies for Reject Option Classifiers",
+    "url": "https://jmlr.org/papers/v24/21-0048.html",
+    "excerpts": [
+     "Optimal Strategies for Reject Option Classifiers\nby V Franc \u00b7 2023 \u00b7 Cited by 108 \u2014 In classification with a reject option, the classifier is allowed in uncertain cases to abstain from prediction. and minimal selective risk."
+    ]
+   },
+   {
+    "title": "Selective Classification for Deep Neural Networks",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/7073-selective-classification-for-deep-neural-networks.pdf",
+    "excerpts": [
+     "Selective Classification for Deep Neural Networks\nby Y Geifman \u00b7 Cited by 1339 \u2014 In this paper we propose a method to construct a selective classifier given a trained neural network. Our method allows a user to set a desired risk level. At"
+    ]
+   },
+   {
+    "title": "Optimal Strategies for Reject Option Classifiers",
+    "url": "https://jmlr.org/papers/volume24/21-0048/21-0048.pdf",
+    "excerpts": [
+     "Optimal Strategies for Reject Option Classifiers\nby V Franc \u00b7 2023 \u00b7 Cited by 108 \u2014 In classification with a reject option, the classifier is allowed in uncertain cases to abstain from prediction. abstention model seeks a classifier with"
+    ]
+   },
+   {
+    "title": "communicating uncertainty in medical machine learning - Nature",
+    "url": "https://www.nature.com/articles/s41746-020-00367-3",
+    "excerpts": [
+     "communicating uncertainty in medical machine learning - Nature\nUncertainty estimates naturally allow a physician to subjectively abstain from utilizing the model's predictions heuristically. If there is high"
+    ]
+   },
+   {
+    "title": "The System Design of WhatsApp for Android: Behind ... - Medium",
+    "url": "https://medium.com/%40YodgorbekKomilo/the-system-design-of-whatsapp-for-android-behind-the-scenes-of-a-global-messaging-giant-c80175b18016",
+    "excerpts": [
+     "The System Design of WhatsApp for Android: Behind ... - Medium\nWith features like real-time synchronization, persistent WebSockets, and modular architecture, WhatsApp ensures smooth operation even on low-end devices, making it one of the most robust and"
+    ]
+   },
+   {
+    "title": "Whatsapp System Design quick overview 1/10 Breakdown Series",
+    "url": "https://www.instagram.com/p/Damd06LiU7r",
+    "excerpts": [
+     "Whatsapp System Design quick overview 1/10 Breakdown Series\nWhatsApp Requirements, APIs, services & architecture behind messaging. Delivery & read receipts, Reconnect & multi-device sync 01:13 Read"
+    ]
+   },
+   {
+    "title": "The Complete Guide to WhatsApp Business provider migration",
+    "url": "https://www.interakt.shop/blog/the-guide-to-migrate-whatsapp-business-api-number-from-one-provider-to-another",
+    "excerpts": [
+     "The Complete Guide to WhatsApp Business provider migration\nWhile the migration of a WhatsApp API number from one BSP to another is performed by the Destination BSP. Following are some pre-requisites"
+    ]
+   },
+   {
+    "title": "The Complete WhatsApp System Design Explained for Absolute ...",
+    "url": "https://www.instagram.com/p/DaxhfaTzWmw",
+    "excerpts": [
+     "The Complete WhatsApp System Design Explained for Absolute ...\n\"WhatsApp's tick system uses a three-stage acknowledgment model: server receipt, device delivery, and read confirmation. ... history and multi-"
+    ]
+   },
+   {
+    "title": "How to Migrate Your WhatsApp API Number: from One BSP to Another",
+    "url": "https://www.youtube.com/watch?v=-swvWXtCt9Y",
+    "excerpts": [
+     "How to Migrate Your WhatsApp API Number: from One BSP to Another\nAug 6, 2025 \u00b7 In this video, we'll show you how to migrate your WhatsApp Business API number between WABA accounts without losing your display name,"
+    ]
+   },
+   {
+    "title": "Tokens per Joule: How to Quantify and Reduce the Energy ...",
+    "url": "https://www.johnsnowlabs.com/tokens-per-joule-how-to-quantify-and-reduce-the-energy-footprint-of-clinical-llm-inference",
+    "excerpts": [
+     "Tokens per Joule: How to Quantify and Reduce the Energy ...\nJan 16, 2026 \u2014 Studies have shown inference energy can drop by up to 70\u201380%. ... And unlike training costs (one-time), inference costs accumulate every query."
+    ]
+   },
+   {
+    "title": "Profiling Energy Use in Large Language Models Inference",
+    "url": "https://arxiv.org/html/2407.16893v2",
+    "excerpts": [
+     "Profiling Energy Use in Large Language Models Inference\nMar 3, 2026 \u2014 Our findings reveal pronounced energy efficiency disparities: large models ( \u2265 \\geq 70B parameters) consume roughly two orders of magnitude more"
+    ]
+   },
+   {
+    "title": "Energy use of AI inference, efficiency pathways, and test- ...",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2542435126001145",
+    "excerpts": [
+     "Energy use of AI inference, efficiency pathways, and test- ...\nby F Oviedo \u00b7 2026 \u00b7 Cited by 1 \u2014 To estimate the per-query energy use, we focus on at-scale deployments where nodes are saturated through batching, high concurrency, and"
+    ]
+   },
+   {
+    "title": "Text classification \u00b7 Hugging Face",
+    "url": "https://huggingface.co/docs/transformers/tasks/sequence_classification",
+    "excerpts": [
+     "Text classification \u00b7 Hugging Face\nWe\u2019re on a journey to advance and democratize artificial intelligence through open source and open science."
+    ]
+   },
+   {
+    "title": "Effective text classification using BERT, MTM LSTM, and DT",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0169023X24000302",
+    "excerpts": [
+     "Effective text classification using BERT, MTM LSTM, and DT\nSpecifically, we use the BERT pre-trained model for conceptual word embedding. This facilitates extracting high-level features from the text data, which can"
+    ]
+   },
+   {
+    "title": "TensorFlow Lite Text Classification Android Demo - GitHub",
+    "url": "https://github.com/tensorflow/examples/tree/master/lite/examples/text_classification/android",
+    "excerpts": [
+     "TensorFlow Lite Text Classification Android Demo - GitHub\nThis sample will accept text entered into a field and classify it as either positive or negative with a provided confidence score. The supported classification models include Word Vector and MobileBERT, both of which are generated using TensorFlow's Model Maker."
+    ]
+   },
+   {
+    "title": "TensorFlow Lite Performance Benchmarks - OpenBenchmarking.org",
+    "url": "https://openbenchmarking.org/performance/test/pts/tensorflow-lite/c54f0992c37a5943d696b0042b8e19e02c23c54d",
+    "excerpts": [
+     "TensorFlow Lite Performance Benchmarks - OpenBenchmarking.org\nThis is a benchmark of the TensorFlow Lite implementation focused on TensorFlow machine learning for mobile, IoT, edge, and other cases. The current Linux support is limited to running on CPUs."
+    ]
+   },
+   {
+    "title": "google-ai-edge/mediapipe: Cross-platform, customizable ...",
+    "url": "http://github.com/google-ai-edge/mediapipe",
+    "excerpts": [
+     "Jun 5, 2026 \u2014 MediaPipe contains everything that you need to customize and deploy to mobile (Android, iOS), web, desktop, edge devices, and IoT, effortlessly."
+    ]
+   },
+   {
+    "title": "TensorFlow Lite Benchmark - OpenBenchmarking.org",
+    "url": "https://openbenchmarking.org/test/pts/tensorflow-lite",
+    "excerpts": [
+     "TensorFlow Lite Benchmark - OpenBenchmarking.org\nOpenBenchmarking.org metrics for this test profile configuration based on 882 public results since 19 May 2022 with the latest data as of 15 December 2024. Below is an overview of the generalized performance for components where there is sufficient statistically significant data based upon user-uploaded results. It is important to keep in mind part"
+    ]
+   },
+   {
+    "title": "Suspicious emails, texts, and calls: what to look for \u2014 and what to do next",
+    "url": "http://assets.santandermedia.com/adobe/assets/urn%3Aaaid%3Aaem%3A1a8cac34-7526-4f17-9af7-a24a0f3b1aae/original/as/1217202_26%20Q2_ConsumerRetailSecurityCenterDocuments_SUSPICIOUS-CONTACT_r1_Final.pdf",
+    "excerpts": [
+     "... but when you examine them closely you see they're not actually from Santander (look for extra letters or swapped characters in the name, or an unfamiliar email domain) \u2022 **Never click links** from suspicious text messages **Phone calls: when to be suspicious** \u2022 Anyone calling to ask for your account\nIf you see something wrong and suspect fraud? Call us right away at 1-877-906-7500. Please send all suspicious messages to reportabuse@Santander.us \u2026 \u00a92026\nSuspicious emails, texts, and calls: what to look for \u2014 and what to do next To keep yourself safe, get familiar with the most common tactics used by scam artists \u2014 and learn how you can fight back by reporting these attempts to Santander. ... Step 1: Keep recognizing the warning signs unless you sign in now\" \u2022 Attachments you don't expect, or requests to 'enable macros' or other technical items: \"You have a secure message \u2014 open attachment\" \u2022 **Notice the little details** \u2014 scam emails often contain spelling or grammatical errors \u2022 **Always check the sender's email address** \u2014 scam emails often come from sources that seem almost right, but when you look closely you see extra letters in the name, swapped characters, or unfamiliar email domains \u2022 **Never open attachments or click links** from suspicious emails **Text messages: common scam clues** \u2022 Demands to confirm actions outside of Santander Online Banking or our Mobile app: \"A transfer is pending \u2014 visit <unfamiliar website URL> immediately to confirm\" \u2022 Urgent requests to click on shortened or unfamiliar web links: \"Your account is on ... but when you examine them closely you see they're not actually from Santander (look for extra letters or swapped characters in the name, or an unfamiliar email domain) \u2022 **Never click links** from suspicious text messages **Phone calls: when to be suspicious** \u2022 Anyone calling to ask for your account password, your PIN, or an OTP (one-time passcode): \"I'm calling from Santander \u2014 tell me the code we just sent you\" \u2022 Requests for sensitive information over the phone: \"This is Santander and we need to verify your identity \u2014 tell us your account details\" \u2022 Requests to install software or give the caller remote access to your account: \"Install this app so we can help secure your account\" \u2022 **Note: Santander will NEVER call you to ask for this information** 2 Step 2: Check your account Take a few minutes to review your Santander Bank account either online or on our Mobile App, and make sure you don't see any activity or transactions you didn't authorize. If you see something wrong and suspect fraud? **Call us right away at 1-877-906-7500.** Step 3: Report the suspicious message By sharing these scam attempts with us, you can help us to identify new fraud trends and develop strategies to fight back. Please send all suspicious messages to reportabuse@Santander.us and be sure to use \"Suspicious message report\" in your email subject line. ... any links (but do NOT click on them). \u2022 **Phone calls:** Be sure to let us know the phone number the suspicious caller used; the date/time of the call; and what they asked you to do. **When you contact us, be careful NOT to include the following:** \u2022 Your full Santander Bank account or credit card number \u2022 Your PIN or any OTP that was actually sent to you by Santander Bank \u2022 Your full Social Security Number\nunless you sign in now\" \u2022 Attachments you don't expect, or requests to 'enable macros' or other technical items: \"You have a secure message \u2014 open attachment\" \u2022 **Notice the little details** \u2014 scam emails often contain spelling or grammatical errors \u2022 **Always check the sender's email address** \u2014 scam emails often come from sources that seem almost right, but when you look closely you see extra letters in the name, swapped characters, or unfamiliar email domains \u2022 **Never open attachments or click links** from suspicious emails **Text messages: common scam clues** \u2022 Demands to confirm actions outside of Santander Online Banking or our Mobile app: \"A transfer is pending \u2014 visit <unfamiliar website URL> immediately to confirm\" \u2022 Urgent requests to click on shortened or unfamiliar web links: \"Your account is on ... but when you examine them closely you see they're not actually from Santander (look for extra letters or swapped characters in the name, or an unfamiliar email domain) \u2022 **Never click links** from suspicious text messages **Phone calls: when to be suspicious** \u2022 Anyone calling to ask for your account password, your PIN, or an OTP (one-time passcode): \"I'm calling from Santander \u2014 tell me the code we just sent you\" \u2022 Requests for sensitive information over the phone: \"This is Santander and we need to verify your identity \u2014 tell us your account details\" \u2022 Requests to install software or give the caller remote access to your account: \"Install this app so we can help secure your account\" \u2022 **Note: Santander will NEVER call you to ask for this information** 2 Step 2: Check your account Take a few minutes to review your Santander Bank account either online or on our Mobile App, and make sure you don't see any activity or transactions you didn't authorize. If you see something wrong and suspect fraud? **Call us right away at 1-877-906-7500.** Step 3: Report the suspicious message By sharing these scam attempts with us, you can help us to identify new fraud trends and develop strategies to fight back. Please send all suspicious messages to reportabuse@Santander.us and be sure to use \"Suspicious message report\" in your email subject line."
+    ]
+   },
+   {
+    "title": "Fraud Alert | Davis Polk",
+    "url": "http://davispolk.com/fraud-alert",
+    "excerpts": [
+     "5 days ago \u2014 Davis Polk will never ask for payments through messaging. If you receive a suspicious message claiming to be from someone at Davis Polk, do not\n5 days ago \u2014 Please be aware that fraudulent actors have attempted to impersonate law firms and their personnel in an attempt to coerce unauthorized payments or steal\nFraud Alert Policies and statements Please be aware that fraudulent actors have attempted to impersonate law firms and their personnel in an attempt to coerce unauthorized payments or steal sensitive or confidential information. These financial or phishing scams can take the form of email, text or social media messages and may employ the use of fabricated documents or contact information designed to mimic legitimate firm personnel. Davis Polk will never ask for payments through messaging applications (e.g., WhatsApp), and we do not use personal email account services (e.g., Gmail) for firm business. If you receive a suspicious message claiming to be from someone at Davis Polk, do not respond, do not click links or open attachments, and do not provide personal or financial information. To verify the authenticity of the message, contact us directly using the contact information on this website. ... While we take these matters seriously, we cannot prevent fraudulent actors from attempting to impersonate our firm and personnel. If you believe you are the victim of a fraud, you should notify the relevant authorities. Davis Polk Attorney Advertising. Prior results do not guarantee a similar outcome.\nTop of page Fraud Alert ... Fraud Alert Policies and statements Please be aware that fraudulent actors have attempted to impersonate law firms and their personnel in an attempt to coerce unauthorized payments or steal sensitive or confidential information. These financial or phishing scams can take the form of email, text or social media messages and may employ the use of fabricated documents or contact information designed to mimic legitimate firm personnel. Davis Polk will never ask for payments through messaging applications (e.g., WhatsApp), and we do not use personal email account services (e.g., Gmail) for firm business. If you receive a suspicious message claiming to be from someone at Davis Polk, do not respond, do not click links or open attachments, and do not provide personal or financial information. To verify the authenticity of the message, contact us directly using the contact information on this website. ... While we take these matters seriously, we cannot prevent fraudulent actors from attempting to impersonate our firm and personnel. If you believe you are the victim of a fraud, you should notify the relevant authorities. Davis Polk Attorney Advertising. Prior results do not guarantee a similar outcome."
+    ]
+   },
+   {
+    "title": "Fetched web page",
+    "url": "http://invesco.com/content/dam/invesco/au/en/pdf//general/Investment-scam-warning.pdf",
+    "excerpts": [
+     "Among other things, cyber criminals are sending falsified branded documentation to encourage potential investors who may be acting directly without the assistance of an adviser, to invest in non-existent investment products or enticing job applicants to disclose personal information via social media, chat groups, email or through fraudulent web portals. For more information, please visit the Australian Government Moneysmart or Scamwatch websites. Please be vigilant if you are contacted by someone you don't know offering you an investment opportunity. Please be careful when opening e-mail links or sharing your personal information.\nPlease be advised that Invesco will never contact consumers directly with offers to invest in products such as Treasury bonds, Australian Government Bonds or Fixed Term Deposits or solicit business in online chat groups. We will never ask you for your personal or financial information via email and we do not ask for payment at any time during our employment process."
+    ]
+   },
+   {
+    "title": "Fetched web page",
+    "url": "http://invesco.com/content/dam/invesco/corporate/en/pdfs/general/WhatsApp-and-LinkedIn-Reporting-Guidance.pdf",
+    "excerpts": [
+     "v20241125 1 **WhatsApp Reporting Guidance** Invesco is aware of the existence of fraudulent schemes where individuals represent themselves as Invesco personnel via email, text message, or phone communication. We are sorry that you had this experience. We highly recommend that you have **no further contact** with any individuals associated with this scam and **do not send them personal information or money** under any circumstances. We are taking this matter seriously and are working to shut down any associated entities. **Collecting information** If available, please send any screenshots of messages exchanged via WhatsApp **that include the** **profile and associated phone number or group name and description** to Invesco. v20241125 2 If there is an associated WhatsApp group, please provide any screenshots of the group admins and associated phone numbers which can be accessed here: If you received any emails, please send as an attachment as it will provide important information that will assist us in our efforts. The attached document (\"How to Forward an Email as an Attachment\") will help you send the message based on your email provider. **Self-Reporting to WhatsApp** You may also self-report a profile and/or group to WhatsApp. Please see instructions from WhatsApp for multiple operating systems: \u2022 Report a Profile: https://faq.whatsapp.com/1142481766359885/?helpref=uf_share \u2022 Report a Group: https://faq.whatsapp.com/841324506880320/?helpref=uf_share v20241125 3 **LinkedIn Reporting Guidance** Please send any screenshots of the LinkedIn profile **that include the profile and associated URL** to Invesco. **Self-Reporting to LinkedIn** Please see the instructions from LinkedIn for desktops and mobile devices: \u2022 How to report a fake LinkedIn profile: https://www.linkedin.com/help/linkedin/answer/a1338436 v20241125 4 \u2022 How to report a LinkedIn page: https://www.linkedin.com/help/linkedin/answer/a554291"
+    ]
+   },
+   {
+    "title": "Fraud Alert | Invesco Corporate",
+    "url": "http://invesco.com/corporate/en/footer/fraud-alert.html",
+    "excerpts": [
+     "**Fake testimonials** or celebrity endorsements (Deepfakes or AI) **Suspicious job offers** (including those that require you to make a payment) **Payment & Communication Red Flags** * Asked to pay via **gift cards, wire transfers** , or **cryptocurrency** . **Evasive answers** or refusal to provide clear details. **Unprofessional behavior** , such as avoiding calls or meetings. **Fake websites** or apps mimicking legitimate platforms. **Emails from unofficial Invesco domains** (email other than @invesco.com) ... Seven tips to help keep you safe online We will never ask for your security details via email. See How to spot suspicious emails. **5. Don't send your personal information by email** Email is inherently not a secure method of communication.\nBy doing so you may give the fraudsters access to your accounts. If you log in to a website that doesn't have a padlock symbol in the address bar, be suspicious. **False sense of urgency:** Most phishing emails try to deceive you with the threat that your account will be closed or somehow incapacitated if it's not updated right away. An email that urgently requests you to supply sensitive personal information may be fraudulent. Don't be pressured. If you are unsure make enquiries before taking any action. **Fake links:** Many phishing emails include website links that look authentic but instead direct you to a fraudulent website that may or may not have a website address different from the link originally displayed. Always check where a link is going before you click by moving your mouse over the link in the email. Beware if this is different from what is displayed in the text of the link in the email. If it looks suspicious, don't click it. **Attachments:** Similar to fake links, attachments can be used in phishing emails and are dangerous. Never click on an attachment from an unknown source. It could cause you to download spyware or a virus. Invesco will never email you an unsolicited attachment or a software update to install on your computer.\nGlobal Fraud Alert We urge members of the public to exercise extreme caution when pursuing opportunities through advertisements even in well-known public places e.g. google. Always verify potential opportunities through a firm's publicly available contact information. **For your security, we never request, share, or send information related to accounts, transactions, or any sensitive business or personal details via WhatsApp or other messaging apps. Any text or communication that references the above and claims to be from or associated with Invesco is fraudulent. Please rely only on our official communication channels.** **Invesco's official email domain: invesco.com** Types of Fraud **1. WhatsApp Investment Fraud** WhatsApp investment fraud involves scammers creating fake investment groups on the messaging app, impersonating financial experts or institutions, and luring victims with promises of high returns\u2014only to steal their money once trust is established * Scammers lure victims via WhatsApp groups posing as investment educators or experts. Victims are introduced to fake cryptocurrency platforms and given \"free\" crypto to test. Contracts and apps are used to simulate legitimacy (e.g., \"AI Wealth Creation\" agreements). Withdrawal of profits is blocked unless victims pay additional fees or commissions. Often involves impersonation of legitimate firms or professionals (e.g., use of legitimate images and photos) **2. Cryptocurrency Scams** Cryptocurrency scams are fraudulent schemes that trick individuals into investing in fake digital assets or platforms, often using social engineering, fake websites, or impersonation to steal funds or personal information. * Known as \"pig butchering\" scams\u2014scammers build trust over time before stealing funds. Victims are contacted via social media, dating apps, or text messages. Fake platforms show false profits to encourage more investment. Scammers often use romantic or emotional manipulation to gain trust. Withdrawals are blocked, and victims are asked to pay more to access funds. **3.** **Social Media Investment Fraud** Social media investment fraud involves scammers using platforms like Facebook, Instagram, or WhatsApp to promote fake investment opportunities, often impersonating financial experts or firms to lure victims into transferring money or personal information. * Fraudsters use platforms like Instagram, Facebook, and WhatsApp to promote fake opportunities. They impersonate brokers or use fake testimonials and celebrity endorsements. Victims are directed to fake websites or WhatsApp groups for \"expert advice.\" Scammers simulate stock trading or crypto investing to build credibility. Pressure tactics and urgency are used to push victims into investing. **4. Business Email Compromise (BEC)** Business Email Compromise is a type of cybercrime where attackers impersonate a legitimate business contact\u2014often through a compromised or spoofed email account\u2014to trick employees into transferring funds or sensitive information. * **Unusual or Urgent Requests** (sudden requests for wire transfers, gift card purchases, or sensitive data) **Spoofed or Slightly Altered Email Addresses** (email addresses that closely resemble legitimate ones (e.g., john.kelley@example.com vs. john.kelly@example.com). **Impersonation of Executives or Legal Counsel** (scammers pose as CEOs, CFOs, or attorneys to pressure individuals into acting quickly) **5. Fake Job Postings** Fake job posting scams involve fraudulent listings that impersonate legitimate employers to steal personal information or money from job seekers, often by promising high pay, requesting upfront payments, or conducting fake interviews. Warning Signs of Scams **General Red Flags** * **Unsolicited contact** via phone, email, or social media. **Pressure to act quickly** or fear of missing out. **Promises of high returns** with little or no risk. **Unlicensed professionals** or firms not registered with regulators. **Requests for secrecy** or to recruit others. **Unregistered products** or lack of proper documentation. **Complex strategies** that are hard to understand. **Overly consistent returns** regardless of market conditions. **Fake testimonials** or celebrity endorsements (Deepfakes or AI) **Suspicious job offers** (including those that require you to make a payment) **Payment & Communication Red Flags** * Asked to pay via **gift cards, wire transfers** , or **cryptocurrency** . **Evasive answers** or refusal to provide clear details. **Unprofessional behavior** , such as avoiding calls or meetings. **Fake websites** or apps mimicking legitimate platforms. **Emails from unofficial Invesco domains** (email other than @invesco.com) ... Seven tips to help keep you safe online We will never ask for your security details via email. See How to spot suspicious emails. **5. Don't send your personal information by email** Email is inherently not a secure method of communication.\nHow To Take Action Please send any emails or messages received to BrandProtection@invesco.com ."
+    ]
+   },
+   {
+    "title": "Pattern | API reference | Android Developers",
+    "url": "https://developer.android.com/reference/java/util/regex/Pattern",
+    "excerpts": [
+     "A regular expression, specified as a string, must first be compiled into an instance of this class. The resulting pattern can then be used to create a Matcher object that can match arbitrary character sequences against the regular expression."
+    ]
+   },
+   {
+    "title": "Pattern - Android SDK | Android Developers",
+    "url": "https://stuff.mit.edu/afs/sipb/project/android/docs/reference/java/util/regex/Pattern.html",
+    "excerpts": [
+     "The notation for the regular expressions is mostly a superset of those used in other Java language implementations. This means that existing applications will normally work as expected, but in rare cases Android may accept a regular expression that is not accepted by other implementations."
+    ]
+   },
+   {
+    "title": "java - Using Android Pattern and Matcher class (Regex ...",
+    "url": "https://stackoverflow.com/questions/34893068/using-android-pattern-and-matcher-class-regex",
+    "excerpts": [
+     "I have searched many tutorials on regex, especially on Android Pattern and Matcher classes. But all the examples I have found are only for validation for the text entered into an EditText field only."
+    ]
+   },
+   {
+    "title": "Java regular expressions: performance and alternative",
+    "url": "https://stackoverflow.com/questions/19829892/java-regular-expressions-performance-and-alternative",
+    "excerpts": [
+     "The solution is most likely not a faster regex, and more likely a better search algorithm. If you gave more details about your actual usage, you may get some better advice."
+    ]
+   },
+   {
+    "title": "An Overview of Regular Expressions Performance in Java",
+    "url": "https://www.baeldung.com/java-regex-performance",
+    "excerpts": [
+     "1. Overview In this quick tutorial, we\u2019ll show how the pattern-matching engine works. We\u2019ll also present different ways to optimize regular expressions in Java. For an introduction to the use of regular expressions, please refer to this article here."
+    ]
+   },
+   {
+    "title": "About reporting and blocking on WhatsApp | WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/414631957536067/",
+    "excerpts": [
+     "Reporting a user without blocking them won\u2019t stop you from receiving their messages, calls, and status updates. When you report a user in an individual chat, WhatsApp receives up to five of the last messages they\u2019ve sent to you."
+    ]
+   },
+   {
+    "title": "What Happens When You Report Someone on WhatsApp - Guiding Tech",
+    "url": "https://www.guidingtech.com/what-happens-when-you-report-someone-on-whatsapp/",
+    "excerpts": [
+     "Before we move on, let\u2019s first understand what is report in WhatsApp. It enables users to flag inappropriate content, actions, or behavior, allowing healthier digital communication. It\u2019s a necessary tool as spam messages are becoming pretty common. By reporting a message, you escalate the issue to WhatsApp. In turn, the WhatsApp team looks into the"
+    ]
+   },
+   {
+    "title": "About detecting violations | WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/1805617343145907",
+    "excerpts": [
+     "When a business is blocked or reported by a user, WhatsApp receives the last five messages sent to the user by the reported business, the reported group or user ID, information on when the message was sent, and the type of message sent (image, video, text, etc.)."
+    ]
+   },
+   {
+    "title": "What Happens When You Report Someone on WhatsApp?",
+    "url": "https://www.aeanet.org/what-happens-when-you-report-someone-on-whatsapp/",
+    "excerpts": [
+     "When you report a user in a group, WhatsApp receives information about the group, the messages from the reported user, and the context of the conversation. This helps WhatsApp to better understand the situation and take appropriate action."
+    ]
+   },
+   {
+    "title": "Solved: Whatsapp impersonation accounts removal - Check Point ...",
+    "url": "https://community.checkpoint.com/t5/External-Risk-Management/Whatsapp-impersonation-accounts-removal/td-p/269717",
+    "excerpts": [
+     "Solved: Can ERM perform the takedown of impersonating WhatsApp accounts? If yes, please inform how it is done and how long does it take to do it."
+    ]
+   },
+   {
+    "title": "Joule Power | AI Data Centers Free from Grid Constraints",
+    "url": "https://joulepower.ai/",
+    "excerpts": [
+     "Joule Power | AI Data Centers Free from Grid Constraints\nThe Joule BetterGrid generates its own power behind the meter \u2014 completely independent of grid constraints. Infrastructure reimagined for AI scale."
+    ]
+   },
+   {
+    "title": "Joule Assistants - Artificial Intelligence",
+    "url": "https://www.sap.com/products/artificial-intelligence/ai-assistant.html",
+    "excerpts": [
+     "Joule Assistants - Artificial Intelligence\nJoule Assistants use deep role and process context to coordinate AI agents and autonomously execute complex workflows across your business."
+    ]
+   },
+   {
+    "title": "Joule: The Generative AI Assistant Transforming Business - HBS",
+    "url": "https://www.hbs.group/en/blog/joule-the-generative-ai-assistant-transforming-business-1",
+    "excerpts": [
+     "Joule: The Generative AI Assistant Transforming Business - HBS\nJoule, its natural language assistant powered by generative AI. Joule uses advanced NLU capabilities to understand and process natural language queries,"
+    ]
+   },
+   {
+    "title": "Energy use of AI inference, efficiency pathways, and test- ...",
+    "url": "https://www.cell.com/joule/fulltext/S2542-4351%2826%2900114-5",
+    "excerpts": [
+     "Energy use of AI inference, efficiency pathways, and test- ...\nby F Oviedo \u2014 Traditional natural language processing techniques can also reduce energy use by orders of magnitude, compared with LLMs in tasks such as text"
+    ]
+   },
+   {
+    "title": "How AI and ML with Joule Transforms SAP S/4HANA for ...",
+    "url": "https://tekleaders.com/ai-and-ml-integration-with-joule-sap-s4hana",
+    "excerpts": [
+     "How AI and ML with Joule Transforms SAP S/4HANA for ...\nJoule is SAP's digital AI assistant designed to work seamlessly across SAP's ecosystem, including SAP S/4HANA, SuccessFactors, Ariba, and more."
+    ]
+   }
+  ],
+  "reasoning": "Evaluation reasoning:\n- Completeness: The field_answer provides a comprehensive, structured engineering-research-style narrative addressing scale, on-device constraints, E2EE, abuse detection precedent, notification system design, rollout risk, governance, and a detailed reference architecture with rollout stages. It also contains decision-ready insights and a synthesis table. This aligns with the field_description\u2019s request for a structured engineering-research report with verified/UNVERIFIED judgments and URLs. Therefore, completeness = true.\n- Excerpts support: The provided excerpts cover WhatsApp scale (100B messages daily, 3B monthly users), end-to-end encryption boundaries, spam/abuse detection precedents, and mobile ML considerations (TensorFlow Lite benchmarks, model sizes). The field_answer cites and is consistent with these themes (e.g., E2EE boundaries, abuse system precedent, model-latency considerations). While not every single line is directly verifiable from the exact excerpts, the core claims and architectural conclusions are grounded in the excerpts (e.g., encryption paper references, abuse papers, and mobile ML benchmarks). Thus, supported = true.",
+  "confidence": "high"
+ }
+]

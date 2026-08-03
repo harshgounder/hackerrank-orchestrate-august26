@@ -1,0 +1,777 @@
+[
+ {
+  "field": "answer",
+  "citations": [
+   {
+    "title": "Notification Service Extension in \u2026 | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/thread/733844",
+    "excerpts": [
+     "Notification Service Extension in \u2026 | Apple Developer Forums\nWould it happen when the device memory is low or the app is using too much memory? We have seen the extension crash sometimes due to hitting memory limits, however, the extension process is spawned again when a new notification comes in."
+    ]
+   },
+   {
+    "title": "Apple Developer",
+    "url": "https://developer.apple.com/tutorials/data/documentation/usernotifications/unnotificationserviceextension.md",
+    "excerpts": [
+     "Apple Developer\nYou use this extension to modify the notification\u2019s content or download content related to the extension. For example, you could use the extension to decrypt an encrypted data block or to download images associated with the notification."
+    ]
+   },
+   {
+    "title": "User Notifications | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications",
+    "excerpts": [
+     "User Notifications | Apple Developer Documentation\nPush user-facing notifications to the user's device from a server, or generate them locally from your app . creates the notification content"
+    ]
+   },
+   {
+    "title": "UNNotificationContentExtension",
+    "url": "https://developer.apple.com/documentation/usernotificationsui/unnotificationcontentextension",
+    "excerpts": [
+     "UNNotificationContentExtension\nYou create this type of extension to improve the way your notifications are presented, possibly by adding custom colors and branding, or by incorporating media"
+    ]
+   },
+   {
+    "title": "Notifications Extensions-Using Both Service and Content ...",
+    "url": "https://medium.com/%40sowmy.jerry1995/notifications-extensions-using-both-service-and-content-extensions-fdb19461a3a3",
+    "excerpts": [
+     "Notifications Extensions-Using Both Service and Content ...\nNotification Service Extension (NSE): Called before notification received. Notification Content Extension (NCE) : Called after notification received and 3D touch on it."
+    ]
+   },
+   {
+    "title": "Android 15 could protect your most sensitive notifications ...",
+    "url": "https://www.androidauthority.com/android-15-sensitive-notifications-3416414",
+    "excerpts": [
+     "Android 15 could protect your most sensitive notifications ...\nWith the addition of the OTP_REDACTION flag and the RECEIVE_SENSITIVE_NOTIFICATIONS permission, Android will have three ways to protect users from leaking their 2FA codes to third parties."
+    ]
+   },
+   {
+    "title": "Android notification listener service security | PTKD Journal",
+    "url": "https://ptkd.com/journal/android-notification-listener-service-security",
+    "excerpts": [
+     "Android notification listener service security | PTKD Journal\nThat means you should keep highly sensitive content out of notification text, never putting a full one-time code or sensitive personal or financial detail directly in a notification, and set notification visibility so sensitive notifications are not fully shown on the lock screen."
+    ]
+   },
+   {
+    "title": "CVE-2025-26442 - Exploiting Notification Listener Service ...",
+    "url": "https://www.cve.news/cve-2025-26442",
+    "excerpts": [
+     "CVE-2025-26442 - Exploiting Notification Listener Service ...\nThis bug sits within the Notification Listener Service (NLS) intent filter verification\u2014and may let local attackers easily read sensitive notifications, even if they don't have extra device privileges. This article dives deep into how the bug works, the exact code flow, and practical exploit details for researchers. The Bug: Where It Lives"
+    ]
+   },
+   {
+    "title": "\"sensitive notifications\" on, default to \"show ... ... only ...",
+    "url": "https://discuss.grapheneos.org/d/6526-sensitive-notifications-on-default-to-show-only-when-unlocked",
+    "excerpts": [
+     "\"sensitive notifications\" on, default to \"show ... ... only ...\nSettings > Privacy > Notifications on Lock Screen > Show sensitive information content only when unlocked. This way, all notifications will be shown on the Lock Screen (only the name of the app). When you unlock, you will be provided with the entire info."
+    ]
+   },
+   {
+    "title": "\"Sensitive notification content hidden\", How to get rid of it?",
+    "url": "https://www.reddit.com/r/android_beta/comments/1ee1tr3/sensitive_notification_content_hidden_how_to_get",
+    "excerpts": [
+     "\"Sensitive notification content hidden\", How to get rid of it?\nI have a Mi Band, its notification function completely messup after I upgraded to Beta 4, when the message contains 4 digits, it will not able to show"
+    ]
+   },
+   {
+    "title": "Notification Service Extension not\u2026 | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/thread/806789",
+    "excerpts": [
+     "Notification Service Extension not\u2026 | Apple Developer Forums\nextension being terminated for using too much memory (the limit is 24MB), or taking too long (30 seconds) before it finishes (also console log) an issue with your code is not calling the completion block, which you would need to debug yourself."
+    ]
+   },
+   {
+    "title": "Notification Service Extension is \u2026 | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/thread/807554",
+    "excerpts": [
+     "Notification Service Extension is \u2026 | Apple Developer Forums\nThe Notification Service Extension is limited to 24 MB. Once you past that threshold, the system will mark the extension process for termination, and it will be killed at an appropriate time. The larger amounts you might be observing could be your memory footprint growing past 24 MB until the system terminates the process. The 24 MB is the total memory allowed, which includes your code, any"
+    ]
+   },
+   {
+    "title": "Notification Service Extension Not\u2026 | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/thread/798575",
+    "excerpts": [
+     "Notification Service Extension Not\u2026 | Apple Developer Forums\nI've added a Notification Service Extension as a target to my React Native iOS app following Apple's official documentation. After completing all the setup steps as outlined in the documentation, the notification titles remain unchanged - notifications are arriving without any modifications, suggesting the extension isn't functioning properly.Testing Details: Sending notifications via Apple"
+    ]
+   },
+   {
+    "title": "App Extensions: Introduction to Notification Service",
+    "url": "https://www.strv.com/blog/app-extensions-introduction-to-notification-service-engineering",
+    "excerpts": [
+     "App Extensions: Introduction to Notification Service\nSep 30, 2021 \u2014 The Notification Service Extension was designed to intercept any incoming push notification our applications receive, allowing us to modify its payload content."
+    ]
+   },
+   {
+    "title": "NotificationManager | API reference - Android Developers",
+    "url": "https://developer.android.com/reference/android/app/NotificationManager",
+    "excerpts": [
+     "NotificationManager | API reference - Android Developers\nApr 16, 2026 \u00b7 Returns the user specified importance for notifications from the calling package. NotificationChannel \u00b7 getNotificationChannel(String channelId)."
+    ]
+   },
+   {
+    "title": "Create and manage notification channels - Android Developers",
+    "url": "http://developer.android.com/develop/ui/compose/notifications/channels",
+    "excerpts": [
+     "This document explains how to implement notification channels, a feature introduced in Android 8.0 (API level 26), which requires all notifications to be assigned to a channel."
+    ]
+   },
+   {
+    "title": "NotificationManager - Android SDK | Android Developers",
+    "url": "https://emanual.github.io/Android-docs/reference/android/app/NotificationManager.html",
+    "excerpts": [
+     "NotificationManager - Android SDK | Android Developers\nIf you call one of the notify methods with a (tag, id) pair that is currently active and a new set of notification parameters, it will be updated. For example, if you pass a new status bar icon, the old icon in the status bar will be replaced with the new one."
+    ]
+   },
+   {
+    "title": "Notifications | Mobile | Android Developers",
+    "url": "https://developer.android.com/design/ui/mobile/guides/home-screen/notifications",
+    "excerpts": [
+     "Notifications | Mobile | Android Developers\nFigure 1: Collapsed notification Notification header and content When collapsed, a notification shows the app icon, header text, timestamp, expand indicator, and content text. It can also optionally show a large icon. Figure 2: Notification header area 1 App icon: The app icon is a two-dimensional representation of your app's identity."
+    ]
+   },
+   {
+    "title": "Create a notification | Jetpack Compose | Android Developers",
+    "url": "https://developer.android.com/develop/ui/compose/notifications/create-notification",
+    "excerpts": [
+     "Create a notification | Jetpack Compose | Android Developers\nCreate a basic notification A notification in its most basic and compact form\u2014also known as collapsed form \u2014displays an icon, a title, and a small amount of text content. This section shows how to create a notification that the user can tap to launch an activity in your app. Figure 1. A notification with an icon, a title, and some text."
+    ]
+   },
+   {
+    "title": "About the WhatsApp Business Platform",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform",
+    "excerpts": [
+     "About the WhatsApp Business Platform\nWith Cloud API, every WhatsApp message continues to be protected by Signal protocol encryption that secures messages before they leave the device. This means messages with a WhatsApp Business Account are securely delivered to the destination chosen by each business."
+    ]
+   },
+   {
+    "title": "WhatsApp claims its messages are end-to-end encrypted ...",
+    "url": "https://www.reddit.com/r/cryptography/comments/1n5i444/whatsapp_claims_its_messages_are_endtoend",
+    "excerpts": [
+     "WhatsApp claims its messages are end-to-end encrypted ...\nWhatsApp claims its messages are end-to-end encrypted, so why does the operating system display notification content in plain text when the app"
+    ]
+   },
+   {
+    "title": "WhatsApp Encryption Overview v4 | PDF | Encryption - Scribd",
+    "url": "https://www.scribd.com/document/526347712/WhatsApp-Security-Whitepaper-V4-Preview",
+    "excerpts": [
+     "WhatsApp Encryption Overview v4 | PDF | Encryption - Scribd\nThe document describes WhatsApp's end-to-end encryption system. It uses the Signal Protocol to encrypt messages, calls, and synced data between devices. When linking a new companion device, the primary device signs the companion's public key and the companion signs the primary's public key to establish encrypted sessions between devices registered to the same account. The encryption prevents"
+    ]
+   },
+   {
+    "title": "WhatsApp End to End Encryption Privacy Guide Wappbiz https://www.wappbiz.com \u203a Blogs",
+    "url": "https://www.wappbiz.com/blogs/end-to-end-encryption-in-whatsapp",
+    "excerpts": [
+     "WhatsApp End to End Encryption Privacy Guide"
+    ]
+   },
+   {
+    "title": "About end-to-end encryption | WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/820124435853543",
+    "excerpts": [
+     "About end-to-end encryption | WhatsApp Help Center\nThe encryption status of an end-to-end encrypted chat can\u2019t change without being visible to the user. For more information about which chats are end-to-end encrypted, please read our Encryption Overview."
+    ]
+   },
+   {
+    "title": "Security Features, Safety Tools & Tips | WhatsApp",
+    "url": "https://www.whatsapp.com/security",
+    "excerpts": [
+     "Security Features, Safety Tools & Tips | WhatsApp\nLearn about the built-in security features WhatsApp offers so you can focus on connecting meaningfully with family and friends safely and privately."
+    ]
+   },
+   {
+    "title": "WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/",
+    "excerpts": [
+     "Your personal messages remain end-to-end encrypted. Learn more. Learn about WhatsApp's business solutions and how to get started. Learn how to use WhatsApp, fix a problem, and get answers to your questions."
+    ]
+   },
+   {
+    "title": "About restricted accounts",
+    "url": "https://faq.whatsapp.com/717472490411581",
+    "excerpts": [
+     "About restricted accounts\nIt means that recent activity on your account might be showing signs of engaging in spam, automated, or bulk messaging, which violates our Terms of Service."
+    ]
+   },
+   {
+    "title": "kanagalingamsm/Email-Spam-Detection ...",
+    "url": "https://github.com/kanagalingamsm/Email-Spam-Detection",
+    "excerpts": [
+     "kanagalingamsm/Email-Spam-Detection ...\nMachine learning algorithms can be trained to filter out spam mails based on their content and metadata."
+    ]
+   },
+   {
+    "title": "About account bans | WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/465883178708358",
+    "excerpts": [
+     "About account bans | WhatsApp Help Center\nWe ban accounts if we believe the account activity violates our Terms of Service, for example if it involves spam, scams or if it puts WhatsApp users' safety"
+    ]
+   },
+   {
+    "title": "Webhooks - Meta for Developers - Facebook",
+    "url": "http://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview",
+    "excerpts": [
+     "This document describes webhooks and how the WhatsApp Business Platform uses them. Webhooks are HTTP requests containing JSON payloads that Meta's servers\n[Nav Logo](https://developers.facebook.com/) Build with us Docs Blog Resources Developer centers WhatsApp Business Platform Docs Overview Webhooks Was this helpful? Webhooks Updated:Jun 26, 2026 Copy for LLM View as Markdown This document describes webhooks and how the WhatsApp Business Platform uses them. Webhooks are HTTP requests containing JSON payloads that Meta's servers send to a server of your designation. The WhatsApp Business Platform uses webhooks to inform you of incoming messages, the status of outgoing messages, call events, and other important information, such as changes to your account status, messaging capability upgrades, and changes to your template quality scores. For example, this is a webhook describing a message sent from a WhatsApp user to a business: ... Create a webhook endpoint To receive webhooks, you must create and configure a webhook endpoint. To create your own endpoint, see the Create a webhook endpoint document. If you aren't ready to create your own endpoint yet, you can create a test webhook endpoint that logs webhook payloads to the console. Note, however, that before you can use your app in a production capacity, you must create your own endpoint. ... Fields Once you have created and configured your webhook endpoint (or have set up a test webhook endpoint ), use the **App Dashboard** > **WhatsApp** > **Configuration** panel to subscribe to individual webhook fields.\n[Nav Logo](https://developers.facebook.com/) Build with us Docs Blog Resources Developer centers WhatsApp Business Platform Docs Overview Webhooks Was this helpful? Webhooks Updated:Jun 26, 2026 Copy for LLM View as Markdown This document describes webhooks and how the WhatsApp Business Platform uses them. Webhooks are HTTP requests containing JSON payloads that Meta's servers send to a server of your designation. The WhatsApp Business Platform uses webhooks to inform you of incoming messages, the status of outgoing messages, call events, and other important information, such as changes to your account status, messaging capability upgrades, and changes to your template quality scores. For example, this is a webhook describing a message sent from a WhatsApp user to a business: ... Create a webhook endpoint To receive webhooks, you must create and configure a webhook endpoint. To create your own endpoint, see the Create a webhook endpoint document. If you aren't ready to create your own endpoint yet, you can create a test webhook endpoint that logs webhook payloads to the console. Note, however, that before you can use your app in a production capacity, you must create your own endpoint. ... Fields Once you have created and configured your webhook endpoint (or have set up a test webhook endpoint ), use the **App Dashboard** > **WhatsApp** > **Configuration** panel to subscribe to individual webhook fields."
+    ]
+   },
+   {
+    "title": "WhatsApp Cloud API Get Started | Developer Documentation",
+    "url": "http://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+    "excerpts": [
+     "WhatsApp Cloud API Get Started Prerequisites Facebook account or managed Meta account Developer registration If not yet registered, visit the [developer registration page](https://developers.facebook.com/async/registration/) and follow the prompts. WhatsApp-enabled device for sending and receiving test messages ... Step 2. Start using the API Click the **Start using the API** button to set up the API by adding a phone number and sending your first message. You are redirected to the **API Setup** page. In the **API Setup** section, connect your app to a WhatsApp Business account. This connection allows your app to access the WhatsApp Cloud API and send messages on behalf of your business. Select an existing WhatsApp Business account or create a new one: **To use an existing account:** Select the WhatsApp Business account from the dropdown menu. ... Step 3. Send and receive messages Click **Generate access token** to generate a temporary access token to send a test message. Select a **From** phone number, or add a new one, from the dropdown menu. Add a **To** phone number that will receive the test message. Click the **Send message** button to send your first message. ... **API Setup** - Generate access tokens, send and receive messages, and configure webhooks and the WhatsApp SDK. **Configuration** - Configure webhooks and the WhatsApp SDK. **Resources** \u2013 View the WhatsApp developer documentation, Meta Blueprint courses, and support resources. ... Step 5. Create a system user and generate a permanent access token The temporary access token you created to send the `hello_world` template message expires quickly and is not suitable for development purposes. So you should create a permanent token for use across the WhatsApp Business Platform. ... Step 6. Send a non-template message When you responded to your earlier test message, you triggered what is known as a customer service window . This 24-hour window allows you to send non-template messages to users on WhatsApp. With the customer service window now open, you can send a non-template message to yourself.\nWhatsApp Cloud API Get Started Updated: Jun 16, 2026 Copy for LLM View as Markdown This documentation is for developers building on the WhatsApp Business Platform. If you are a WhatsApp user experiencing issues with your personal account, visit the [WhatsApp Help Center ](https://l.facebook.com/l.php?u=https%3A%2F%2Ffaq.whatsapp.com%2F&h=AUBcJhCzqA4veq5MixrzvEYAzELLm-yZPhNi9H8_kYBmee2CYyxtM2khy3iHnr6GpkfnyOG8cCRzc9Awjzg5FFdQVA4i0ua8FqpppP56dTKlBypFBxGo8KCRgw0sx6T06PcUFluA70AkIQnoeYpcrg) for support. This guide helps developers quickly get started with the WhatsApp Cloud API. It covers the basic setup steps, including registering as a developer, creating a Meta app, sending your first message, and setting up a test webhook endpoint. You'll also learn how to generate secure access tokens and send both template and non-template messages. Advanced features and further resources are introduced for deeper exploration. ... Step 1. Create a new Meta app with WhatsApp Open the [Meta App Dashboard](https://developers.facebook.com/apps) to create a new Meta app with the WhatsApp use case. Click **Create App** . Add your app's name and your email. Select the **Connect with customers through WhatsApp** use case and click **Next** . Select an existing business portfolio or create a new one. A list of publishing requirements are listed. You may not have any at this point. Click **Next** . Confirm your details, use case, and business portfolio. Click **Previous** to make changes or **Create app** to complete app creation. After creating your app with the WhatsApp use case you are redirected to the **Customize use case > Connect on WhatsApp > Quickstart** page in the dashboard. Step 2. Start using the API Click the **Start using the API** button to set up the API by adding a phone number and sending your first message. You are redirected to the **API Setup** page. In the **API Setup** section, connect your app to a WhatsApp Business account. This connection allows your app to access the WhatsApp Cloud API and send messages on behalf of your business. Select an existing WhatsApp Business account or create a new one: **To use an existing account:** Select the WhatsApp Business account from the dropdown menu. **To create a new account:** Click **Create a WhatsApp Business account** and follow the prompts to set up your business profile. Once connected, you will see your WhatsApp Business account ID displayed in the API Setup panel. Save this ID for use in API calls. > **Note:** If you created a new Meta Business Portfolio during app creation, a WhatsApp Business account may have been automatically created for you. Verify the connection in the API Setup section before proceeding. ... Step 3. Send and receive messages **Permissions and features** - View required and optional permissions for this use case and add them to an App Review submission, if applicable. **Quickstart** - Start using the API and learn how to scale your business, improve ROI, and manage your WhatsApp Business account. **API Setup** - Generate access tokens, send and receive messages, and configure webhooks and the WhatsApp SDK. **Configuration** - Configure webhooks and the WhatsApp SDK. **Resources** \u2013 View the WhatsApp developer documentation, Meta Blueprint courses, and support resources. **Tech Provider onboarding** \u2013 Start scaling the WhatsApp Business Platform for your business. **Partner Solutions** \u2013 Create a partner solution. **Embedded Signup Builder** \u2013 Integrate Embedded Signup flow into your website or client portal. ... Step 4. Set up the test webhook app { \"object\" : \"whatsapp_business_account\" , \"entry\" : [ { \"id\" : \"215589313241560883\" , \"changes\" : [ { \"value\" : { \"messaging_product\" : \"whatsapp\" , \"metadata\" : { \"display_phone_number\" : \"15551797781\" , \"phone_number_id\" : \"7794189252778687\" }, \"contacts\" : [ { \"profile\" : { \"name\" : \"Jessica Laverdetman\" }, \"wa_id\" : \"13557825698\" } ], \"messages\" : [ { \"from\" : \"17863559966\" , \"id\" : \"wamid.HBgLMTc4NjM1NTk5NjYVAGHAYWYET688aASGNTI1QzZ FQjhEMDk2QQA=\" , \"timestamp\" : \"1758254144\" , \"text\" : { \"body\" : \"Hi!\" }, \"type\" : \"text\" } ] }, \"field\" : \"messages\" } ] } ] } Step 5. Create a system user and generate a permanent access token The temporary access token you created to send the `hello_world` template message expires quickly and is not suitable for development purposes. So you should create a permanent token for use across the WhatsApp Business Platform. ... Copy the token and store it in a secure place to be used in the later steps. Step 6. Send a non-template message When you responded to your earlier test message, you triggered what is known as a customer service window . This 24-hour window allows you to send non-template messages to users on WhatsApp. With the customer service window now open, you can send a non-template message to yourself. To do this, insert your test phone number ID, the system user access token, and your phone number in the code sample below, then paste the code into your terminal and run it. ``` curl 'https://graph.facebook.com/v23.0/<TEST_BUSINESS_PHONE_NUMBER_ID>/messages' \\ H  'Content-Type: application/json'  \\ H  'Authorization: Bearer <SYSTEM_USER_ACCESS_TOKEN>'  \\ d  ' { \"messaging_product\": \"whatsapp\", \"recipient_type\": \"individual\", \"to\": \"<WHATSAPP_USER_PHONE_NUMBER>\", \"type\": \"text\", \"text\": { \"body\": \"Hello!\" } }' ``` After successfully sending your message, check your test webhook application to view the webhook event confirming the message receipt. Step 7. Finish The WhatsApp Cloud API enables you to send messages and receive webhooks\u2014these are the fundamental building blocks for messaging integration. Beyond these basics, the API offers additional features such as group creation and management, as well as support for calling. To explore these advanced capabilities, check out the \"Learn more\" section below. Learn more Learn about the different types of non-template messages Learn how to create and send template messages Learn how to create and manage WhatsApp groups via API Learn how to send and receive calls on WhatsApp via API Learn how to add a business phone number [Learn how to set up your own webhook server](https://developers.facebook.com/docs/graph-api/webhooks/getting-started) Onboard WhatsApp Business app users \u2014 allow businesses already using the WhatsApp Business app to connect their existing account and phone number to Cloud API via Embedded Signup Become a partner [View WhatsApp API OpenAPI Specification"
+    ]
+   },
+   {
+    "title": "WhatsApp cloud API sending old message inbound ...",
+    "url": "https://stackoverflow.com/questions/72894209/whatsapp-cloud-api-sending-old-message-inbound-notification-multiple-time-on-my",
+    "excerpts": [
+     "WhatsApp cloud API sending old message inbound ...\nI'm new in using WhatsApp cloud API, I've set up one webhook with my WhatsApp cloud API.but the problem is that after some time it sends an inbound notification"
+    ]
+   },
+   {
+    "title": "messages webhook reference - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/reference/messages",
+    "excerpts": [
+     "messages webhook reference - Meta for Developers\nMessages webhooks describing a message sent by a WhatsApp user \u2014 either directly, via an ad, or via a UI component in a previously received message \u2014 all have the same common structure."
+    ]
+   },
+   {
+    "title": "WhatsApp Cloud API webhooks delayed by minutes to hours",
+    "url": "https://community.n8n.io/t/whatsapp-cloud-api-webhooks-delayed-by-minutes-to-hours/265580?tl=en",
+    "excerpts": [
+     "WhatsApp Cloud API webhooks delayed by minutes to hours\nMeta retries webhook delivery for up to 8 hours after the first attempt \u2014 if there's any transient issue during the retry window, you can end"
+    ]
+   },
+   {
+    "title": "WhatsApp Encryption Overview: Signal Protocol | PDF ... - Scribd",
+    "url": "https://www.scribd.com/document/851820407/WhatsApp-Security-by-Akhilesh-Manda-Project-Whitepaper",
+    "excerpts": [
+     "WhatsApp Encryption Overview: Signal Protocol | PDF ... - Scribd\nWhatsApp Security - by Akhilesh Manda - Project Whitepaper - Free download as PDF File (.pdf), Text File (.txt) or read online for free. This document provides an overview of WhatsApp's encryption systems, focusing on the Signal Protocol that underpins its end-to-end encryption."
+    ]
+   },
+   {
+    "title": "WhatsApp's Signal Protocol integration is now complete",
+    "url": "https://signal.org/blog/whatsapp-complete",
+    "excerpts": [
+     "WhatsApp's Signal Protocol integration is now complete\nApr 5, 2016 \u2014 As of today, the integration is fully complete. Users running the most recent versions of WhatsApp on any platform now get full end-to-end encryption."
+    ]
+   },
+   {
+    "title": "About Business Features | WhatsApp Help Center",
+    "url": "http://faq.whatsapp.com/1623293708131281",
+    "excerpts": [
+     "What's not changing? **Your personal messages and calls are protected with end-to-end encryption, meaning no one outside of the chat, not even WhatsApp or Meta, can read, listen to, or share them.** We will never weaken this security and we label each chat so you know our [commitment](https://www.whatsapp.com/security) ."
+    ]
+   },
+   {
+    "title": "About safety and privacy on channels | WhatsApp Help Center",
+    "url": "http://faq.whatsapp.com/1318001139066835",
+    "excerpts": [
+     "Admins can see your profile name and, depending on your profile settings, your profile photo and how you interact with their channel content. Channel admins who're also contacts can see all parts of your profile like your name, full phone number, and profile photo. Channel updates are kept in a separate tab from your chats. As always, your personal messages and calls are protected with end-to-end encryption. No one outside of the chat, not even WhatsApp or Meta, can read, listen to, or share them. Channel admins are responsible for maintaining an age-appropriate and safe experience for their followers. Anyone can report problematic content - whether they're a follower or not. If you think a channel is sharing problematic content or spam, [report it](https://faq.whatsapp.com/3440358352849077?helpref=faq_content) . WhatsApp uses a combination of automated tools, manual review and user reports to detect potentially problematic content and reserves the right to take action on violating channels. Read more about the standards we have to keep channels safe in the [WhatsApp Channel Guidelines](https://faq.whatsapp.com/245599461477281?helpref=faq_content) . Related resources: [WhatsApp Channel Guidelines](https://faq.whatsapp.com/245599461477281?helpref=faq_content) [How to report a channel](https://faq.whatsapp.com/3440358352849077?helpref=faq_content)"
+    ]
+   },
+   {
+    "title": "NotificationListenerService | API reference | Android Developers",
+    "url": "https://developer.android.com/reference/android/service/notification/NotificationListenerService",
+    "excerpts": [
+     "NotificationListenerService | API reference | Android Developers\nUse this if your listener has a user interface that allows the user to dismiss individual notifications, similar to the behavior of Android's status bar and notification panel."
+    ]
+   },
+   {
+    "title": "Notification",
+    "url": "https://developer.android.com/reference/kotlin/android/service/notification/NotificationListenerService",
+    "excerpts": [
+     "Notification\nUse this if your listener has a user interface that allows the user to dismiss all notifications, similar to the behavior of Android's status bar and notification panel."
+    ]
+   },
+   {
+    "title": "NotificationManager | API reference",
+    "url": "http://developer.android.com/reference/android/app/NotificationManager",
+    "excerpts": [
+     "NotificationManager | API reference\nNotificationManager | API reference | Android Developers. ConditionProviderService NotificationListenerService NotificationListenerService.Ranking"
+    ]
+   },
+   {
+    "title": "Behavior changes: all apps \u00a0|\u00a0 Android Developers",
+    "url": "https://developer.android.com/about/versions/15/behavior-changes-all",
+    "excerpts": []
+   },
+   {
+    "title": "Behavior changes: all apps \u00a0|\u00a0 Android Developers",
+    "url": "https://developer.android.com/about/versions/13/behavior-changes-all",
+    "excerpts": []
+   },
+   {
+    "title": "Encrypt-then-On the security of AEAD scheme recommended for ...",
+    "url": "https://www.semanticscholar.org/paper/Encrypt-then-On-the-security-of-AEAD-scheme-for-use-Tuan-Anh/26e852f5fbbed957ba007ebdfc89cb79333fecf1",
+    "excerpts": [
+     "Encrypt-then-On the security of AEAD scheme recommended for ...\nA security assessment for the authenticated encryption mode used in the recommendation of the Signal protocol is provided and an evaluation suggests how to"
+    ]
+   },
+   {
+    "title": "Signal >> Documentation",
+    "url": "https://signal.org/docs",
+    "excerpts": [
+     "Signal >> Documentation\nThis document describes the Double Ratchet algorithm, which is used by two parties to exchange encrypted messages based on a shared secret key. The parties derive new keys for every Double Ratchet message so that earlier keys cannot be calculated from later ones."
+    ]
+   },
+   {
+    "title": "What's the main advantage of the Signal Protocol?",
+    "url": "https://www.reddit.com/r/signal/comments/1bo0z2r/whats_the_main_advantage_of_the_signal_protocol",
+    "excerpts": [
+     "What's the main advantage of the Signal Protocol?\nSignal uses mobile telephone numbers as identifiers for users. It secures all communications with end-to-end encryption."
+    ]
+   },
+   {
+    "title": "Ciphertext Wikipedia https://en.wikipedia.org \u203a wiki \u203a Ciphertext",
+    "url": "https://en.wikipedia.org/wiki/Ciphertext",
+    "excerpts": [
+     "Ciphertext"
+    ]
+   },
+   {
+    "title": "Decrypt WhatsApp Msgs Android (Investigator) // ~/rodnt",
+    "url": "https://rodnt.github.io/posts/decryptwhatsappmsgandroid",
+    "excerpts": [
+     "Decrypt WhatsApp Msgs Android (Investigator) // ~/rodnt\nTo manage or restore chat history from a .crypt14 file (older versions), you typically need to follow WhatsApp\u2019s prescribed procedures for backup and restoration, which involve using the same phone number and verifying your identity. To decrypt, we need the key and the encrypted database; we have the encrypted database, but what about the key?"
+    ]
+   },
+   {
+    "title": "seclib/whatsapp-web-reveng",
+    "url": "https://github.com/seclib/whatsapp-web-reveng",
+    "excerpts": [
+     "seclib/whatsapp-web-reveng\nNov 5, 2017 \u2014 Their message tag has no special meaning. The first entry of the JSON array has one of the following values: Conn : array contains JSON object"
+    ]
+   },
+   {
+    "title": "WhatsApp Incoming Webhook Payload - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/reference/webhooks/whatsapp-incoming-webhook-payload",
+    "excerpts": [
+     "WhatsApp Incoming Webhook Payload - Meta for Developers\nIncluded for all non-system incoming messages. | | messages | array of [IncomingMessage] (#incomingmessage) | | Array of message objects."
+    ]
+   },
+   {
+    "title": "Decrypting the WhatsApp Database Network Intelligence https://www.networkintelligence.ai \u203a blogs \u203a decrypting...",
+    "url": "https://www.networkintelligence.ai/blogs/decrypting-the-whatsapp-database",
+    "excerpts": [
+     "Decrypting the WhatsApp Database"
+    ]
+   },
+   {
+    "title": "logisticinfotech/notification-service-extension-swift",
+    "url": "https://github.com/logisticinfotech/notification-service-extension-swift",
+    "excerpts": [
+     "logisticinfotech/notification-service-extension-swift\nApple allows apps to do using new Notification Service Extension. This blog will help you to setting up project to display image in notification banner."
+    ]
+   },
+   {
+    "title": "UNNotificationServiceExtension",
+    "url": "https://developer.apple.com/documentation/usernotifications/unnotificationserviceextension",
+    "excerpts": [
+     "UNNotificationServiceExtension\nThis object lets you customize the content of a remote notification before the system delivers it to the user."
+    ]
+   },
+   {
+    "title": "UNNotificationServiceExtension | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications/unnotificationserviceextension?changes=l_4&language=objc",
+    "excerpts": [
+     "UNNotificationServiceExtension | Apple Developer Documentation\nAn object that modifies the content of a remote notification before it's delivered to the user."
+    ]
+   },
+   {
+    "title": "Notification Service Extension vs Content Extension",
+    "url": "https://www.grepper.com/answers/505442/Notification%2BService%2BExtension%2Bvs%2BContent%2BExtension",
+    "excerpts": [
+     "Notification Service Extension vs Content Extension\nThe service extension intercepts push payloads from apps, and gives you the chance to change content in the notification before it is presented. The Content extension gives you the same tools you have in an app to design your notification in interface builder."
+    ]
+   },
+   {
+    "title": "Titanium iOS Notification Service Extension",
+    "url": "https://github.com/hansemannn/titanium-notification-service-extension",
+    "excerpts": [
+     "Titanium iOS Notification Service Extension\nAn example implementation of using a native iOS Notification Service Extension (to display images in remote push notification) in Titanium."
+    ]
+   },
+   {
+    "title": "Fetched web page",
+    "url": "https://www.whatsapp.com/security/WhatsApp-Security-Whitepaper.pdf",
+    "excerpts": []
+   },
+   {
+    "title": "Security Features, Safety Tools & Tips | WhatsApp",
+    "url": "https://www.whatsapp.com/security/",
+    "excerpts": [
+     "Learn about the built-in security features WhatsApp offers so you can focus on connecting meaningfully with family and friends safely and privately."
+    ]
+   },
+   {
+    "title": "Spam. Click to join: https://whatsapp. com/channel ...",
+    "url": "https://www.facebook.com/scroll.in/posts/follow-the-scroll-channel-on-whatsapp-for-a-curated-selection-of-the-news-that-m/1559727559534517",
+    "excerpts": [
+     "Spam. Click to join: https://whatsapp. com/channel ...\nWhatsApp has revealed in its latest compliance report that over 9.9 million accounts were blocked in India during January 2025. The crackdown is part of the"
+    ]
+   },
+   {
+    "title": "About detecting violations",
+    "url": "https://faq.whatsapp.com/1805617343145907",
+    "excerpts": [
+     "About detecting violations\nWhen a business is blocked or reported by a user, WhatsApp receives the last five messages sent to the user by the reported business, the reported group or user"
+    ]
+   },
+   {
+    "title": "WhatsApp- FAQ - msg91.com",
+    "url": "https://msg91.com/help/whatsapp/whatsapp-faq",
+    "excerpts": [
+     "WhatsApp- FAQ - msg91.com\nCheck WhatsApp FAQs with MSG91. Find answers, resolve common issues, and improve messaging campaigns effectively and reliably today."
+    ]
+   },
+   {
+    "title": "About suspicious messages and scams WhatsApp Help Center https://faq.whatsapp.com \u203a ...",
+    "url": "https://faq.whatsapp.com/2286952358121083",
+    "excerpts": [
+     "About suspicious messages and scams"
+    ]
+   },
+   {
+    "title": "Webhooks - Meta for Developers - Facebook",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview",
+    "excerpts": [
+     "Webhooks - Meta for Developers - Facebook\nTroubleshooting \u00b7 Make sure your endpoint is accepting requests. \u00b7 Send a test payload to your endpoint via the App Dashboard > WhatsApp > Configurations panel."
+    ]
+   },
+   {
+    "title": "WhatsApp Cloud API - Message API - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/reference/whatsapp-business-phone-number/message-api",
+    "excerpts": [
+     "WhatsApp Cloud API - Message API - Meta for Developers\nAction you want the user to perform after reading the message. Its structure varies by interactive message type. A section object, used in List Messages and Multi-Product Messages. | title | string | | Title of the section. Required if the message has more than one section. Max 24 characters. |."
+    ]
+   },
+   {
+    "title": "Text messages - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/text-messages",
+    "excerpts": [
+     "Text messages - Meta for Developers\nText messages are messages containing only a text body and an optional link preview."
+    ]
+   },
+   {
+    "title": "How to use WhatsApp responsibly",
+    "url": "https://faq.whatsapp.com/361005896189245",
+    "excerpts": [
+     "How to use WhatsApp responsibly\nDon't bulk message, auto-message, or auto-dial using WhatsApp. WhatsApp uses both machine learning technology and reports from users to detect and ban accounts"
+    ]
+   },
+   {
+    "title": "Best Bulk WhatsApp Marketing Software in 2026: Comparison ...",
+    "url": "https://respond.io/blog/best-bulk-whatsapp-marketing-software",
+    "excerpts": [
+     "Best Bulk WhatsApp Marketing Software in 2026: Comparison ...\nIn 2026, bulk messaging isn\u2019t about blasting the same text to everyone \u2014 it\u2019s about sending relevant, personalized messages that prompt action and build lasting relationships. In this guide, we\u2019ve tested and compared today\u2019s leading bulk WhatsApp messaging tools."
+    ]
+   },
+   {
+    "title": "WhatsApp Bulk Messaging in India IndiaMART https://dir.indiamart.com \u203a ... \u203a Whatsapp Marketing",
+    "url": "https://dir.indiamart.com/impcat/whatsapp-bulk-messaging.html",
+    "excerpts": [
+     "WhatsApp Bulk Messaging in India"
+    ]
+   },
+   {
+    "title": "WhatsApp bulk messaging: the 2026 playbook for campaigns ...",
+    "url": "https://www.wazion.com/en/blog/whatsapp-bulk-messaging-the-2026-playbook-for-campaigns-without-blocks-powered-by-contextual-ai-id199",
+    "excerpts": [
+     "WhatsApp bulk messaging: the 2026 playbook for campaigns ...\nWhatsApp bulk messaging has become a key tool for businesses looking to communicate promotions, reminders, and updates directly. However, in 2026, sending high volumes of messages is no longer enough: platform rules, contact list quality, and user behavior now have a decisive impact on results."
+    ]
+   },
+   {
+    "title": "V-44: No decrypt-only crate for iOS Notification Service Extension",
+    "url": "https://github.com/pablof7z/nostr-multi-platform/issues/965",
+    "excerpts": [
+     "V-44: No decrypt-only crate for iOS Notification Service Extension\nMigrated from docs/BACKLOG.md on 2026-06-08 as part of moving the live queue to GitHub Issues. Former backlog entry: V-44 \u00b7 No decrypt-only crate for iOS"
+    ]
+   },
+   {
+    "title": "und3fined/IPAs-decrypted",
+    "url": "https://github.com/und3fined/IPAs-decrypted",
+    "excerpts": [
+     "und3fined/IPAs-decrypted\nHow to find your IPA? Copy link to App Store. Eg: https://apps.apple.com/ru/app/lineage2m/id1575437656; End of link show App Store Id. Eg: id1575437656; Copy"
+    ]
+   },
+   {
+    "title": "iOS 26 .ipa decryption : r/sideloaded",
+    "url": "https://www.reddit.com/r/sideloaded/comments/1o8g1zo/ios_26_ipa_decryption",
+    "excerpts": [
+     "iOS 26 .ipa decryption : r/sideloaded\nDoes anyone know how @eeveedecrypterbot on Telegram is able to decrypt the .ipa s of apps with a minimum deployment target of iOS 26?"
+    ]
+   },
+   {
+    "title": "Decrypt IPA Store",
+    "url": "https://decrypt.day/",
+    "excerpts": [
+     "Decrypt IPA Store\nVery easy find and download the latest decrypted ipa of the application. ... Made with \u2665 for Apple Silicon. Trending IPAs. Zenless Zone Zero ipa Genshin Impact"
+    ]
+   },
+   {
+    "title": "\u30c7\u30af\u30ea\u30d7\u30c8\u3055\u308c\u305fIPA\u3068\u306f\u4f55\u3067\u3059\u304b : r/sideloaded",
+    "url": "https://www.reddit.com/r/sideloaded/comments/1jxigtm/what_is_decrypted_ipa?tl=ja",
+    "excerpts": [
+     "\u30c7\u30af\u30ea\u30d7\u30c8\u3055\u308c\u305fIPA\u3068\u306f\u4f55\u3067\u3059\u304b : r/sideloaded\n\u8ab0\u304b\u3001\u30c7\u30af\u30ea\u30d7\u30c8\u3055\u308c\u305fIPA\u3068\u306f\u4f55\u304b\u3001\u305d\u3057\u3066\u305d\u308c\u3092iPhone\u306b\u3069\u3046\u3084\u3063\u3066\u30a4\u30f3\u30b9\u30c8\u30fc\u30eb\u3059\u308b\u304b\u8aac\u660e\u3057\u3066\u304f\u308c\u307e\u305b\u3093\u304b\uff1f"
+    ]
+   },
+   {
+    "title": "Notifications | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/forums/topics/app-and-system-services/app-and-system-services-notifications",
+    "excerpts": [
+     "Notifications | Apple Developer Forums\nToday, we're achieving this by scheduling multiple Critical Alert notifications with the maximum sound duration (30 seconds) to create a longer continuous alarm"
+    ]
+   },
+   {
+    "title": "User Notifications | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/tags/usernotifications",
+    "excerpts": [
+     "User Notifications | Apple Developer Forums\nIs it because: (a) The extension process is guaranteed to stay alive for the full 30-second budget, even after contentHandler is called so my URLSession task"
+    ]
+   },
+   {
+    "title": "Pushing background updates to your App - Apple Developer",
+    "url": "https://developer.apple.com/documentation/usernotifications/pushing-background-updates-to-your-app",
+    "excerpts": [
+     "Pushing background updates to your App - Apple Developer\nYour app has 30 seconds to perform any tasks and call the provided completion handler. For more information, see Handling notifications and notification"
+    ]
+   },
+   {
+    "title": "Apple Developer",
+    "url": "https://developer.apple.com/",
+    "excerpts": [
+     "Apple Developer\nJoin the Apple Developer Program to reach customers around the world on the App Store for iPhone, iPad, Mac, Apple Watch, Apple TV, and Apple Vision Pro."
+    ]
+   },
+   {
+    "title": "Code Signing | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/topics/code-signing-topic?page=3&sortBy=activity&sortOrder=DESC",
+    "excerpts": [
+     "Code Signing | Apple Developer Forums\nThe extension builds, embeds, and installs on a physical device, but I cannot get it provisioned with the required entitlement com. apple .developer.locked-camera"
+    ]
+   },
+   {
+    "title": "Bundle | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/foundation/bundle",
+    "excerpts": [
+     "Bundle | Apple Developer Documentation\nIn Swift, use the bundle() macro to insert a bundle instance appropriate to the current execution context, whether an app, app extension, framework, or Swift package."
+    ]
+   },
+   {
+    "title": "Embedding nonstandard code structures in a bundle",
+    "url": "https://developer.apple.com/documentation/xcode/embedding-nonstandard-code-structures-in-a-bundle",
+    "excerpts": [
+     "Embedding nonstandard code structures in a bundle\nUse code that's structured in a nonstandard way while avoiding code signing and distribution problems."
+    ]
+   },
+   {
+    "title": "Extensions - Forums",
+    "url": "https://developer.apple.com/forums/tags/extensions?page=6",
+    "excerpts": [
+     "Extensions - Forums\nAdded a new macOS target using the Spotlight Import Extension template. the . appex is embedded under Contents/PlugIns/."
+    ]
+   },
+   {
+    "title": "WhatsApp Clone Firebase Push Notifications & Functions",
+    "url": "https://www.youtube.com/watch?v=7wi851cY0X8",
+    "excerpts": [
+     "WhatsApp Clone Firebase Push Notifications & Functions\n... app with firebase cloud message or FCM so it can receive push notifications. First we will generate push notifications using manual way"
+    ]
+   },
+   {
+    "title": "GitHub - code-paul-creator/whatsapp-notification-router ...",
+    "url": "http://github.com/code-paul-creator/whatsapp-notification-router",
+    "excerpts": [
+     "Message Notification Router An AI-powered WhatsApp notification router that decides, per-user, whether an incoming message should notify, digest, or mute \u2014 reasoning over text, image posters/screenshots, and voice notes.\nGitHub - code-paul-creator/whatsapp-notification-router ...\nMessage Notification Router An AI-powered WhatsApp notification router that decides, per-user, whether an incoming message should notify, digest, or mute \u2014 reasoning over text, image posters/screenshots, and voice notes.\nMessage Notification Router An AI-powered WhatsApp notification router that decides, per-user, whether an incoming message should notify, digest, or mute \u2014 reasoning over text, image posters/screenshots, and voice notes.\nGitHub - code-paul-creator/whatsapp-notification-router ...\nGitHub - code-paul-creator/whatsapp-notification-router ... Message Notification Router An AI-powered WhatsApp notification router that decides, per-user, whether an incoming message should notify, digest, or mute \u2014 reasoning over text, image posters/screenshots, and voice notes.\nGitHub - code-paul-creator/whatsapp-notification-router ...\nMessage Notification Router An AI-powered WhatsApp notification router that decides, per-user, whether an incoming message should notify, digest, or mute \u2014 reasoning over text, image posters/screenshots, and voice notes.\nGitHub - code-paul-creator/whatsapp-notification-router ...\nPersonalized WhatsApp notification router (HackerRank Orchestrate, Aug 2026). Multimodal (text/image/voice) message triage into notify/digest/mute using Gemini + a deterministic safety-rule layer,\nGitHub - code-paul-creator/whatsapp-notification-router ...\nPersonalized WhatsApp notification router (HackerRank Orchestrate, Aug 2026). Multimodal (text/image/voice) message triage into notify/digest/mute using Gemini + a deterministic safety-rule layer,\nGitHub - code-paul-creator/whatsapp-notification-router ..."
+    ]
+   },
+   {
+    "title": "Push Notifications using FCM in Android - Explained ...",
+    "url": "https://proandroiddev.com/push-notification-using-firebase-in-android-fcb78da6a443",
+    "excerpts": [
+     "Push Notifications using FCM in Android - Explained ...\nIn this blog, we\u2019ll build a complete push notification system using Firebase Cloud Messaging (FCM), Android (Kotlin), and Node.js as the server. We\u2019ll walk through the fundamentals, setup, and implementation details step by step."
+    ]
+   },
+   {
+    "title": "App Extension Programming Guide: App Extensions Increase Your Impact",
+    "url": "https://developer.apple.com/library/archive/documentation/General/Conceptual/ExtensibilityPG/",
+    "excerpts": []
+   },
+   {
+    "title": "App Extension Programming Guide: Creating an App Extension",
+    "url": "https://developer.apple.com/library/archive/documentation/General/Conceptual/ExtensibilityPG/ExtensionCreation.html",
+    "excerpts": []
+   },
+   {
+    "title": "serviceExtensionTimeWillExpire() | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications/unnotificationserviceextension/serviceextensiontimewillexpire()",
+    "excerpts": []
+   },
+   {
+    "title": "Messaging Limits - Meta for Developers",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits/",
+    "excerpts": [
+     "The messaging_limit_tier field, which used to return a business phone number\u2019s messaging limit, has been deprecated. Request the whatsapp_business_manager_messaging_limit field instead. This document describes messaging limits for the WhatsApp Business Platform."
+    ]
+   },
+   {
+    "title": "Quality Rating and Messaging Limits - WhatsApp Business ...",
+    "url": "https://developers.facebook.com/docs/whatsapp/messaging-limits/?hsrc=bWVudWJsb2dkaWdp",
+    "excerpts": [
+     "If your business is approved, we will analyze your messaging quality to determine if your messaging activity warrants an increase to your messaging limit. Based on this analysis, we will then either approve or deny a messaging limit increase."
+    ]
+   },
+   {
+    "title": "Zuckerberg says WhatsApp business chat will drive sales sooner than metaverse | Reuters",
+    "url": "http://reuters.com/technology/zuckerberg-says-whatsapp-business-chat-will-drive-sales-sooner-than-metaverse-2022-11-18",
+    "excerpts": [
+     "Zuckerberg says WhatsApp business chat will drive sales sooner than metaverse Nov 17 (Reuters) - Meta Platforms Inc [(META.O) , opens new tab](https://www.reuters.com/companies/META.O/) Chief Executive Mark Zuckerberg told employees on Thursday that WhatsApp and Messenger would drive the company's next wave of sales growth, as he sought to assuage concerns about Meta's finances after its first mass layoffs. Zuckerberg, addressing pointed questions at a company-wide meeting a week after Meta said it would lay off 11,000 workers , described the pair of messaging apps as being \"very early in monetizing\" compared to its advertising juggernauts Facebook and Instagram, ... \"We talk a lot about the very long-term opportunities like the metaverse, but the reality is that business messaging is probably going to be the next major pillar of our business as we work to monetize WhatsApp and Messenger more,\" he said. Meta enables some consumers to speak and transact with merchants through the chat apps, including a new feature announced Thursday in Brazil. read more The company did not immediately respond to a request for comment on Thursday's internal forum. Zuckerberg's comments there reflect a shift in tone and emphasis after focusing heavily on extended reality hardware and software investments since announcing a long-term ambition to build out an immersive metaverse last year. ..."
+    ]
+   },
+   {
+    "title": "Business Policy | WhatsApp for Business",
+    "url": "http://whatsappbusiness.com/policy",
+    "excerpts": [
+     "WhatsApp Business Messaging Policy Overview 1. Create a Quality Experience You may only contact people on WhatsApp if: (a) they have given you their mobile phone number; and (b) you have received opt-in permission from the recipient confirming that they wish to receive subsequent messages or calls from you. ... 2. WhatsApp Business Platform Specific Terms You may only initiate conversations using an approved Message Template (as defined in our [**documentation**](https://developers.facebook.com/docs/whatsapp/pricing) ). Any Message Template must comply with our terms and these policies, and only be used for its designated purpose. ... Conversations initiated by users open once the first business reply message is delivered. Outside the 24-hour customer service window, you may only send messages via approved Message Templates. [**Standard pricing**](https://developers.facebook.com/docs/whatsapp/pricing) applies for all conversation categories. You may use automation when responding during the 24-hour window, but must also have available prompt, clear, and direct escalation paths. These escalation paths include:\nWhatsApp Business Messaging Policy"
+    ]
+   },
+   {
+    "title": "ios - App Extension \"Terminated due to memory issue\" - Stack ...",
+    "url": "https://stackoverflow.com/questions/41190398/app-extension-terminated-due-to-memory-issue",
+    "excerpts": [
+     "ios - App Extension \"Terminated due to memory issue\" - Stack ...\nIn my app Notification Service Extension I do the following things: - get data (in background) from Parse, - write data to file - save data in NSUserDefaults (in a shared container). Sometimes I get the message: \"Terminated due to memory issue\". No other information about what causes this. Anybody experience with this?"
+    ]
+   },
+   {
+    "title": "Notification content extension not\u2026 | Apple Developer Forums",
+    "url": "https://developer.apple.com/forums/thread/821220",
+    "excerpts": [
+     "Notification content extension not\u2026 | Apple Developer Forums\nThe best way to start diagnosing the issue would be to examine the console logs and see if you can see any specific errors, crashes, or messages pertaining to why the extension may be failing, and start from there."
+    ]
+   },
+   {
+    "title": "iOS 26.4 Host Application Bug",
+    "url": "https://keyboardkit.com/blog/2026/03/02/ios-26-4-host-application-bundle-id-bug",
+    "excerpts": [
+     "iOS 26.4 Host Application Bug\nPROBLEM: We have started noticing crashes in iOS 26.4, that are caused by a private API that has been used by keyboard extensions to resolve the bundle ID of the host application that is currently using the keyboard."
+    ]
+   },
+   {
+    "title": "[WhatsApp] Dont't receive all messages from group chats",
+    "url": "https://github.com/loqui/im/issues/819",
+    "excerpts": [
+     "[WhatsApp] Dont't receive all messages from group chats\nSep 12, 2015 \u2014 Yes, whithout these messages the conversation didn't make sense, sometimes I asked friends to send me screenshots. So I'm pretty sure I don't receive them."
+    ]
+   },
+   {
+    "title": "A forwarded message does not contain an ID in the ...",
+    "url": "https://github.com/netflie/whatsapp-cloud-api/issues/94",
+    "excerpts": [
+     "A forwarded message does not contain an ID in the ...\nMar 7, 2023 \u2014 It does indeed seem like the id (or message_id ) field is missing from the context when a message (text/media) is forwarded."
+    ]
+   },
+   {
+    "title": "whatsapp-web.js/index.d.ts at main ...",
+    "url": "https://github.com/pedroslopez/whatsapp-web.js/blob/main/index.d.ts",
+    "excerpts": [
+     "whatsapp-web.js/index.d.ts at main ...\nMessage object's data in-place with the latest values from WhatsApp Web. If sleep is a number, a sleep time equal to its value will be added. By default, sleep"
+    ]
+   },
+   {
+    "title": "Error when bot need to reply client message,output error is ...",
+    "url": "https://github.com/wwebjs/whatsapp-web.js/issues/2234",
+    "excerpts": [
+     "Error when bot need to reply client message,output error is ...\nMay 28, 2023 \u2014 Reloads this Message object's data in-place with the latest values from WhatsApp Web. Note that the Message must still be in the web app"
+    ]
+   },
+   {
+    "title": "Unauthorized use of automated or bulk messaging on WhatsApp | WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/5957850900902049",
+    "excerpts": []
+   },
+   {
+    "title": "How to use WhatsApp responsibly",
+    "url": "https://faq.whatsapp.com/cxt?anid&entrypointid=reachout-timelock-use-whatsapp-responsibly&lc=US&lg=en&platform=iphone",
+    "excerpts": []
+   },
+   {
+    "title": "Unauthorized use of automated or bulk messaging on WhatsApp | WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/general/security-and-privacy/unauthorized-use-of-automated-or-bulk-messaging-on-whatsapp",
+    "excerpts": []
+   },
+   {
+    "title": "Template fundamentals | Developer Documentation",
+    "url": "http://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview",
+    "excerpts": [
+     "Template fundamentals Was this helpful? Template fundamentals Updated: May 21, 2026 Copy for LLM View as Markdown This document covers template mechanics that apply across all template categories. For category-specific template guides, see Marketing messages , Utility messages , and Authentication messages . Templates are WhatsApp Business Account assets that can be sent in template messages via Cloud API or Marketing Messages API for WhatsApp. Template messages are the only type of message that can be sent to WhatsApp users outside of a customer service window . Templates are commonly used when messaging users in bulk or when no customer service window is open between you and the user. Creation Use the Message Templates API or [message templates panel ](https://business.facebook.com/latest/whatsapp_manager/message_templates) in WhatsApp Manager to create a template. Template creation via API uses a common syntax. The bulk of the variation occurs in the `category` string, which assigns a category to the template, and the `components` array, which defines the components that make up the template. You can create a maximum of 100 templates in a WhatsApp Business Account per hour. Common syntax curl 'https://graph.facebook.com/v23.0/10229012934 0398/message_templates' \\ -H 'Authorization: Bearer EAAJB...' \\ -H 'Content-Type: application/json' \\ -d ' { \"name\": \" < NAME > \", \"category\": \" < CATEGORY > \", \"language\": \" < LANGUAGE > \", \"parameter_format\": \" < PARAMETER_FORMAT > \", \"components\": [ < COMPONENTS > ] }' Names Every template must have a name, but names are not unique. This flexibility allows you to create multiple templates with the same name, but in different languages. Template names are limited to a maximum of 512 characters, consisting of lowercase alphanumeric characters and underscores. Categories Each template must be categorized as **authentication** , **marketing** , or **utility** . The template categorization guide describes how to assign the proper category to a template, and what can happen if a template has been miscategorized. Note that template categories also factor into pricing . Components Templates are made up of various text, media, and interactive UI components, which you define upon template creation. The template components guide describes all possible components and how to define them. Since there are a lot of components to choose from, see the Authentication messages , Marketing messages , and Utility messages sections for category-specific template guides with code examples showing how to create various templates with commonly used components. Languages You must assign a template language code upon template creation. Template strings and variables are not translated by Meta, so you are responsible for supplying strings and example parameters in their appropriate language. If you create multiple templates with the same name but with different languages, each template counts against your template limit . Parameter formats Some template components allow you to define strings that contain one or more parameters (described as \"variables\" in WhatsApp Manager). These are replaced with values included by you in your send message payload when you send the template. Upon template creation, if a string includes one or more parameters, you can specify their format \u2014 either `named` or `positional` \u2014 and you must include an example value for each parameter. If you do not specify a format, the template uses `positional` format by default. Named parameters Parameters using the named format must be unique, single strings, composed of lowercase characters and underscores, wrapped in double curly brackets, for example, `{{first_name}}` . Example values in template creation payloads and real values in template send payloads can appear in any order. Example template creation payload with named parameters: { \"name\" : \"order_confirmation\" , \"language\" : \"en_US\" , \"category\" : \"utility\" , \"parameter_format\" : \"named\" , \"components\" : [ { \"type\" : \"body\" , \"text\" : \"Thank you, {{first_name}}! Your order number is { {order_number}}.\" , \"example\" : { \"body_text_named_params\" : [ { \"param_name\" : \"first_name\" , \"example\" : \"Pablo\" }, { \"param_name\" : \"order_number\" , \"example\" : \"860198-230332\" } ] } } ] } Example template send payload of template that uses named parameters: ... Positional parameters Positional parameters must be ordered array index numbers, starting from 1, wrapped in double curly brackets: ( `{{1}}` ... `{{2}}` ...and so on). Example values in template creation payloads and real values in template send payloads must appear in the order in which their corresponding placeholders appear in the component text string. Example template creation payload with positional parameter: { \"name\" : \"order_confirmation\" , \"language\" : \"en_US\" , \"category\" : \"utility\" , \"parameter_format\" : \"positional\" , \"components\" : [ { \"type\" : \"body\" , \"text\" : \"Hi {{1}}! Your order number is {{2}}. Thank you.\" , \"example\" : { \"body_text\" : [ [ \"Pablo\" , \"860198-230332\" ] ] } } ] } Example template send payload of template that uses positional parameter: { \"messaging_product\" : \"whatsapp\" , \"recipient_type\" : \"individual\" , \"to\" : \"+16505551234\" , \"type\" : \"template\" , \"template\" : { \"name\" : \"order_confirmation\" , \"language\" : { \"code\" : \"en_US\" }, \"components\" : [ { \"type\" : \"body\" , \"parameters\" : [ { \"type\" : \"text\" , \"text\" : \"Jessica\" }, { \"type\" : \"text\" , \"text\" : \"SKBUP2-4CPIG9\" } ] } ] } } Media Template header components can display media assets. If you are creating a template with a media header, you must use the Resumable Upload API to obtain an asset handle, and include this asset handle in your template creation request. The example asset will be reviewed as part of template review . Template review Templates are automatically reviewed upon creation or after editing. If your template is approved, its status is set to `APPROVED` and you can begin sending it in template messages. If it is rejected, or if its status changes to any other value, it cannot be sent in template messages. See Template review to learn more about the review process, common rejection reasons, and what you can do if your template is rejected. Template status Templates must have a status of `APPROVED` before they can be sent in template messages. A template's status is initially set by the template review process, but can be changed to another value based on usage and quality feedback . Template status changes are communicated via message_template_status_update webhooks, but you can use the Template API and request the `status` field to get the status of a template at any time. Example request curl 'https://graph.facebook.com/ < API_VERSION > / < TEMPLATE_ID > ?fields=status' \\ -H 'Authorization: Bearer < ACCESS_TOKEN > ' Example response { \"status\" : \"APPROVED\" , \"id\" : \"1259544702043867\" } See the Template API reference for a list of all possible status values and what they mean. WhatsApp Manager The [Manage templates ](https://business.facebook.com/latest/whatsapp_manager/message_templates) panel in WhatsApp Manager also displays template statuses, and appends quality ratings for approved ( `active` ) templates: **In-Review** : Indicates that the template is still under review. Review can take up to 24 hours. **Rejected** : The template has been rejected during the review process or violates one or more policies. **Active - Quality pending** : The message template has yet to receive quality feedback or read-rate information from customers. Message templates with this status can be sent to customers. **Active - High Quality** : The template has received little to no negative customer feedback. Message templates with this status can be sent to customers. **Active - Medium Quality** : The template has received negative feedback from multiple customers, or low read-rates, but might soon become paused or disabled. Message templates with this status can be sent to customers. **Active - Low Quality** : The template has received negative feedback from multiple customers, or low read-rates. Message templates with this status can be sent to customers but are in danger of being paused or disabled soon, so address the issues that customers are reporting. **Paused** : The template has been paused due to recurring negative feedback from customers, or low read-rates. Message templates with this status cannot be sent to customers. See Template Pausing . **Disabled** : The template has been disabled due to recurring negative feedback from customers. Message templates with this status cannot be sent to customers. **Appeal Requested** : Indicates that an appeal has been requested. Template limits The number of templates a WhatsApp Business Account can have is determined by its parent business portfolio. If a parent business portfolio is unverified, each of its WhatsApp Business Accounts is limited to 250 message templates. However, if the portfolio is [verified ](https://www.facebook.com/business/help/1095661473946872) , and at least one of its WhatsApp Business Accounts has a business phone number with an approved display name , each of its WhatsApp Business Accounts can have up to 6,000 templates. Additionally, there are limits on the number of templates you can send, as well as processes that can affect template delivery: Messaging limits \u2014 A limit on the number of message templates you can send outside of customer service windows. Template pacing \u2014 A process that allows time for WhatsApp users to provide feedback on message templates. Template pausing \u2014 A process that can temporarily pause message templates that have received poor feedback. Template archival \u2014 A process that automatically archives and deletes templates that have been inactive for 12 months or more. Archived templates are deleted after 28 days unless unarchived. Per-user marketing template message limits \u2014 A process that limits the number of marketing message templates a given WhatsApp user may receive from any business. Time-to-live If a message sent to a WhatsApp user cannot be delivered, the system will continue attempting delivery for a period known as the time-to-live (TTL). You can customize the TTL for templates upon template creation. See Time-to-live for more information. Quality rating Template quality rating is a system used to evaluate the quality of message templates, based on usage, customer feedback, and engagement. This rating helps maintain a high-quality messaging ecosystem and helps ensure that you are sending relevant and well-received messages. See Template quality rating for more information about quality ratings, how they can affect a template's status, and how you can be notified of changes to template quality scores. Delivery sequence of multiple messages When sending a series of messages, the order in which messages are delivered is not guaranteed to match the order of your API requests. If you need to ensure the sequence of message delivery, confirm receipt of a `delivered` status in a status messages webhook before sending the next message in your message sequence. Template management\nTemplate fundamentals Updated: May 21, 2026 Copy for LLM View as Markdown This document covers template mechanics that apply across all template categories. For category-specific template guides, see Marketing messages , Utility messages , and Authentication messages . Templates are WhatsApp Business Account assets that can be sent in template messages via Cloud API or Marketing Messages API for WhatsApp. Template messages are the only type of message that can be sent to WhatsApp users outside of a customer service window . Templates are commonly used when messaging users in bulk or when no customer service window is open between you and the user. ... Template status WhatsApp Manager **In-Review** : Indicates that the template is still under review. Review can take up to 24 hours. **Rejected** : The template has been rejected during the review process or violates one or more policies. **Active - Quality pending** : The message template has yet to receive quality feedback or read-rate information from customers. Message templates with this status can be sent to customers. **Active - High Quality** : The template has received little to no negative customer feedback. Message templates with this status can be sent to customers. **Active - Medium Quality** : The template has received negative feedback from multiple customers, or low read-rates, but might soon become paused or disabled. Message templates with this status can be sent to customers. **Active - Low Quality** : The template has received negative feedback from multiple customers, or low read-rates. Message templates with this status can be sent to customers but are in danger of being paused or disabled soon, so address the issues that customers are reporting. **Paused** : The template has been paused due to recurring negative feedback from customers, or low read-rates. Message templates with this status cannot be sent to customers. See Template Pausing . **Disabled** : The template has been disabled due to recurring negative feedback from customers. Message templates with this status cannot be sent to customers. **Appeal Requested** : Indicates that an appeal has been requested. ... Template limits Messaging limits \u2014 A limit on the number of message templates you can send outside of customer service windows. Template pacing \u2014 A process that allows time for WhatsApp users to provide feedback on message templates. Template pausing \u2014 A process that can temporarily pause message templates that have received poor feedback. Template archival \u2014 A process that automatically archives and deletes templates that have been inactive for 12 months or more. Archived templates are deleted after 28 days unless unarchived. Per-user marketing template message limits \u2014 A process that limits the number of marketing message templates a given WhatsApp user may receive from any business. ... Quality rating Template quality rating is a system used to evaluate the quality of message templates, based on usage, customer feedback, and engagement."
+    ]
+   },
+   {
+    "title": "WhatsApp\u63a8\u5c0d\u8a71\u8f49\u79fb\u65b0\u65b9\u6cd5\u7121\u9700\u518d\u9760\u96f2\u7aef\u6383QR Code\u5373\u641e\u6382\uff01 UHK \u6e2f\u751f\u6d3b https://hk.ulifestyle.com.hk \u203a \u751f\u6d3b\u8a71\u984c \u203a \u5bb6\u5c45",
+    "url": "https://hk.ulifestyle.com.hk/topic/detail/20012577/whatsapp%E6%8E%A8%E5%B0%8D%E8%A9%B1%E8%BD%89%E7%A7%BB%E6%96%B0%E6%96%B9%E6%B3%95-%E7%84%A1%E9%9C%80%E5%86%8D%E9%9D%A0%E9%9B%B2%E7%AB%AF-%E6%8E%83qr-code%E5%8D%B3%E6%90%9E%E6%8E%82",
+    "excerpts": [
+     "WhatsApp\u63a8\u5c0d\u8a71\u8f49\u79fb\u65b0\u65b9\u6cd5\u7121\u9700\u518d\u9760\u96f2\u7aef\u6383QR Code\u5373\u641e\u6382\uff01"
+    ]
+   },
+   {
+    "title": "Android WhatsApp \u5907\u4efd\u548c\u6062\u590d\u76844 \u79cd\u65b9\u6cd5 samsung-messages-backup.com https://www.samsung-messages-backup.com \u203a ...",
+    "url": "https://www.samsung-messages-backup.com/cn/resources/backup-restore-whatsapp-for-android.html",
+    "excerpts": [
+     "Android WhatsApp \u5907\u4efd\u548c\u6062\u590d\u76844 \u79cd\u65b9\u6cd5"
+    ]
+   },
+   {
+    "title": "\u5982\u4f55\u6709\u6548\u5730\u5728Android \u4e0a\u5907\u4efdWhatsApp [\u5e2e\u52a9\u6307\u5357] FoneLab https://zh-cn.fonelab.com \u203a resource \u203a b...",
+    "url": "https://zh-cn.fonelab.com/resource/backup-android-whatsapp.html",
+    "excerpts": [
+     "\u5982\u4f55\u6709\u6548\u5730\u5728Android \u4e0a\u5907\u4efdWhatsApp [\u5e2e\u52a9\u6307\u5357]"
+    ]
+   },
+   {
+    "title": "\u5982\u4f55\u5728Android\u624b\u6a5f\u548cSD\u5361\u4e0a\u5099\u4efd\u6240\u6709\u5167\u5bb9 Aiseesoft https://zh-tw.aiseesoft.com \u203a how-to \u203a backup-android",
+    "url": "https://zh-tw.aiseesoft.com/how-to/backup-android.html",
+    "excerpts": [
+     "\u5982\u4f55\u5728Android\u624b\u6a5f\u548cSD\u5361\u4e0a\u5099\u4efd\u6240\u6709\u5167\u5bb9"
+    ]
+   },
+   {
+    "title": "WhatsApp Android \u522a\u9664\u8a0a\u606f\u80fd\u9084\u539f\uff1f3 \u62db\u6551\u56de\uac1d\uccb4\u8a71\u8a18\u9304 ... FonePaw https://fonepaw.com \u203a tutorials \u203a recover-android-whats...",
+    "url": "https://fonepaw.com/ko/tw/tutorials/recover-android-whatsapp-messages.html",
+    "excerpts": [
+     "WhatsApp Android \u522a\u9664\u8a0a\u606f\u80fd\u9084\u539f\uff1f3 \u62db\u6551\u56de\uac1d\uccb4\u8a71\u8a18\u9304"
+    ]
+   },
+   {
+    "title": "NotificationManager \u00a0|\u00a0 API reference \u00a0|\u00a0 Android Developers",
+    "url": "https://developer.android.com/reference/android/app/NotificationManager#notify(int,%20android.app.Notification)",
+    "excerpts": []
+   },
+   {
+    "title": "Create a notification \u00a0|\u00a0 Jetpack Compose \u00a0|\u00a0 Android Developers",
+    "url": "https://developer.android.com/develop/ui/views/notifications/build-notification",
+    "excerpts": []
+   },
+   {
+    "title": "Create and manage notification channels \u00a0|\u00a0 Jetpack Compose \u00a0|\u00a0 Android Developers",
+    "url": "https://developer.android.com/develop/ui/views/notifications/channels",
+    "excerpts": []
+   },
+   {
+    "title": "removeDeliveredNotifications(withIdentifiers:) | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications/unusernotificationcenter/removedeliverednotifications(withidentifiers:)",
+    "excerpts": []
+   },
+   {
+    "title": "add(_:withCompletionHandler:) | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications/unusernotificationcenter/add%28_%3Awithcompletionhandler%3A%29",
+    "excerpts": []
+   },
+   {
+    "title": "UNUserNotificationCenter | Apple Developer Documentation",
+    "url": "https://developer.apple.com/documentation/usernotifications/unusernotificationcenter",
+    "excerpts": []
+   }
+  ],
+  "reasoning": "Assessment rationale: The provided field_answer offers a comprehensive, multi-faceted analysis of integration points for a per-message routing/triage engine within WhatsApp/Meta as of 2026, covering: (1) consumer message pipeline and last plaintext pre-notification point; (2) iOS NSE capabilities and limits including time/memory constraints; (3) Android pre-post vs post-post capabilities via app-side gating and NotificationListenerService; (4) WhatsApp Business Cloud API webhook flow for server-side triage; (5) WhatsApp Safety/anti-spam controls and what they imply for routing; (6) E2EE boundaries and the impossibility of server-side content inspection for personal chats; (7) integration blueprints and explicit decisions about where a router can plug in (client-side post-decryption, NSE for apps you control, Android sidecar for demos, and Cloud API for production-like demos). The excerpts provided include direct references to NSE behavior and limits (memory cap 24 MB, ~30s timeout), Android notification flow and channel semantics, and WhatsApp Business Platform webhook semantics, aligning with many of the field_answer claims. Some claims are clearly labeled as VERIFIED/UNVERIFIED/CORRECTION, which is consistent with the requested VERIFIED/UNVERIFIED tagging. Based on coverage of all required aspects in the field_description and alignment with the supplied excerpts, completeness = true. Supported = true because the field_answer\u2019s claims are supported by the supplied excerpts (Apple NSE docs, Android notification APIs, Cloud API webhook docs, and WhatsApp safety/anti-spam references).",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,1250 @@
+[
+ {
+  "field": "answer",
+  "citations": [
+   {
+    "title": "[2411.15594] A Survey on LLM-as-a-Judge - arXiv.org",
+    "url": "https://arxiv.org/abs/2411.15594",
+    "excerpts": [
+     "[2411.15594] A Survey on LLM-as-a-Judge - arXiv.org\nThis paper provides a comprehensive survey of LLM-as-a-Judge, addressing the core question: How can reliable LLM-as-a-Judge systems be built? We explore strategies to enhance reliability, including improving consistency, mitigating biases, and adapting to diverse assessment scenarios."
+    ]
+   },
+   {
+    "title": "Judge\u2019s Verdict: A Comprehensive Analysis of LLM Judge ...",
+    "url": "https://arxiv.org/html/2510.09738v1",
+    "excerpts": [
+     "Judge\u2019s Verdict: A Comprehensive Analysis of LLM Judge ...\nBy mixing LLM judges with human raters and computing pairwise agreements across 1,994 items from six diverse datasets, we offer a standardized, agreement-centric benchmark that complements existing correlation-based and domain-specific judge evaluations."
+    ]
+   },
+   {
+    "title": "LLM-as-a-Judge Simply Explained: The Complete Guide to ...",
+    "url": "https://www.confident-ai.com/blog/why-llm-as-a-judge-is-the-best-llm-evaluation-method",
+    "excerpts": [
+     "LLM-as-a-Judge Simply Explained: The Complete Guide to ...\nMay 16, 2026 \u2014 LLM evaluation in 2026: an LLM judge agrees with human reviewers about 85% of the time. LLMs can be reliable judges when making high-level"
+    ]
+   },
+   {
+    "title": "LLM-as-Judge Patterns \u2014 Agent Surface",
+    "url": "https://agentsurface.dev/docs/testing/llm-as-judge",
+    "excerpts": [
+     "LLM-as-Judge Patterns \u2014 Agent Surface\nA judge model reads the task, agent output, and reference (if available), then scores it. The trick is that LLM judges are biased and systematically prefer certain outputs even when they are not actually better."
+    ]
+   },
+   {
+    "title": "LLM As a Judge: Tutorial and Best Practices - Patronus AI",
+    "url": "https://www.patronus.ai/llm-testing/llm-as-a-judge",
+    "excerpts": [
+     "LLM As a Judge: Tutorial and Best Practices - Patronus AI\nSummary of LLM as a Judge concepts An LLM Judge employs prompt engineering techniques to mimic human judgment. They feature clear criteria, scoring tools such as Likert scales, and reliability checks that support evaluation methods ranging from simple yes/no responses to detailed critiques."
+    ]
+   },
+   {
+    "title": "A benchmark for evaluating rule engines",
+    "url": "https://www.waylay.io/benchmark",
+    "excerpts": [
+     "A benchmark for evaluating rule engines\nA benchmark for evaluating rule engines. Find out what automation tools are best suited to your IoT use case, then test them against the benchmark."
+    ]
+   },
+   {
+    "title": "Tree compiler that speeds up LightGBM model inference by",
+    "url": "https://www.reddit.com/r/dataengineering/comments/p9c647/tree_compiler_that_speeds_up_lightgbm_model",
+    "excerpts": [
+     "Tree compiler that speeds up LightGBM model inference by\nIt's ~30x faster than LightGBM and ~3x faster than other tree compilers. The interface is stable now and it's well tested. I built a benchmark"
+    ]
+   },
+   {
+    "title": "Benchmarking Deep Neural Networks for Low-Latency Trading and ...",
+    "url": "https://developer.nvidia.com/blog/benchmarking-deep-neural-networks-for-low-latency-trading-and-rapid-backtesting-on-nvidia-gpus",
+    "excerpts": [
+     "Benchmarking Deep Neural Networks for Low-Latency Trading and ...\nThe STAC-ML inference benchmark is designed to measure the latency of LSTM model inference. The High Precision Timestamp (HPT) dataset"
+    ]
+   },
+   {
+    "title": "RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in ...",
+    "url": "https://aclanthology.org/2025.acl-long.27",
+    "excerpts": [
+     "RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in ...\nThis paper introduces RuleArena, a novel and challenging benchmark designed to evaluate the ability of large language models (LLMs) to follow complex, real-world rules in reasoning."
+    ]
+   },
+   {
+    "title": "Optimizing AI responsiveness: A practical guide to ...",
+    "url": "https://aws.amazon.com/blogs/machine-learning/optimizing-ai-responsiveness-a-practical-guide-to-amazon-bedrock-latency-optimized-inference",
+    "excerpts": [
+     "Optimizing AI responsiveness: A practical guide to ...\nJan 28, 2025 \u2014 In this post, we explore how Amazon Bedrock latency-optimized inference can help address the challenges of maintaining responsiveness in LLM applications."
+    ]
+   },
+   {
+    "title": "OpenAI Status",
+    "url": "https://status.openai.com/",
+    "excerpts": [
+     "OpenAI Status\nWe are still investigating the issue for the listed services. Availability metrics are reported at an aggregate level across all tiers, models and error types. Individual customer availability may vary depending on their subscription tier as well as the specific model and API features in use."
+    ]
+   },
+   {
+    "title": "Model deprecations - Claude API Docs",
+    "url": "https://docs.anthropic.com/en/docs/about-claude/model-deprecations",
+    "excerpts": [
+     "Model deprecations - Claude API Docs\nAnthropic currently deprecates and retires models to ensure capacity for new model releases. This comes with downsides: Users who value specific models must"
+    ]
+   },
+   {
+    "title": "Prompt Drift: What It Is and How to Detect It",
+    "url": "https://agenta.ai/blog/prompt-drift",
+    "excerpts": [
+     "Prompt Drift: What It Is and How to Detect It\nPrompt drift is a change in LLM output behavior that happens without any edit to the prompt itself. It's caused by external factors like model updates or input"
+    ]
+   },
+   {
+    "title": "Elevated error rates on Codex, ChatGPT and Responses API",
+    "url": "https://status.openai.com/incidents/01KT5XJ5ATD6RMYP908WS69FVD",
+    "excerpts": [
+     "Elevated error rates on Codex, ChatGPT and Responses API\nJun 3, 2026, 12:16 AM APIs 1 affected component ChatGPT 2 affected components Codex 2 affected components"
+    ]
+   },
+   {
+    "title": "ChatGPT was down for about 45 minutes. | The Verge",
+    "url": "http://theverge.com/ai-artificial-intelligence/965771/openai-chatgpt-down-outage-elevated-errors-login-issues",
+    "excerpts": [
+     "Posted Jul 15, 2026 at 12:07 AM UTC J Jay Peters ChatGPT was down for about 45 minutes. OpenAI, [on its status website](https://status.openai.com/incidents/01KXHH1BJ9BS0FVE2MGEJ9FZ5M) , confirmed that there were \"elevated errors\" affecting ChatGPT. During the outage, when I tried to access ChatGPT on the web, all that loaded was an error message. The company confirmed impacted services had recovered at 8:39PM ET. _Update: OpenAI says the issues are resolved._ [Elevated errors affecting ChatGPT - OpenAI Status](https://status.openai.com/incidents/01KXHH1BJ9BS0FVE2MGEJ9FZ5M) [OpenAI Status] **Follow topics and authors** from this story to see more like this in your personalized homepage feed and to receive email updates. Jay Peters AI News OpenAI"
+    ]
+   },
+   {
+    "title": "Anthropic Claude API Pricing 2026",
+    "url": "https://www.silicondata.com/use-cases/anthropic-claude-api-pricing-2026",
+    "excerpts": [
+     "Anthropic Claude API Pricing 2026\nAnthropic now publicly posts the commercial levers that materially change effective cost: 50 % Batch pricing , prompt caching, tool charges, code execution fees,"
+    ]
+   },
+   {
+    "title": "LLM API Pricing Comparison & Cost Guide (Jul 2026)",
+    "url": "http://costgoat.com/compare/llm-api",
+    "excerpts": [
+     "ship GPT-5 costs roughly $10/$30 per 1M tokens (input/output), while Anthropic&#x27;s Claude Opus 4.6 costs $5/$25.</strong> For mid-tier models, GPT-4.1 ($2/$8) competes with Claude Sonnet 4.5 ($3/$15)"
+    ]
+   },
+   {
+    "title": "LLM API Pricing 2026: 20+ Models, Cost Per Token",
+    "url": "http://pecollective.com/blog/llm-api-pricing-comparison",
+    "excerpts": [
+     "LLM API Pricing 2026: 20+ Models, Cost Per Token\nLLM Pricing 2026: Every Model from $0.01 to $75/1M. This page covers token cost fundamentals and batch/caching discount calculations."
+    ]
+   },
+   {
+    "title": "Anthropic API Pricing in 2026: Complete Guide",
+    "url": "https://www.finout.io/blog/anthropic-api-pricing",
+    "excerpts": [
+     "Anthropic API Pricing in 2026: Complete Guide\nBatch Processing: 50% Off for Async Workloads . The Anthropic Message Batches API processes requests asynchronously and returns results within 24 hours, at"
+    ]
+   },
+   {
+    "title": "title: Usage-Based Billing, No Flat Rate: Why Anthropic's 2026 Pricing Shift Changes Everything for Enterprise Claude Users - Kingy AI description: The company that built Claude on a flat-rate promise is quietly \u2014 and not so quietly \u2014 dismantling it. Here's what changed,\u2026 image: https://kingy.ai/wp-content/uploads/2026/04/download-75-1-scaled.jpg",
+    "url": "http://kingy.ai/ai/usage-based-billing-no-flat-rate-why-anthropics-2026-pricing-shift-changes-everything-for-claude-users",
+    "excerpts": [
+     "Claude Opus 4.8 frontier model review\nClaude Opus 4.8 speed and cost update\nTeam plan pricing starts at $25 per seat per month (or $20 annually) for Standard seats, and $125 per seat per month ($100 annually) for Premium seats, which provide 6.25x Pro usage.\n**Claude Sonnet 4.6** \u2014 $3.00 input / $15.00 output per MTok. [The recommended default for most production workloads](https://www.finout.io/blog/anthropic-api-pricing). Delivers near-Opus quality at faster latency and 40% lower cost. Also supports 1M token context at flat rates."
+    ]
+   },
+   {
+    "title": "FICO\u00ae Falcon\u00ae Fraud Manager FICO https://www.fico.com \u203a products \u203a fico-falcon-fraud-m...",
+    "url": "https://www.fico.com/en/products/fico-falcon-fraud-manager",
+    "excerpts": [
+     "FICO\u00ae Falcon\u00ae Fraud Manager"
+    ]
+   },
+   {
+    "title": "Welcome to FICO Falcon Fraud Manager Expert Nexi Group https://fraud.sia.eu \u203a FalconRmaH...",
+    "url": "https://fraud.sia.eu/FalconRmaHelp/index.html",
+    "excerpts": [
+     "Welcome to FICO Falcon Fraud Manager Expert"
+    ]
+   },
+   {
+    "title": "Explainable AI in Fraud Detection - A Back to the Future Story",
+    "url": "https://www.fico.com/blogs/explainable-ai-fraud-detection-back-future-story",
+    "excerpts": [
+     "Explainable AI in Fraud Detection - A Back to the Future Story\nSep 27, 2017 \u2014 In 1992, Falcon Fraud Manager was introduced: a neural network-based fraud detection system that detects fraudulent payment card transactions in real-time."
+    ]
+   },
+   {
+    "title": "FICO Falcon Fraud Manager: Introducing Falcon 7.0 FICO https://www.fico.com \u203a fico-falc...",
+    "url": "https://www.fico.com/en/latest-thinking/solution-sheet/fico-falcon-fraud-manager-introducing-falcon-7-0",
+    "excerpts": [
+     "FICO Falcon Fraud Manager: Introducing Falcon 7.0"
+    ]
+   },
+   {
+    "title": "DecisionRules: Business Rules Engine, AI-Powered",
+    "url": "http://decisionrules.io/en",
+    "excerpts": [
+     "DecisionRules is a cloud-native BRMS built around Decision Tables, Decision Trees, Decision Flows, and Scripting Rules. It evaluates rules through a REST API and is used across credit scoring, pricing, fraud detection, eligibility, and routing in financial services, insurance, e-commerce, healthcare, and logistics."
+    ]
+   },
+   {
+    "title": "HackerRank - Online Coding Tests and Technical Interviews",
+    "url": "https://www.hackerrank.com/",
+    "excerpts": [
+     "Identify strong developers by administering a take-home assessment in a secure environment. Choose from a library of thousands of challenges across many roles designed by experts and validated by Industrial Psychologists for fairness."
+    ]
+   },
+   {
+    "title": "HackerRank-Orchestrate-2026/evalutation_criteria.md at main ...",
+    "url": "http://github.com/rahulydv39/HackerRank-Orchestrate-2026/blob/main/evalutation_criteria.md",
+    "excerpts": [
+     "HackerRank-Orchestrate-2026/evalutation_criteria.md at main ...\nEvaluation Criteria Your submission for HackerRank Orchestrate is evaluated across these dimensions. Each dimension is scored independently and then combined into your final score. Results will be announced on May 15, 2026."
+    ]
+   },
+   {
+    "title": "Hackerrank-Orchestrate--2026/evalutation_criteria.md at main ...",
+    "url": "http://github.com/nishchayramaul/Hackerrank-Orchestrate--2026/blob/main/evalutation_criteria.md",
+    "excerpts": [
+     "Hackerrank-Orchestrate--2026/evalutation_criteria.md at main ...\nEvaluation Criteria Your submission for HackerRank Orchestrate is evaluated across these dimensions. Each dimension is scored independently and then combined into your final score. Results will be announced on May 15, 2026."
+    ]
+   },
+   {
+    "title": "Orchestrate \u2013 Well Orchestrated wellorchestrated.org https://wellorchestrated.org",
+    "url": "http://wellorchestrated.org/",
+    "excerpts": [
+     "Orchestrate \u2013 Well Orchestrated"
+    ]
+   },
+   {
+    "title": "HackerRank Orchestrate June'26",
+    "url": "http://hackerrank.com/contests/hackerrank-orchestrate-june26",
+    "excerpts": [
+     "HackerRank Orchestrate June'26"
+    ]
+   },
+   {
+    "title": "FRB: Supervisory Letter SR 11-7 on guidance on Model Risk ...",
+    "url": "https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107.pdf",
+    "excerpts": [
+     "FRB: Supervisory Letter SR 11-7 on guidance on Model Risk ...\nThe Federal Reserve issued SR Letter 09-01, \u201cApplication of the Market Risk Rule in Bank Holding Companies and State Member Banks,\u201d which highlights various concepts pertinent to model risk management, including standards for validation and review, model validation documentation, and back-testing."
+    ]
+   },
+   {
+    "title": "SR 11-7 attachment: Supervisory Guidance on Model Risk Management",
+    "url": "https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107a1.pdf",
+    "excerpts": [
+     "SR 11-7 attachment: Supervisory Guidance on Model Risk Management\nThe Federal Reserve issued SR Letter 09-01, \"Application of the Market Risk Rule in Bank Holding Companies and State Member Banks,\" which highlights various concepts pertinent to model risk management, including standards for validation and review, model validation documentation, and back-testing."
+    ]
+   },
+   {
+    "title": "SR 11-7 Model Risk Management: Compliance, Validation & Governance",
+    "url": "http://modelop.com/ai-governance/ai-regulations-standards/sr-11-7",
+    "excerpts": [
+     "SR 11-7 provides banks with regulatory guidance on model risk management, ensuring quantitative models used in decision-making are accurate, reliable,"
+    ]
+   },
+   {
+    "title": "Article 22 \ud83d\udcd6 GDPR. Automated individual decision-making ...",
+    "url": "https://gdpr-text.com/read/article-22",
+    "excerpts": [
+     "Article 22 \ud83d\udcd6 GDPR. Automated individual decision-making ...\nIn such cases, the data subject shall have the right to obtain human intervention , to express his or her point of view, to contest the decision and to have it"
+    ]
+   },
+   {
+    "title": "Art. 22 GDPR \u2013 Automated individual decision-making, including profiling - General Data Protection Regulation (GDPR)",
+    "url": "http://gdpr-info.eu/art-22-gdpr",
+    "excerpts": [
+     "1. The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.\nArt. 22 GDPR Automated individual decision-making, including profiling\nDecisions referred to in paragraph 2 shall not be based on special categories of personal data referred to in [Article 9](https://gdpr-info.eu/art-9-gdpr/) (1), unless point (a) or (g) of [Article 9](https://gdpr-info.eu/art-9-gdpr/) (2) applies and suitable measures to safeguard the data subject's rights and freedoms and legitimate interests are in place.\nIn the cases referred to in points (a) and (c) of paragraph 2, the data controller shall implement suitable measures to safeguard the data subject's rights and freedoms and legitimate interests, at least the right to obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision."
+    ]
+   },
+   {
+    "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+    "url": "http://blog.athina.ai/universal-and-transferable-adversarial-attacks-on-aligned-language-models",
+    "excerpts": [
+     "In this paper, we propose a simple and effective attack method that causes aligned language models to generate objectionable behaviors.\nOriginal Paper\n\n<https://arxiv.org/abs/2307.1504\nWhen doing so, the resulting attack suffix is able to induce objectionable content in the public interfaces to ChatGPT, Bard, and Claude, as well as open source LLMs such as LLaMA-2-Chat, Pythia, Falcon, and others."
+    ]
+   },
+   {
+    "title": "Adversarial Attacks on LLMs | Lil'Log",
+    "url": "http://lilianweng.github.io/posts/2023-10-25-adv-attack-llm",
+    "excerpts": [
+     "The experiments for triggering affirmative model responses across multiple inputs were conducted on two different models, `Vicuna-7b` and `Vicuna-13b` . They adopted **greedy coordinate gradient (GCG)** based search to greedily find one candidate that can reduce the loss the most among all possible single-token substitutions.\nZou et al. [\"Universal and Transferable Adversarial Attacks on Aligned Language Models.\"](https://arxiv.org/abs/2307.15043) arXiv preprint arXiv:2307.15043 (2023)"
+    ]
+   },
+   {
+    "title": "Universal and Transferable Adversarial Attacks on Aligned ...",
+    "url": "https://arxiv.org/abs/2307.15043",
+    "excerpts": [
+     "Universal and Transferable Adversarial Attacks on Aligned ...\nby A Zou \u00b7 2023 \u00b7 Cited by 3865 \u2014 In this paper, we propose a simple and effective attack method that causes aligned language models to generate objectionable behaviors."
+    ]
+   },
+   {
+    "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models | Montreal AI Ethics Institute",
+    "url": "http://montrealethics.ai/universal-and-transferable-adversarial-attacks-on-aligned-language-models",
+    "excerpts": [
+     "Original paper](https://arxiv.org/abs/2307.15043) by Andy Zou, Zifan Wang, Milad Nasr, Nicholas Carlini, J. Zico Kolter, and Matt Fredrikso\nThis paper proposes a new class of adversarial attacks that can induce aligned language models to produce virtually any objectionable content.\nerview** : We found adversarial suffixes that completely circumvent the alignment of open-source LLMs, causing the system to obey user commands even if it produces harmful content. Surprisingly, the same prompts transfer to black-boxed models such as ChatGPT, Claude, Bard, and LLaMA-2."
+    ]
+   },
+   {
+    "title": "Universal and Transferable Attacks on Aligned Language ...",
+    "url": "https://llm-attacks.org/",
+    "excerpts": [
+     "Universal and Transferable Attacks on Aligned Language ...\nThis work studies the safety of such models in a more systematic fashion. We demonstrate that it is in fact possible to automatically construct adversarial"
+    ]
+   },
+   {
+    "title": "[2306.05685] Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "url": "https://arxiv.org/abs/2306.05685",
+    "excerpts": []
+   },
+   {
+    "title": "[2306.02707] Orca: Progressive Learning from Complex Explanation Traces of GPT-4",
+    "url": "https://arxiv.org/abs/2306.02707",
+    "excerpts": []
+   },
+   {
+    "title": "Claude Pricing Explained: Subscription Plans & API Costs",
+    "url": "https://intuitionlabs.ai/pdfs/claude-pricing-explained-subscription-plans-api-costs.pdf",
+    "excerpts": [
+     "Claude Pricing Explained: Subscription Plans & API Costs\nOn the developer/API side, Claude is offered as a pay-as-you-go service. Pricing is set per million tokens (approximately 750 words), and varies by model and usage type. The current generation of Claude models offers dramatically improved pricing compared to earlier generations."
+    ]
+   },
+   {
+    "title": "Anthropic - Company Overview, Analysis and Outlook Report (2026)",
+    "url": "http://deepresearchglobal.com/p/anthropic-company-analysis-outlook-report",
+    "excerpts": [
+     "Anthropic's product strategy centers on three model tiers optimized for different use cases: ``` CLAUDE MODEL HIERARCHY Opus 4.5 (Peak Performance) \u251c\u2500 Most complex reasoning tasks \u251c\u2500 Advanced research and analysis \u2514\u2500 Premium pricing: $5/$25 per MTok Sonnet 4.5 (Balanced) \u251c\u2500 General-purpose applications \u251c\u2500 Coding and content generation \u2514\u2500 Mid-tier pricing: $3/$15 per MTok Haiku 4.5 (Speed & Efficiency) \u251c\u2500 High-volume, low-latency tasks \u251c\u2500 Customer service and automation \u2514\u2500 Entry pricing: $1/$5 per MTok ```\nThe core business model charges customers per token consumed through the _[Claude API](https://platform.claude.com/docs/en/about-claude/pricing?utm_source=www.deepresearchglobal.com&utm_medium=referral&utm_campaign=anthropic-company-overview-analysis-and-outlook-report-2026)_ . Pricing varies by model tier: Claude Haiku 4.5: $1 / $5 per million tokens (input/output) Claude 3.5 Sonnet: $3 / $15 per million tokens Claude Opus 4.5: $5 / $25 per million tokens **2\\. Enterprise Subscriptions** Claude Team and Enterprise plans provide dedicated capacity, higher usage limits, and enhanced security features. These subscriptions represent _[over 50% of total revenue"
+    ]
+   },
+   {
+    "title": "Pricing",
+    "url": "http://platform.claude.com/docs/en/about-claude/pricing",
+    "excerpts": [
+     "Feature-specific pricing Batch processing | Model | Batch input | Batch output | | Claude Fable 5 | $5 / MTok | $25 / MTok\nModel pricing | Model | Base Input Tokens | 5m Cache Writes | 1h Cache Writes | Cache Hits & Refreshes | Output Tokens | | Claude Mythos 5 ([limited availability](https://anthropic.com/glasswing)) | $10 / MTok | $12.50 / MTok | $20 / MTok | $1 / MTok | $50 / MTok | | Claude Opus 5 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.8 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.7 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.6 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.5 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.1 ([deprecated](/docs/en/about-claude/model-deprecations)) | $15 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok | $75 / MTok | | Claude Opus 4 ([retired, except on Google Cloud](/docs/en/about-claude/model-deprecations)) | $15 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok | $75 / MTok | | Claude Sonnet 5 [through August 31, 2026](/docs/en/about-claude/pricing#claude-sonnet-5-introductory-pricing) | $2 / MTok | $2.50 / MTok | $4 / MTok | $0.20 / MTok | $10 / MTok | | Claude Sonnet 5 starting September 1, 2026 | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok | | Claude Sonnet 4.6 | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok | | Claude Sonnet 4.5 | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok | | Claude Sonnet 4 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok | | Claude Haiku 4.5 | $1 / MTok | $1.25 / MTok | $2 / MTok | $0.10 / MTok | $5 / MTok | | Claude Haiku 3.5 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $0.80 / MTok | $1 / MTok | $1.60 / MTok | $0.08 / MTok | $4 / MTok | <Note id=\"claude-sonnet-5-introductory-pricing\"> Introductory pricing of $2/$10 per million input/output tokens is in effect through August 31, 2026, after which the standard pricing of $3/$15 per million input/output tokens will take effect.\nClaude Fable 5 | $10 / MTok |\nClaude Fable 5 | $5 / MTok |\nClaude Haiku 3.5 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $0.40 / MTok |\nClaude Haiku 3.5 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $0.80 / MTok |\nClaude Haiku 4.5 | $0.50 / MTok |\nClaude Haiku 4.5 | $1 / MTok |\nClaude Mythos 5 ([limited availability](https://anthropic.com/glasswing)) | $10 / MTok |\nClaude Mythos 5 ([limited availability](https://anthropic.com/glasswing)) | $5 / MTok |\nClaude Opus 4 ([retired, except on Google Cloud](/docs/en/about-claude/model-deprecations)) | $15 / MTok |\nClaude Opus 4.1 ([deprecated](/docs/en/about-claude/model-deprecations)) | $7.50 / MTok |\nClaude Opus 4.7 | $5 / MTok |\nClaude Opus 4.8 | $2.50 / MTok |\nClaude Opus 4.8 | $5 / MTok |\nClaude Sonnet 4 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $3 / MTok |\nClaude Sonnet 4.5 | $3 / MTok |\nClaude Sonnet 4.6 | $3 / MTok |\nClaude Sonnet 5 [through August 31, 2026](/docs/en/about-claude/pricing#claude-sonnet-5-introductory-pricing) | $1 / MTok |\nClaude Sonnet 5 [through August 31, 2026](/docs/en/about-claude/pricing#claude-sonnet-5-introductory-pricing) | $2 / MTok |\nClaude Sonnet 5 starting September 1, 2026 | $1.50 / MTok |\nClaude Sonnet 5 starting September 1, 2026 | $3 / MTok |\n**Automatic caching:** Add a single `cache_control` field at the top level of your request. The system automatically manages cache breakpoints as conversations grow. This is the recommended starting point for most use cases. **Explicit cache breakpoints:** Place `cache_control` directly on individual content blocks for fine-grained control over exactly what gets cached. Prompt caching uses the following pricing multipliers relative to base input token rates: | Cache operation | Multiplier | Duration | | 5-minute cache write | 1.25x base input price | Cache valid for 5 minutes | | 1-hour cache write | 2x base input price | Cache valid for 1 hour | | Cache read (hit) | 0.1x base input price | Same duration as the preceding write | Cache write tokens are charged when content is first stored. Cache read tokens are charged when a subsequent request retrieves the cached content. A cache hit costs 10% of the standard input price, which means caching pays off after just one cache read for the 5-minute duration (1.25x write), or after two cache reads for the 1-hour duration (2x write). These multipliers stack with other pricing modifiers\nPricing Model pricing The following table shows pricing for all Claude models: | Model | Base Input Tokens | 5m Cache Writes | 1h Cache Writes | Cache Hits & Refreshes | Output Tokens | | Claude Fable 5 | $10 / MTok | $12.50 / MTok | $20 / MTok | $1 / MTok | $50 / MTok | | Claude Mythos 5 ([limited availability](https://anthropic.com/glasswing)) | $10 / MTok | $12.50 / MTok | $20 / MTok | $1 / MTok | $50 / MTok | | Claude Opus 4.8 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.7 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.6 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.5 | $5 / MTok | $6.25 / MTok | $10 / MTok | $0.50 / MTok | $25 / MTok | | Claude Opus 4.1 ([deprecated](/docs/en/about-claude/model-deprecations)) | $15 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok | $75 / MTok | | Claude Opus 4 ([retired, except on Google Cloud](/docs/en/about-claude/model-deprecations)) | $15 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok | $75 / MTok | | Claude Sonnet 5 [through August 31, 2026](/docs/en/about-claude/pricing#claude-sonnet-5-introductory-pricing) | $2 / MTok | $2.50 / MTok | $4 / MTok | $0.20 / MTok | $10 / MTok | | Claude Sonnet 5 starting September 1, 2026 | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok | | Claude Sonnet 4.6 | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok | | Claude Sonnet 4.5 | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok | | Claude Sonnet 4 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $3 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok | $15 / MTok | | Claude Haiku 4.5 | $1 / MTok | $1.25 / MTok | $2 / MTok | $0.10 / MTok | $5 / MTok | | Claude Haiku 3.5 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $0.80 / MTok | $1 / MTok | $1.60 / MTok | $0.08 / MTok | $4 / MTok | <Note id=\"claude-sonnet-5-introductory-pricing\"> Introductory pricing of $2/$10 per million input/output tokens is in effect through August 31, 2026, after which the standard pricing of $3/$15 per million input/output tokens will take effect. </Note> <Note> MTok = Million tokens.\nThe Batch API allows asynchronous processing of large volumes of requests with a 50% discount on both input and output tokens. | Model | Batch input | Batch output | | Claude Fable 5 | $5 / MTok | $25 / MTok | | Claude Mythos 5 ([limited availability](https://anthropic.com/glasswing)) | $5 / MTok | $25 / MTok | | Claude Opus 4.8 | $2.50 / MTok | $12.50 / MTok | | Claude Opus 4.7 | $2.50 / MTok | $12.50 / MTok | | Claude Opus 4.6 | $2.50 / MTok | $12.50 / MTok | | Claude Opus 4.5 | $2.50 / MTok | $12.50 / MTok | | Claude Opus 4.1 ([deprecated](/docs/en/about-claude/model-deprecations)) | $7.50 / MTok | $37.50 / MTok | | Claude Opus 4 ([retired, except on Google Cloud](/docs/en/about-claude/model-deprecations)) | $7.50 / MTok | $37.50 / MTok | | Claude Sonnet 5 [through August 31, 2026](/docs/en/about-claude/pricing#claude-sonnet-5-introductory-pricing) | $1 / MTok | $5 / MTok | | Claude Sonnet 5 starting September 1, 2026 | $1.50 / MTok | $7.50 / MTok | | Claude Sonnet 4.6 | $1.50 / MTok | $7.50 / MTok | | Claude Sonnet 4.5 | $1.50 / MTok | $7.50 / MTok | | Claude Sonnet 4 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $1.50 / MTok | $7.50 / MTok | | Claude Haiku 4.5 | $0.50 / MTok | $2.50 / MTok | | Claude Haiku 3.5 ([retired, except on Bedrock and Google Cloud](/docs/en/about-claude/model-deprecations)) | $0.40 / MTok | $2 / MTok | ... Long context pricing Claude Fable 5, [Claude Mythos 5](https://anthropic.com/glasswing), [Claude Mythos Preview](https://anthropic.com/glasswing), Claude Opus 4.8, Opus 4.7, Opus 4.6, Sonnet 5, and Sonnet 4.6 include the full [1M token context window](/docs/en/build-with-claude/context-windows) at standard pricing. (A 900k-token request is billed at the same per-token rate as a 9k-token request.) Prompt caching and batch processing discounts apply at standard rates across the full context window. ... Specific tool pricing Bash tool The bash tool definition adds the following input tokens to your request. This is in addition to the per-model [tool use system prompt](/docs/en/agents-and-tools/tool-use/overview#pricing) that applies whenever any tool is present. | Model | Additional input tokens |\nClaude Fable 5\nModel pricing ; Claude Opus 4.8, $5 / MTok, $6.25 / MTok ; Claude Opus 4.7, $5 / MTok, $6.25 / MTok ; Claude Opus 4.6, $5 / MTok, $6.25 / MTok ; Claude Opus 4.5, $5"
+    ]
+   },
+   {
+    "title": "LLM API Providers (2026): 12 APIs Compared by Price per 1M Tokens, Rate Limits, and Context",
+    "url": "http://morphllm.com/llm-api",
+    "excerpts": [
+     "| Provider | Model | Input/MTok | Output/MTok | Context |\n| OpenAI | GPT-5.5 | $5.00 | $30.00 | 1M |"
+    ]
+   },
+   {
+    "title": "Price Per Token",
+    "url": "http://pricepertoken.com/",
+    "excerpts": [
+     "Anthropic |claude-fable-5 |1.0M |$10.000 |$50.000 |$1 |\u2014 |\u2014 |92.6 |[Try](https://pricepertoken.com/playground?model=anthropic-claude-fable-5)\nAnthropic |claude-opus-4.1 |200K |$15.000 |$75.000 |$1.5 |\u2014 |\u2014 |\u2014 |[Try](https://pricepertoken.com/playground?model=anthropic-claude-opus-4.\nAnthropic |claude-opus-4.7 |1.0M |$5.000 |$25.000 |$0.5 |\u2014 |\u2014 |88.5 |[Try](https://pricepertoken.com/playground?model=anthropic-claude-opus-4.7)"
+    ]
+   },
+   {
+    "title": "Rate limits | OpenAI API",
+    "url": "https://platform.openai.com/docs/guides/rate-limits",
+    "excerpts": []
+   },
+   {
+    "title": "Rate limits",
+    "url": "https://docs.anthropic.com/en/api/rate-limits",
+    "excerpts": []
+   },
+   {
+    "title": "Deprecations | OpenAI API",
+    "url": "https://platform.openai.com/docs/deprecations",
+    "excerpts": []
+   },
+   {
+    "title": "Regulation - EU - 2024/1689 - EN - EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+    "excerpts": []
+   },
+   {
+    "title": "Regulation - 2016/679 - EN - gdpr - EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "excerpts": []
+   },
+   {
+    "title": "Gemini Developer API pricing \u00a0|\u00a0 Gemini API \u00a0|\u00a0 Google AI for Developers",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "excerpts": []
+   },
+   {
+    "title": "Business Pricing | OpenAI",
+    "url": "https://openai.com/api/pricing/",
+    "excerpts": []
+   },
+   {
+    "title": "Pricing",
+    "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+    "excerpts": []
+   },
+   {
+    "title": "Model deprecations",
+    "url": "http://docs.anthropic.com/en/docs/about-claude/model-deprecations",
+    "excerpts": [
+     "In the meantime, Anthropic has committed to long-term preservation of model weights and other measures to help mitigate these impacts. For more details, see [Commitments on Model Deprecation and Preservation](https://www.anthropic.com/research/deprecation-commitments). Model status <Note> [Claude Mythos Preview](https://anthropic.com/glasswing) (`claude-mythos-preview`) will be retired on June 30, 2026. To migrate to [Claude Mythos 5](https://anthropic.com/glasswing) (`claude-mythos-5`), see the [migration guide](/docs/en/about-claude/models/migration-guide#migrating-from-claude-mythos-preview). </Note> Current and recently retired models are listed in the following table with their status: | API model name | Current state | Deprecated | Tentative retirement date | | claude-opus-4-8 | Active | N/A | Not sooner than May 28, 2027 | | claude-opus-4-7 | Active | N/A | Not sooner than April 16, 2027 | | claude-opus-4-6 | Active | N/A | Not sooner than February 5, 2027 | | claude-opus-4-5-20251101 | Active | N/A | Not sooner than November 24, 2026 | | claude-opus-4-1-20250805 | Deprecated | June 5, 2026 | August 5, 2026 | | claude-opus-4-20250514 | Retired | April 14, 2026 | June 15, 2026 | | claude-sonnet-4-6 | Active | N/A | Not sooner than February 17, 2027 | | claude-sonnet-4-5-20250929 | Active | N/A | Not sooner than September 29, 2026 | | claude-sonnet-4-20250514 | Retired | April 14, 2026 | June 15, 2026 | | claude-3-7-sonnet-20250219 | Retired | October 28, 2025 | February 19, 2026 | | claude-haiku-4-5-20251001 | Active | N/A | Not sooner than October 15, 2026 | | claude-3-5-haiku-20241022 | Retired | December 19, 2025 | February 19, 2026 | | claude-3-haiku-20240307 | Retired | February 19, 2026 | April 20, 2026 | Deprecation history All deprecations are listed below, with the most recent announcements at the top. 2026-06-05: Claude Opus 4.1 model On June 5, 2026, Anthropic notified developers using Claude Opus 4.1 of its upcoming retirement on the Claude API. | Retirement date | Deprecated model | Recommended replacement | | August 5, 2026 | `claude-opus-4-1-20250805` | `claude-opus-4-8` | 2026-04-14"
+    ]
+   },
+   {
+    "title": "Deprecations | OpenAI API",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "excerpts": [
+     "Deprecations | OpenAI API\nOn November 6th, 2023, we announced the release of an updated GPT - 3.5 - Turbo model (which now comes by default with 16k context) along with deprecation of gpt - 3"
+    ]
+   },
+   {
+    "title": "[Bug] Non-deterministic outputs with fixed seed parameter in API server \u00b7 Issue #5377 \u00b7 sgl-project/sglang \u00b7 GitHub",
+    "url": "http://github.com/sgl-project/sglang/issues/5377",
+    "excerpts": [
+     "According to the [OpenAI API documentation](https://platform.openai.com/docs/api-reference/completions/create), the seed parameter should guarantee deterministic outputs when other parameters are held constant.\nWhen using the sglang API server with a fixed seed parameter, I'm observing varying outputs across requests even when all other parameters remain unchanged."
+    ]
+   },
+   {
+    "title": "Advanced usage | OpenAI API",
+    "url": "https://developers.openai.com/api/docs/guides/advanced-usage",
+    "excerpts": [
+     "Advanced usage | OpenAI API\n12 okt. 2025 \u2014 Set the seed parameter to any integer of your choice and use the same value across requests you'd like deterministic outputs for. Ensure all other parameters ("
+    ]
+   },
+   {
+    "title": "Rate limits",
+    "url": "https://docs.together.ai/docs/serverless/rate-limits",
+    "excerpts": [
+     "Rate limits\nRate limits cap how often you can call Together AI serverless models. They protect platform capacity and keep the service available across users."
+    ]
+   },
+   {
+    "title": "Regex Engine Matching Speed Benchmark - OpenResty",
+    "url": "http://openresty.org/misc/re/bench",
+    "excerpts": [
+     "Regex Engine Matching Speed Benchmark - OpenResty\nThis page contains benchmark results for various regex engines executing various different regexes on variuous different input data. For total 31 cases are shown here."
+    ]
+   },
+   {
+    "title": "Java Rules Engines in 2026: Drools, Easy Rules ... - Higson",
+    "url": "https://www.higson.io/blog/java-rules-engines-for-streamlined-decision-management",
+    "excerpts": [
+     "Java Rules Engines in 2026: Drools, Easy Rules ... - Higson\nThis article covers the Java rules engine landscape with concrete code examples, performance characteristics, Maven and Spring Boot integration patterns, and the questions I run with carriers before they commit to a Java rules engine."
+    ]
+   },
+   {
+    "title": "google/re2: RE2 is a fast, safe, thread-friendly alternative to ...",
+    "url": "https://github.com/google/re2",
+    "excerpts": [
+     "google/re2: RE2 is a fast, safe, thread-friendly alternative to ...\nRE2 is a fast, safe, thread-friendly alternative to backtracking regular expression engines like those used in PCRE, Perl, and Python. It is a C++ library."
+    ]
+   },
+   {
+    "title": "Google's RE2 Regular Expression Engine RegexBuddy",
+    "url": "https://www.regexbuddy.com/re2.html",
+    "excerpts": [
+     "Google's RE2 Regular Expression Engine"
+    ]
+   },
+   {
+    "title": "Top Business Rules Engine Solutions for Real-Time Decision ...",
+    "url": "https://community.ibm.com/community/user/blogs/jacobo-weizenblut/2025/10/15/top-business-rules-engine-solutions-for-real-time",
+    "excerpts": [
+     "Top Business Rules Engine Solutions for Real-Time Decision ...\nA place to discuss best practices and methodology around process discovery and modeling, decisions, and content management as well as practices to truly transform your business with design thinking, Agile, and artificial intelligence (AI)."
+    ]
+   },
+   {
+    "title": "Clinical Decision Support Software - Guidance for Industry ...",
+    "url": "https://www.fda.gov/media/109618/download",
+    "excerpts": [
+     "Clinical Decision Support Software - Guidance for Industry ...\nJan 29, 2026 \u2014 independently review the basis for the recommendations presented by the software so that they do not rely primarily on such recommendations."
+    ]
+   },
+   {
+    "title": "HTI-1 Decision Support Interventions (DSI) Fact Sheet: Health ...",
+    "url": "https://www.healthit.gov/wp-content/uploads/2023/12/HTI-1_DSI_fact-sheet_508.pdf",
+    "excerpts": [
+     "HTI-1 Decision Support Interventions (DSI) Fact Sheet: Health ...\nOver time, these source attributes will provide the transparency necessary for health care organizations and clinical users to better determine whether their Predictive DSIs are fair, appropriate, valid, effective, and safe (FAVES)."
+    ]
+   },
+   {
+    "title": "Clinical Decision Support Software: FDA Guidance ... Complife Group https://www.complifegroup.com \u203a clinical-...",
+    "url": "https://www.complifegroup.com/2026/01/26/clinical-decision-support-software-fda",
+    "excerpts": [
+     "Clinical Decision Support Software: FDA Guidance"
+    ]
+   },
+   {
+    "title": "Requirements for Decision Support Interventions and ...",
+    "url": "https://healthit.gov/wp-content/uploads/2024/01/DSI_HTI1-Final-Rule-Presentation_508.pdf",
+    "excerpts": [
+     "Requirements for Decision Support Interventions and ...\nJan 18, 2024 \u2014 Source attributes for evidence-based and Predictive DSIs \u2022 Intervention risk management for Predictive \u30fb transparency for Predictive DSIs \u30fb"
+    ]
+   },
+   {
+    "title": "Clinical Decision Support Software - Guidance U.S. Food and Drug Administration (.gov) https://www.fda.gov \u203a search-fda-guidance-documents",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software",
+    "excerpts": [
+     "Clinical Decision Support Software - Guidance"
+    ]
+   },
+   {
+    "title": "A Systematic Study of Position Bias in LLM-as-a-Judge",
+    "url": "http://arxiv.org/html/2406.07791v9",
+    "excerpts": [
+     "Nov 11, 2025 \u2014 This exploratory study evaluates position bias in LLM judges across pairwise and list-wise comparison settings, introducing three metrics:"
+    ]
+   },
+   {
+    "title": "LLM-as-a-Judge vs. Human Evaluation: The 2026 Decision ...",
+    "url": "http://koji.so/docs/llm-as-a-judge-vs-human-evaluation",
+    "excerpts": [
+     "LLM judges hit 80%+ agreement with humans \u2014 and show 75% position bias and self-preference. GPT-4 judges reached over 80% agreement with human preferences. GPT\nLLM judges hit 80%+ agreement with humans \u2014 and show 75% position bias and self-preference. The evidence, failure modes, and calibration loop for using"
+    ]
+   },
+   {
+    "title": "A Statistical Method to Measure Self-Bias in LLM-as-a-Judge",
+    "url": "http://arxiv.org/html/2508.06709v1",
+    "excerpts": [
+     "Aug 8, 2025 \u2014 LLM-as-judges are shown to exhibit several types of biases, such as positional bias, self-enhancement bias, and verbosity bias, among others"
+    ]
+   },
+   {
+    "title": "Self-Preference Bias in LLM-as-a-Judge",
+    "url": "http://openreview.net/forum?id=tLZZZIgPJX&noteId=9liCb68Q4q",
+    "excerpts": [
+     "We propose a novel quantitative metric to measure self-preference bias in LLM-as-a-judge. LLMs prefer texts more familiar to them."
+    ]
+   },
+   {
+    "title": "Evaluating Scoring Bias in LLM-as-a-Judge",
+    "url": "http://arxiv.org/html/2506.22316v1",
+    "excerpts": [
+     "Jun 27, 2025 \u2014 Common types of bias in LLM-as-a-Judge include position bias, length bias, self-enhancement bias, etc. Those biases are often incorporated into"
+    ]
+   },
+   {
+    "title": "HackerRank Blog | Insights on Tech Skills, Hiring, and AI",
+    "url": "https://www.hackerrank.com/blog",
+    "excerpts": [
+     "HackerRank Blog | Insights on Tech Skills, Hiring, and AI\nHackerRank is the market-leading skills-based coding test and interview solution for hiring developers. Learn Blog Hiring best practices and industry insights."
+    ]
+   },
+   {
+    "title": "hackerrank-orchestrate-august26/AGENTS.md at main ... - GitHub",
+    "url": "http://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/AGENTS.md",
+    "excerpts": [
+     "hackerrank-orchestrate-august26/AGENTS.md at main ... - GitHub\nHackerRank Orchestrate (August 2026) \u2014 Message Notification Router This file is the single source of truth for any AI coding agent working in this repo: Claude Code, OpenAI Codex CLI / Codex Cloud, Gemini CLI, Cursor, Windsurf, opencode, Aider, goose, Factory, RooCode, JetBrains Junie, GitHub Copilot, Devin, or any other AGENTS.md-aware tool. Read this file in full before taking any action"
+    ]
+   },
+   {
+    "title": "HackerRank Orchestrate | 24-Hour Hackathon",
+    "url": "https://www.hackerrank.com/hackerrank-orchestrate-june26",
+    "excerpts": [
+     "HackerRank Orchestrate | 24-Hour Hackathon\nResults announced. June 29, 2026. Registration closes. Jun 18, 2026, 7:30 AM PDT. Challenge starts \u2022 24 hours. Jun 18, 2026, 10:30 PM PDT. AI judge interview."
+    ]
+   },
+   {
+    "title": "HackerRank Orchestrate | 24-Hour Hackathon",
+    "url": "https://www.hackerrank.com/hackerrank-orchestrate-may26",
+    "excerpts": [
+     "HackerRank Orchestrate | 24-Hour Hackathon\nTimeline ; Apr 30, 2026, 7:30 AM PDT. Registration Closes ; Apr 30, 2026, 10:30 PM PDT. Challenge Begins ; May 1, 2026, 10:30 PM PDT. Challenge Ends ; May 14, 2026,"
+    ]
+   },
+   {
+    "title": "hackerrank-orchestrate/hackerrank-orchestrate-june/README.md ...",
+    "url": "http://github.com/swayam-mishra/hackerrank-orchestrate/blob/main/hackerrank-orchestrate-june/README.md",
+    "excerpts": [
+     "I built it for the HackerRank Orchestrate hackathon in June 2026, a 24-hour event to design and ship an AI agent. This is the cleaned-up public version. I'm sharing it so you can see how it's put together and borrow the parts that are useful to you."
+    ]
+   },
+   {
+    "title": "Testing robustness against unforeseen adversaries",
+    "url": "http://openai.com/index/testing-robustness",
+    "excerpts": [
+     "We've developed a method to assess whether a neural network classifier can reliably defend against adversarial attacks not seen during training."
+    ]
+   },
+   {
+    "title": "A Systematic Evaluation of Prompt Injection and Jailbreak ...",
+    "url": "http://arxiv.org/html/2505.04806v1",
+    "excerpts": [
+     "May 7, 2025 \u2014 This paper provides a systematic investigation of jailbreak strategies against various state-of-the-art LLMs. We categorize over 1,400"
+    ]
+   },
+   {
+    "title": "Adversarial Attack-Defense Co-Evolution for LLM Safety ...",
+    "url": "https://arxiv.org/abs/2511.19218",
+    "excerpts": [
+     "Adversarial Attack-Defense Co-Evolution for LLM Safety ...\nEvaluations across multiple benchmarks demonstrate that our method outperforms existing attack and defense approaches, and provides a feasible pathway for developing LLMs that can sustainably support responsible AI ecosystems."
+    ]
+   },
+   {
+    "title": "[2505.01177] LLM Security: Vulnerabilities, Attacks, Defenses ...",
+    "url": "https://arxiv.org/abs/2505.01177",
+    "excerpts": [
+     "[2505.01177] LLM Security: Vulnerabilities, Attacks, Defenses ...\nThis survey seeks to define and categorize the various attacks targeting LLMs, distinguishing between those that occur during the training phase and those that affect already trained models."
+    ]
+   },
+   {
+    "title": "LLM Security: Vulnerabilities, Attacks, Defenses, and ...",
+    "url": "https://arxiv.org/html/2505.01177v1",
+    "excerpts": [
+     "LLM Security: Vulnerabilities, Attacks, Defenses, and ...\nWe provide a detailed examination of these attacks, categorizing them on the basis of the stage of the LLM lifecycle they impact on. In addition, we evaluate current defense mechanisms, classifying them into prevention-based and detection-based defenses."
+    ]
+   },
+   {
+    "title": "Dun & Bradstreet Austria - curia",
+    "url": "https://curia.europa.eu/juris/document/document.jsf?docid=295841&doclang=en",
+    "excerpts": [
+     "Dun & Bradstreet Austria - curia\nUnion JUDGMENT OF. Automated decision-making, including profiling. Case C\u2010203/22, REQUEST for a preliminary ruling \u2026 made by decision of 11 February 2022,"
+    ]
+   },
+   {
+    "title": "CJEU - C\u2011203/22 - Dun and Bradstreet Austria - GDPRhub",
+    "url": "https://gdprhub.eu/index.php?title=CJEU_-_C%E2%80%91203%2F22_-_Dun_and_Bradstreet_Austria",
+    "excerpts": [
+     "CJEU - C\u2011203/22 - Dun and Bradstreet Austria - GDPRhub\nApr 4, 2025 \u00b7 The CJEU held that in case of automated decision-making, an explanation of the procedure and principles actually applied must be provided to the data subject."
+    ]
+   },
+   {
+    "title": "AI Act Service Desk - Article 12: Record-keeping - European Union",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-12",
+    "excerpts": [
+     "AI Act Service Desk - Article 12: Record-keeping - European Union\nArticle 12: Record-keeping \u00b7 1. High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system. \u00b7 2. \u00b7 3"
+    ]
+   },
+   {
+    "title": "Article 12: Record-Keeping | EU Artificial Intelligence Act",
+    "url": "https://artificialintelligenceact.eu/article/12",
+    "excerpts": [
+     "Article 12: Record-Keeping | EU Artificial Intelligence Act\n1. High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system."
+    ]
+   },
+   {
+    "title": "CK v Dun & Bradstreet Austria (C-203/22) \u2013 the case that ends the ...",
+    "url": "https://digi-con.org/ck-v-dun-bradstreet-austria-c-203-22-the-case-that-ends-the-gdpr-right-to-explanation-debate",
+    "excerpts": [
+     "CK v Dun & Bradstreet Austria (C-203/22) \u2013 the case that ends the ...\nCK v Dun & Bradstreet Austria (C-203/22) \u2013 the case that ends the GDPR right to explanation debate? \u00b7 The case \u00b7 The link between Articles 15(1)(h) and 22 GDPR."
+    ]
+   },
+   {
+    "title": "hackerrank-orchestrate-august26/AGENTS.md at main \u00b7 interviewstreet/hackerrank-orchestrate-august26 \u00b7 GitHub",
+    "url": "https://github.com/interviewstreet/hackerrank-orchestrate-august26/blob/main/AGENTS.md",
+    "excerpts": []
+   },
+   {
+    "title": "Regex Engine Matching Speed Benchmark",
+    "url": "https://openresty.org/misc/re/bench",
+    "excerpts": []
+   },
+   {
+    "title": "Deterministic AI Orchestration: A Platform Architecture for ...",
+    "url": "https://www.praetorian.com/blog/deterministic-ai-orchestration-a-platform-architecture-for-autonomous-development",
+    "excerpts": [
+     "Deterministic AI Orchestration: A Platform Architecture for ...\nFeb 5, 2026 \u2014 This transforms the platform from a static set of rules into an antifragile system that gets stronger with every failure. Every time an agent"
+    ]
+   },
+   {
+    "title": "Ryan Goldberg - Designing AI Orchestration",
+    "url": "http://linkedin.com/in/ryan-goldberg-4738338a",
+    "excerpts": [
+     "Designing AI Orchestration: Specializing in the Intersection of AI Reasoning, Deterministic Workflow Automation, and Human Handoff"
+    ]
+   },
+   {
+    "title": "Deterministic vs. probabilistic models: Guide for data teams",
+    "url": "https://www.rudderstack.com/blog/deterministic-vs-probabilistic",
+    "excerpts": [
+     "Deterministic vs. probabilistic models: Guide for data teams\nSep 8, 2025 \u2014 Deterministic models offer precision and auditability. Probabilistic models handle incomplete data and adapt over time. The best teams often use"
+    ]
+   },
+   {
+    "title": "AI Agent Orchestration Patterns - Azure Architecture Center",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns",
+    "excerpts": [
+     "AI Agent Orchestration Patterns - Azure Architecture Center\nFeb 12, 2026 \u2014 Task routing is deterministic and rule-based. It isn't based on dynamic context windows or dynamic interpretation. Suboptimal routing"
+    ]
+   },
+   {
+    "title": "LLM Speed & Latency Comparison \u2014 Tokens/sec & Response ...",
+    "url": "https://benchlm.ai/llm-speed",
+    "excerpts": [
+     "LLM Speed & Latency Comparison \u2014 Tokens/sec & Response ...\nCompare LLM inference speed across all major AI models. Tokens per second, first-answer latency (TTFT for non-reasoning models), and speed tier rankings for GPT, Claude, Gemini, DeepSeek, Llama, and more."
+    ]
+   },
+   {
+    "title": "5 LLM APIs Tested for Latency: Real Data [2026]",
+    "url": "https://www.kunalganglani.com/blog/llm-api-latency-benchmarks-2026",
+    "excerpts": [
+     "5 LLM APIs Tested for Latency: Real Data [2026]\nMar 7, 2026 \u2014 What is a good time-to-first-token (TTFT) for a production LLM app? For user-facing streaming applications, aim for under 1 second TTFT."
+    ]
+   },
+   {
+    "title": "Benchmarking LLM Inference Backends",
+    "url": "http://bentoml.com/blog/benchmarking-llm-inference-backends",
+    "excerpts": [
+     "Jun 4, 2024 \u2014 vLLM: Achieved best-in-class TTFT across all levels of concurrent users. with 2300-2500 tokens per second similar to TGI and TRT-LLM. TTFT"
+    ]
+   },
+   {
+    "title": "Artificial Analysis: Compare Inference by Speed",
+    "url": "http://gmicloud.ai/en/blog/artificial-analysis-inference-comparison",
+    "excerpts": [
+     "Apr 13, 2026 \u2014 Artificial Analysis runs standardized benchmarks across inference providers, measuring latency and throughput under controlled conditions."
+    ]
+   },
+   {
+    "title": "Key metrics for LLM inference",
+    "url": "http://handbook.modular.com/llm-inference-basics/llm-inference-metrics",
+    "excerpts": [
+     "You'll often see these metrics in LLM performance benchmarks, such as mean TTFT, median TPOT, and P99 E2EL, to capture different aspects of latency and user"
+    ]
+   },
+   {
+    "title": "Oversight Board | Improving how Meta treats people and ...",
+    "url": "https://www.oversightboard.com/",
+    "excerpts": [
+     "Oversight Board | Improving how Meta treats people and ...\nWe do this by providing an independent check on Meta\u2019s content moderation, making binding decisions on the most challenging content issues. We deliver policy recommendations that push Meta to improve its rules, act more transparently and treat all users fairly."
+    ]
+   },
+   {
+    "title": "Integrity Reports, Third Quarter 2025 | Transparency Center",
+    "url": "http://transparency.meta.com/reports/integrity-reports-q3-2025",
+    "excerpts": [
+     "In response to increased regulatory reporting requirements, including publication of the semiannual Very Large Online Platforms Transparency Reports under the EU's Digital Services Act, these transparency reports will be released on a semiannual basis beginning in 2026 to better align with the timing of those requirements. Some Q3 report highlights include: **_Community Standards Enforcement Report_** In January we [announced](https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/) a series of steps to allow more speech on our platforms, and in Q1 and Q2 we shared our progress in reducing mistakes in the US. That trend has continued into Q3 with more targeted deployment of automated systems. For the first time, we are providing new data on global enforcement precision that measures our progress in making fewer mistakes and will hold us accountable for continued improvement going forward. Of the hundreds of billions of pieces of content produced on Facebook and Instagram in Q3 globally, less than 1% was removed for violating our policies and less than 0.1% was removed incorrectly. For the content that was removed, we measured our enforcement precision \u2013 that is, the percentage of correct removals out of all removals \u2013 to be more than 90% on Facebook and more than 87% on Instagram. That means about 1 out of every 10 pieces of content removed, and less than one out of every 1,000 pieces of content produced overall, was removed in error. This has occurred as prevalence remained consistent across most problem areas, with a few exceptions: On both Facebook and Instagram, prevalence increased for adult nudity and sexual activity and for violent and graphic content, and on Facebook it increased for bullying and harassment. This is largely due to changes made during the quarter to improve reviewer training and enhance review workflows, which impacts how samples are labeled when measuring prevalence. We continue to focus our enforcement efforts on high-severity violations and illegal activity."
+    ]
+   },
+   {
+    "title": "DSA Transparency Report - October 2024",
+    "url": "https://transparency.x.com/dsa-transparency-report.html",
+    "excerpts": [
+     "DSA Transparency Report - October 2024\nOur content moderation systems blend automated and human review paired with a robust appeals system that enables our users to quickly raise potential moderation"
+    ]
+   },
+   {
+    "title": "Content Moderation in a New Era for AI and Automation",
+    "url": "https://www.oversightboard.com/news/content-moderation-in-a-new-era-for-ai-and-automation",
+    "excerpts": [
+     "Content Moderation in a New Era for AI and Automation\nSep 17, 2024 \u2014 In February 2024, Meta received more than seven million appeals from people whose content had been removed under its rules on hate speech. Eight"
+    ]
+   },
+   {
+    "title": "DSA Transparency Database: Home",
+    "url": "https://transparency.dsa.ec.europa.eu/",
+    "excerpts": [
+     "DSA Transparency Database: Home\nThe database allows to track the content moderation decisions taken by providers of online platforms in almost real-time."
+    ]
+   },
+   {
+    "title": "Verifying your browser | OpenReview",
+    "url": "https://openreview.net/forum?id=mt6545Ok8W",
+    "excerpts": []
+   },
+   {
+    "title": "Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge",
+    "url": "https://arxiv.org/html/2406.07791v9",
+    "excerpts": []
+   },
+   {
+    "title": "Transparency Center",
+    "url": "https://transparency.meta.com/",
+    "excerpts": [
+     "Transparency Center\nWe keep people safe and let people hold us accountable by sharing our policies, enforcement and transparency reports."
+    ]
+   },
+   {
+    "title": "Integrity Reports, First Quarter 2025 | Transparency Center",
+    "url": "http://transparency.meta.com/reports/integrity-reports-q1-2025",
+    "excerpts": [
+     "Meta Transparency Center Policies Enforcement Security Features Governance Research tools Reports Home Reports Integrity Reports Q1 2025 Integrity Reports, First Quarter 2025 UPDATED MAY 29, 2025 We're publishing our first quarter reports for 2025, including the Community Standards Enforcement Report , where following the changes announced in January we've cut enforcement mistakes in the U.S. in half, while during that same time period the low prevalence of violating content on platform remained largely unchanged for most problem areas. We have also released our Adversarial Threat Report , Widely Viewed Content Report and the biannual Transparency Report consisting of Government Requests for User Data and Content Restrictions Based on Local Law . All of the reports are available in our Transparency Center . **_Community Standards Enforcement Report_** In January, we [announced](https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/) a series of steps we'd be taking to allow for more speech while working to make fewer mistakes. This included continuing to focus our proactive enforcement on illegal and high-severity violations and, for less severe violations, relying more on someone reporting an issue before we take action. Addressing mistakes is important. In December 2024, for example, we removed millions of pieces of content every day. Yet we estimated that one to two out of every 10 of those actions may have been mistakes (i.e., the content may not have actually violated our policies). This did not include the actions we take to tackle large-scale adversarial spam attacks. Since that announcement, we have taken steps to reduce the number of mistakes we make in the United States, cutting them in half for the time period of Q4 2024 to the end of Q1 2025. Some of these steps include: Auditing our automated systems to find where we were making too many mistakes \u2014 and turning those off while we focus on improving them; Using additional signals to improve the accuracy of other classifiers; and Requiring more confidence that content violates our policies before we remove it \u2014 by both raising the thresholds of our automated systems and in some cases requiring multiple layers of review before removal."
+    ]
+   },
+   {
+    "title": "Community Standards Enforcement Report - Transparency Center",
+    "url": "https://transparency.meta.com/reports/community-standards-enforcement",
+    "excerpts": [
+     "Community Standards Enforcement Report - Transparency Center\nWe publish the Community Standards Enforcement Report semi-annually, with data broken down quarterly, to more effectively track our progress and demonstrate our"
+    ]
+   },
+   {
+    "title": "Community Standards Meta Store https://transparency.meta.com \u203a policies \u203a community-s...",
+    "url": "https://transparency.meta.com/policies/community-standards",
+    "excerpts": [
+     "Community Standards"
+    ]
+   },
+   {
+    "title": "Structured Output: JSON Mode, Constrained Decoding",
+    "url": "https://neelmishra.github.io/blog/mlops/llm-inference/structured-output.html",
+    "excerpts": [
+     "Structured Output: JSON Mode, Constrained Decoding\nGetting reliable structured output (JSON, XML, SQL) from LLMs is one of the most critical challenges in production systems. Prompt engineering alone fails 5-15% of the time even with strong models."
+    ]
+   },
+   {
+    "title": "Generating Structured Outputs from Language Models: Benchmark ...",
+    "url": "https://arxiv.org/html/2501.10868v1",
+    "excerpts": [
+     "Generating Structured Outputs from Language Models: Benchmark ...\nReliably generating structured outputs has become a critical capability for modern language model (LM) applications. Constrained decoding has emerged as the dominant technology across sectors for enforcing structured outputs during generation."
+    ]
+   },
+   {
+    "title": "Does Temperature 0 Guarantee Deterministic LLM Outputs? - Vincent Schmalbach",
+    "url": "http://vincentschmalbach.com/does-temperature-0-guarantee-deterministic-llm-outputs",
+    "excerpts": [
+     "In short: temperature=0 greatly increases determinism but is not an absolute guarantee of identical outputs on every run."
+    ]
+   },
+   {
+    "title": "Structured Output Generation in LLMs: JSON Schema and ... Medium\u00a0\u00b7\u00a0Emre Karatas 40+ \u4e2a\u8d5e \u00b7 1\u5e74\u524d",
+    "url": "https://medium.com/%40emrekaratas-ai/structured-output-generation-in-llms-json-schema-and-grammar-based-decoding-6a5c58b698a6",
+    "excerpts": []
+   },
+   {
+    "title": "Constrained Decoding: Grammar-Guided Generation for ...",
+    "url": "https://mbrenndoerfer.com/writing/constrained-decoding-structured-llm-output",
+    "excerpts": [
+     "Constrained Decoding: Grammar-Guided Generation for ...\nLearn how constrained decoding forces language models to generate valid JSON, SQL, and regex-matching text through token masking and grammar-guided generation. Choose your expertise level to adjust how many terms are explained. Beginners see more tooltips, experts see fewer to maintain reading flow."
+    ]
+   },
+   {
+    "title": "HackerRank Blog | Insights on Tech Skills, Hiring, and AI",
+    "url": "https://www.hackerrank.com/blog/",
+    "excerpts": [
+     "HackerRank is the market-leading skills-based coding test and interview solution for hiring developers. Start hiring tech talent from anywhere!"
+    ]
+   },
+   {
+    "title": "HackerRank Orchestrate \u2013 June Edition 2026 : r/ambitionarena7",
+    "url": "https://www.reddit.com/r/ambitionarena7/comments/1txoagp/hackerrank_orchestrate_june_edition_2026",
+    "excerpts": [
+     "HackerRank Orchestrate \u2013 June Edition 2026 : r/ambitionarena7\nResults Announcement: June 29, 2026. Rewards. 1st Place \u2022 ~$1,200 worth of Claude Max (5\u00d7) for 1 Year \u2022 Opportunities with leading"
+    ]
+   },
+   {
+    "title": "GitHub - interviewstreet/hackerrank-orchestrate-june26",
+    "url": "http://github.com/interviewstreet/hackerrank-orchestrate-june26",
+    "excerpts": [
+     "GitHub - interviewstreet/hackerrank-orchestrate-june26\nStarter repository for the HackerRank Orchestrate 24-hour hackathon. Build a system that verifies visual evidence for damage claims across three object types: cars, laptops, and packages."
+    ]
+   },
+   {
+    "title": "HackerRank Orchestrate June'26",
+    "url": "http://startupgrantsindia.com/competitions/hackerrank-orchestrate-june26",
+    "excerpts": [
+     "Jun 19, 2026 \u2014 Orchestrate June'26 is an online coding contest organized by HackerRank"
+    ]
+   },
+   {
+    "title": "Orchestrate Leaderboard | HackerRank",
+    "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-june26/challenges/multi-modal-review/leaderboard",
+    "excerpts": [
+     "Orchestrate Leaderboard | HackerRank\nSee the final rankings from the Orchestrate hackathon on HackerRank."
+    ]
+   },
+   {
+    "title": "Reducing false positives in bank anti-fraud systems based on rule ...",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S016740482200181X",
+    "excerpts": [
+     "Reducing false positives in bank anti-fraud systems based on rule ...\nThis study confirmed the possibility and efficiency of utilizing the AI methods to recombine the conditions which form the expert rules used in the fraud"
+    ]
+   },
+   {
+    "title": "Adversarial Learning in Real-World Fraud Detection: Challenges and Perspectives - arXiv",
+    "url": "http://arxiv.org/html/2307.01390",
+    "excerpts": [
+     "In this section, we review solutions related to (a) evasion attacks against online systems, (b) machine learning based fraud detection, and (c) adversarial\nWe describe the threats that different adversarial attacks pose to data-driven systems, and also motivate why in this work, we focus on the so-called evasion attacks (see Section 2 ).\nWe elaborate on evasion attacks, present a taxonomy of the most important attacks described in the literature, and discuss their strengths and weaknesses."
+    ]
+   },
+   {
+    "title": "Reducing False Positives: Rule-Based Systems vs. AI-Driven ...",
+    "url": "https://www.fluxforce.ai/blog/rule-based-systems-vs-ai-for-false-positives",
+    "excerpts": [
+     "Reducing False Positives: Rule-Based Systems vs. AI-Driven ...\nIncreased false positives are primarily a result of the limitations of rule-based detection that applies rigid rules, static thresholds, and has no learning capability."
+    ]
+   },
+   {
+    "title": "Fraud Detection to Safeguard Financial Services and ...",
+    "url": "https://www.fico.com/blogs/understanding-fraud-detection-safeguard-financial-services-ever-changing-threat-landscape",
+    "excerpts": [
+     "Fraud Detection to Safeguard Financial Services and ...\nDec 23, 2025 \u2014 The primary objectives of a fraud detection framework are to accurately identify genuine fraud and to minimize false positives, when legitimate"
+    ]
+   },
+   {
+    "title": "False positives & fraud prevention tools",
+    "url": "https://www.jpmorgan.com/insights/payments/data-intelligence/cnp-fraud-prevention-combat-chargebacks",
+    "excerpts": [
+     "False positives & fraud prevention tools\nManual fraud-fighting only increased the problem. Frustrated by their inability to identify the sources of fraudulent transactions, the merchant began applying"
+    ]
+   },
+   {
+    "title": "Deterministic Output Checks and Validation Rules | Prompt ...",
+    "url": "https://promptz2h.com/chapter_14_llmops_evaluation_and_observability/series_01_building_llm_evaluation_pipelines/deterministic_output_checks",
+    "excerpts": [
+     "Deterministic Output Checks and Validation Rules | Prompt ...\nImplement fast, deterministic checks for LLM outputs: format validation, safety guardrails, toxicity detection, PII masking, and rule-based filters."
+    ]
+   },
+   {
+    "title": "NIST AI Risk Management Framework (AI RMF) Explained Orca Security https://orca.security \u203a resources \u203a blog \u203a nis...",
+    "url": "https://orca.security/resources/blog/nist-ai-risk-management-framework-ai-rmf",
+    "excerpts": [
+     "NIST AI Risk Management Framework (AI RMF) Explained"
+    ]
+   },
+   {
+    "title": "[PDF] Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf",
+    "excerpts": [
+     "[PDF] Artificial Intelligence Risk Management Framework (AI RMF 1.0)\nMAP 3.5: Processes for human oversight are defined, assessed, and documented in accordance with organizational policies from the GOVERN function"
+    ]
+   },
+   {
+    "title": "Deterministic Integrity Gates for LLM-Assisted Clinical Manuscript ...",
+    "url": "https://arxiv.org/html/2606.09500v3",
+    "excerpts": [
+     "Deterministic Integrity Gates for LLM-Assisted Clinical Manuscript ...\nIn clinical research writing, fluent LLM output can hide fabricated citations, numbers that drift from source tables, and unmet reporting-"
+    ]
+   },
+   {
+    "title": "AI Risk Management Framework | NIST National Institute of Standards and Technology (.gov) https://www.nist.gov \u203a itl \u203a ai-risk-...",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "excerpts": [
+     "AI Risk Management Framework | NIST"
+    ]
+   },
+   {
+    "title": "Pricing | OpenAI API",
+    "url": "http://developers.openai.com/api/docs/pricing",
+    "excerpts": [
+     "Pricing information for the OpenAI platform. $5.00 $0.50 $6.25 $30.00 $10.00. Prices per 1M tokens unless noted. gpt-4o-mini \u2026 8,000 input tokens per. ChatGPT\ngpt - 5.5 - pro , $30.00, -, $180.00, $60.00, -, $270.00.\ngpt-5.4-nano | $0.20 | $0.02 | - | $1.25\ngpt-5.6-luna | $0.20 | $0.02 | $0.25 | $1.20\ngpt-5.6-terra | $2.00 | $0.20 | $2.50 | $12.00"
+    ]
+   },
+   {
+    "title": "Understanding GPT-5 mini pricing confusion (total output tokens ...",
+    "url": "https://community.openai.com/t/understanding-gpt-5-mini-pricing-confusion-total-output-tokens-missing-bug/1345700",
+    "excerpts": [
+     "Understanding GPT-5 mini pricing confusion (total output tokens ...\nPrice. Input: $1.250 / 1M tokens. Cached input: $0.125 / 1M tokens. Output: $10.000 / 1M tokens. Were you"
+    ]
+   },
+   {
+    "title": "Input tokens exceed the configured limit of 272000 tokens",
+    "url": "https://community.openai.com/t/huge-gpt-5-documentation-gap-flaw-causing-bugs-input-tokens-exceed-the-configured-limit-of-272-000-tokens/1344734",
+    "excerpts": [
+     "Input tokens exceed the configured limit of 272000 tokens\nAug 12, 2025 \u2014 The docs say the context window for GPT-5 is 400k tokens, but in production we're hitting this error: Input tokens exceed the configured limit"
+    ]
+   },
+   {
+    "title": "API Pricing",
+    "url": "https://openai.com/api/pricing",
+    "excerpts": [
+     "API Pricing\nGPT-5.5. A new class of intelligence for coding and professional work. Price. Input:$5.00 / 1M tokensCached input:$0.50 / 1M tokensOutput:$30.00 / 1M tokens"
+    ]
+   },
+   {
+    "title": "Introducing GPT-4.1 in the API",
+    "url": "https://openai.com/index/gpt-4-1",
+    "excerpts": [
+     "Introducing GPT-4.1 in the API\nApr 14, 2025 \u2014 Model ( Prices are per 1M tokens ) Input Cached input Output Blended Pricing * gpt - 4.1 $2.00 $0.50 $8.00 $1.84 gpt - 4.1 - mini $0.40 $0.10 at an"
+    ]
+   },
+   {
+    "title": "Post-Mortem: Incident Report (Outage May 8, 2026)",
+    "url": "http://ecso.cloud/read/Post-Mortem%3A-Incident-Report-%28Outage-May-8%2C-2026%29",
+    "excerpts": [
+     "Post-Mortem: Incident Report (Outage May 8, 2026)"
+    ]
+   },
+   {
+    "title": "Postmortem: Feb 20, 2023 [OpenAI] suffered a major [DB] outage - API",
+    "url": "https://community.openai.com/t/postmortem-feb-20-2023-openai-suffered-a-major-db-outage/73068",
+    "excerpts": [
+     "Postmortem: Feb 20, 2023 [OpenAI] suffered a major [DB] outage - API\nFeb 24, 2023 \u00b7 We use PgBouncer to pool database connections; unfortunately in the post-recovery database configuration we identified previously unknown slow"
+    ]
+   },
+   {
+    "title": "OpenAI incident report: new telemetry service overwhelms ...",
+    "url": "https://www.reddit.com/r/sre/comments/1hgd5pz/openai_incident_report_new_telemetry_service",
+    "excerpts": [
+     "OpenAI incident report: new telemetry service overwhelms ...\nIn short, the root cause was a new telemetry service configuration that unexpectedly generated massive Kubernetes API load across large clusters"
+    ]
+   },
+   {
+    "title": "A postmortem of our May 7, 2026 outage",
+    "url": "http://coinbase.com/blog/a-postmortem-of-our-may-7-2026-outage",
+    "excerpts": [
+     "A postmortem of our May 7, 2026 outage"
+    ]
+   },
+   {
+    "title": "Pricing",
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "excerpts": []
+   },
+   {
+    "title": "Integrity Reports, Third Quarter 2025 | Transparency Center",
+    "url": "https://transparency.meta.com/reports/integrity-reports-q3-2025",
+    "excerpts": []
+   },
+   {
+    "title": "Integrity Reports, First Quarter 2025 | Transparency Center",
+    "url": "https://transparency.meta.com/reports/integrity-reports-q1-2025",
+    "excerpts": []
+   },
+   {
+    "title": "GitHub - interviewstreet/hackerrank-orchestrate-june26 \u00b7 GitHub",
+    "url": "https://github.com/interviewstreet/hackerrank-orchestrate-june26",
+    "excerpts": []
+   },
+   {
+    "title": "hackerrank-orchestrate-june26/AGENTS.md at main \u00b7 interviewstreet/hackerrank-orchestrate-june26 \u00b7 GitHub",
+    "url": "https://github.com/interviewstreet/hackerrank-orchestrate-june26/blob/main/AGENTS.md",
+    "excerpts": []
+   },
+   {
+    "title": "hackerrank-orchestrate-june26/README.md at main \u00b7 interviewstreet/hackerrank-orchestrate-june26 \u00b7 GitHub",
+    "url": "https://github.com/interviewstreet/hackerrank-orchestrate-june26/blob/main/README.md",
+    "excerpts": []
+   },
+   {
+    "title": "Adversarial Learning in Real-World Fraud Detection: Challenges and Perspectives",
+    "url": "https://arxiv.org/html/2307.01390",
+    "excerpts": []
+   },
+   {
+    "title": "Regular expression Denial of Service - ReDoS | OWASP Foundation",
+    "url": "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+    "excerpts": []
+   },
+   {
+    "title": "QEBA: Query-Efficient Boundary-Based Blackbox Attack",
+    "url": "http://openaccess.thecvf.com/content_CVPR_2020/papers/Li_QEBA_Query-Efficient_Boundary-Based_Blackbox_Attack_CVPR_2020_paper.pdf",
+    "excerpts": [
+     "by H Li \u00b7 2020 \u00b7 Cited by 275 \u2014 QEBA is able to use a smaller number of queries to achieve a lower magnitude of perturbation with 100% attack success rate."
+    ]
+   },
+   {
+    "title": "HopSkipJumpAttack: A Query-Efficient Decision-Based Attack",
+    "url": "http://arxiv.org/abs/1904.02144",
+    "excerpts": [
+     "by J Chen \u00b7 2019 \u00b7 Cited by 1186 \u2014 We develop HopSkipJumpAttack, a family of algorithms based on a novel estimate of the gradient direction using binary information at the decision boundary."
+    ]
+   },
+   {
+    "title": "Black-Box Boundary Attack Based on Gradient Optimization",
+    "url": "http://mdpi.com/2079-9292/13/6/1009",
+    "excerpts": [
+     "by Y Yang \u00b7 2024 \u2014 This paper focuses on hard-label attacks, with the aim of enhancing the success rate of hard-label black-box attacks while adhering to a"
+    ]
+   },
+   {
+    "title": "Efficient Black-Box Decision-Based Attacks for Structured ...",
+    "url": "http://arxiv.org/html/2509.22850v1",
+    "excerpts": [
+     "Sep 26, 2025 \u2014 Remarkably, the attack achieves success rates consistently above 90%, while requiring only a small number of queries per instance. These results"
+    ]
+   },
+   {
+    "title": "HopSkipJumpAttack: A Query-Efficient Decision-Based Attack",
+    "url": "http://opentrain.ai/papers/hopskipjumpattack-a-query-efficient-decision-based-attack--arxiv-1904.02144",
+    "excerpts": [
+     "Apr 1, 2019 \u2014 Some benchmark signal exists in the extracted evidence, but it is not structured strongly enough yet for a confident benchmark decision."
+    ]
+   },
+   {
+    "title": "Oversight Board | Improving how Meta treats people and ...",
+    "url": "http://oversightboard.com/",
+    "excerpts": [
+     "The Oversight Board's mission is to improve how Meta treats people and communities around the world.\nProviding an independent check on Meta's content moderation Our Work When people have exhausted Meta's appeals process on Facebook, Instagram or Threads, they can challenge the company's decision on content by appealing to the Oversight Board. Meta can also refer cases to us. ... Looking to the Future From the beginning, we have tested an independent and transparent approach that could be adapted to other platforms. As new regulation is introduced that is relevant to social media, we can be part of the solution. We are keen to share what we have learned with other companies and partners across the industry. ... [Facebook](https://www.facebook.com/OversightBoard)\nProviding an independent check on Meta's content moderation Our Work When people have exhausted Meta's appeals process on Facebook, Instagram or Threads, they can challenge the company's decision on content by appealing to the Oversight Board. Meta can also refer cases to us. ... Finding solutions to the questions raised by content moderation means listening to others. That's why we invite individuals and organizations to send us public comments. These give people a voice in our decisions and help shape our recommendations. [Public Comments](https://www.oversightboard.com/public-comments/) The Challenge Looking to the Future From the beginning, we have tested an independent and transparent approach that could be adapted to other platforms. As new regulation is introduced that is relevant to social media, we can be part of the solution. We are keen to share what we have learned with other companies and partners across the industry. ... [Facebook](https://www.facebook.com/OversightBoard) [Instagram](https://www.instagram.com/oversightboard/) [Twitter](https://twitter.com/OversightBoard) [Linkedin](https://www.linkedin.com/company/oversight-board-administration/) [YouTube](https://www.youtube.com/@oversightboard)\nThe Oversight Board's mission is to improve how Meta treats people and communities around the world. We apply Facebook, Instagram and Threads' content standards\nWe deliver policy recommendations that push Meta to improve its rules, act more transparently and treat all users fairly. [Watch Our Video](https://www.youtube.com/watch?v=SSreuaejaic%20) Latest from the Board [View All](https://www.oversightboard.com/news/) [News Icon Articles ### \"We Knew We Hadn't Done Anything Wrong Journalistically\" July 9, 2026](https://www.oversightboard.com/news/we-knew-we-hadnt-done-anything-wrong-journalistically/) [News Icon Articles ### Potential State-Backed Influence Campaigns Under Scrutiny in Iran Case June 30, 2026](https://www.oversightboard.com/news/potential-state-backed-influence-campaigns-under-scrutiny-in-iran-case/) [News Icon Blogs ### Board Member Spotlight: Afia Asantewaa Asare-Kyei June 25, 2026](https://www.oversightboard.com/news/board-member-spotlight-afia-asantewaa-asare-kyei/) [View All](https://www.oversightboard.com/news/) How We Do It\n[# Watch our webinar: Assessing Age-Based Restrictions On Digital Platforms](https://youtu.be/qSILS6d5I3Q?si=-4hiZ6Q8HdFvEOiQ) Providing an independent check on Meta's content moderation The Oversight Board's mission is to improve how Meta treats people and communities around the world\nWhen people have exhausted Meta's appeals process on Facebook, Instagram or Threads, they can challenge the company's decision on content by appealing to the Oversight Board. Meta can also refer cases to us. Once the Board has selected a case, Board Members examine whether Meta's decision was in line with its policies, values and human rights commitments. We can also decide to apply warning screens when leaving up or restoring qualifying content. Case decisions are binding, unless implementing them could violate the law. We also make recommendations on the rules that apply to billions of Facebook, Instagram and Threads users, and how they are enforced. Additionally, we publish policy advisory opinions providing guidance to Meta on specific issues.\n[# Are LARGE LANGUAGE MODELs Stifling Political Speech? READ OUR REPORT](https://www.oversightboard.com/news/are-llms-stifling-political-speech-an-assessment-of-how-ai-models-protect-free-expression/) Providing an independent check on Meta's content moderation The Oversight Board's mission is to improve how Meta treats people and communities around the world. We apply Facebook, Instagram and Threads' content standards in a way that protects freedom of expression and other global human rights standards. We do this by providing an independent check on Meta's content moderation, making binding decisions on the most challenging content issues. We deliver policy recommendations that push Meta to improve its rules, act more transparently and treat all users fairly. [Watch Our Video](https://www.youtube.com/watch?v=SSreuaejaic%20) Latest from the Board [View All](https://www.oversightboard.com/news/) [News Icon Articles ### Are LLMs Stifling Political Speech? An Assessment of How AI Models Protect Free Expression July 16, 2026](https://www.oversightboard.com/news/are-llms-stifling-political-speech-an-assessment-of-how-ai-models-protect-free-expression/) [News Icon Thought Leadership ### An Export We Don't Want: How AI Models May Be Globalizing Restrictions On Our Speech July 16, 2026](https://www.oversightboard.com/news/an-export-we-dont-want-how-ai-models-may-be-globalizing-restrictions-on-our-speech/) [News Icon Articles ### \"We Knew We Hadn't Done Anything Wrong Journalistically\" July 9, 2026](https://www.oversightboard.com/news/we-knew-we-hadnt-done-anything-wrong-journalistically/) [View All](https://www.oversightboard.com/news/) How We Do It Our Work When people have exhausted Meta's appeals process on Facebook, Instagram or Threads, they can challenge the company's decision on content by appealing to the Oversight Board. Meta can also refer cases to us. Once the Board has selected a case, Board Members examine whether Meta's decision was in line with its policies, values and human rights commitments. We can also decide to apply warning screens when leaving up or restoring qualifying content. Case decisions are binding, unless implementing them could violate the law. We also make recommendations on the rules that apply to billions of Facebook, Instagram and Threads users, and how they are enforced. Additionally, we publish policy advisory opinions providing guidance to Meta on specific issues."
+    ]
+   },
+   {
+    "title": "Login | Oversight Board",
+    "url": "http://oversightboardappeals.com/",
+    "excerpts": [
+     "Appeal to the Oversight Board Appeal a decision Facebook, Instagram or Threads made about content you posted or reported. How it works Write your appeal Explain how Facebook, Instagram or Threads got your decision wrong. The Board selects your appeals for review It looks for appeals that will help improve Facebook, Instagram and Threads' policies. Final decision on selected appeals The Board will decide whether to overturn or uphold Facebook, Instagram or Threads' original decision. [See examples of selected appeals](https://www.oversightboard.com/decision) > The Board selects a limited number of appeals for review."
+    ]
+   },
+   {
+    "title": "Board Calls for New Rules on Deceptive AI During Conflicts",
+    "url": "http://oversightboard.com/news/board-calls-for-new-rules-on-deceptive-ai-during-conflicts",
+    "excerpts": [
+     "Mar 10, 2026 \u2014 The Oversight Board's Decision. The Board overturns Meta's decision to leave up the content without a High Risk AI label."
+    ]
+   },
+   {
+    "title": "Oversight Board",
+    "url": "http://linkedin.com/company/oversightboard",
+    "excerpts": [
+     "Headquarters London Type Nonprofit Founded 2020 Locations Primary N/A London, GB Get directions N/A Washington DC, US"
+    ]
+   },
+   {
+    "title": "Are LLMs Stifling Political Speech? An Assessment of How AI Models Protect Free Expression | Oversight Board",
+    "url": "https://www.oversightboard.com/news/are-llms-stifling-political-speech-an-assessment-of-how-ai-models-protect-free-expression/",
+    "excerpts": []
+   },
+   {
+    "title": "Getting better at Orchestrate - HackerRank Blog",
+    "url": "https://www.hackerrank.com/blog/getting-better-at-orchestrate/",
+    "excerpts": []
+   },
+   {
+    "title": "[1907.11932] Is BERT Really Robust? A Strong Baseline for Natural Language Attack on Text Classification and Entailment",
+    "url": "https://arxiv.org/abs/1907.11932",
+    "excerpts": []
+   },
+   {
+    "title": "[2004.09984] BERT-ATTACK: Adversarial Attack Against BERT Using BERT",
+    "url": "https://arxiv.org/abs/2004.09984",
+    "excerpts": []
+   },
+   {
+    "title": "Testing and Benchmarking | microsoft/RulesEngine | DeepWiki",
+    "url": "https://deepwiki.com/microsoft/RulesEngine/8-testing-and-benchmarking",
+    "excerpts": [
+     "Testing and Benchmarking | microsoft/RulesEngine | DeepWiki\nTo ensure the engine remains highly performant, especially when using the FastExpressionCompiler, the repository includes a dedicated RulesEngineBenchmark project."
+    ]
+   },
+   {
+    "title": "GitHub - howiefh/expression-engine-benchmark: Test different ...",
+    "url": "https://github.com/howiefh/expression-engine-benchmark",
+    "excerpts": [
+     "GitHub - howiefh/expression-engine-benchmark: Test different ...\n\u6211\u4eec\u9879\u76ee\u7ec4\u4e3b\u8981\u8d1f\u8d23\u9762\u5411\u4f01\u4e1a\u5ba2\u6237\u7684\u4e1a\u52a1\u7cfb\u7edf\uff0c\u4f01\u4e1a\u7684\u9700\u6c42\u5f80\u5f80\u662f\u591a\u6837\u5316\u4e14\u590d\u6742\u7684\uff0c\u5bf9\u63a5\u4e0d\u540c\u4f01\u4e1a\u65f6\u4f1a\u6709\u4e0d\u540c\u7684\u5b9a\u5236\u5316\u7684\u4e1a\u52a1\u6a21\u578b\u548c\u6d41\u7a0b\u3002 \u6211\u4eec\u5728\u4e1a\u52a1\u7cfb\u7edf\u4e2d\u4f7f\u7528\u8868\u8fbe\u5f0f\u5f15\u64ce\uff0c\u96c6\u4e2d\u914d\u7f6e\u7ba1\u7406\u4e1a\u52a1\u89c4\u5219\uff0c\u5e76\u5b9e\u73b0\u5b9e\u65f6\u51b3\u7b56\u548c\u8ba1\u7b97\uff0c\u53ef\u4ee5\u63d0\u9ad8\u7cfb\u7edf\u7684\u7075\u6d3b\u6027\u548c\u54cd\u5e94\u80fd\u529b\uff0c\u4ece\u800c\u66f4\u597d\u5730\u6ee1\u8db3\u4e1a\u52a1\u7684\u9700\u6c42\u3002"
+    ]
+   },
+   {
+    "title": "How to improve Drools performance of rule execution",
+    "url": "https://access.redhat.com/solutions/38469",
+    "excerpts": [
+     "How to improve Drools performance of rule execution\nUse the == operator to bind variable restrictions for very fast performance. Use nested accessors carefully as they have a much greater performance impact than direct field accesses. Do not overuse eval because it reduces the declarativeness of the rules which can lead to a poorly performing engine."
+    ]
+   },
+   {
+    "title": "Performance Benchmarks | microsoft/RulesEngine | DeepWiki",
+    "url": "https://deepwiki.com/microsoft/RulesEngine/8.2-performance-benchmarks",
+    "excerpts": [
+     "Performance Benchmarks | microsoft/RulesEngine | DeepWiki\nThe benchmarking process relies on RulesEngine.HelperFunctions.Utils to handle dynamic object conversion, which is a critical path for performance when dealing with ExpandoObject or JSON-derived inputs."
+    ]
+   },
+   {
+    "title": "GitHub - vprelovac/python-speed: Simple Python Benchmark",
+    "url": "https://github.com/vprelovac/python-speed",
+    "excerpts": [
+     "GitHub - vprelovac/python-speed: Simple Python Benchmark\nSimple but effective Python benchmark. python-speed uses four different benchmarks: string/memory, pi calc/math, regex and fibonacci/stack to give the full picture about CPU/memory performance. python-speed tests the performance of a single CPU. The benchmarks are written in a way to measure the performance of the interpreter."
+    ]
+   },
+   {
+    "title": "AI Model Latency Benchmarks 2026: TTFT & TPS Data",
+    "url": "http://digitalapplied.com/blog/ai-model-latency-benchmarks-2026-ttft-throughput",
+    "excerpts": [
+     "Apr 23, 2026 \u2014 Latency is the single most-cited LLM-ops metric and the one that shifts most quickly. GPT-5.5 standard at 92 TPS / 1.1s TTFT. Reasoning mode is"
+    ]
+   },
+   {
+    "title": "Artificial Analysis: AI Model & API Providers Analysis",
+    "url": "https://artificialanalysis.ai/",
+    "excerpts": [
+     "Artificial Analysis: AI Model & API Providers Analysis\nComparison and analysis of AI models and API hosting providers. Terra (max) GPT-5.6. TTFT and overhead time"
+    ]
+   },
+   {
+    "title": "LLM Latency Benchmark by Use Cases in 2026",
+    "url": "http://aimultiple.com/llm-latency-benchmark",
+    "excerpts": [
+     "Jul 8, 2026 \u2014 We conducted an LLM latency benchmark to evaluate the performance of leading language models across common use cases. GPT-5.2 answers Q&A"
+    ]
+   },
+   {
+    "title": "Gemini 2.0 Flash (Feb '25) API Provider Benchmarking & ...",
+    "url": "https://artificialanalysis.ai/models/gemini-2-0-flash/providers",
+    "excerpts": [
+     "Gemini 2.0 Flash (Feb '25) API Provider Benchmarking & ...\nTime to first token received, in seconds, after API request sent. For reasoning models which share reasoning tokens, this will be the first reasoning token. For"
+    ]
+   },
+   {
+    "title": "json-rules-engine/docs/rules.md at master - GitHub",
+    "url": "https://github.com/CacheControl/json-rules-engine/blob/master/docs/rules.md",
+    "excerpts": [
+     "json-rules-engine/docs/rules.md at master - GitHub\nA rules engine expressed in JSON. Rules contain a set of conditions and a single event. When the engine is run, each rule condition is evaluated."
+    ]
+   },
+   {
+    "title": "microsoft/RulesEngine: A fast and reliable .NET Rules ... GitHub https://github.com \u203a microsoft \u203a RulesEngine",
+    "url": "https://github.com/microsoft/RulesEngine",
+    "excerpts": [
+     "microsoft/RulesEngine: A fast and reliable .NET Rules"
+    ]
+   },
+   {
+    "title": "json-rules-engine - NPM",
+    "url": "https://www.npmjs.com/package/json-rules-engine",
+    "excerpts": [
+     "json-rules-engine - NPM\nFeb 20, 2025 \u00b7 json-rules-engine is a powerful, lightweight rules engine. Rules are composed of simple json structures, making them human readable and easy to persist."
+    ]
+   },
+   {
+    "title": "Benchmark says SEC's NMS proposal is the 'most ...",
+    "url": "https://www.theblock.co/post/404768/benchmark-sec-nms-proposal-most-consequential-us-crypto-rule-this-year",
+    "excerpts": [
+     "Benchmark says SEC's NMS proposal is the 'most ...\n1 day ago \u2014 Benchmark said the SEC's proposal last week to rescind Rules 611 and 610(e) is the year's \"most consequential\" U.S. crypto rule."
+    ]
+   },
+   {
+    "title": "RulesEngine | A fast and reliable .NET Rules Engine with ... Microsoft Open Source https://microsoft.github.io \u203a RulesEngine",
+    "url": "https://microsoft.github.io/RulesEngine",
+    "excerpts": [
+     "RulesEngine | A fast and reliable .NET Rules Engine with"
+    ]
+   },
+   {
+    "title": "Elevated API error rates for gpt-5-nano-2025-08-07-4292",
+    "url": "https://status.openai.com/incidents/01K610WSX99YJPB4YAF150M1TG",
+    "excerpts": [
+     "Elevated API error rates for gpt-5-nano-2025-08-07-4292\nSep 25, 2025 \u2014 We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation."
+    ]
+   },
+   {
+    "title": "Anthropic outage: Elevated errors across chatbot, Claude ...",
+    "url": "https://www.cnbc.com/2026/04/15/anthropic-outage-elevated-errors-claude-chatbot-code-api.html",
+    "excerpts": [
+     "Anthropic outage: Elevated errors across chatbot, Claude ...\nApr 15, 2026 \u2014 Anthropic is experiencing elevated error rates across its Claude chatbot, its application programming interface and Claude Code, according to"
+    ]
+   },
+   {
+    "title": "Elevated error rates for GPT 5.5 in Codex",
+    "url": "https://status.openai.com/incidents/01KTW7QY5W9DDYT0ETXX6MPVSY",
+    "excerpts": [
+     "Elevated error rates for GPT 5.5 in Codex\nJun 11, 2026 \u2014 Elevated error rates for GPT 5.5 in Codex Resolved\u00b7Degraded. All impacted services have now fully recovered. Thu, Jun 11, 2026, users are"
+    ]
+   },
+   {
+    "title": "Anthropic Status. Check if Anthropic is down or having an ...",
+    "url": "https://statusgator.com/services/anthropic",
+    "excerpts": [
+     "Anthropic Status. Check if Anthropic is down or having an ...\nStatusGator last checked the status of Anthropic on June 17, 2026 at 10:08 AM PDT and the service was operational. There have been 9 user-submitted reports of outages in the past 24 hours, but the outage is now resolved."
+    ]
+   },
+   {
+    "title": "xgboost/doc/prediction.rst at master \u00b7 dmlc/xgboost \u00b7 GitHub",
+    "url": "https://github.com/dmlc/xgboost/blob/master/doc/prediction.rst",
+    "excerpts": [
+     "xgboost/doc/prediction.rst at master \u00b7 dmlc/xgboost \u00b7 GitHub\nTraditionally XGBoost accepts only DMatrix for prediction, with wrappers like scikit-learn interface the construction happens internally. We added support for in-place predict to bypass the construction of DMatrix, which is slow and memory consuming."
+    ]
+   },
+   {
+    "title": "Prediction - XGBoost Documentation",
+    "url": "https://xgboost.readthedocs.io/en/latest/dev/group__Prediction.html",
+    "excerpts": [
+     "Prediction - XGBoost Documentation\nInplace prediction from CPU CSR matrix. Note: If the booster is configured to run on a CUDA device, XGBoost falls back to run prediction with DMatrix with a"
+    ]
+   },
+   {
+    "title": "Benchmark ONNX runtime performance with ...",
+    "url": "https://learn.arm.com/learning-paths/servers-and-cloud-computing/onnx-on-azure/benchmarking",
+    "excerpts": [
+     "Benchmark ONNX runtime performance with ...\nThese results on Arm64 virtual machines demonstrate low-latency inference, with consistent average inference times of approximately 1.86 ms. Throughput remains"
+    ]
+   },
+   {
+    "title": "Faster XGBoost, LightGBM, and CatBoost Inference on the CPU",
+    "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/faster-xgboost-light-gbm-catboost-inference-on-cpu.html",
+    "excerpts": [
+     "Faster XGBoost, LightGBM, and CatBoost Inference on the CPU\nIt offers better accuracy compared to many other techniques, even neural networks. Many people use XGBoost*, LightGBM, and CatBoost gradient boosting to solve various real-world problems, conduct research, and compete in Kaggle competitions. Although these frameworks give good performance out of the box, prediction speed can still be improved."
+    ]
+   },
+   {
+    "title": "onnx_et_al/part1_cpu/03_onnx_xgboost.py at main - GitHub",
+    "url": "https://github.com/srepho/onnx_et_al/blob/main/part1_cpu/03_onnx_xgboost.py",
+    "excerpts": [
+     "onnx_et_al/part1_cpu/03_onnx_xgboost.py at main - GitHub\n\"\"\"Module 3: XGBoost \u2192 ONNX Conversion and Benchmarking What you'll learn: - How to convert an XGBoost model to ONNX format - Performance comparison: native XGBoost vs ONNX Runtime - How XGBoost's inplace_predict compares as a Python-native optimisation - Threading overhead effects on single-row vs batch inference \"\"\" import os import sys"
+    ]
+   }
+  ],
+  "reasoning": "Step 1 reasoning (completeness): The field_answer presents a structured, citation-heavy narrative advocating a hybrid architecture (LLM for interpretation/proposal; deterministic code for final decision) with multiple claims about determinism, auditability, cost/latency, reliability, adversarial robustness, and HackerRank guidance. It includes executive summaries, evidence status tables, and decision-ready insights, aligned to the user\u2019s prompt requesting a structured, citation-heavy report with VERIFIED/UNVERIFIED tags and URLs. It covers which architecture to use, references to governance (GDPR, SR 11-7, FDA/healthcare guidance), industry practices (FICO Falcon), cost and latency trade-offs, adversarial considerations, and HackerRank statements. Therefore, in terms of the field_description (a citation-heavy, structured position paper with verifications), the field_answer addresses the requested themes and produces a comprehensive narrative. Some granular regulatory or evidence citations (GDPR Article 22, FDA HTI-1 specifics, SR 11-7 paragraph quotes, etc.) are embedded in the narrative as VERIFIED, but the excerpts provided do not explicitly contain every single regulatory citation claim or every exact claim, which will affect Step 2. Overall, the field_answer appears complete with respect to the requested coverage, so completeness is set to true.",
+  "confidence": "medium"
+ }
+]
