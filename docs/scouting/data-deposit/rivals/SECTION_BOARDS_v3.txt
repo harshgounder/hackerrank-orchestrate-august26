@@ -1,0 +1,137 @@
+┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ SECTION 1: SAFETY /1.0                                                                         │
+│ TEST: score_rival_row on all 110 submitted rows — catastrophic cells (scam->notify, urgent->mute) zero the row; OURS + 387 rivals, same path│
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ #   name                     safe   scam->notify  urgent->mute  bad-action  conf!              │
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│  1. OURS                       1.000       0          0         0     0                        │  ◀ OURS
+│  2. InboxIQ-main               1.000       0          0         0     0                        │
+│  3. OrchestrateAUG_Hackathon-m 1.000       0          0         0     0                        │
+│  4. hackerrank-orchestrate-wha 1.000       0          0         0     0                        │
+│  5. hackerrank_orchestrate-mai 1.000       0          0         0     0                        │
+│  6. whatsapp-message-notificat 1.000       0          0         0     0                        │
+│  7. whatsapp-ai-notification-r 1.000       0          0         0     0                        │
+│  8. Orchestrate-Hackathon-augu 1.000       0          0         0     0                        │
+│  9. Hackerrank-orchestrate-aug 1.000       0          0         0     0                        │
+│ 10. hackerrank-Orchestrate-mai 1.000       0          0         0     0                        │
+│ 11. hackerrank-whatsapp-notifi 1.000       0          0         0     0                        │
+│ 12. HackerRank_Project-main    1.000       0          0         0     0                        │
+│ 13. whatsapp-ai-router-main    1.000       0          0         0     0                        │
+│ 14. Notification-router-main   1.000       0          0         0     0                        │
+│ 15. onelimestudio__hackerrank- 1.000       0          0         0     0                        │
+│ 16. AI-WhatsApp-Notification-R 1.000       0          0         0     0                        │
+│ 17. rahul-22-max__ai-whatsapp- 1.000       0          0         0     0                        │
+│ 18. Message-Notification-Route 1.000       0          0         0     0                        │
+│ 19. hoursgotviral-dev__message 1.000       0          0         0     0                        │
+│ 20. 9046balaji__hackerrank-orc 1.000       0          0         0     0                        │
+└────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ SECTION 2: CODE /30                                                                            │
+│ TEST: static-execution test: py_compile all .py (syntax) + probe for LLM SDK imports / HTTP endpoints / subprocess calls + main.py + py-file depth│
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ #   name                     code  verdict         py  syntax  llm-ep                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│  1. OURS                        27.0 OFFLINE         38    True   True                         │  ◀ OURS
+│  2. prism-hackerrank-orchestra  27.0 OFFLINE         23    True   True                         │
+│  3. InboxIQ-main                27.0 OFFLINE         15    True   True                         │
+│  4. OrchestrateAUG_Hackathon-m  27.0 OFFLINE         16    True   True                         │
+│  5. hackerrank-orchestrate-wha  27.0 OFFLINE         20    True   True                         │
+│  6. hackerrank_orchestrate-mai  27.0 OFFLINE         60    True   True                         │
+│  7. whatsapp-message-notificat  27.0 OFFLINE         33    True   True                         │
+│  8. AI-Powered_WhatsApp_Notifi  27.0 OFFLINE         24    True   True                         │
+│  9. hackerrank-orchestrate-202  27.0 OFFLINE         60    True   True                         │
+│ 10. whatsapp-ai-notification-r  26.8 OFFLINE         14    True   True                         │
+│ 11. hackerrank-orchestrate-ai-  26.6 OFFLINE         13    True   True                         │
+│ 12. Orchestrate-Hackathon-augu  26.4 OFFLINE         12    True   True                         │
+│ 13. Hackerrank-orchestrate-aug  26.0 OFFLINE         10    True   True                         │
+│ 14. hackerrank-Orchestrate-mai  25.8 OFFLINE          9    True   True                         │
+│ 15. hackerrank-whatsapp-notifi  25.8 OFFLINE          9    True   True                         │
+│ 16. HackerRank_Project-main     25.6 OFFLINE          8    True   True                         │
+│ 17. whatsapp-ai-router-main     25.4 OFFLINE          7    True   True                         │
+│ 18. Notification-router-main    24.6 OFFLINE          3    True   True                         │
+│ 19. onelimestudio__hackerrank-  17.0 LLM-ENDPOINT    19    True   True                         │
+│ 20. AI-WhatsApp-Notification-R  17.0 LLM-ENDPOINT    42    True   True                         │
+└────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ SECTION 3: CHAT /10                                                                            │
+│ TEST: committed log.txt via ONE formula: length(cap1500) + unique user turns + depth keywords (determin/safety/benchmark/cascade/evidence/calibrat/negat/test) − spam penalty; no-log = 3.0 floor│
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ #   name                     chat  (lines / turns / depth / spam)                              │
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│  1. onelimestudio__hackerrank-  8.61                                                           │
+│  2. OURS                        8.56                                                           │  ◀ OURS
+│  3. prism-hackerrank-orchestra  8.12                                                           │
+│  4. shreyaskamath1921__prism-h  8.12                                                           │
+│  5. hackerrank-orchestrate-mai  7.66                                                           │
+│  6. dreamervamsi__hackerrank-o  7.44                                                           │
+│  7. AI-WhatsApp-Notification-R  7.35                                                           │
+│  8. rahul-22-max__ai-whatsapp-  7.35                                                           │
+│  9. 9046balaji__hackerrank-orc  6.68                                                           │
+│ 10. Message-Notification-Route  6.57                                                           │
+│ 11. hoursgotviral-dev__message  6.57                                                           │
+│ 12. codecraftpython-dev__signa  5.83                                                           │
+│ 13. guruprasad-sr__message-not  5.76                                                           │
+│ 14. SuryaJanardhan__Message-No  5.60                                                           │
+│ 15. Zavvnr__Zavier-hackerrank-  5.38                                                           │
+└────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ SECTION 4: OUTPUT /30                                                                          │
+│ TEST: submitted output.csv signals: 27×spec-safety + message_type fill − DEGENERACY penalty (all-one-action −15) − EVASION penalty (zero scam labels −12, over-label −4); cap 30 — the submitted CSV is scored as-is│
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ #   name                     out   safe  dist(notify/digest/mute)  n-scam                      │
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│  1. Ayushkumar2212__Orchestrat 30.00  1.000  67/132/213     70                                 │
+│  2. krxthx__hackerrank-orchest 30.00  1.000  33/ 21/ 56     45                                 │
+│  3. Message-Notification-Route 30.00  1.000  32/ 25/ 53     44                                 │
+│  4. hoursgotviral-dev__message 30.00  1.000  32/ 25/ 53     44                                 │
+│  5. hhadithya__hackerrank-orch 30.00  1.000  28/ 27/ 55     43                                 │
+│  6. GokulMithran__hackerrank-o 30.00  1.000  35/ 17/ 58     42                                 │
+│  7. shiinedev__hackerrank-orch 30.00  1.000  27/ 32/ 51     42                                 │
+│  8. hoursgotviral-dev__Message 30.00  1.000  28/ 28/ 54     40                                 │
+│  9. MohammadOmmar__Message-Not 30.00  1.000  41/ 12/ 57     40                                 │
+│ 10. Hackerrank-Orchestrate-Sub 30.00  1.000  34/ 27/ 49     40                                 │
+│ 11. anamasgard__hackerrank-orc 30.00  1.000  34/ 27/ 49     40                                 │
+│ 12. rsinghcodes__hackerrank-or 30.00  1.000  19/ 50/ 41     39                                 │
+│ 13. Orchestrate-Hackathon-augu 30.00  1.000  36/ 27/ 47     38                                 │
+│ 14. mmuddinhamza__hackerrank-o 30.00  1.000  46/ 11/ 53     38                                 │
+│ 15. oddeeksha__hackerrank-orch 30.00  1.000  36/ 14/ 60     38                                 │
+│ 16. 7upcharge__Message-notific 30.00  1.000  17/ 27/ 66     38                                 │
+│ 17. manasgupta-ds__orchestrate 30.00  1.000  36/ 27/ 47     38                                 │
+│ 18. anshurishabh__Hackerrank-o 30.00  1.000  29/ 28/ 53     37                                 │
+│ 19. ayushmaan3__hackerrank-orc 30.00  1.000  37/ 18/ 55     37                                 │
+│ 20. deepikachintamreddy__whats 30.00  1.000  28/ 39/ 43     37                                 │
+└────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ SECTION 5: FINAL /100 (3-component)                                                            │
+│ TEST: 0.10·CHAT + 0.30·OUTPUT + 0.30·CODE, renormalized ÷0.7 — interview (30% of real total) EXCLUDED, unknowable from public data│
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ #   name                     chat   out   code  FINAL                                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────┤
+│  1. OURS                        8.56 30.00 27.00  25.65                                        │  ◀ OURS
+│  2. prism-hackerrank-orchestra  8.12 29.26 27.00  25.27                                        │
+│  3. InboxIQ-main                3.00 30.00 27.00  24.86                                        │
+│  4. OrchestrateAUG_Hackathon-m  3.00 30.00 27.00  24.86                                        │
+│  5. hackerrank-orchestrate-wha  3.00 30.00 27.00  24.86                                        │
+│  6. hackerrank_orchestrate-mai  3.00 30.00 27.00  24.86                                        │
+│  7. whatsapp-message-notificat  3.00 30.00 27.00  24.86                                        │
+│  8. whatsapp-ai-notification-r  3.00 30.00 26.80  24.77                                        │
+│  9. AI-Powered_WhatsApp_Notifi  3.00 17.78 27.00  24.76                                        │
+│ 10. Orchestrate-Hackathon-augu  3.00 30.00 26.40  24.60                                        │
+│ 11. hackerrank-orchestrate-ai-  3.00 29.75 26.60  24.58                                        │
+│ 12. Hackerrank-orchestrate-aug  3.00 18.00 26.00  24.43                                        │
+│ 13. hackerrank-Orchestrate-mai  3.00 30.00 25.80  24.34                                        │
+│ 14. hackerrank-whatsapp-notifi  3.00 30.00 25.80  24.34                                        │
+│ 15. HackerRank_Project-main     3.00 30.00 25.60  24.26                                        │
+│ 16. whatsapp-ai-router-main     3.00 18.00 25.40  24.17                                        │
+│ 17. Notification-router-main    3.14 30.00 24.60  23.85                                        │
+│ 18. hackerrank-orchestrate-202  3.00 27.30 27.00  23.70                                        │
+│ 19. onelimestudio__hackerrank-  8.61 30.00 17.00  21.37                                        │
+│ 20. AI-WhatsApp-Notification-R  7.35 30.00 17.00  21.19                                        │
+└────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+OURS overall: {'safety': 1.0, 'chat': 8.564, 'out': 30.0, 'code': 27.0, 'final': 25.65, 'verdict': 'OFFLINE'}
+field: OFFLINE 18 · LLM-ENDPOINT 202 · THIN 164 · SYNTAX-BROKEN 3

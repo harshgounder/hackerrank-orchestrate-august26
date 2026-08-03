@@ -18,6 +18,9 @@ dist/
 # like the tracked CSVs, and zip EXCLUDES dataset/ so submission is unaffected.
 # (fixed 2026-08-02T11:35+05:30)
 
+# --- Rival-repo harvest (32GB, never committed) ---
+my-reseach/
+
 # --- Artifacts / reports (generated) ---
 artifacts/
 output.csv

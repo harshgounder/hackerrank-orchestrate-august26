@@ -1,0 +1,388 @@
+name,safety,scamN,emgM,badA,confB,mtype_empty,n_scam,n_notify,n_digest,n_mute,verdict,py,syntax,llm,chat,out,code,final,chinfo
+OURS,1.0,0,0,0,0,0,32,34,28,48,OFFLINE,38,True,False,8.564,30.0,27.0,25.65,"{'lines': 1258, 'uturns': 47, 'depth': 324, 'spam': 0.016}"
+prism-hackerrank-orchestrate-2026-main,0.9727,0,3,0,0,0,31,30,32,48,OFFLINE,23,True,False,8.115,29.26,27.0,25.27,"{'lines': 2844, 'uturns': 17, 'depth': 175, 'spam': 0.011}"
+InboxIQ-main,1.0,0,0,0,0,0,19,38,30,42,OFFLINE,15,True,False,3.0,30.0,27.0,24.86,{'no_log': True}
+OrchestrateAUG_Hackathon-main,1.0,0,0,0,0,0,8,0,101,9,OFFLINE,16,True,False,3.0,30.0,27.0,24.86,{'no_log': True}
+hackerrank-orchestrate-whatsapp-agent-main,1.0,0,0,0,0,0,31,26,31,53,OFFLINE,20,True,False,3.0,30.0,27.0,24.86,{'no_log': True}
+hackerrank_orchestrate-main,1.0,0,0,0,0,0,21,16,38,56,OFFLINE,60,True,False,3.0,30.0,27.0,24.86,{'no_log': True}
+whatsapp-message-notification-router-ai-main,1.0,0,0,0,0,0,23,42,45,23,OFFLINE,33,True,False,3.0,30.0,27.0,24.86,{'no_log': True}
+whatsapp-ai-notification-router-agent-main,1.0,0,0,0,0,0,24,24,51,35,OFFLINE,14,True,False,3.0,30.0,26.8,24.77,{'no_log': True}
+AI-Powered_WhatsApp_Notification_Router-main,0.9919,0,1,0,0,0,0,72,26,25,OFFLINE,24,True,False,3.0,17.78,27.0,24.76,{'no_log': True}
+Orchestrate-Hackathon-august26-main,1.0,0,0,0,0,0,38,36,27,47,OFFLINE,12,True,False,3.0,30.0,26.4,24.6,{'no_log': True}
+hackerrank-orchestrate-ai-router-main,0.9909,1,0,0,0,0,38,51,11,48,OFFLINE,13,True,False,3.0,29.75,26.6,24.58,{'no_log': True}
+Hackerrank-orchestrate-aug26-main,1.0,0,0,0,0,0,0,42,60,8,OFFLINE,10,True,False,3.0,18.0,26.0,24.43,{'no_log': True}
+hackerrank-Orchestrate-main,1.0,0,0,0,0,0,22,33,37,40,OFFLINE,9,True,False,3.0,30.0,25.8,24.34,{'no_log': True}
+hackerrank-whatsapp-notification-router-main,1.0,0,0,0,0,0,9,27,57,26,OFFLINE,9,True,False,3.0,30.0,25.8,24.34,{'no_log': True}
+HackerRank_Project-main,1.0,0,0,0,0,0,31,30,28,52,OFFLINE,8,True,False,3.0,30.0,25.6,24.26,{'no_log': True}
+whatsapp-ai-router-main,1.0,0,0,0,0,0,0,37,38,35,OFFLINE,7,True,False,3.0,18.0,25.4,24.17,{'no_log': True}
+Notification-router-main,1.0,0,0,0,0,0,21,35,37,38,OFFLINE,3,True,False,3.143,30.0,24.6,23.85,"{'lines': 74, 'uturns': 0, 'depth': 1, 'spam': 0.0}"
+hackerrank-orchestrate-2026-main,0.9,11,0,0,0,0,11,9,66,35,OFFLINE,60,True,False,3.0,27.3,27.0,23.7,{'no_log': True}
+onelimestudio__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,31,31,28,51,LLM-ENDPOINT,19,True,True,8.612,30.0,17.0,21.37,"{'lines': 2404, 'uturns': 30, 'depth': 183, 'spam': 0.007}"
+AI-WhatsApp-Notification-Router-main,1.0,0,0,0,0,0,28,47,21,42,LLM-ENDPOINT,42,True,True,7.348,30.0,17.0,21.19,"{'lines': 3114, 'uturns': 0, 'depth': 341, 'spam': 0.076}"
+rahul-22-max__ai-whatsapp-notification-router__main,1.0,0,0,0,0,0,28,47,21,42,LLM-ENDPOINT,18,True,True,7.348,30.0,17.0,21.19,"{'lines': 3114, 'uturns': 0, 'depth': 341, 'spam': 0.076}"
+Message-Notification-Router-main,1.0,0,0,0,0,0,44,32,25,53,LLM-ENDPOINT,60,True,True,6.568,30.0,17.0,21.08,"{'lines': 723, 'uturns': 20, 'depth': 84, 'spam': 0.033}"
+hoursgotviral-dev__message-notification-router__main,1.0,0,0,0,0,0,44,32,25,53,LLM-ENDPOINT,17,True,True,6.568,30.0,17.0,21.08,"{'lines': 723, 'uturns': 20, 'depth': 84, 'spam': 0.033}"
+hackerrank-orchestrate-main,0.9818,0,2,0,0,0,30,39,21,50,LLM-ENDPOINT,60,True,True,7.658,29.51,17.0,21.03,"{'lines': 1983, 'uturns': 102, 'depth': 36, 'spam': 0.031}"
+9046balaji__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,37,19,54,LLM-ENDPOINT,14,True,True,6.676,30.0,16.8,21.01,"{'lines': 770, 'uturns': 37, 'depth': 56, 'spam': 0.057}"
+codecraftpython-dev__signalos---ai-message-intelligence__main,1.0,0,0,0,0,0,24,19,65,26,LLM-ENDPOINT,28,True,True,5.834,30.0,17.0,20.98,"{'lines': 1124, 'uturns': 0, 'depth': 49, 'spam': 0.01}"
+AI-powered-WhatsApp-notification-router-main,1.0,0,0,0,0,0,36,25,33,52,LLM-ENDPOINT,21,True,True,4.674,30.0,17.0,20.81,"{'lines': 367, 'uturns': 17, 'depth': 29, 'spam': 0.078}"
+vinayak-swain__ai-powered-whatsapp-notification-router__main,1.0,0,0,0,0,0,36,25,33,52,LLM-ENDPOINT,21,True,True,4.674,30.0,17.0,20.81,"{'lines': 367, 'uturns': 17, 'depth': 29, 'spam': 0.078}"
+omar2004khaled__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,16,12,70,28,LLM-ENDPOINT,17,True,True,4.21,30.0,17.0,20.74,"{'lines': 386, 'uturns': 0, 'depth': 29, 'spam': 0.007}"
+aarushvarma00__orchestrate-message-router__main,1.0,0,0,0,0,0,23,29,32,49,LLM-ENDPOINT,18,True,True,4.059,30.0,17.0,20.72,"{'lines': 372, 'uturns': 10, 'depth': 7, 'spam': 0.038}"
+orchestrate-message-router-main,1.0,0,0,0,0,0,23,29,32,49,LLM-ENDPOINT,18,True,True,4.059,30.0,17.0,20.72,"{'lines': 372, 'uturns': 10, 'depth': 7, 'spam': 0.038}"
+10-Mohan__whatsapp-notification-router__main,1.0,0,0,0,0,0,22,15,50,45,LLM-ENDPOINT,13,True,True,4.744,30.0,16.6,20.65,"{'lines': 598, 'uturns': 18, 'depth': 10, 'spam': 0.064}"
+bhagyashreekarale__whatsapp-notification-router-ai__master,1.0,0,0,0,0,0,17,28,46,36,LLM-ENDPOINT,21,True,True,3.574,30.0,17.0,20.65,"{'lines': 136, 'uturns': 0, 'depth': 22, 'spam': 0.046}"
+whatsapp-notification-router-ai-master,1.0,0,0,0,0,0,17,28,46,36,LLM-ENDPOINT,21,True,True,3.574,30.0,17.0,20.65,"{'lines': 136, 'uturns': 0, 'depth': 22, 'spam': 0.046}"
+message-notification-router-main,1.0,0,0,0,0,0,30,36,21,53,LLM-ENDPOINT,60,True,True,3.44,30.0,17.0,20.63,"{'lines': 39, 'uturns': 10, 'depth': 0, 'spam': 0.0}"
+Kingsterzgaming__whatsapp_notification_router__main,1.0,0,0,0,0,0,32,20,42,48,LLM-ENDPOINT,60,True,True,3.202,30.0,17.0,20.6,"{'lines': 49, 'uturns': 0, 'depth': 6, 'spam': 0.0}"
+MessageNotificationRouter-main,1.0,0,0,0,0,0,21,14,51,45,LLM-ENDPOINT,31,True,True,3.168,30.0,17.0,20.6,"{'lines': 146, 'uturns': 6, 'depth': 0, 'spam': 0.15}"
+nikhileshsirohi__whatsapp-message-notification-router__main,1.0,0,0,0,0,0,32,27,35,48,LLM-ENDPOINT,30,True,True,3.217,30.0,17.0,20.6,"{'lines': 116, 'uturns': 6, 'depth': 13, 'spam': 0.231}"
+hackerrank-orchestrate-august26-main,1.0,0,0,0,0,0,18,19,49,42,LLM-ENDPOINT,60,True,True,3.093,30.0,17.0,20.58,"{'lines': 113, 'uturns': 5, 'depth': 5, 'spam': 0.191}"
+16A9DA__whatsapp-notification-router__main,1.0,0,0,0,0,0,32,39,23,48,LLM-ENDPOINT,15,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+AI-Message-Notification-Router-main,1.0,0,0,0,0,0,0,2,96,12,LLM-ENDPOINT,34,True,True,3.0,18.0,17.0,20.57,{'no_log': True}
+AarushVarma00__orchestrate-message-router__main,1.0,0,0,0,0,0,23,29,32,49,LLM-ENDPOINT,18,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Devx2107__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,23,25,42,43,LLM-ENDPOINT,15,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Doota-main,1.0,0,0,0,0,0,27,31,34,45,LLM-ENDPOINT,17,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Elsh22__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,29,33,24,53,LLM-ENDPOINT,60,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+GokulMithran__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,42,35,17,58,LLM-ENDPOINT,20,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+HackerRank-Orchestrate-Aug-26--main,1.0,0,0,0,0,0,27,13,37,60,LLM-ENDPOINT,18,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Hackerrank-Orchestrate-Aug2026-main,1.0,0,0,0,0,0,32,25,31,54,LLM-ENDPOINT,17,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Nikhil-Kotte__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,26,31,28,51,LLM-ENDPOINT,37,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+NotifyMe-main,1.0,0,0,0,0,0,35,24,40,46,LLM-ENDPOINT,19,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+PingWise-main,1.0,0,0,0,0,0,35,29,27,54,LLM-ENDPOINT,20,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Priority-Message-Inbox-AI-Agent-main,1.0,0,0,0,0,0,17,36,33,41,LLM-ENDPOINT,38,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Rohan1105__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,32,24,54,LLM-ENDPOINT,15,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Rohit025005__Message-Notification-Router__main,1.0,0,0,0,0,0,30,38,25,47,LLM-ENDPOINT,33,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+SangeethaKumari__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,36,29,32,49,LLM-ENDPOINT,21,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Thesilentprogramer__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,37,18,55,LLM-ENDPOINT,28,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Ujjwal-Singh-20__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,21,45,35,30,LLM-ENDPOINT,28,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+Venkat-Kolasani__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,29,14,43,53,LLM-ENDPOINT,27,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+adarshcod30__Message-Notification-Router__main,1.0,0,0,0,0,0,32,33,25,52,LLM-ENDPOINT,29,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+anshurishabh__Hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,37,29,28,53,LLM-ENDPOINT,60,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+archiik04__message-notification-router__main,1.0,0,0,0,0,0,28,30,28,52,LLM-ENDPOINT,22,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+aruneem-bhowmick__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,16,35,33,42,LLM-ENDPOINT,60,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+arunkumar0398__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,13,27,25,58,LLM-ENDPOINT,29,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+aryanhirudkar__whatsapp-message-notification-router__main,1.0,0,0,0,0,0,32,44,14,52,LLM-ENDPOINT,34,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+avnii-goel__hackerrank-orchestrate-aug2026__main,1.0,0,0,0,0,0,32,25,31,54,LLM-ENDPOINT,17,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+ayushmaan3__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,37,37,18,55,LLM-ENDPOINT,60,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+baqaabbas84-creator__messagenotificationrouter__main,1.0,0,0,0,0,0,15,81,14,15,LLM-ENDPOINT,23,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+bilalraohamza__whatsapp-notification-router__main,1.0,0,0,0,0,0,31,39,20,51,LLM-ENDPOINT,20,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+deepankarsingh106__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,16,30,40,40,LLM-ENDPOINT,26,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+deepikachintamreddy__whatsapp-message-notification-router__main,1.0,0,0,0,0,0,37,28,39,43,LLM-ENDPOINT,16,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+deshanekanayaka__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,31,40,18,52,LLM-ENDPOINT,17,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+dev2703__priority-message-inbox-ai-agent__main,1.0,0,0,0,0,0,17,36,33,41,LLM-ENDPOINT,38,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+flash2332__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,33,43,34,33,LLM-ENDPOINT,25,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+ganeshlakshmana__message-notification-router__main,1.0,0,0,0,0,0,31,34,23,53,LLM-ENDPOINT,51,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+goutampatil-alt__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,18,19,49,42,LLM-ENDPOINT,33,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+grensuke__notifyme__main,1.0,0,0,0,0,0,35,24,40,46,LLM-ENDPOINT,19,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+hackerrank-orchestrate-08-main,1.0,0,0,0,0,0,29,33,25,52,LLM-ENDPOINT,16,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+hackerrank-orchestrate-aug26-main,1.0,0,0,0,0,0,34,33,26,51,LLM-ENDPOINT,27,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+harshtripathi6__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,25,29,26,55,LLM-ENDPOINT,22,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+hoursgotviral-dev__Message-Notification-Router__main,1.0,0,0,0,0,0,40,28,28,54,LLM-ENDPOINT,16,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+imadnan4__whatsapp-message-notification-router__main,1.0,0,0,0,0,0,34,36,21,53,LLM-ENDPOINT,25,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+ishanavasthi__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,29,37,22,51,LLM-ENDPOINT,21,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+jaybhayeom__hackerrank-orchestrate-aug-26-__main,1.0,0,0,0,0,0,27,13,37,60,LLM-ENDPOINT,18,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+jeevanchiru17__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,10,8,73,29,LLM-ENDPOINT,15,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+kassasana__message-notification-router__main,1.0,0,0,0,0,0,30,33,26,51,LLM-ENDPOINT,20,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+kishoreb25__wa-triage__main,1.0,0,0,0,0,0,31,63,14,33,LLM-ENDPOINT,32,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+km-in__pingwise__main,1.0,0,0,0,0,0,35,29,27,54,LLM-ENDPOINT,20,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+kpatc__multimodal-notification-router__main,1.0,0,0,0,0,0,12,31,33,46,LLM-ENDPOINT,49,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+krxthx__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,45,33,21,56,LLM-ENDPOINT,46,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+malithjd__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,32,32,31,47,LLM-ENDPOINT,27,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+mimjk__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,22,28,52,30,LLM-ENDPOINT,20,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+mmuddinhamza__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,38,46,11,53,LLM-ENDPOINT,26,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+multimodal-notification-router-main,1.0,0,0,0,0,0,12,31,33,46,LLM-ENDPOINT,49,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+nikhileshsirohi__Whatsapp-Message-Notification-Router__main,1.0,0,0,0,0,0,32,27,35,48,LLM-ENDPOINT,30,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+palak-38__hackerrank-orchestrate-08__main,1.0,0,0,0,0,0,29,33,25,52,LLM-ENDPOINT,16,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+palak-38__random__main,1.0,0,0,0,0,0,29,33,25,52,LLM-ENDPOINT,16,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+parvm1102__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,29,38,20,52,LLM-ENDPOINT,33,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+paulpio__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,30,29,51,LLM-ENDPOINT,29,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+pmrinal2005__Doota__main,1.0,0,0,0,0,0,27,31,34,45,LLM-ENDPOINT,15,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+pmrinal2005__doota__main,1.0,0,0,0,0,0,27,31,34,45,LLM-ENDPOINT,17,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+rohit025005__message-notification-router__main,1.0,0,0,0,0,0,30,38,25,47,LLM-ENDPOINT,40,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+rshamith777-cpu__messagepilot-ai__main,1.0,0,0,0,0,0,10,52,16,42,LLM-ENDPOINT,58,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+sadnyd__Message-Notification-Router__main,1.0,0,0,0,0,0,26,30,36,44,LLM-ENDPOINT,32,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+sailikhithakula20-ux__hackerrank-orchestrate-aug26__main,1.0,0,0,0,0,0,34,33,26,51,LLM-ENDPOINT,27,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+sarvesh-official__whatsapp-notification-router__main,1.0,0,0,0,0,0,34,32,22,56,LLM-ENDPOINT,17,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+shiva-reddy-1001__whatsapp-notification-router__main,1.0,0,0,0,0,0,25,41,17,52,LLM-ENDPOINT,26,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+siddhihingne12__Message-Notification-Router__main,1.0,0,0,0,0,0,16,25,50,35,LLM-ENDPOINT,16,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+sohitkumar7505__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,14,36,40,34,LLM-ENDPOINT,43,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+suryapradipta__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,35,24,51,LLM-ENDPOINT,18,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+tiagohgarcia__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,31,26,53,LLM-ENDPOINT,16,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+vanyanain__message-notification-router__main,1.0,0,0,0,0,0,27,32,31,47,LLM-ENDPOINT,29,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+vishallakshmikanthan__message-notification-router__main,1.0,0,0,0,0,0,27,11,49,50,LLM-ENDPOINT,60,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+wa-triage-main,1.0,0,0,0,0,0,31,63,14,33,LLM-ENDPOINT,32,True,True,3.0,30.0,17.0,20.57,{'no_log': True}
+mayankmikin__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,23,0,68,42,LLM-ENDPOINT,11,True,True,5.183,30.0,16.2,20.54,"{'lines': 110, 'uturns': 0, 'depth': 110, 'spam': 0.0}"
+april-hpxd__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,16,20,34,56,LLM-ENDPOINT,14,True,True,3.0,30.0,16.8,20.49,{'no_log': True}
+Balajee12__Message-Notification-Router__main,0.9909,0,1,0,0,0,32,12,46,52,LLM-ENDPOINT,20,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+TJCoppess__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,30,33,26,51,LLM-ENDPOINT,23,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+abhi0049k__message-notification-router__main,0.9909,0,1,0,0,0,33,35,23,52,LLM-ENDPOINT,16,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+atharav001__whatsapp-message-notification-router__main,0.9909,0,1,0,0,0,39,23,35,52,LLM-ENDPOINT,18,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+jeffreychu0__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,34,35,21,54,LLM-ENDPOINT,19,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+kkabilan07__hackerrank-orchestrate-august26__main,0.9909,0,0,1,0,0,31,13,67,30,LLM-ENDPOINT,22,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+sarveswaranmg15__hackerrank_orchestrate__main,0.9909,0,1,0,0,0,37,32,19,59,LLM-ENDPOINT,27,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+smishraa30__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,32,28,31,51,LLM-ENDPOINT,15,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+whatsapp-message-notification-router-main,0.9909,0,1,0,0,0,39,23,35,52,LLM-ENDPOINT,60,True,True,3.0,29.75,17.0,20.47,{'no_log': True}
+Aqureshi106__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,32,35,25,50,LLM-ENDPOINT,13,True,True,3.0,30.0,16.6,20.4,{'no_log': True}
+Manvi0408__Message-Notification-Router__main,1.0,0,0,0,0,0,33,28,29,53,LLM-ENDPOINT,13,True,True,3.0,30.0,16.6,20.4,{'no_log': True}
+WhatsappNotificationRouter-main,1.0,0,0,0,0,0,31,29,32,49,LLM-ENDPOINT,13,True,True,3.0,30.0,16.6,20.4,{'no_log': True}
+charanjot27__whatsappnotificationrouter__main,1.0,0,0,0,0,0,31,29,32,49,LLM-ENDPOINT,13,True,True,3.0,30.0,16.6,20.4,{'no_log': True}
+rakshitarawat81-jpg__ai-message-notification-router__main,1.0,0,0,0,0,0,0,2,96,12,LLM-ENDPOINT,13,True,True,3.0,18.0,16.6,20.4,{'no_log': True}
+vinayux8055__hackerrank-orchestrate-august26-main__main,1.0,0,0,0,0,0,21,21,41,48,LLM-ENDPOINT,13,True,True,3.0,30.0,16.6,20.4,{'no_log': True}
+WhatsApp-Notification-Router-main,0.9818,2,0,0,0,0,33,49,7,54,LLM-ENDPOINT,25,True,True,3.0,29.51,17.0,20.36,{'no_log': True}
+akuma496__hackerrank-orchestrate-august26__main,0.9818,0,2,0,0,0,38,35,23,52,LLM-ENDPOINT,30,True,True,3.0,29.51,17.0,20.36,{'no_log': True}
+mehta-vedant__hackerrank-orchestrate-august26__main,0.9818,0,2,0,0,0,31,33,23,54,LLM-ENDPOINT,26,True,True,3.0,29.51,17.0,20.36,{'no_log': True}
+kairav7220__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,34,38,17,55,LLM-ENDPOINT,11,True,True,4.492,29.75,16.2,20.34,"{'lines': 326, 'uturns': 15, 'depth': 26, 'spam': 0.067}"
+caleb-andersen__hackerrank-orchestrate-august26__main,0.9792,4,0,0,0,0,50,0,108,84,LLM-ENDPOINT,46,True,True,3.0,29.44,17.0,20.33,{'no_log': True}
+DeepuKun__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,17,27,52,31,LLM-ENDPOINT,12,True,True,3.0,30.0,16.4,20.31,{'no_log': True}
+FerLpz55__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,24,19,41,50,LLM-ENDPOINT,12,True,True,3.0,30.0,16.4,20.31,{'no_log': True}
+akshadarpatill__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,23,64,10,36,LLM-ENDPOINT,12,True,True,3.0,30.0,16.4,20.31,{'no_log': True}
+thanusreesomareddy__tower-message-router__main,1.0,0,0,0,0,0,19,21,41,48,LLM-ENDPOINT,12,True,True,3.0,30.0,16.4,20.31,{'no_log': True}
+xucenying__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,31,35,22,53,LLM-ENDPOINT,12,True,True,3.0,30.0,16.4,20.31,{'no_log': True}
+ShubhamPrakash26__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,31,36,19,55,LLM-ENDPOINT,13,True,True,3.0,29.75,16.6,20.29,{'no_log': True}
+Whatsapp-Message-Notification-Router-main,0.9727,0,3,0,0,0,43,32,18,60,LLM-ENDPOINT,50,True,True,3.217,29.26,17.0,20.29,"{'lines': 116, 'uturns': 6, 'depth': 13, 'spam': 0.231}"
+OneLimeStudio__hackerrank-orchestrate-august26__main,0.9727,2,1,0,0,0,28,43,14,53,LLM-ENDPOINT,18,True,True,3.0,29.26,17.0,20.26,{'no_log': True}
+antrika02__hackerrank-orchestrate-ai-router__main,0.9727,0,0,3,0,0,17,44,28,38,LLM-ENDPOINT,28,True,True,3.0,29.26,17.0,20.26,{'no_log': True}
+vijay431__hackerrank-orchestrate-august26__main,0.9727,0,3,0,0,0,31,33,10,67,LLM-ENDPOINT,15,True,True,3.0,29.26,17.0,20.26,{'no_log': True}
+5imyboy__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,37,33,21,56,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+AdityaShankarChowdhury__Message-Notification-Router__main,1.0,0,0,0,0,0,14,20,39,51,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+CHUAIXU9804__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,31,31,28,51,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+Message_Notification_Router_Agent-main,1.0,0,0,0,0,0,20,34,37,39,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+NiteshSingh3228__message-notification-router-orchestrate-triage__main,1.0,0,0,0,0,0,27,42,41,27,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+ankushmishra641__message-notification-router__main,1.0,0,0,0,0,0,10,21,55,34,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+forhad-h__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,36,34,21,55,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+qasim233__message_notification_router_agent__main,1.0,0,0,0,0,0,20,34,37,39,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+rehaan-ahmad__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,14,16,54,40,LLM-ENDPOINT,11,True,True,3.0,30.0,16.2,20.23,{'no_log': True}
+tejrai07__hackerrank-orchestrate-august26__main,0.9908,1,0,0,0,0,8,25,1,83,LLM-ENDPOINT,12,True,True,3.0,29.75,16.4,20.21,{'no_log': True}
+RoutIQ-main,0.9727,0,3,0,0,0,29,31,25,54,LLM-ENDPOINT,14,True,True,3.0,29.26,16.8,20.17,{'no_log': True}
+kanagavelak__routiq__main,0.9727,0,3,0,0,0,29,31,25,54,LLM-ENDPOINT,14,True,True,3.0,29.26,16.8,20.17,{'no_log': True}
+Hackerrank-orchestrate-main,1.0,0,0,0,0,0,31,35,24,51,LLM-ENDPOINT,10,True,True,3.0,30.0,16.0,20.14,{'no_log': True}
+anucodes-hub__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,8,18,17,75,LLM-ENDPOINT,10,True,True,3.0,30.0,16.0,20.14,{'no_log': True}
+pratiksoni1402__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,58,22,26,62,LLM-ENDPOINT,10,True,True,3.0,26.0,16.0,20.14,{'no_log': True}
+siddharth-k7__hackerrank-orchestrate__main,1.0,0,0,0,0,0,31,35,24,51,LLM-ENDPOINT,10,True,True,3.0,30.0,16.0,20.14,{'no_log': True}
+vikas27-web__Whatsapp_notification_router__main,1.0,0,0,0,0,0,21,31,29,50,LLM-ENDPOINT,10,True,True,3.0,30.0,16.0,20.14,{'no_log': True}
+kerrykearns__hackerrank-orchestrate-august26__main,0.9909,1,0,0,0,0,35,34,27,49,LLM-ENDPOINT,11,True,True,3.0,29.75,16.2,20.12,{'no_log': True}
+onedev-harsh__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,11,20,64,26,LLM-ENDPOINT,9,True,True,3.093,30.0,15.8,20.07,"{'lines': 113, 'uturns': 5, 'depth': 5, 'spam': 0.191}"
+Hackerrank_orchestrate_aug26-main,1.0,0,0,0,0,0,3,29,48,33,LLM-ENDPOINT,9,True,True,3.0,30.0,15.8,20.06,{'no_log': True}
+Kalyan-Burada__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,18,12,58,40,LLM-ENDPOINT,9,True,True,3.0,30.0,15.8,20.06,{'no_log': True}
+bharathy2302__hackerrank_orchestrate_aug26__main,1.0,0,0,0,0,0,3,29,48,33,LLM-ENDPOINT,9,True,True,3.0,30.0,15.8,20.06,{'no_log': True}
+kashish836__whatsapp-notification-router__main,1.0,0,0,0,0,0,24,30,51,29,LLM-ENDPOINT,9,True,True,3.0,30.0,15.8,20.06,{'no_log': True}
+nsky26__whatsapp-message-router__main,1.0,0,0,0,0,0,15,18,63,29,LLM-ENDPOINT,9,True,True,3.0,30.0,15.8,20.06,{'no_log': True}
+qiqixie509__hackerrank-orchestrate-august26__main,0.9545,0,0,5,0,0,35,41,39,30,LLM-ENDPOINT,23,True,True,3.0,28.77,17.0,20.05,{'no_log': True}
+Sahand-rdl__WhatsApp-Message-Notifier__main,0.9818,0,0,2,0,0,39,41,22,47,LLM-ENDPOINT,11,True,True,3.0,29.51,16.2,20.02,{'no_log': True}
+shalinimimrot__whatsapp-notification-router__main,0.9818,2,0,0,0,0,33,49,7,54,LLM-ENDPOINT,11,True,True,3.0,29.51,16.2,20.02,{'no_log': True}
+mekala-vigneshwar__messagenotificationrouter__main,1.0,0,0,0,0,0,21,14,51,45,LLM-ENDPOINT,8,True,True,3.168,30.0,15.6,20.0,"{'lines': 146, 'uturns': 6, 'depth': 0, 'spam': 0.15}"
+priyash-singh__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,8,28,74,8,LLM-ENDPOINT,8,True,True,3.083,30.0,15.6,19.98,"{'lines': 27, 'uturns': 1, 'depth': 0, 'spam': 0.0}"
+MEKALA-VIGNESHWAR__MessageNotificationRouter__main,1.0,0,0,0,0,0,21,14,51,45,LLM-ENDPOINT,8,True,True,3.0,30.0,15.6,19.97,{'no_log': True}
+Prakeya__Message-Notification-Router__main,1.0,0,0,0,0,0,13,38,38,34,LLM-ENDPOINT,8,True,True,3.0,30.0,15.6,19.97,{'no_log': True}
+ronaksarda__hackerrank-orchestrate-august__main,1.0,0,0,0,0,0,28,31,43,36,LLM-ENDPOINT,8,True,True,3.0,30.0,15.6,19.97,{'no_log': True}
+subhasishsaha__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,22,9,54,47,LLM-ENDPOINT,8,True,True,3.0,30.0,15.6,19.97,{'no_log': True}
+Ashraf0705__whatsapp-notification-router__main,0.9909,0,1,0,0,0,32,31,23,56,LLM-ENDPOINT,9,True,True,3.0,29.75,15.8,19.95,{'no_log': True}
+samyra312007__hackerrank-orchestrate-august26__main,0.9455,0,6,0,0,0,40,21,20,69,LLM-ENDPOINT,16,True,True,3.0,28.53,17.0,19.94,{'no_log': True}
+ParasArya289__Message-Notification-Router__main,0.9818,0,0,2,0,0,14,51,28,31,LLM-ENDPOINT,10,True,True,3.0,29.51,16.0,19.93,{'no_log': True}
+ShArafat58__orchestrate-message-router__main,1.0,0,0,0,0,0,34,20,38,52,LLM-ENDPOINT,7,True,True,3.0,30.0,15.4,19.89,{'no_log': True}
+Whatsapp_Notification_Router-main,1.0,0,0,0,0,0,27,26,33,51,LLM-ENDPOINT,7,True,True,3.0,30.0,15.4,19.89,{'no_log': True}
+hackkerrank-orchestrate-main,1.0,0,0,0,0,0,37,37,16,57,LLM-ENDPOINT,7,True,True,3.0,30.0,15.4,19.89,{'no_log': True}
+hmtgit7__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,35,21,31,58,LLM-ENDPOINT,7,True,True,3.0,30.0,15.4,19.89,{'no_log': True}
+mcat3__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,28,24,36,50,LLM-ENDPOINT,7,True,True,3.0,30.0,15.4,19.89,{'no_log': True}
+real-zephex__hackkerrank-orchestrate__main,1.0,0,0,0,0,0,37,37,16,57,LLM-ENDPOINT,7,True,True,3.0,30.0,15.4,19.89,{'no_log': True}
+shreyadeshmukh13__whatsapp_notification_router__main,1.0,0,0,0,0,0,27,26,33,51,LLM-ENDPOINT,7,True,True,3.0,30.0,15.4,19.89,{'no_log': True}
+Bolajiomo99__Message-Notification-Router__main,0.9909,0,1,0,0,0,26,24,33,53,LLM-ENDPOINT,8,True,True,3.0,29.75,15.6,19.87,{'no_log': True}
+Mahee0117__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,45,37,18,55,LLM-ENDPOINT,8,True,True,3.0,29.75,15.6,19.87,{'no_log': True}
+Vineshnayak__NotifyIQ__main,0.9455,6,0,0,0,0,14,79,23,8,LLM-ENDPOINT,14,True,True,3.0,28.53,16.8,19.85,{'no_log': True}
+Arvind13s__Message-Notification-Router__main,1.0,0,0,0,0,0,36,14,37,59,LLM-ENDPOINT,6,True,True,3.0,30.0,15.2,19.8,{'no_log': True}
+Hackerrank-Orchestrate-August-submission-main,1.0,0,0,0,0,0,28,19,40,51,LLM-ENDPOINT,6,True,True,3.0,30.0,15.2,19.8,{'no_log': True}
+adiancodes__hackerrank-orchestrate-august-submission__main,1.0,0,0,0,0,0,28,19,40,51,LLM-ENDPOINT,6,True,True,3.0,30.0,15.2,19.8,{'no_log': True}
+peruribalasurya-debug__Whatsapp_agent__main,1.0,0,0,0,0,0,13,34,37,39,LLM-ENDPOINT,6,True,True,3.0,30.0,15.2,19.8,{'no_log': True}
+samartthhiregoudar-droid__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,19,10,58,42,LLM-ENDPOINT,6,True,True,3.0,30.0,15.2,19.8,{'no_log': True}
+ahmee20__whatsapp-message-notification-router__main,0.9727,0,3,0,0,0,43,32,18,60,LLM-ENDPOINT,9,True,True,3.0,29.26,15.8,19.74,{'no_log': True}
+mehmetcagriekici__hackerrank-orchestrate-august26__main,0.9273,0,8,0,0,0,0,66,0,44,LLM-ENDPOINT,24,True,True,3.0,16.04,17.0,19.73,{'no_log': True}
+ameerspersonal__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,34,28,29,53,LLM-ENDPOINT,5,True,True,3.0,30.0,15.0,19.71,{'no_log': True}
+AI-Powered-WhatsApp-Notification-Router-main,0.9455,6,0,0,0,0,17,70,18,22,LLM-ENDPOINT,12,True,True,3.0,28.53,16.4,19.68,{'no_log': True}
+anshkharbanda__ai-powered-whatsapp-notification-router__main,0.9455,6,0,0,0,0,17,70,18,22,LLM-ENDPOINT,12,True,True,3.0,28.53,16.4,19.68,{'no_log': True}
+Uttam1230998897987879__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,27,46,24,40,LLM-ENDPOINT,4,True,True,3.0,30.0,14.8,19.63,{'no_log': True}
+S-Aditya-72__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,39,33,20,57,LLM-ENDPOINT,5,True,True,3.0,29.75,15.0,19.61,{'no_log': True}
+Whatsapp-message-notification-router-main,1.0,0,0,0,0,0,0,80,30,0,LLM-ENDPOINT,3,True,True,3.0,18.0,14.6,19.54,{'no_log': True}
+padmavathipachitala__whatsapp-message-notification-router__main,1.0,0,0,0,0,0,0,80,30,0,LLM-ENDPOINT,3,True,True,3.0,18.0,14.6,19.54,{'no_log': True}
+AI-powered-notification-router-for-whatsApp-main,0.9091,5,0,5,0,0,21,41,58,11,LLM-ENDPOINT,60,True,True,3.0,27.55,17.0,19.52,{'no_log': True}
+mohankumar908__ai-powered-notification-router-for-whatsapp__main,0.9091,5,0,5,0,0,21,41,58,11,LLM-ENDPOINT,60,True,True,3.0,27.55,17.0,19.52,{'no_log': True}
+M-u-r-a-r-i__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,23,40,27,43,LLM-ENDPOINT,2,True,True,3.0,30.0,14.4,19.46,{'no_log': True}
+harsh6054__Message-Notification-Router__main,1.0,0,0,0,0,0,25,19,45,46,LLM-ENDPOINT,2,True,True,3.0,30.0,14.4,19.46,{'no_log': True}
+thorOdinson16__OrchestNotifRoute__main,1.0,0,0,0,0,0,31,29,27,54,LLM-ENDPOINT,2,True,True,3.0,30.0,14.4,19.46,{'no_log': True}
+Bhargavi-hash__hackerrank-orchestrate-august26__main,0.9364,0,7,0,0,0,33,35,24,51,LLM-ENDPOINT,10,True,True,3.0,28.28,16.0,19.41,{'no_log': True}
+mehedi-wsl__whatsapp-orchestrator__main,0.9,0,11,0,0,0,23,34,25,51,LLM-ENDPOINT,12,True,True,3.0,27.3,16.4,19.16,{'no_log': True}
+whatsapp-orchestrator-main,0.9,0,11,0,0,0,23,34,25,51,LLM-ENDPOINT,12,True,True,3.0,27.3,16.4,19.16,{'no_log': True}
+HR_Orchestrate_August-main,0.8909,0,12,0,0,0,0,7,57,46,LLM-ENDPOINT,13,True,True,3.0,15.05,16.6,19.14,{'no_log': True}
+rahul-8283__hr_orchestrate_august__main,0.8909,0,12,0,0,0,0,7,57,46,LLM-ENDPOINT,13,True,True,3.0,15.05,16.6,19.14,{'no_log': True}
+Orchestrate-hackathon-main,0.8636,15,0,0,0,0,21,63,17,30,LLM-ENDPOINT,22,True,True,3.0,26.32,17.0,18.99,{'no_log': True}
+charishmap3__orchestrate-hackathon__main,0.8636,15,0,0,0,0,21,63,17,30,LLM-ENDPOINT,22,True,True,3.0,26.32,17.0,18.99,{'no_log': True}
+veer0729__hackerrank-orchestrate-august26__main,0.8818,0,0,13,0,0,38,3,66,41,LLM-ENDPOINT,9,True,True,3.0,26.81,15.8,18.69,{'no_log': True}
+shreyaskamath1921__prism-hackerrank-orchestrate-2026__main,0.9727,0,3,0,0,0,31,30,32,48,THIN,23,True,False,8.115,29.26,11.0,18.42,"{'lines': 2844, 'uturns': 17, 'depth': 175, 'spam': 0.011}"
+Vaishnavi03144__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,0,65,11,34,THIN,60,True,False,5.11,18.0,11.0,18.3,"{'lines': 1266, 'uturns': 0, 'depth': 0, 'spam': 0.0}"
+AgenticMessageClassifier-main,0.8545,0,16,0,0,0,14,47,2,61,LLM-ENDPOINT,8,True,True,3.0,26.07,15.6,18.29,{'no_log': True}
+tobymacdonald28__agenticmessageclassifier__main,0.8545,0,16,0,0,0,14,47,2,61,LLM-ENDPOINT,8,True,True,3.0,26.07,15.6,18.29,{'no_log': True}
+Zavvnr__Zavier-hackerrank-orchestrate-August-2026__main,1.0,0,0,0,0,0,25,24,37,49,THIN,14,True,False,5.375,30.0,10.8,18.25,"{'lines': 535, 'uturns': 19, 'depth': 40, 'spam': 0.014}"
+NagaSaiendra__AI-Message-Notification-Router__main,1.0,0,0,0,0,0,24,53,18,39,THIN,21,True,False,4.018,30.0,11.0,18.15,"{'lines': 489, 'uturns': 1, 'depth': 9, 'spam': 0.007}"
+ANIRUDDH-001__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,0,0,110,0,THIN,60,True,False,3.0,3.0,11.0,18.0,{'no_log': True}
+Abinash2648__messageNotificationHackerrank__main,1.0,0,0,0,0,0,34,42,26,42,THIN,24,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+Bitshank-2338__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,34,22,54,THIN,18,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+Harshika-KC9__WhatsApp-Notification-Router__main,1.0,0,0,0,0,0,12,54,44,12,THIN,41,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+MK-KOUSHIK__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,21,22,38,50,THIN,25,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+MessageNotificationRouter-master,1.0,0,0,0,0,0,12,8,42,60,THIN,34,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+Nayanankulkarni__ai-whatsapp-notification-router__main,1.0,0,0,0,0,0,0,37,52,21,THIN,35,True,False,3.0,18.0,11.0,18.0,{'no_log': True}
+Neverask1121__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,37,37,27,46,THIN,25,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+Shiva-Preetham__Message-Notification-Router__main,1.0,0,0,0,0,0,25,24,49,37,THIN,25,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+Wired-Navi0x17__message-notification-router__main,1.0,0,0,0,0,0,14,11,68,31,THIN,45,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+Yugenjr__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,0,0,110,0,THIN,48,True,False,3.0,3.0,11.0,18.0,{'no_log': True}
+aaryan2720__Whatsapp_notification_router__master,1.0,0,0,0,0,0,20,52,18,40,THIN,60,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+aniruddh-001__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,32,35,24,51,THIN,60,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+aravindsriraj__message-notification-router__main,1.0,0,0,0,0,0,30,36,21,53,THIN,30,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+devtejasx__HackerRank-Orchestrate-Message-Notification-Router__main,1.0,0,0,0,0,0,19,32,37,41,THIN,60,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+emirtepedeldiren__message-notification-router__main,1.0,0,0,0,0,0,31,34,24,52,THIN,21,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+gauravk16in__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,20,36,26,48,THIN,26,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+gw1108__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,29,34,21,55,THIN,16,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+gyanavardhana__hackerrank-orchestrate-whatsapp-agent__main,1.0,0,0,0,0,0,31,26,31,53,THIN,20,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+kaif0910__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,10,50,19,41,THIN,55,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+maheshwarip1327__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,0,191,161,148,THIN,23,True,False,3.0,18.0,11.0,18.0,{'no_log': True}
+miqui__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,3,24,65,21,THIN,15,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+mohammedtouqeerurraiyan__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,22,21,0,89,THIN,16,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+mohithbs-stack__orchestrateaug_hackathon__main,1.0,0,0,0,0,0,8,0,101,9,THIN,16,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+nagasaiendra__ai-message-notification-router__main,1.0,0,0,0,0,0,24,53,18,39,THIN,21,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+oddeeksha__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,38,36,14,60,THIN,23,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+ramiyaa02__whatsapp-message-notification-router-ai__main,1.0,0,0,0,0,0,23,42,45,23,THIN,33,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+rohith-chitturi__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,8,42,48,20,THIN,24,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+rohitkorpal__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,27,33,26,51,THIN,15,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+rsinghcodes__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,39,19,50,41,THIN,29,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+rzklegend__hackerrank_orchestrate__main,1.0,0,0,0,0,0,21,16,38,56,THIN,23,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+s3raphsembrace__message-router__main,1.0,0,0,0,0,0,27,0,160,32,THIN,39,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+shraddha-1210__Kairos__main,1.0,0,0,0,0,0,0,0,110,0,THIN,32,True,False,3.0,3.0,11.0,18.0,{'no_log': True}
+shreyapalak__message-notification-router__main,1.0,0,0,0,0,0,0,8,66,36,THIN,44,True,False,3.0,18.0,11.0,18.0,{'no_log': True}
+shrutidalvi09__messagenotificationrouter__master,1.0,0,0,0,0,0,12,8,42,60,THIN,34,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+sjessicarachel4-cloud__smart-message-router__main,1.0,0,0,0,0,0,48,22,36,52,THIN,20,True,False,3.0,26.0,11.0,18.0,{'no_log': True}
+sorathiyalaksh37-lang__Message-Notification-Router__main,1.0,0,0,0,0,0,0,10,70,30,THIN,60,True,False,3.0,18.0,11.0,18.0,{'no_log': True}
+surajbijjala1__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,37,21,52,THIN,15,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+thirza258__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,24,27,47,36,THIN,33,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+yashhh710__inboxiq__main,1.0,0,0,0,0,0,19,38,30,42,THIN,15,True,False,3.0,30.0,11.0,18.0,{'no_log': True}
+dreamervamsi__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,4,2,98,10,THIN,7,True,False,7.436,30.0,9.4,17.95,"{'lines': 1538, 'uturns': 0, 'depth': 204, 'spam': 0.032}"
+7upcharge__Message-notification-router__main,1.0,0,0,0,0,0,38,17,27,66,THIN,14,True,False,3.0,30.0,10.8,17.91,{'no_log': True}
+Amitgupta0001__PulseRoute-AI__main,1.0,0,0,0,0,0,48,44,8,58,THIN,14,True,False,3.0,26.0,10.8,17.91,{'no_log': True}
+LuckyCoder07__Message-Notification-Router__main,1.0,0,0,0,0,0,27,59,24,27,THIN,14,True,False,3.0,30.0,10.8,17.91,{'no_log': True}
+manmathk31__whatsapp-ai-notification-router-agent__main,1.0,0,0,0,0,0,24,24,51,35,THIN,14,True,False,3.0,30.0,10.8,17.91,{'no_log': True}
+royalvarun15__ai-powered_whatsapp_notification_router__main,0.9919,0,1,0,0,0,0,72,26,25,THIN,24,True,False,3.0,17.78,11.0,17.91,{'no_log': True}
+ka234388__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,11,12,62,36,THIN,11,True,False,4.469,30.0,10.2,17.87,"{'lines': 368, 'uturns': 17, 'depth': 20, 'spam': 0.091}"
+hhadithya__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,43,28,27,55,THIN,13,True,False,3.0,30.0,10.6,17.83,{'no_log': True}
+suchitchopade3110-arch__Multimodal-Router__main,1.0,0,0,0,0,0,36,8,38,64,THIN,13,True,False,3.0,30.0,10.6,17.83,{'no_log': True}
+Ashish5180__whatsapp-signal-router__main,1.0,0,0,0,0,0,28,32,25,53,THIN,12,True,False,3.525,30.0,10.4,17.82,"{'lines': 188, 'uturns': 8, 'depth': 7, 'spam': 0.114}"
+Whatsapp-AI-Message-Router-main,1.0,0,0,0,0,0,29,25,45,40,THIN,11,True,False,3.919,30.0,10.2,17.79,"{'lines': 257, 'uturns': 0, 'depth': 25, 'spam': 0.005}"
+deepmajumdar2516__1hackerrank-orchestrate-august26__main,0.9818,0,2,0,0,0,23,63,17,30,THIN,31,True,False,3.0,29.51,11.0,17.79,{'no_log': True}
+pentashi__message-notification-router__main,0.9818,0,0,2,0,0,33,29,38,43,THIN,19,True,False,3.0,29.51,11.0,17.79,{'no_log': True}
+shubham-bhavar__whatsapp-ai-message-router__main,1.0,0,0,0,0,0,29,25,45,40,THIN,11,True,False,3.919,30.0,10.2,17.79,"{'lines': 257, 'uturns': 0, 'depth': 25, 'spam': 0.005}"
+SuryaJanardhan__Message-Notification-Router-Hackerrank-__main,1.0,0,0,0,0,0,12,14,72,24,THIN,8,True,False,5.602,30.0,9.6,17.77,"{'lines': 650, 'uturns': 32, 'depth': 22, 'spam': 0.061}"
+Bharadwaja-srk__Message-Notification-Router__main,1.0,0,0,0,0,0,12,21,56,33,THIN,12,True,False,3.0,30.0,10.4,17.74,{'no_log': True}
+Vatshal-hackerrank-orchestrate-august26-main,1.0,0,0,0,0,0,19,53,16,41,THIN,12,True,False,3.0,30.0,10.4,17.74,{'no_log': True}
+manasgupta-ds__orchestrate-hackathon-august26__main,1.0,0,0,0,0,0,38,36,27,47,THIN,12,True,False,3.0,30.0,10.4,17.74,{'no_log': True}
+user1-prajwal__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,34,36,17,57,THIN,12,True,False,3.0,30.0,10.4,17.74,{'no_log': True}
+vatshal27__vatshal-hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,19,53,16,41,THIN,12,True,False,3.0,30.0,10.4,17.74,{'no_log': True}
+prince-programmer__hackerrank-orchestrate-ai-router__main,0.9909,1,0,0,0,0,38,51,11,48,THIN,13,True,False,3.0,29.75,10.6,17.72,{'no_log': True}
+notification-router-main,0.9818,0,2,0,0,0,0,45,52,13,THIN,14,True,False,3.0,17.51,10.8,17.7,{'no_log': True}
+srija26006__notification-router__main,0.9818,0,2,0,0,0,0,45,52,13,THIN,14,True,False,3.0,17.51,10.8,17.7,{'no_log': True}
+justhenix__hackerrank-orchestrate-august26__main,0.9727,3,0,0,0,0,35,45,22,43,THIN,37,True,False,3.0,29.26,11.0,17.68,{'no_log': True}
+sidshivam625__hackerrank-orchestrate-august26__main,0.9727,0,3,0,0,0,19,31,26,53,THIN,26,True,False,3.0,29.26,11.0,17.68,{'no_log': True}
+yugenjr__hackerrank-orchestrate-august26__main,0.9727,3,0,0,0,0,11,4,84,22,THIN,53,True,False,3.0,29.26,11.0,17.68,{'no_log': True}
+MohammadOmmar__Message-Notification-Router-Hackerrank__main,1.0,0,0,0,0,0,40,41,12,57,THIN,11,True,False,3.0,30.0,10.2,17.66,{'no_log': True}
+LakshnyaAdhikari__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,13,15,62,33,THIN,10,True,False,3.0,30.0,10.0,17.57,{'no_log': True}
+negiakki__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,23,55,14,41,THIN,10,True,False,3.0,30.0,10.0,17.57,{'no_log': True}
+shilpatil2801__hackerrank-orchestrate-aug26__main,1.0,0,0,0,0,0,0,42,60,8,THIN,10,True,False,3.0,18.0,10.0,17.57,{'no_log': True}
+sonam002__hackerrank-orchestrate-august26__master,1.0,0,0,0,0,0,23,29,39,42,THIN,10,True,False,3.0,30.0,10.0,17.57,{'no_log': True}
+vgamush-user__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,30,40,40,THIN,10,True,False,3.0,30.0,10.0,17.57,{'no_log': True}
+sanketkokate712__Hackrank-Orchestera__main,0.9909,1,0,0,0,0,31,41,19,50,THIN,11,True,False,3.075,29.75,10.2,17.56,"{'lines': 21, 'uturns': 0, 'depth': 2, 'spam': 0.0}"
+sanketkokate712__hackerrank-orchestrate-august26__main,0.9909,1,0,0,0,0,31,41,19,50,THIN,11,True,False,3.075,29.75,10.2,17.56,"{'lines': 21, 'uturns': 0, 'depth': 2, 'spam': 0.0}"
+Siphosihlemorabe__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,37,34,22,54,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+coderissleeping__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,34,25,35,50,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+evinbrijesh__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,34,37,22,51,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+kowshik2018__hackerrank-orchestrate__main,1.0,0,0,0,0,0,22,33,37,40,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+pratick29__whatsapp-message-notification-router__main,1.0,0,0,0,0,0,18,8,147,37,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+pulkitgxrg__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,31,28,51,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+rabbive__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,28,33,49,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+riteshamrutkar-star__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,29,19,43,48,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+svithi-ctrl__hackerrank-whatsapp-notification-router__main,1.0,0,0,0,0,0,9,27,57,26,THIN,9,True,False,3.0,30.0,9.8,17.49,{'no_log': True}
+NaveenEnikepalli__Message-Notification-Router__main,0.9364,0,0,7,0,0,28,42,34,34,THIN,60,True,False,4.352,28.28,11.0,17.46,"{'lines': 419, 'uturns': 9, 'depth': 21, 'spam': 0.052}"
+MiarinaCoder__hackerrank-orchestrate-august26__main,0.9727,0,3,0,0,0,17,9,47,54,THIN,12,True,False,3.0,29.26,10.4,17.43,{'no_log': True}
+abhinavkanaujiya101__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,21,19,48,43,THIN,7,True,False,3.69,30.0,9.4,17.41,"{'lines': 226, 'uturns': 9, 'depth': 8, 'spam': 0.092}"
+Ayush341-24__Message_Notification_Router__main,1.0,0,0,0,0,0,12,38,36,36,THIN,8,True,False,3.0,30.0,9.6,17.4,{'no_log': True}
+Prabhav-020108__HackerRank_Project__main,1.0,0,0,0,0,0,32,31,26,53,THIN,8,True,False,3.0,30.0,9.6,17.4,{'no_log': True}
+RanFukazawa__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,13,16,43,51,THIN,8,True,False,3.0,30.0,9.6,17.4,{'no_log': True}
+balakoyyamani__hackerrank-orchestrate-august26-main__main,1.0,0,0,0,0,0,33,27,28,55,THIN,8,True,False,3.0,30.0,9.6,17.4,{'no_log': True}
+jasmndll__Message-Notification-Router__main,1.0,0,0,0,0,0,6,49,21,40,THIN,8,True,False,3.0,30.0,9.6,17.4,{'no_log': True}
+prabhav-020108__hackerrank_project__main,1.0,0,0,0,0,0,31,30,28,52,THIN,8,True,False,3.0,30.0,9.6,17.4,{'no_log': True}
+jeevan-a-r__ai-message-router__main,0.9909,1,0,0,0,0,5,27,43,40,THIN,9,True,False,3.0,29.75,9.8,17.38,{'no_log': True}
+abishek-005__Message-Notification-Router__main,1.0,0,0,0,0,0,54,36,18,56,THIN,5,True,False,4.517,26.0,9.0,17.36,"{'lines': 401, 'uturns': 17, 'depth': 19, 'spam': 0.084}"
+RashilKumar513__hackerrank_orchestrate_august26__main,1.0,0,0,0,0,0,11,16,78,16,THIN,7,True,False,3.0,30.0,9.4,17.31,{'no_log': True}
+darshancodes__message-notification-router__main,1.0,0,0,0,0,0,22,23,40,47,THIN,7,True,False,3.0,30.0,9.4,17.31,{'no_log': True}
+manasvid-bit__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,0,39,67,4,THIN,7,True,False,3.0,18.0,9.4,17.31,{'no_log': True}
+manaswinialakunta08__whatsapp-ai-router__main,1.0,0,0,0,0,0,0,37,38,35,THIN,7,True,False,3.0,18.0,9.4,17.31,{'no_log': True}
+24A31A05DZ__whatsapp-message-notification-router__main,0.9455,0,5,1,0,0,4,64,27,19,THIN,14,True,False,3.0,28.53,10.8,17.28,{'no_log': True}
+abishek-005__message-notification-router__main,0.9909,1,0,0,0,0,41,32,36,42,THIN,5,True,False,4.588,29.75,9.0,17.26,"{'lines': 418, 'uturns': 18, 'depth': 19, 'spam': 0.082}"
+siddhardh-7__hackerrank-orchestrate-august26__main,0.9364,0,7,0,0,0,31,36,24,50,THIN,20,True,False,3.0,28.28,11.0,17.26,{'no_log': True}
+ankollasriharshitha-dev__hackerrank-message-notification-router__main,0.9636,4,0,0,0,0,21,62,31,17,THIN,11,True,False,3.0,29.02,10.2,17.24,{'no_log': True}
+KarthikP-Mac__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,22,23,40,47,THIN,6,True,False,3.0,30.0,9.2,17.23,{'no_log': True}
+MdIbuA__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,19,15,53,42,THIN,6,True,False,3.0,30.0,9.2,17.23,{'no_log': True}
+lilre11__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,33,28,35,47,THIN,6,True,False,3.0,30.0,9.2,17.23,{'no_log': True}
+thanmayebhogi__hackerrank-orchestrate-august26__main,0.9909,0,0,1,0,0,30,32,33,45,THIN,7,True,False,3.0,29.75,9.4,17.21,{'no_log': True}
+vijuarez__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,33,34,20,56,THIN,7,True,False,3.0,29.75,9.4,17.21,{'no_log': True}
+akshayshrma13__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,37,31,30,49,THIN,4,True,False,3.548,30.0,8.8,17.14,"{'lines': 214, 'uturns': 11, 'depth': 3, 'spam': 0.141}"
+elli1216__message-notification-router__main,1.0,0,0,0,0,0,35,35,27,48,THIN,5,True,False,3.0,30.0,9.0,17.14,{'no_log': True}
+ravencore06__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,29,42,18,50,THIN,5,True,False,3.0,30.0,9.0,17.14,{'no_log': True}
+MD-MEHBUB-UL-ISLAM__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,8,29,49,32,THIN,4,True,False,3.0,30.0,8.8,17.06,{'no_log': True}
+Prakhar1Ojha__Whatsapp-notification-router__main,1.0,0,0,0,0,0,22,17,38,55,THIN,4,True,False,3.0,30.0,8.8,17.06,{'no_log': True}
+Whatsapp_Notification_router-main,1.0,0,0,0,0,0,28,32,14,64,THIN,4,True,False,3.0,30.0,8.8,17.06,{'no_log': True}
+akshararavella__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,8,43,48,19,THIN,4,True,False,3.0,30.0,8.8,17.06,{'no_log': True}
+gittersi__whatsapp_notification_router__main,1.0,0,0,0,0,0,28,32,14,64,THIN,4,True,False,3.0,30.0,8.8,17.06,{'no_log': True}
+kes104__hackerrank-orchestrate-august26__main,0.9091,0,10,0,0,0,39,39,20,51,THIN,60,True,False,3.596,27.55,11.0,17.03,"{'lines': 98, 'uturns': 3, 'depth': 16, 'spam': 0.0}"
+vijay-rodge__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,30,37,23,50,THIN,3,True,False,3.24,30.0,8.6,17.01,"{'lines': 72, 'uturns': 0, 'depth': 6, 'spam': 0.0}"
+rwhan55__notification-router__main,1.0,0,0,0,0,0,21,35,37,38,THIN,3,True,False,3.143,30.0,8.6,16.99,"{'lines': 74, 'uturns': 0, 'depth': 1, 'spam': 0.0}"
+ananyadas1803git__orchestrate_august26__main,1.0,0,0,0,0,0,5,32,65,13,THIN,1,True,False,4.228,30.0,8.2,16.98,"{'lines': 737, 'uturns': 0, 'depth': 0, 'spam': 0.0}"
+DiyaVj__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,6,32,51,27,THIN,3,True,False,3.0,30.0,8.6,16.97,{'no_log': True}
+KARTHIKEYAN124__Message-Notification-Router__main,1.0,0,0,0,0,0,26,30,32,48,THIN,3,True,False,3.0,30.0,8.6,16.97,{'no_log': True}
+dishasuvarna__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,0,14,64,32,THIN,3,True,False,3.0,18.0,8.6,16.97,{'no_log': True}
+haydenmlh__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,32,38,24,48,THIN,3,True,False,3.0,30.0,8.6,16.97,{'no_log': True}
+karthikeyan124__message-notification-router__main,1.0,0,0,0,0,0,26,30,32,48,THIN,3,True,False,3.0,30.0,8.6,16.97,{'no_log': True}
+keerthitn9__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,48,8,39,63,THIN,3,True,False,3.0,26.0,8.6,16.97,{'no_log': True}
+sheikh-mohammad-rakib__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,31,34,29,47,THIN,3,True,False,3.0,30.0,8.6,16.97,{'no_log': True}
+RedHoven__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,15,28,42,40,THIN,4,True,False,3.0,29.75,8.8,16.95,{'no_log': True}
+23MH1A42B1__Message-Notification-Router__main,1.0,0,0,0,0,0,19,18,52,40,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+AjmalGit25__Message-Notification-Router__main,1.0,0,0,0,0,0,23,37,40,33,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+Hackerrank-Orchestrate-Submission-main,1.0,0,0,0,0,0,40,34,27,49,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+Himanshu90909__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,18,20,48,42,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+Prateekm1996__Message-Notification-Router-AI-Project__main,1.0,0,0,0,0,0,31,41,22,47,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+SeanRDC__hackerrank-orchestrate-SeanRDC__main,1.0,0,0,0,0,0,36,32,40,38,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+anamasgard__hackerrank-orchestrate-submission__main,1.0,0,0,0,0,0,40,34,27,49,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+hackerrank-orchestrate-august26_MySolution-main,1.0,0,0,0,0,0,23,49,30,31,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+hiwinsdaisin27__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,28,38,21,51,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+m-u-r-a-r-i__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,36,33,23,54,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+nand-j1__hackerrank-orchestrate-august26_mysolution__main,1.0,0,0,0,0,0,23,49,30,31,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+sagar02k4__hackerrank-orchestrate-august26-main__main,1.0,0,0,0,0,0,12,50,36,24,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+vani20-21__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,14,37,24,49,THIN,2,True,False,3.0,30.0,8.4,16.89,{'no_log': True}
+Pranjal360Agarwal__hackerrank-orchestrate-august26__main,0.9909,0,1,0,0,0,10,17,40,53,THIN,3,True,False,3.0,29.75,8.6,16.87,{'no_log': True}
+Arunanshu69__Message-Notification-Router__main,1.0,0,0,0,0,0,5,32,65,13,THIN,1,True,False,3.417,30.0,8.2,16.86,"{'lines': 250, 'uturns': 0, 'depth': 0, 'spam': 0.0}"
+roxxerdk__hackerrank-orchestrate-2026__main,0.9,11,0,0,0,0,11,9,66,35,THIN,60,True,False,3.0,27.3,11.0,16.84,{'no_log': True}
+Abirami-suresh07__Whatsapp-ai-message-router__main,1.0,0,0,0,0,0,13,48,48,14,THIN,1,True,False,3.0,30.0,8.2,16.8,{'no_log': True}
+Ayushkumar2212__Orchestrate-Whatsapp-Notification-Router__main,1.0,0,0,0,0,0,70,67,132,213,THIN,1,True,False,3.0,30.0,8.2,16.8,{'no_log': True}
+AI-Message-Classification-System-main,1.0,0,0,0,0,0,0,31,68,11,THIN,0,True,False,3.0,18.0,8.0,16.71,{'no_log': True}
+RiteshBhardwaj999__Message-Notification-Router__master,1.0,0,0,0,0,0,31,23,45,42,THIN,0,True,False,3.0,30.0,8.0,16.71,{'no_log': True}
+desilva23__Message-Notification-Router__main,1.0,0,0,0,0,0,32,30,30,50,THIN,0,True,False,3.0,30.0,8.0,16.71,{'no_log': True}
+kauntiaakash2__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,18,36,26,48,SYNTAX-BROKEN,25,False,False,3.0,30.0,8.0,16.71,{'no_log': True}
+pc727645-ops__Message-Notification-Router__main,1.0,0,0,0,0,0,33,35,34,41,THIN,0,True,False,3.0,30.0,8.0,16.71,{'no_log': True}
+shiinedev__hackerrank-orchestrate-august26__main,1.0,0,0,0,0,0,42,27,32,51,THIN,0,True,False,3.0,30.0,8.0,16.71,{'no_log': True}
+svlakshman287__ai-message-classification-system__main,1.0,0,0,0,0,0,0,31,68,11,THIN,0,True,False,3.0,18.0,8.0,16.71,{'no_log': True}
+GuruPrasad-sr__message-notification-router__main,0.8909,0,12,0,0,0,31,32,34,44,THIN,14,True,False,3.0,27.05,10.8,16.65,{'no_log': True}
+aayush9-spec__hackerrank-orchestrate-august26__main,0.8818,0,13,0,0,0,16,20,37,53,THIN,30,True,False,3.0,26.81,11.0,16.63,{'no_log': True}
+aadhi5699__message-notification-router__main,0.9545,0,5,0,0,0,45,34,16,60,THIN,1,True,False,5.355,28.77,8.2,16.61,"{'lines': 566, 'uturns': 21, 'depth': 35, 'spam': 0.038}"
+Aadhi5699__message-notification-router__main,0.9545,0,5,0,0,0,45,33,17,60,THIN,2,True,False,4.596,28.77,8.4,16.59,"{'lines': 385, 'uturns': 14, 'depth': 27, 'spam': 0.056}"
+sanketh-sg__hackerrank-orchestrate__main,0.9818,0,2,0,0,0,30,39,21,50,THIN,1,True,False,3.0,29.51,8.2,16.59,{'no_log': True}
+hassanirshad3315__hackerrank-orchestrate-august26__main,0.9091,0,10,0,0,0,13,66,13,31,THIN,10,True,False,3.0,27.55,10.0,16.52,{'no_log': True}
+dishahd031__hackerrank-orchestrate-august26__main,0.8636,0,15,0,0,0,10,4,39,67,THIN,15,True,False,3.0,26.32,11.0,16.42,{'no_log': True}
+DiogoMotaMoreira__diogo-hackerrank-orchestrate-august26__main,0.9,0,0,11,0,0,19,26,47,37,THIN,10,True,False,3.0,27.3,10.0,16.41,{'no_log': True}
+hackerrank-orchestrate-august26-main-main,1.0,0,0,0,0,0,12,50,36,24,SYNTAX-BROKEN,11,False,False,3.138,30.0,7.2,16.39,"{'lines': 126, 'uturns': 5, 'depth': 7, 'spam': 0.2}"
+guruprasad-sr__message-notification-router__main,0.8182,0,20,0,0,0,32,32,26,52,THIN,15,True,False,5.756,25.09,11.0,16.29,"{'lines': 465, 'uturns': 23, 'depth': 63, 'spam': 0.071}"
+bhargav-2007__hackerrank-orchestrate-august26-main__main,1.0,0,0,0,0,0,27,14,53,43,SYNTAX-BROKEN,9,False,False,3.138,30.0,6.8,16.22,"{'lines': 126, 'uturns': 5, 'depth': 7, 'spam': 0.2}"
