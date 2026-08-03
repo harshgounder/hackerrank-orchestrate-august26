@@ -14,6 +14,21 @@ fired, the evidence it used, and the confidence it assigned.
 
 ---
 
+## Why this problem matters
+
+The pain this router targets is measured, not hypothetical: **96% of WhatsApp users surveyed
+receive spam/pesky messages daily** (LocalCircles, 42,000 responses, 324 districts, Feb 2026),
+fraud is migrating from calls/SMS to WhatsApp (TRAI/DoT), digital-arrest and OTP-harvesting
+scams have pushed elderly users into six-figure losses, and WhatsApp's own controls are
+per-chat manual mutes that users report breaking (auto-unmute, unsaved mutes). Because
+WhatsApp is end-to-end encrypted, **only WhatsApp-side triage can ever be content-aware** —
+which is exactly the deterministic, on-device, explainable shape this router takes.
+
+- Full evidence + verbatim user testimonies (Reddit, LocalCircles, Wikipedia, BBC, academic): `docs/research/WA_USER_PROBLEMS.md`
+- Market gap + how WhatsApp could productize this (7 proposals, honest limitations): `docs/research/WA_MARKET_GAP.md`
+
+---
+
 ## Architecture
 
 ```

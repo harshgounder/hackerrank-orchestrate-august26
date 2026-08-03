@@ -1,0 +1,986 @@
+{
+ "WhatsApp notification overload users complaints 2025 2026": [
+  {
+   "url": "https://piunikaweb.com/2026/03/30/whatsapp-bug-or-feature-interchanges-mute-and-reply-in-notifications/",
+   "title": "WhatsApp interchanged Reply and Mute in notifications for some users, leaving them frustrated",
+   "publish_date": "2026-07-14",
+   "excerpts": [
+    "[Apps](https://piunikaweb.com/category/apps/ \"Apps\") [Bugs and Issues](https://piunikaweb.com/category/bugs-and-issues/ \"Bugs and Issues\") [News](https://piunikaweb.com/category/news/ \"News\") [Non-Google](https://piunikaweb.com/category/non-google/ \"Non-Google\")\n\n# WhatsApp interchanged Reply and Mute in notifications for some users, leaving them frustrated\nDwayne Cubbins\n[Dwayne Cubbins](https://piunikaweb.com/author/dwayne_dalziel_cubbins \"Dwayne Cubbins\") Mar 30, 2026 1 Min Read\n\n...\n\nWhatsApp interchanged Reply and Mute in notifications for some users, leaving them frustrated\nWhatsApp seems to be swapping the Reply and Mute buttons in the notifications for the Android app.\n\n...\n\nHowever, some users are now reporting that WhatsApp has swapped Mute and Reply, leading to a lot of confusion and frustration, since people\u2019s muscle memory makes them accidentally click Mute instead of Reply, or Reply instead of Mute.\nInstead of displaying the Reply option on the left, it appears on the right. Mark as read remains in the middle. A post on Reddit shows a Samsung phone, where there are two notifications from WhatsApp.\n\n...\n\n[WhatsApp inconsistent notifications on Samsung.](https://piunikaweb.com/wp-content/uploads/2026/03/WhatsApp-Consistency-Issue.png)\nOddly, both of the orders are shown in the same screenshot, on the same device, implying this could be a mere consistency bug. I checked this myself on WhatsApp with consecutive notifications, and all of them still display the old order for me.\n\n...\n\nInstead of addressing user complaints like slow loading on the desktop and web apps, WhatsApp appears to be rolling out changes to notifications that many users find unnecessary and frustrating.\n\n...\n\nYou can read more about that [here](https://piunikaweb.com/2026/03/30/whatsapp-users-report-automatic-apple-photos-image-as-profile-photo/) ."
+   ]
+  },
+  {
+   "url": "https://www.gadgets360.com/apps/features/whatsapp-features-updates-in-2026-meta-10056888",
+   "title": "Year Ender 2025: WhatsApp Features Coming in 2026 | Gadgets 360",
+   "publish_date": "2025-12-29",
+   "excerpts": [
+    "# Year Ender 2025: WhatsApp Features Coming in 2026\nRecent beta updates offer a clear preview of what WhatsApp users can expect in 2026.\nWritten by [Sucharita Ganguly](https://www.gadgets360.com/authors/sucharita-ganguly-83) , Edited by [David Delima](https://www.gadgets360.com/authors/david-delima-60) | Updated: 29 December 2025 18:29 IST\n\n...\n\n## WhatsApp Updates and Features Users Can Expect in 2026\nMany of these additions are currently appearing in beta versions of WhatsApp for Android and iOS, offering early clues about the platform's direction for the coming year. Together, they reveal a clear pattern.\n\n...\n\n## Mention All Members in Group Chats\n[WhatsApp's new @all mention feature](https://www.gadgets360.com/apps/news/whatsapp-mention-all-feature-groups-android-beta-report-9497578) aims to fix that by letting users notify everyone in a group with a single tag.\n\n...\n\nIn larger groups and community chats, WhatsApp restricts this ability to admins only. This prevents notification overload and misuse, while still ensuring that critical announcements reach everyone. By adjusting the rules based on group size, WhatsApp is trying to balance openness with moderation.\nThe feature is currently rolling out to Android beta users and is expected to expand further in 2026, making group communication more structured and effective.\n\n...\n\n### Related Stories\nIndia\")\n* [WhatsApp Might Be Working on a Birthday Notification Feature for Saved Contacts WhatsApp Might Be Working on a Birthday Notification Feature for Saved Contacts 9 July 2026](https://www.gadgets360.com/apps/news/whatsapp-birthday-notification-feature-android-beta-11749395 \"WhatsApp Might Be Working on a Birthday\nNotification Feature for Saved Contacts\")"
+   ]
+  },
+  {
+   "url": "https://community.zapier.com/troubleshooting-99/troubleshooting-notification-issues-in-whatsapp-messages-showing-as-successful-but-not-received-52044",
+   "title": "Troubleshooting notification issues in WhatsApp: messages showing as successful but not received | Zapier Community",
+   "publish_date": "2025-11-09",
+   "excerpts": [
+    "# Troubleshooting notification issues in WhatsApp: messages showing as successful but not received\n## 28 replies\nAs of November 6 (last successfully received Whatsapp Notification), the app doesn\u2019t seem to be working correctly. It's worked perfectly before, but now it's showing that the automation step has been completed \"successfully\" but the Whatsapp Notification is never actually received.\nI can confirm:\n- I am/have already been Premium user so the Whatsapp Notification app is already included in my plan\n- No changes to the message/character limit in the last month (when it was working without issues)\n- All fields correctly mapped (checked)\n- All Whatsapp numbers are correct (checked)\n- Have successfully replicated the issue by testing/sending to different Whatsapp users, and every time the automation appears \"successful\" in the Whatsapp notification step....but on the backend the actual message is never actually received\n\n...\n\n> 0e99ed90d7cc5627e027b13528572af1.pngIf that doesn't work, try turning off all Zaps that use this template for 24 hours (this is the time-period they allow users to reply to messages) and then turn them back on.And if that doesn\u2019t work either, try replying back to the business account\u2019s last message with just the word \u201c\n\n...\n\nNope still not working. When my client types interested, and presses interested it works for 24 hours. Then will not get the notfications after\n* Like\n[H](https://community.zapier.com/members/hawaii-rg-68359)\n* [hawaii_rg](https://community.zapier.com/members/hawaii-rg-68359)\n* New\n* Forum|Forum|8 months ago\n  November 21, 2025\n\n...\n\nAs I understand it, when users connect WhatsApp Notifications to Zapier, the predefined templates we set up are individually added to each user's Meta Business Manager account. So you\u2019d have your own copy of the template, and Meta would approve or pause your copy of it, not the original template.\n\n...\n\nAs I understand it, when users connect WhatsApp Notifications to Zapier, the predefined templates we set up are individually added to each user's Meta Business Manager account. So you\u2019d have your own copy of the template, and Meta would approve or pause your copy of it, not the original template."
+   ]
+  },
+  {
+   "url": "https://www.capterra.com/p/180345/WhatsApp/reviews/",
+   "title": "WhatsApp Reviews 2026. Verified Reviews, Pros & Cons | Capterra",
+   "publish_date": "2026-07-20",
+   "excerpts": [
+    "Live Chat Software WhatsApp WhatsApp All Reviews\nWhatsApp\n4.7 (16337)\nView alternatives\nProvider data verified by our Software Research team, and reviews moderated by our Reviews Verification team. [Learn more](https://www.capterra.com/our-story/)\nLast updated April 20th, 2026\n\n...\n\n# Reviews of WhatsApp\n## Pros and Cons in Reviews\n\u201cI enjoy using it for personal, but I also receive business notifications for my software updates, for new art masterclasses available and for keeping in touch with people outside my country. \u201c\nJanuary 13, 2026\nLB\nLucas B Verified LinkedIn User\n\n...\n\nMarch 2, 2026\nZeeshan N Verified LinkedIn User\nSite Executive Officer Building Materials, 51 - 200 employees Used the software for: 1-2 years.\n\u201cIts lack of ability to control , scams, phishing attempts and the spread of misinformation , especially in large Group Chats.\u201c\nDecember 13, 2025\n\n...\n\n## Showing most helpful reviews\n### \"Essential everyday tool\"\nThere are regular updates from the WhatsApp team and the only issue I have ever had is sometimes notifications don't come through straight away, however I believe that to more likely by my phone or the Wi-Fi than the app itself.\n\n...\n\n### \"Whats App is Whats Up!\"\nMarch 9, 2026\n5.0\nOverall Rating\n5.0\nEase of Use\n5.0\nCustomer Service\n5.0\nFeatures\n5.0\nValue for Money\n5.0\nLikelihood to Recommend\n100%\n10/10\nOverall my experience with Whats App has been overwhelming positive. I use the platform regularly and have been very pleased with it.\nContinue reading\nPros\n\n...\n\n### \"\"Whatsapp is simple, fast and private-but someone too basic.\"\"\n5.Group Clutter-group chats become overwhelming, especially in professional or school environments.\n6. Disappearing messages not fully secure.\n\n...\n\n### \"Whatsapp Review\"\nNot too savage what I like least about whatsapp is the occasional group chat chaos too many people replying at once turns it into a noisy mess read receipts endless notifications and that 1 guy who spams voice notes you can't mute fast enough also the desktop version feels clunky compared to the phone app and there's no\n\n...\n\n### \"Unmuteable Whatsapp Calls are the most annoying feature.\"\nNovember 28, 2025\n4.0\nOverall Rating\n4.0\nEase of Use\n5.0\nCustomer Service\n4.0\nFeatures\n4.0\nValue for Money\n5.0\nLikelihood to Recommend\n100%\n10/10\n\n...\n\n### \"My Favorite Chat App\"\nWhen I began using WhatsApp 3 years ago, I had issues with people including me in their groups or business texts. However, I did receive notifications that security is continually upgraded."
+   ]
+  },
+  {
+   "url": "https://www.howtogeek.com/google-pixel-notification-issues-getting-worse",
+   "title": "Google Pixel Notification Issues Keep Getting Worse",
+   "publish_date": "2025-04-25",
+   "excerpts": [
+    "# Google Pixel Notification Issues Keep Getting Worse\n## Summary\n* Google Pixel users are experiencing delayed or missed notifications for various apps, affecting timely communication.\n* The April update did not solve the problem and may have worsened it, causing frustration among users.\n\n...\n\nI have experienced this for a few months myself on my Pixel 9 Pro\u2014some notifications for apps like WhatsApp might appear while the phone is unlocked, but things like emails will only come in after I unlock my phone if it's been sitting unused for more than 10 minutes.\n\n...\n\nI have personally forced myself into the habit of manually pulling out my phone to check notifications every so often, since the only thing that really comes through are WhatsApp notifications\u2014even notifications for apps like Instagram have been delayed occasionally.\n\n...\n\n### How to Get Reminders for Android Notifications\n[WhatsApp](https://web.whatsapp.com/send?text=https%3A%2F%2Fwww.howtogeek.com%2Fgoogle-pixel-notification-issues-getting-worse%2F)\n\n...\n\n#### Docker became much easier once I started using a container manager\n##### Google is about to launch its version of the Apple AirTag\n* User Display Picture\nJesse\nUser Display Picture\nJesse\n#GC132343\nMember since 2025-04-27\nFollowing\n0\nTopics\n0\nUsers\nFollow\nFollowed\n0 Followers\nView\n\n...\n\nUser Display Picture\nDarryl\n#XW283453\nMember since 2025-04-27\nFollowing\n0\nTopics\n0\nUsers\nFollow\nFollowed\n0 Followers\nView\nPixel 9 pro user since launch and I fo experience notification issues with Whatsapp. Everything else seems good.\n2025-04-27 14:11:14\nUpvote Downvote\nReply\nCopy"
+   ]
+  },
+  {
+   "url": "https://www.localcircles.com/a/press/page/whatsapp-unsolicited-messages",
+   "title": "96% of Whatsapp users confirm receiving pesky messages daily",
+   "publish_date": "2026-02-04",
+   "excerpts": [
+    "# As Supreme Court pulls up Whatsapp for privacy, 96% of its users surveyed confirm receiving pesky messages daily: Say WhatsApp Business is now being actively used by spammers\n**February 4, 2026, New Delhi:** The Supreme Court in a February 3rd hearing directed global technology major Meta Platforms and its messaging service WhatsApp to\n\n...\n\nAmid rising fraud on over-the-top (OTT) platforms, WhatsApp has introduced new in-app safety tools in 2025 and early 2026 to combat scams, abuse and unauthorised\n\n...\n\n## 96% WhatsApp users surveyed in India say they get pesky or unsolicited commercial messages every day\nOf the remaining respondents 54% indicated that they get 1-3 promotional or spam WhatsApp messages every day; 30% stated that they get 4-7 such messages every day and 11% stated that they get 8 or more such messages on average every day.\n\n...\n\n## WhatsApp message situation deteriorated in the last 36 months with 96% users surveyed confirming they get such messages each day\nWhen comparing the new survey results with the study done in 2023, 46% of the WhatsApp users surveyed stated they receive 1-3 messages each day now compared to 54% three years ago.\nHowever, 31% receive 4-7 spam or promotional messages now as against 30% in 2023 and 19% of respondents receive 8 or more pesky messages now as against 11% in 2023.\n\n...\n\n## About LocalCircles\nNote - The email can sometime gets delivered to the spam folder, so the instruction will be send to your mobile as well\nName\nEmail\nPhone\nMessage\nCancel Submit\nYour Email\nYour positive feedback about LocalCircles\nYour ideas on how we can improve LocalCircles\nCancel Submit\nLocalCircles Home"
+   ]
+  },
+  {
+   "url": "https://uk.trustpilot.com/review/whatsapp.com",
+   "title": "WhatsApp Reviews | Read Customer Service Reviews of whatsapp.com",
+   "publish_date": "2026-07-08",
+   "excerpts": [
+    "I have been using WhatsApp for many years, but recently I started experiencing a serious problem. I receive notifications from people who are not in my contacts, and I can clearly see part of their message on my iPhone lock screen. These are legitimate messages from real people, not spam."
+   ]
+  },
+  {
+   "url": "https://medium.com/@anurshrivastavajbp/how-id-redesign-whatsapp-groups-tackling-notification-overload-b7378d250eb6",
+   "title": "How I\u2019d Redesign WhatsApp Groups: Tackling Notification Overload | by Anur Shrivastava | Jun, 2025 | Medium",
+   "publish_date": "2025-06-05",
+   "excerpts": [
+    "A friend once joked, \u201cIf you\u2019re in 10+ WhatsApp groups, your phone isn\u2019t a device \u2014 it\u2019s an alarm clock!\u201d If you\u2019ve ever had your phone buzz non-stop from family, work, alumni, or \u201curgent\u201d neighbourhood groups, you know the pain: notification overload."
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1n2y4oo/annoying_multiple_notifications_even_though_there/",
+   "title": "r/whatsapp on Reddit: Annoying multiple notifications even though there are no new messages",
+   "publish_date": "2025-08-29",
+   "excerpts": [
+    "Same here. I have been having notification issues on WhatsApp since last tuesday (S25 Ultra, One UI: 7. Aug/2025 patch)."
+   ]
+  },
+  {
+   "url": "https://faq.whatsapp.com/797069521522888/?cms_platform=web",
+   "title": "How to manage your notifications | WhatsApp Help Center",
+   "publish_date": null,
+   "excerpts": [
+    "Learn how to use WhatsApp, fix a problem, and get answers to your questions."
+   ]
+  }
+ ],
+ "WhatsApp scam India digital arrest OTP fraud victims 2026": [
+  {
+   "url": "https://righttoinformation.wiki/whatsapp-otp-fraud-explained-india?do=diff",
+   "title": "WhatsApp OTP Fraud Explained \u2014 Recovery + Prevention (2026)",
+   "publish_date": null,
+   "excerpts": [
+    "# Differences\n| |+ |{{ : social: auto: whatsapp-otp-fraud-explained-india.png? direct& 1200 |WhatsApp OTP Fraud Explained \u2014 Recovery + Prevention (2026) \u2014 RTI Wiki}} |\n| |+ |\n| |+ |<WRAP center round info 95%> |\n| |+ |**Quick Reply:** WhatsApp OTP fraud India 2026 \u2014 6-digit code scam, account hijack, family extortion via impersonation.\nStep-by-step recovery drill, two-step verification setup, 1930 helpline, NCRP filing, FIR template, RTI to MeitY/ DoT, ... |\n| |+ |</ WRAP> |\n| |+ |\n| |+ |{{htmlmetatags> metatag-description=(WhatsApp OTP fraud India 2026 \u2014 6-digit code scam, account hijack, family extortion via impersonation.\n\n...\n\n| |+ |A 32-year-old in Pune receives a WhatsApp message from a \" friend\" she hasn't spoken to in months: //\"I sent you a 6-digit code by mistake \u2014 please forward it to me, urgent.\"// She forwards it.\n\n...\n\nIn 2026, **WhatsApp OTP fraud** is the most prolific Indian cybercrime \u2014 the 6-digit registration code is the literal key to your account. This page is the operational prevention + recovery playbook. |\n| |+ |\n\n...\n\n| |+ |^ Feature ^ WhatsApp OTP Fraud ^ SIM Swap Fraud ^ UPI Phishing ^ Courier Delivery OTP Scam ^ Digital Arrest Scam ^ |\n| |+ || **What is stolen?** | WhatsApp account access | Mobile number control (all SMS) | Direct money transfer | Package/ customs payment | Bank details via coercion | |\n\n...\n\n| |+ || **Primary prevention** | Two-step verification | SIM port alert + [[check-sim-misuse-tafcop-2026|TAFCOP check]] | UPI PIN + transaction alerts | Never share OTP for deliveries | Verify police identity \u2014 see [[digital-arrest-scam-india|digital arrest scam guide]] | |\n\n...\n\n| |+ |\u00a7316 + \u00a762 (criminal conspiracy) |\n| |+ |\n| |+ |I, [Name], complainant, state: |\n| |+ |\n| |+ |1. On DD-MM-2026 at HH:MM, an unknown attacker socially |\n| |+ |engineered me into forwarding the WhatsApp 6-digit |\n| |+ |registration code, taking over my WhatsApp account. |\n| |+ |\n| |+ |2.\n\n...\n\n| |+ |In WhatsApp OTP fraud, the attacker tricks you into sharing the 6-digit WhatsApp registration code \u2014 they hijack the WhatsApp account but not your SIM. In SIM swap fraud, the attacker takes over your actual mobile number, giving them access to ALL SMS-based OTPs (banking, UPI, everything). SIM swap is more dangerous.\n\n...\n\n| |+ |===== WhatsApp OTP fraud explained: How scammers steal accounts and money in India (2026) ===== |\n| |+ |\n| |+ |WhatsApp OTP fraud \u2014 complete guide on how scammers steal accounts and money, and how to protect yourself: |\n| |+ |\n\n...\n\nWhatsApp support \u2014 share the OTP to verify\", (b) the scammer \u2014 has already initiated \u2014 the WhatsApp login \u2014 on the victim' s number \u2014 and the OTP \u2014 is sent \u2014 to the victim' s phone, (c) the victim \u2014 shares the OTP \u2014 and the scammer \u2014 logs in \u2014 to the victim' s WhatsApp \u2014 on the scammer' s device, (d) the victim \u2014 is logged out"
+   ]
+  },
+  {
+   "url": "https://wealthmunshi.com/digital-arrest-scam-india-2026/",
+   "title": "Digital Arrest Scam India 2026 | RBI, SEBI & Cyber Safety Guide",
+   "publish_date": null,
+   "excerpts": [
+    "# Digital Arrest Scams in India 2026: How to Protect Your Money, Investments, and Family Wealth\n## **Executive Summary**\nOne of the fastest growing threats is the Digital Arrest Scam India, which is a clever scam in which criminals pose as officials of the police, CBI, ED, RBI, telecom regulators or other government agencies.\n\n...\n\nThe [Reserve Bank of India](https://wealthmunshi.com/nri-wealth-strategy-2026-rbi-oil-rupee-risk/) (RBI) has repeatedly stated that it never asks customers to transfer money, share OTPs or bank credentials.\n\n...\n\n## **Quick Answer**\nThe government agencies do not ask for payment through WhatsApp, UPI or personal bank accounts.\n\n...\n\n## **How Digital Arrest Scams Work**\n### **Step 1 \u2013 Initial Contact**\nThe victim receives a phone call claiming to be from:\n* Police\n* CBI\n* ED\n* RBI\n* TRAI\n* Customs\n* Income Tax Department\nThe caller claims the victim\u2019s Aadhaar, PAN, SIM card, or bank account has been linked to criminal activity.\n\n### **Step 2 \u2013 Psychological Pressure**\nVictims are threatened with:\n* Arrest warrants\n* Frozen bank accounts\n* Passport cancellation\n* Criminal prosecution\n* Asset seizure\nThe objective is to prevent rational thinking.\n\n...\n\n### **Step 4 \u2013 Money Transfer**\nVictims are instructed to:\n* transfer money for \u201cverification\u201d\n* move funds into a \u201csafe RBI account\u201d\n* purchase gift cards\n* disclose OTPs\n* install screen-sharing software\nNo legitimate authority follows such procedures.\n\n...\n\n## **RBI Guidelines Every Investor Should Know**\nThe **RBI** advises customers that:\n* Banks never ask for OTPs.\n* RBI never asks individuals to transfer money.\n* No regulator freezes accounts over WhatsApp.\n* Customers should verify any suspicious communication directly with their bank.\n\n...\n\n## More Posts\n### Leave a Reply Cancel reply\n#### [+(91) 93979-98765](tel:+93979 98765)\n[Whatsapp](https://api.whatsapp.com/send?phone=919397998765&text=Dear%20Wealth%20Munshi%20Team%20,%20%20Please%20Add%20Me%20To%20Your%20Broadcast%20List%20For%20Latest%20On%20The%20Financial%20Planning%20,%20Wealth%20Management%20&%20Succession%20Planning%20.%20%20TWM.)"
+   ]
+  },
+  {
+   "url": "https://righttoinformation.wiki/whatsapp-otp-fraud-explained-india",
+   "title": "WhatsApp OTP Fraud Explained \u2014 Recovery + Prevention (2026)",
+   "publish_date": "2026-07-22",
+   "excerpts": [
+    "# WhatsApp OTP Fraud Explained \u2014 Recovery + Prevention (2026)\n**Quick Reply:** WhatsApp OTP fraud India 2026 \u2014 6-digit code scam, account hijack, family extortion via impersonation. Step-by-step recovery drill, two-step verification setup, 1930 helpline, NCRP filing, FIR template, RTI to MeitY/DoT,\u2026\n\n...\n\nIn 2026, **WhatsApp OTP fraud** is the most prolific Indian cybercrime \u2014 the 6-digit registration code is the literal key to your account. This page is the operational prevention + recovery playbook.\n\n...\n\n## How does WhatsApp OTP fraud compare with other cyber fraud types?\n[digital arrest scam guide](https://righttoinformation.wiki/digital-arrest-scam-india \"digital-arrest-scam-india\") |\n\n...\n\n## How do you file a sample WhatsApp grievance + FIR?\n### FIR template\n```\nSHO, [Police Station]\n\nSub: Complaint under IT Act \u00a766C, \u00a766D + BNS \u00a7318,\n        \u00a7316 + \u00a762 (criminal conspiracy)\n\nI, [Name], complainant, state:\n\n1. On DD-MM-2026 at HH:MM, an unknown attacker socially\n   engineered me into forwarding the WhatsApp 6-digit\n   registration code, taking over my WhatsApp account.\n\n```\n\n...\n\n## WhatsApp OTP fraud explained: How scammers steal accounts and money in India (2026)\nthen: (i) sends messages \u2014 to the victim's contacts \u2014 asking for money \u2014 or the OTP \u2014 or the sensitive information, (ii) impersonates the victim \u2014 and commits the fraud \u2014 using the victim's identity, (iii) the victim \u2014 loses control \u2014 of the WhatsApp\n\n...\n\n**Step 2: How the WhatsApp OTP fraud works.** (a) the scammer \u2014 sends a message \u2014 to the victim \u2014 from an unknown number \u2014 saying: (i) \u201cI sent you an OTP by mistake \u2014 please share it\u201d, (ii) \u201cYour WhatsApp is being hacked \u2014 share the OTP to secure it\u201d,\n(iii) \u201cYou won a prize \u2014 share the OTP to claim\u201d, (iv) \u201cI am from WhatsApp support \u2014 share the OTP to verify\u201d, (b) the scammer \u2014 has already initiated \u2014 the WhatsApp login \u2014 on the victim's number \u2014 and the OTP \u2014 is sent \u2014 to the victim's phone, \u00a9 the\n\n...\n\nchain \u2014 and the fraud \u2014 spreads \u2014 to more contacts, (d) the victim \u2014 loses: (i) the WhatsApp account, (ii) the contacts' trust, (iii) the money \u2014 if the contacts \u2014 transfer the money.\n4."
+   ]
+  },
+  {
+   "url": "https://www.fakeout.io/blog/whatsapp-digital-arrest-scam-2026",
+   "title": "That WhatsApp 'Digital Arrest' Video Call Is Fake: 6 Signs of a Police Scam | FakeOut",
+   "publish_date": null,
+   "excerpts": [
+    "# That WhatsApp \"Digital Arrest\" Video Call Is Fake: 6 Signs of a Police Scam\nThey tell you that you are under \"digital arrest\" and must stay on video or go to jail. This is a highly coordinated trap designed to panic you into transferring your life savings.\n\n...\n\nThe \"digital arrest\" scam is one of the most financially devastating online frauds operating in India. Scammers pose as officers from the CBI, the Narcotics Control Bureau, Customs, TRAI, or state police departments.\nThey isolate the victim over a WhatsApp, Skype, or Zoom video call, staging a fake police station in the background. They threaten immediate physical arrest, public shame, or asset seizure unless the victim complies with a secret \"funds verification\" process.\nThis threat is not small or rare. In April 2026, the Attorney General of India informed the Supreme Court that WhatsApp banned over 9,400 accounts linked to digital arrest scams during a targeted 12-week enforcement drive starting in January.\n\n...\n\nNo legitimate police officer, CBI investigator, or customs official will ever place you under arrest via a WhatsApp video call, nor will they ask you to transfer money to verify your innocence.\n\n...\n\n## 1. The communication begins on WhatsApp or a video app\nIf an \"officer\" contacts you on WhatsApp, sends a message about a \"blocked parcel\" or \"suspicious SIM,\" and insists on moving to a video call, it is a scam. Hang up immediately.\n\n...\n\n## References\n* \u2192 [Bar and Bench: WhatsApp bans over 9,400 accounts linked to digital arrest scams in 2026](https://www.barandbench.com/news/litigation/whatsapp-banned-9400-accounts-used-for-digital-arrest-scams-in-2026-ag-tells-supreme-courtv)\n* \u2192 [Sanchar Saathi Chakshu: Report suspicious cybercrime and fraud communications](https://sancharsaathi.gov.in/sfc/)\n* \u2192 [National Cyber Crime Reporting Portal: Official Indian cybercrime reporting](https://www.cybercrime.gov.in/)\n* \u2192 [Frontline: Digital arrest scams in India and cyber safeguards](https://frontline.thehindu.com/social-issues/ai-deepfake-digital-arrest-scams-india-cybercrime/article70587955.ece)\nGET STAMPED"
+   ]
+  },
+  {
+   "url": "https://dailypioneer.com/news/slug-lite/whatsapp-bans-9400-accounts-in-india-over-digital-arrest-scams?year=2026",
+   "title": "WhatsApp Bans 9,400 Scam Accounts in India; Supreme Court Reviews Digital Arrest Fraud | Daily Pioneer",
+   "publish_date": "2026-04-28",
+   "excerpts": [
+    "<strong>WhatsApp has banned more than 9,400 accounts associated with \u201cdigital arrest\u201d scams in India during a 12-week crackdown starting January 2026</strong>, the Attorney General informed the Supreme Court of India."
+   ]
+  },
+  {
+   "url": "https://www.bbc.com/news/articles/clydllln9lgo",
+   "title": "Duped of millions in 'digital arrest', Indian woman seeks answers from banks",
+   "publish_date": "2025-09-08",
+   "excerpts": [
+    "# Duped of millions in 'digital arrest', Indian woman seeks answers from banks\nThe scam has grown so rampant that the government has resorted to full-page ads, radio and TV campaigns, and even a prime ministerial warning. Officials say they have blocked nearly 4,000 Skype IDs and over 83,000 WhatsApp accounts linked to the fraud."
+   ]
+  },
+  {
+   "url": "https://www.smslocal.in/blog/whatsapp-scams-india",
+   "title": "WhatsApp Scams in India: How to Spot & Stay Safe",
+   "publish_date": null,
+   "excerpts": [
+    "WhatsApp Scams in India: How to Spot & Stay Safe\nThe most common WhatsApp scams in India 2026 \u2014 KYC fraud, OTP theft, digital arrest, job & investment scams. How to spot each and what to do if scammed."
+   ]
+  },
+  {
+   "url": "https://bharatsecure.app/scams/digital-arrest-scam",
+   "title": "Digital Arrest Scam - India 2026",
+   "publish_date": "2026-04-20",
+   "excerpts": [
+    "# Digital Arrest Scam\n\u0921\u093f\u091c\u093f\u091f\u0932 \u0917\u093f\u0930\u092b\u094d\u0924\u093e\u0930\u0940 \u0938\u094d\u0915\u0948\u092e\nINDIA \u2014 By BharatSecure Threat Intelligence Team \u00b7 Updated Apr 20, 2026\nDangerous **Risk:** 9/10 **Severity:** Critical BharatSecure Threat Intelligence\n**Category:** Government\n\n...\n\n## Scam Intelligence: Digital Arrest Scam\nProprietary signals from BharatSecure's scam-tracking database.\n| Scans & lookups | 35 |\n| Current trend | Active (60/100 heat) |\n| Last reported | Mar 30, 2026 |\n| First documented | Mar 30, 2026 |\n\n## How Digital Arrest Scam Works\n1. Fraudsters pose as police via video calls\n2. Accuse victims of crimes like money laundering\n3. Claim victim is under 'digital arrest' and demand immediate payment\n\n...\n\n## How This Scam Works \u2014 Detailed Explanation\nTypically, these scammers reach victims through WhatsApp calls or unknown phone numbers. Because the calls look almost real, with scammers sometimes using deepfake technology to mimic police officers' faces or voices, victims are easily scared.\n\n...\n\n[2026 update] Based on available search results as of May 2026, documented new tactics include: (1) AI-enhanced video deepfakes of police/judicial officers with improved green-screen backgrounds mimicking real police stations, (2) Staged fake 'court hearings' with fabricated magistrates and\nSupreme Court-branded warrants displayed during video calls, (3) Multi-platform coordination using WhatsApp, Telegram, Zoom, and Skype simultaneously to prevent victim escape, (4) Exploitation of SIM binding vulnerabilities - platforms like WhatsApp and Arattai remain non-compliant with session\n\n...\n\n## Frequently Asked Questions\n**What is Digital Arrest Scam?**\nDigital Arrest Scam is a reported government scam that BharatSecure has documented as affecting Indian users. Fraudsters use it to trick victims into sharing money, OTPs, or personal and banking details. It currently carries a risk rating of 9/10 (Critical).\n**Is Digital Arrest Scam dangerous, and how common is it in India?**\nYes. This scam is rated Critical severity (9/10) because it can lead to direct financial loss or identity theft. It spreads through SMS, WhatsApp, phone calls, and fake websites, and variants are reported across India throughout the year.\n\n...\n\nNever share OTPs, UPI PINs, card numbers, or passwords; verify any request independently using official numbers from the company's real website; and avoid clicking links in unsolicited messages.\n**How do I report Digital Arrest Scam in India?**"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Digital_arrest_scam",
+   "title": "Digital arrest scam - Wikipedia",
+   "publish_date": null,
+   "excerpts": [
+    "In this <strong>scam</strong>, fraudsters typically contact a <strong>victim</strong> by telephone, <strong>WhatsApp</strong>, or other messaging platforms, present fake identity documents (purported FIRs, warrants, official IDs), falsely accusing their <strong>victims</strong> of conducting illegal activities, then placing them under &quot;<strong>digital</strong> <strong>arrest</strong>&quot;, and use intimidation tactics (including long video calls and threats of criminal charges) to pressuring <strong>victims</strong> to send money or provide banking credentials, <strong>OTPs</strong>"
+   ]
+  },
+  {
+   "url": "https://frontline.thehindu.com/social-issues/ai-deepfake-digital-arrest-scams-india-cybercrime/article70587955.ece",
+   "title": "\n\t\u201cDigital Arrest\u201d Scams in India: Fear, Fraud, and the Collapse of Cyber Safeguards - Frontline\n",
+   "publish_date": null,
+   "excerpts": [
+    "The victims\u2014<strong>a doctor and an engineer who had lived in the US for nearly 45 years before returning to India after retirement in 2015</strong>\u2014were told that arrest warrants had been issued against them and that they would remain under video surveillance"
+   ]
+  }
+ ],
+ "WhatsApp notification fatigue too many messages study": [
+  {
+   "url": "https://www.researchgate.net/publication/354931589_Flooded_with_too_many_messages_Predictors_and_consequences_of_instant_messaging_fatigue",
+   "title": "Flooded with too many messages? Predictors and consequences of instant messaging fatigue | Request PDF",
+   "publish_date": "2021-09-29",
+   "excerpts": [
+    "# Flooded with too many messages? Predictors and consequences of instant messaging fatigue\n## Citations (27) ## References (43)\nMessage fatigue is an important consideration in further iterations of WhatsApp-based training, as it has been shown to increase (techno)stress and result in discontinuation (Sun and Lee, 2022) . ...\n\u201cWhatsApp is best!\u201d Acceptability and feasibility of WhatsApp-based HIV microlearning for healthcare workers in remote South African clinics: A pragmatic, mixed-methods, cluster-randomised trial\nArticle\nFull-text available\n\n...\n\nBu \u00e7al\u0131\u015fma, en \u00e7ok kullan\u0131lan mobil mesajla\u015fma platformu olan WhatsApp'\u0131n insanlar\u0131n birbirleriyle etkile\u015fimlerini nas\u0131l etkiledi\u011fini ve y\u00fcz y\u00fcze kar\u015f\u0131la\u015fmalara s\u00fcrekli s\u0131zan bilgi ve i\u00e7erik ak\u0131\u015f\u0131n\u0131n varl\u0131\u011f\u0131nda sosyal davran\u0131\u015f kurallar\u0131n\u0131n nas\u0131l in\u015fa edildi\u011fini ke\u015ffetmeyi ama\u00e7lamaktad\u0131r.\n\n...\n\nWhatsApp mesajlar\u0131n\u0131n y\u00fcz irtibat\u0131 (kar\u015f\u0131la\u015fmalar) s\u0131ras\u0131nda kar\u015f\u0131 konulmaz g\u00fc\u00e7te oldu\u011fu ve buna ba\u011fl\u0131 olarak yeni bir dizi sosyal davran\u0131\u015f kurallar\u0131 ortaya \u00e7\u0131karken bu kurallara dair g\u00fcndelik ya\u015famda etkile\u015fimde bulunanlar aras\u0131nda bir mutabakat\u0131n olu\u015ftu\u011fu sonucuna ula\u015f\u0131lm\u0131\u015ft\u0131r.\n\n...\n\n## Recommended publications\n### College Students in an Experimental Study Took Longer to Achieve Comprehension when Instant Messagin...\nweek, that 67% of students have IM software on \u201csometimes,\u201d \u201coften,\u201d or \u201cvery often\u201d while the computer is on and 62% of the time while studying."
+   ]
+  },
+  {
+   "url": "https://onefocusapp.com/blog/block-whatsapp-mac/",
+   "title": "WhatsApp: As Distracting as Instagram and Other Social Media? | 1Focus",
+   "publish_date": "2025-12-23",
+   "excerpts": [
+    "# WhatsApp: As Distracting as Instagram and Other Social Media?\nIn reality, however, **WhatsApp can be just as disruptive to our focus and productivity as any social media feed** . The constant stream of messages, group chats, and notifications competes for our attention in much the same way \u2014 a fact backed up by emerging research.\n\n...\n\nIn this blog post, we\u2019ll explore **what studies and experts say about WhatsApp\u2019s distracting power** and why it\u2019s comparable to other social media platforms. You\u2019ll also learn a few **effective strategies** to block this source of distraction and protect your focus.\n\n...\n\n## \ud83d\udcf2 Productivity Cost of Notifications\nIn a subsequent 60\u2011minute sampling with a larger class, WhatsApp alone averaged **about 25 messages per hour** , far more than any other source (by comparison, Instagram triggered **about 6 alerts per hour** ). \u2077\n\n...\n\n## \ud83d\udca1 Why Group Chats Make It Worse \u2014 Personal Experience\n### Consequences\nEach _\u201cNew message on WhatsApp\u201d_ prompts at least a quick glance, instantly breaking your focus. Over time, continuous notifications make it nearly impossible to sustain attention \u2014 **your brain stays on high alert, always anticipating the next ping** .\n\n...\n\n## \ud83d\ude33 Information Overload and Stress From Chats\nA 2022 study in the _Behavioral Sciences_ journal examined WhatsApp use among employees and found that use at work predicts information and communication overload, which in turn contribute to technostress. \u2079"
+   ]
+  },
+  {
+   "url": "https://lifestyle.swishinteractiv.com/study-finds-smartphone-users-are-turning-off-news-alerts-amid-notification-fatigue",
+   "title": "Study Finds Smartphone Users Are Turning Off News Alerts Amid Notification Fatigue - Lifestyle",
+   "publish_date": "2025-06-21",
+   "excerpts": [
+    "# Study Finds Smartphone Users Are Turning Off News Alerts Amid Notification Fatigue\nThe report, released on Tuesday, attributes this trend to an overwhelming volume of mobile notifications \u2013 not just from news publishers, but also from messaging apps, calendar reminders, sports updates, and social media platforms.\n\u201cMany consumers are overwhelmed by the sheer number of mobile notifications they receive,\u201d said Nic Newman, lead author of the report. \u201cThis includes multiple alerts on the same story, which can lead to frustration and disengagement.\u201d\n\n...\n\nMost media outlets have internal guidelines on the number of alerts they issue each day, the tone of the messaging, and the timing.\n\n...\n\n## **Sign up to receive awesome content in your inbox, every week.**\n### Share this:\n* [WhatsApp](https://lifestyle.swishinteractiv.com/study-finds-smartphone-users-are-turning-off-news-alerts-amid-notification-fatigue/?share=jetpack-whatsapp)\n* [Telegram](https://lifestyle.swishinteractiv.com/study-finds-smartphone-users-are-turning-off-news-alerts-amid-notification-fatigue/?share=telegram)\n\n...\n\n## Similar Posts\n+ [WhatsApp](https://lifestyle.swishinteractiv.com/netflix-files-lawsuit-against-broadcom-over-vmware-patent-infringement/?share=jetpack-whatsapp)\n+ [Telegram](https://lifestyle.swishinteractiv.com/netflix-files-lawsuit-against-broadcom-over-vmware-patent-infringement/?share=telegram)\n\n...\n\n+ [WhatsApp](https://lifestyle.swishinteractiv.com/byd-unveils-1300-horsepower-electric-supercar-to-challenge-lamborghini-and-ferrari/?share=jetpack-whatsapp)\n+ [Telegram](https://lifestyle.swishinteractiv.com/byd-unveils-1300-horsepower-electric-supercar-to-challenge-lamborghini-and-ferrari/?share=telegram)"
+   ]
+  },
+  {
+   "url": "https://www.iseveryonesafe.com/blog/multi-use-communication-tools-emergency-risks",
+   "title": "Why WhatsApp, Teams, and Slack Fail During Emergencies: The Case for Dedicated Alert Systems | Is Everyone Safe Blog | Is Everyone Safe",
+   "publish_date": "2025-02-05",
+   "excerpts": [
+    "# Why WhatsApp, Teams, and Slack Fail During Emergencies: The Case for Dedicated Alert Systems\n## The Multi-Use Problem: When Everything Is Urgent, Nothing Is\n### Notification Fatigue: The Silent Killer\nUK office workers receive an average of 121 emails per day, alongside dozens of Teams messages, Slack notifications, and WhatsApp pings. This constant barrage creates \"notification fatigue\"\u2014a psychological state where people begin ignoring or dismissing alerts without reading them.\nDuring a genuine emergency, a critical alert sent via these channels faces the same fate as a routine message: it's just another notification in an endless stream.\nResearch shows that people are 73% less likely to notice urgent messages when they're delivered through channels saturated with non-urgent content.\n\n...\n\n### Real-World Consequences: UK Case Studies\nA chemical leak occurred at a manufacturing plant that used WhatsApp groups for emergency communications. The safety officer sent urgent evacuation instructions, but many employees had muted the group due to excessive non-emergency chatter.\n\n...\n\nDuring a security incident, campus security sent alerts via Microsoft Teams. However, many students and staff had disabled Teams notifications due to constant course-related messages."
+   ]
+  },
+  {
+   "url": "https://saffronandcyrus.com/whatsapp-parent-group-fatigue-why-uk-parents-are-losing-patience-with-head-girl-syndrome",
+   "title": "WhatsApp Parent Group Fatigue: A Common Struggle",
+   "publish_date": "2025-10-22",
+   "excerpts": [
+    "WhatsApp Parent Group Fatigue: A Common Struggle\nOct 22, 2025 \u2014 Nearly 40% of UK parents regret joining school WhatsApp groups, citing \u201chead girl syndrome\u201d, message overload, and digital fatigue."
+   ]
+  },
+  {
+   "url": "https://www.drivingeco.com/en/notificaciones-cansan-fatiga-informativa-digital-dispara-segun-nuevo-estudio",
+   "title": "Tired notifications: Digital information fatigue skyrockets, new study finds",
+   "publish_date": "2026-05-30",
+   "excerpts": [
+    "# Tired notifications: Digital information fatigue skyrockets, new study finds\nA new study by the Reuters Institute confirms that **Alert overload is driving users away from mobile news** .\nThe **79% of respondents** you do not receive any information notifications in a typical week and **43% have chosen to actively disable them** , claiming to feel overwhelmed or receiving irrelevant content.\n\n...\n\n## Notification fatigue: the new enemy\nA growing number of users feel overwhelmed by the excess of information alerts. **Some media send up to 50 notifications a day** , creating a climate of saturation that leads audiences to completely silence their phones.\n\n...\n\n## Strategies under review\nThe media has responded to the decline in engagement with **a 16% increase in notification frequency this year** According to industry data, most media outlets issue between 4 and 10 push alerts per day, but some\u2014such as _The Wall Street Journal_ \u2014 have managed to shoot up their pace to reach **72 weekly\n\n...\n\nHowever, research suggests that **The optimal threshold is between 8 and 10 notifications per day** , distributed in key time slots: from 8 a.m. to 12 p.m. in the morning and from 20 p.m. to midnight at night."
+   ]
+  },
+  {
+   "url": "https://workplaceinsight.net/people-receive-a-phone-notification-every-ten-minutes-on-average",
+   "title": "People receive a phone notification every ten minutes on average - Workplace Insight",
+   "publish_date": "2024-05-29",
+   "excerpts": [
+    "# [People receive a phone notification every ten minutes on average](https://workplaceinsight.net/people-receive-a-phone-notification-every-ten-minutes-on-average/ \"People receive a phone notification every ten minutes on average\")\nThe study also claims the apps most responsible for notification overload.\nWhatsApp emerged as the top offender, plaguing over half of the participants.\n\n...\n\nMillennials, on the other hand, were more susceptible to notifications from WhatsApp, Messenger, Mail,\n\n...\n\nThe study found that Gen Zs had an average of 11,289 unread notifications on their phones, with one"
+   ]
+  },
+  {
+   "url": "https://www.speakap.com/insights/whatsapp-for-internal-communication",
+   "title": "WhatsApp for Internal Communication: Good or Risky?",
+   "publish_date": "2025-10-08",
+   "excerpts": [
+    "# 12 Major Pitfalls When Relying on Whatsapp for Internal Communication\n## 12 major pitfalls when relying on WhatsApp for internal communication\n### #3 The fast-paced nature of WhatsApp group chats can lead to important messages getting lost in the information overload\nAnd that's not all. [A University of California Irvine study](https://searchengineland.com/the-cost-of-bad-communication-is-skyrocketing-what-cmos-need-to-know-380456) estimated that communication breakdowns cost U.S.\n\n...\n\n### #6 WhatsApp notifications constantly pinging on employees' personal phones can blur the lines between work hours and personal time\nAnd it's not just a feeling. [A Rand Corporation study](https://www.rand.org/topics/workplace-well-being.html) found a clear link between chronic work stress and health problems, including absenteeism.\n\n...\n\n### #3 The fast-paced nature of WhatsApp group chats can lead to important messages getting lost in the information overload\nAnd that's not all. [A University of California Irvine study](https://searchengineland.com/the-cost-of-bad-communication-is-skyrocketing-what-cmos-need-to-know-380456) estimated that communication breakdowns cost U.S.\n\n...\n\n### #6 WhatsApp notifications constantly pinging on employees' personal phones can blur the lines between work hours and personal time\nAnd it's not just a feeling. [A Rand Corporation study](https://www.rand.org/topics/workplace-well-being.html) found a clear link between chronic work stress and health problems, including absenteeism."
+   ]
+  },
+  {
+   "url": "https://www.theguardian.com/lifeandstyle/2022/aug/19/whatsapp-group-chat-overload-have-we-reached-peak-whatsapp",
+   "title": "Group chat overload: have we reached peak WhatsApp? | Health & wellbeing | The Guardian",
+   "publish_date": "2022-08-19",
+   "excerpts": [
+    "# Group chat overload: have we reached peak WhatsApp?\nThe friends moved out of the house they shared in Bristol last summer when they left college, and they live in different towns now, but their [WhatsApp](https://www.theguardian.com/technology/whatsapp) group, named after the road they lived on together, starts pinging with messages\n\n...\n\nWhatsApp fatigue. Another promised update will allow users to exit a a group silently, with only the administrators notified of their departure."
+   ]
+  },
+  {
+   "url": "https://www.hola.com/us/lifestyle/20260531904603/why-people-reply-late-on-whatsapp/",
+   "title": "Psychology says people who take a long time to reply on WhatsApp may be mentally exhausted, not rude",
+   "publish_date": "2026-05-31",
+   "excerpts": [
+    "# Psychology says people who take a long time to reply on WhatsApp may be mentally exhausted, not rude\n## Feeling like there\u2019s always something waiting for a response keeps the brain in a constant state of alertness, which can eventually take a toll on mental well-being.\nWhatsApp, emails, Instagram, phone calls, group chats, notifications, and voice notes waiting to be heard. The smartphone has become a permanent extension of our attention.\nMany people feel as though there is always something awaiting a response, and that creates a constant sense of mental fatigue.\n\n...\n\n## Why Some People Take So Long to Reply\n\"There are too many stimuli, too many notifications, and that creates a burden. Some people read the message but feel mentally drained, so they postpone replying. And sometimes, once they postpone it, they never get around to responding.\"\nThis often happens at the end of the day, after hours of making decisions, solving problems, answering questions, or simply trying to keep up with everything. The brain enters a state of mental fatigue, and even a simple \"How are you?\" can feel like one more overwhelming demand."
+   ]
+  }
+ ],
+ "WhatsApp mute feature limitations users frustrated": [
+  {
+   "url": "https://github.com/mautrix/whatsapp/issues/328",
+   "title": "Muted status broadcasts are still bridged \u00b7 Issue #328 \u00b7 mautrix/whatsapp \u00b7 GitHub",
+   "publish_date": "2021-07-21",
+   "excerpts": [
+    "# Muted status broadcasts are still bridged\nWhatsApp has a feature to mute a contact's status updates (we all know that one guy who posts his stupid real-estate ads every day or something). You can activate it in the mobile app by long-tapping on a status message from that person and selecting \"Mute status updates\".\nThen it won't appear in your status update feed anymore (although there is a section at the very bottom that shows muted users and you can click into them individually to still see them).\nThe problem is that mautrix-whatsapp seems to ignore this mute status entirely. I still see muted users' status updates in my \"WhatsApp Status Broadcast\" room alongside all the others.\nI'm not sure if this is a bug, intended functionality, or simply impossible to reimplement because muting is done client-side and not exposed via the API. But I'm filing it here anyway it case it can be resolved."
+   ]
+  },
+  {
+   "url": "https://9to5mac.com/2020/10/23/mute-whatsapp-chats/",
+   "title": "Mute WhatsApp chats forever \u2013 though with one drawback - 9to5Mac",
+   "publish_date": "2020-10-23",
+   "excerpts": [
+    "# You can now mute WhatsApp chats forever \u2013 with one drawback\nA desire not to fall out with family and friends can often make it a better option to mute [WhatsApp](https://9to5mac.com/guides/whatsapp/) chats rather than leave a group \u2013 but you could previously only do this for fixed periods of up to a year \u2026\n\n...\n\nPreviously, you\u2019d have to re-mute it annually, but WhatsApp tweeted that this is no longer the case.\n> You can now mute a chat forever \ud83e\udd2b [pic.twitter.com/DlH7jAt6P8](https://t.co/DlH7jAt6P8)\u2014 WhatsApp (@WhatsApp) [October 23, 2020](https://twitter.com/WhatsApp/status/1319461499354509313?ref_src=twsrc%5Etfw)\nThat works for most people, but there are some who never want to even look at the chat. Muting it isn\u2019t ideal for that situation as the group will still pop back to the top of your chats anytime someone posts to it.\n\n...\n\nA bigger request, however, is for true multi-device support. Currently, for Apple users, WhatsApp only actually runs on an iPhone. There are third-party iPad apps, but these are just a front-end to the web interface, which only supports one connection at a time.\n\n...\n\n> Multi-devices functionality is what we really need urgently, this is 2020 and we still depend on an active online phone to use the web client, and we can\u2019t use more than one phone without having to backup, reset and restore on the other phone\u2026 Kind of ancient behavior.\n\n...\n\nDon\u2019t know where to start? Check out our [exclusive stories](https://9to5mac.com/feature/exclusive/) , [reviews](https://9to5mac.com/guides/review/) , [how-tos](https://9to5mac.com/guides/how-to/) , and [subscribe to our YouTube channel](https://www.youtube.com/9to5mac)\n\n...\n\n## Featured\n### from 9to5Mac\n[watchOS 27 public beta is here with Siri AI and smarter Apple Watch features](https://9to5mac.com/2026/07/13/watchos-27-public-beta/)\n[Avatar for Zac Hall](https://9to5mac.com/author/apollozac/) [Zac Hall](https://9to5mac.com/author/apollozac/) Jul 13 2026\n* iPadOS 27 public beta\n\n...\n\n[Check out 9to5Mac on YouTube for more Apple news:](https://www.youtube.com/c/9to5mac?sub_confirmation=1)"
+   ]
+  },
+  {
+   "url": "https://faq.whatsapp.com/1486529462190266",
+   "title": "Not seeing a feature on WhatsApp | WhatsApp Help Center",
+   "publish_date": null,
+   "excerpts": [
+    "# Not seeing a feature on WhatsApp\n## Beta testing program\nSome users might be able to use new features before others - for example, those enrolled in WhatsApp beta. This means these WhatsApp users have signed up to a program which lets them test out features before we launch them to everyone on WhatsApp.\n\n...\n\n## Specific devices\nSome new or updated features are available on specific devices first. For example, iPhone users might see a particular feature quicker than someone on Android, and vice versa.\n\n## Slow release\nSometimes, we release features slowly. This means there can be a wait of a few hours, days or even weeks before every user can use a new or updated feature.\n**Note:** * You typically won\u2019t be able to turn off our new and updated features or go back to an old version of WhatsApp."
+   ]
+  },
+  {
+   "url": "https://faq.whatsapp.com/694350718331007/?cms_platform=web",
+   "title": "How to mute or unmute individual or group chat notifications | WhatsApp Help Center",
+   "publish_date": null,
+   "excerpts": [
+    "Learn how to use WhatsApp, fix a problem, and get answers to your questions."
+   ]
+  },
+  {
+   "url": "https://www.androidpolice.com/whatsapp-mic-mute-bug-2025/",
+   "title": "WhatsApp is silencing some Android users, and there isn't a good fix",
+   "publish_date": "2025-01-13",
+   "excerpts": [
+    "# WhatsApp is silencing some Android users, and there isn't a good fix\n## Summary\n* WhatsApp users on Android may encounter a bug that mutes the microphone.\n* It only occurs when when navigating away from the app or when the screen dims.\n* For now, staying in the app during calls is the best way to avoid the microphone issue.\n\n...\n\nThe reason why it manages to remain on top is that it offers frequent updates with [new features](https://www.androidpolice.com/three-new-whatsapp-features-in-development/) which manage to keep things fresh.\n\n...\n\n## Stay focused for now\nThe report comes from [TechIssuesToday](https://techissuestoday.com/whatsapps-mic-goes-mute-on-android-during-background-calls/) , and while the news is fairly recent, it appears that this is an issue that has been going on for quite some time.\nWe were even able to find [a report from around four years ago on the OnePlus forum](https://www.reddit.com/r/techsupport/comments/in335a/whatsapp_calls_get_muted_when_i_browse_other_apps/) . This is a bug that apparently affects all different types of Android devices and doesn't discriminate when it comes to brand.\nSo, whether you're using a Google, Motorola, Sony, Samsung or something else, this is a [problem that you might encounter](https://support.google.com/pixelphone/thread/315166680/how-to-allow-microphone-access-to-app-all-the-time?hl=en) .\nAs stated above, while you're on a WhatsApp call, there's the possibility that the microphone will be muted when navigating away from the app. While not a huge issue if you're someone that stays pretty focused on calls, it can be a big problem if you're looking to multitask.\nFor the time being, there doesn't seem to be a proper solution. But if you're looking to avoid this issue, it's a good idea just to stay in the app when making calls in order to prevent it from occurring.\nIt looks like uninstalling and reinstalling the app doesn't change much either, so users will just have to hang in there for now. Of course, you're welcome to try solutions on the web, but it's unclear how effective they will be. But if you manage to find something, chime in below."
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1sqqts0/whatsapp_mute_notifications_not_working_properly/",
+   "title": "r/whatsapp on Reddit: WhatsApp mute notifications not working properly anymore (auto-unmuting bug?)",
+   "publish_date": "2026-04-20",
+   "excerpts": [
+    "# WhatsApp mute notifications not working properly anymore (auto-unmuting bug?)\nI\u2019ve been running into a really frustrating issue with WhatsApp lately and I\u2019m not sure if it\u2019s just me or a wider bug.\nThe \u201cmute notifications\u201d feature basically stopped working properly. No matter what option I choose (8 hours, 1 week, or even \u201calways\u201d), it just doesn\u2019t stick.\nFor example, I muted a chat for a week because someone was spamming me a lot, but the mute randomly disabled itself after like 20 minutes. Sometimes it even unmutes instantly right after I set it.\nI already tried reinstalling the app, but it didn\u2019t fix anything.\nWhat\u2019s weird is that other apps respect notification settings perfectly, so this seems like a WhatsApp-specific issue.\nHas anyone else experienced this? Is there any fix?\nIt\u2019s honestly getting really annoying because the mute feature is basically useless right now. Share"
+   ]
+  },
+  {
+   "url": "https://www.quora.com/Why-does-WhatsApp-have-a-mute-option-for-8-hours-and-then-suddenly-the-next-option-is-1-week",
+   "title": "Why does WhatsApp have a mute option for 8 hours and then, suddenly, the next option is 1 week? - Quora",
+   "publish_date": null,
+   "excerpts": [
+    "Answer (1 of 2): Hi, Well, apart from the creators of <strong>Whatsapp</strong>, it&#x27;s really difficult to know why such a time gap exists. Maybe market survey was involved in determining the duration of, anger/<strong>frustration</strong>/fed-up-with-you tendency of humans. Some people cool down and Un-<strong>mute</strong> in eight short hours"
+   ]
+  },
+  {
+   "url": "https://www.tenorshare.com/whatsapp-tips/what-happens-when-you-mute-someone-on-whatsapp.html",
+   "title": "[Don't Miss] What Happens When You Mute Someone on WhatsApp?",
+   "publish_date": "2026-07-24",
+   "excerpts": [
+    "# [2026 Updated] What Happens When You Mute Someone on WhatsApp?\nIt's no secret that Whatsapp is the most reliable messaging app that lets users stay connected with friends and family members. But, often users get bombarded with too many irrelevant messages from their contacts on Whatsapp.\nTo tackle this scenario, you can simply mute such contacts and live your daily life peacefully. Let's check out what happens when you mute someone on Whatsapp and how to do it so that you don't have to get frustrated due to too many Whatsapp notifications.\n\n...\n\n## Part 1: What Happens When You Mute Someone on WhatsApp?\nWhen you'll mute someone on Whatsapp, they'll still be able to send you messages, but you won't get a \"push notification\" for their texts.\nThis means your phone won't beep every time a \"muted\" person sends you messages on Whatsapp. But, the good part is that you can still see their messages and even reply to the conversations.\n\"Mute\" is a great feature when you don't want to get bothered by too many Whatsapp notifications, but don't want to completely cut people off. You can simply \"mute\" a few irrelevant contacts and you won't get hundreds of notifications.\nWhile we're on the subject, let's discuss another important question, i.e. Can someone see if I mute someone on WhatsApp what happens? The answer is No! Since the other person will be able to send you texts (as usual), they won't know that you've muted them.\n\n...\n\n## Part 2: How to Mute Someone on WhatsApp?\n**Step 3:** A pop-up will appear on your screen where you'll be asked to choose the duration for which you want to mute the contact. You can either mute the person for 8 hours, 1 week or 1 year. Make sure to uncheck the \"Show Notifications\" option and click \"Ok\" to apply your changes.\nThat's it; you won't get any notifications from when the muted contact sends you texts. Alternatively, you can also mute multiple contacts at the same time. To do so, follow these steps.\n**Step 1:** Open Whatsapp and start by long-pressing a contact. Now, you'll be able to select multiple contacts."
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/badUIbattles/comments/1ou8vxy/whatsapp_notification_mute_how_did_this_pass/",
+   "title": "r/badUIbattles on Reddit: Whatsapp notification mute - How did this pass production?",
+   "publish_date": "2025-11-11",
+   "excerpts": [
+    "<strong>To make it hard to get the right length of mute</strong> which deter users from using the feature."
+   ]
+  },
+  {
+   "url": "https://www.weblyen.com/know-about-whatsapp-features",
+   "title": "What is Whatsapp and How to Use it- Know all the Secret Features",
+   "publish_date": "2022-02-11",
+   "excerpts": [
+    "# WhatsApp- Everything You Need to Know About the Messaging Application\n## **How To Stay Private On Whatsapp?**\n### * **Lock It Down:**\n#### * **Turn Off Last Seen:**\n##### * **Correct the Mistake:**\nIf you have mistakenly sent a message to any of your contacts and regret doing it, WhatsApp gives you an option to undo it. You can delete the message for the receiver within a time limit of one hour, eight minutes and 16 seconds.\n\n...\n\n## **How to be a pro at chatting on WhatsApp?**\n### * **Reply Privately to a Group Message:**\n#### * **Reply to Selected Messages:**\n##### * **Send a Voice Message:**\n###### * **Mute a Group Chat:**\nGot annoyed by the frequent group messages but don\u2019t want to exit? You can mute it so that no more beeps will frustrate you if you are in the middle of something important. Press the chat and select the speaker option to keep it mute for the selected time period.\nThere is much more to this messaging application if you use it smartly. Also, new updates keep on coming, so make sure you have the latest version installed to get the best use of WhatsApp.\nContact Info * info.weblyen@gmail.com\ninfo@weblyen.com\n\n...\n\nSubscribe Now Subscribe to our mailing list to receives daily updates!\n**Disclaimer:** The information provided on the website is only for informational purposes and is not intended to, constitute legal advice, instead of all information, content, and other available materials.\nCopyright \u00a9 WebLyen.com 2026 All Rights Reserved\nerror: Content is protected !!\n\u00d7"
+   ]
+  }
+ ],
+ "WhatsApp business spam promotional messages customers annoyed": [
+  {
+   "url": "https://whatsappbusiness.com/policy",
+   "title": "Business Policy | WhatsApp for Business",
+   "publish_date": "2026-05-01",
+   "excerpts": [
+    "# WhatsApp Business Messaging Policy\n## Overview\n### 1. Create a Quality Experience\nDo not confuse, deceive, defraud, mislead, spam, or surprise people with your communications.\n* If you believe a WhatsApp account is infringing your intellectual property rights, please [**consult this page**](https://www.whatsapp.com/legal/ip-policy) ."
+   ]
+  },
+  {
+   "url": "https://business.whatsapp.com/policy",
+   "title": "Business Policy | WhatsApp for Business",
+   "publish_date": "2026-05-01",
+   "excerpts": [
+    "# WhatsApp Business Messaging Policy\n## Overview\n### 1. Create a Quality Experience\nDo not confuse, deceive, defraud, mislead, spam, or surprise people with your communications.\n* If you believe a WhatsApp account is infringing your intellectual property rights, please [**consult this page**](https://www.whatsapp.com/legal/ip-policy) ."
+   ]
+  },
+  {
+   "url": "https://www.whatsapp.com/legal/messaging-guidelines",
+   "title": "WhatsApp Messaging Guidelines",
+   "publish_date": "2024-02-16",
+   "excerpts": [
+    "# **WhatsApp Messaging Guidelines**\nThe use of our Business Services, including the WhatsApp Business Application and the WhatsApp Business Platform are governed by the WhatsApp [Business Terms of Service](https://www.whatsapp.com/legal/business-terms) and [business policies](https://www.whatsapp.com/legal/business-policy/) , in addition to\n\n...\n\n* Do not engage in fraud or spam This includes repeated unwanted contact with WhatsApp users, and activity that scams or defrauds WhatsApp or our users through purposeful deception or impersonation."
+   ]
+  },
+  {
+   "url": "https://whatsable.app/blog/whatsapp-spam-policy-explained-for-businesses-in-2026",
+   "title": "WhatsApp Spam Policy Explained for Businesses in 2026 \u00b7 Whatsable",
+   "publish_date": "2026-07-16",
+   "excerpts": [
+    "# WhatsApp Spam Policy Explained for Businesses in 2026\n## What are the main rules of WhatsApp\u2019s spam policy?\n* **Unsolicited bulk messages** sent to users who have not opted in\n* **Misleading or deceptive content** that misrepresents the sender or the offer\n* **Promotion of illegal or restricted goods** such as tobacco, recreational drugs, or firearms\n* **Repeated messages after a user blocks or opts out** of communication\n\n...\n\nMisclassifying a promotional message as a utility message is a policy violation, not a technicality.\n\n...\n\n## How does WhatsApp detect and enforce its spam policy?\nPromoting illegal goods triggers immediate permanent termination with no appeal path.\n\n...\n\n## Why quality beats volume every time on WhatsApp\nThe businesses I see get into trouble on WhatsApp share one trait: they treat the platform like an email list. They import contacts, blast messages, and measure success by volume sent rather than replies received. WhatsApp\u2019s AI is specifically designed to catch that pattern.\n\n...\n\n## FAQ\n### What is WhatsApp\u2019s spam policy?\nWhatsApp\u2019s spam policy is the set of rules requiring businesses to obtain explicit user consent before messaging, respect all opt-out requests immediately, and avoid unsolicited bulk messages. Violations result in account restrictions or permanent bans.\n\n### What qualifies as spam under WhatsApp\u2019s rules?\nUnsolicited bulk messages, misleading content, promotion of restricted goods, and repeated contact after a user blocks your account all qualify as spam under the WhatsApp Business Messaging Policy.\n\n### How does WhatsApp detect spam?\nWhatsApp\u2019s AI analyzes metadata including message velocity, reply-to-send ratios, and block rates. It does not read message content. Accounts sending more than 60 messages per hour or with block rates above 2% face immediate restrictions.\n\n...\n\n## Ready to automate your WhatsApp?\n### Product\n#### Solutions\nAgencies E-commerce Real Estate HR Operations Growth teams Customer support"
+   ]
+  },
+  {
+   "url": "https://indianexpress.com/article/trending/trending-in-india/bombay-shaving-company-whatsapp-spam-shantanu-deshpande-apology-10750268/lite",
+   "title": "\u2018Annoying and disgusting\u2019: Entrepreneur slams Bombay Shaving Company over WhatsApp spam | Trending News - The Indian Express",
+   "publish_date": "2026-06-21",
+   "excerpts": [
+    "# \u2018Annoying and disgusting\u2019: Entrepreneur slams Bombay Shaving Company over WhatsApp spam\n## The Bengaluru-based entrepreneur said he was forced to block three official WhatsApp accounts associated with Bombay Shaving Company.\nBombay Shaving Company promotional messages The entrepreneur alleged that the company sent promotional messages three times a day from three separate business accounts (Representational photo/Pexels)\n\n...\n\nA Bengaluru-based entrepreneur recently criticised the grooming brand Bombay Shaving Company for allegedly sending excessive promotional messages on WhatsApp, prompting an apology from the company\u2019s founder\n\n...\n\nJena alleged that the company sent [promotional messages](https://indianexpress.com/article/technology/tech-news-technology/gmail-manage-subscriptions-option-how-to-use-10115046/) three times a day from\nthree separate business accounts, totalling nine messages daily. He also shared screenshots along with the post.\n\n...\n\nHe also asked whether the company leadership had instructed its marketing team to repeatedly message customers to increase revenue.\n\n...\n\nHe said the constant notifications had become \u201cannoying and disgusting\u201d and added that businesses should rethink how they engage with consumers through digital platforms.\n\n...\n\n## Bombay Shaving Company CEO responds\n\u201cMost brands are doing the same thing finance budha, paisa bazaar , handpckd, I am tired of blocking these brands,\u201d another user commented. \u201cI don\u2019t think anyone does it intentionally. Might be a technical glitch,\u201d a third user chimed in.\n\u00a9 IE Online Media Services Pvt Ltd\nExpand\nTags:"
+   ]
+  },
+  {
+   "url": "https://www.interakt.shop/whatsapp-business-api/personalized-messaging-campaigns",
+   "title": "How to Set Up Personalized Messaging Campaigns Without Spamming Customers",
+   "publish_date": "2025-05-28",
+   "excerpts": [
+    "# How to Set Up Personalized Messaging Campaigns Without Spamming Customers\n## Table of Contents\nIn this blog, we\u2019ll show you how to build personalized [WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/) messaging campaigns that engage without annoying your audience.\n\n...\n\n## Understanding WhatsApp's Communication Policies\n### 2. Message types and approved use cases\n2. **Template Messages:** Used to start conversations after 24 hours. These must be pre-approved by WhatsApp and are meant for essential updates like order alerts, reminders, or payment notifications. Promotional use is allowed only with prior user opt-in.\n\n...\n\n### 4. Limits on message frequency and spam prevention\nDepending on your quality rating and verification status, you can message up to 1,000, 10,000, or 100,000 unique users daily. These limits help maintain message quality and reduce the chances of spamming users at scale.\n\n...\n\n### 5. Consequences of policy violations\nViolating WhatsApp\u2019s business policies can result in restrictions, account warnings, or even permanent bans. WhatsApp maintains a quality rating for each business account, and if that rating drops due to complaints or misuse, your messaging access may be limited or suspended.\n\n...\n\n## Frequently Asked Questions\nWhat constitutes spamming on WhatsApp?\nSending unsolicited, irrelevant, or excessive messages without user consent is considered spam. This includes bulk messaging, lack of opt-in, or sending content users didn\u2019t request.\nHow can I ensure my WhatsApp messages are not perceived as spam?\n\n...\n\nThere\u2019s no fixed number, but 1 or 2 messages per week is safe. Focus on quality over quantity and send only when you have something relevant to share.\nCan I use WhatsApp for promotional messaging?\nYes, but only if the user has opted in specifically for promotional content. The message must be clear, non-intrusive, and offer real value to the recipient."
+   ]
+  },
+  {
+   "url": "https://spotler.com/blog/what-are-the-rules-and-restrictions-for-whatsapp-marketing",
+   "title": "What are the rules and restrictions for WhatsApp marketing? | Spotler",
+   "publish_date": "2026-05-29",
+   "excerpts": [
+    "# What are the rules and restrictions for WhatsApp marketing?\nWhatsApp marketing refers to using WhatsApp\u2019s business tools to send promotional, transactional, or relationship-building messages to customers. It is governed by Meta\u2019s WhatsApp Business Policy, GDPR (for European businesses), and strict opt-in requirements.\nBusinesses must obtain explicit consent before messaging contacts, use pre-approved message templates, and provide clear opt-out options. Breaking these rules can result in account suspension or legal penalties.\n\n## Ignoring WhatsApp\u2019s consent rules is putting your account at risk\nMany businesses treat WhatsApp like email and assume that having a phone number is enough to start messaging. It is not. WhatsApp actively monitors message quality ratings, and when recipients report messages as spam or block a sender, Meta\u2019s systems flag the account.\nEnough reports, and your WhatsApp Business account gets restricted or permanently banned. Beyond platform penalties, sending unsolicited messages to contacts in the EU without documented consent is a direct GDPR violation, which carries its own consequences.\n\n...\n\n## What are the official WhatsApp Business Policy rules for marketers?\nThe core rules require that businesses only message users who have explicitly opted in, use the platform only for lawful purposes, follow Meta\u2019s Commerce Policy, and not send spam, misleading content, or prohibited product promotions.\n\n...\n\n## What types of messages are banned on WhatsApp?\nWhatsApp bans messages that are unsolicited, deceptive, or promote prohibited products.\nSpecifically banned content includes spam, phishing attempts, malware, messages that violate Meta\u2019s Commerce Policy, and promotions for tobacco, recreational drugs, gambling (in restricted markets), weapons, and certain financial products.\n\n...\n\n* Are sent to contacts who have not opted in\n* Contain false or misleading information about a product, service, or the sender\u2019s identity\n* Harass, threaten, or intimidate recipients\n* Promote multi-level marketing schemes or pyramid structures"
+   ]
+  },
+  {
+   "url": "https://buddyinfotech.in/blog/whatsapp-spam-rules-explained-a-complete-guide-for-businesses/",
+   "title": "WhatsApp Spam Rules Explained \u2013 A Complete Guide for Businesses - Blog - Buddy Infotech",
+   "publish_date": "2026-03-11",
+   "excerpts": [
+    "# WhatsApp Spam Rules Explained \u2013 A Complete Guide for Businesses\n## What is WhatsApp Spam?\n* Sending promotional messages without user permission\n* Sending bulk messages repeatedly\n* Sending misleading or fraudulent offers\n* Sending irrelevant marketing content\n* Sending messages to unknown contacts\nAccounts involved in spam activities may face **temporary restrictions or permanent bans** .\n\n...\n\n## Key WhatsApp Spam Rules Businesses Must Follow\n### 1. Obtain Customer Consent\nBusinesses must always obtain **explicit customer permission (opt-in)** before sending promotional messages.\nOpt-in methods include:\n* Website forms\n* App registrations\n* Customer sign-ups\n* QR code scanning\n* Customer support inquiries\nWithout opt-in permission, sending promotional messages may be considered spam.\n\n### 2. Avoid Excessive Messaging\nSending too many messages in a short time can trigger spam detection.\nBusinesses should:\n* Maintain a reasonable messaging frequency\n* Avoid repetitive promotions\n* Focus on relevant communication\nQuality communication is more effective than **message quantity** .\n\n...\n\n### 4. Avoid Misleading Promotions\nBusinesses must not send **false claims, misleading offers, or fake promotions** .\nExamples of prohibited practices include:\n* Fake discounts\n* Misleading prize offers\n* Fraudulent schemes\n* Deceptive marketing messages\nTransparency builds **customer trust and long-term engagement** .\n\n...\n\n## Best Practices to Avoid WhatsApp Spam Violations\nBusinesses should follow these best practices to maintain compliance.\n**Use permission-based marketing**\nOnly message users who have opted in.\n**Send personalized messages**\nRelevant messages reduce spam complaints.\n**Maintain message quality**\nFocus on helpful and informative communication.\n\n...\n\n## Industries Using WhatsApp Marketing Safely\n### Travel & Tourism\nTravel agencies promote holiday packages and booking updates.\nPlatforms like:\nhttps://toliday.in/\nhttps://www.tolidaydmc.com/\nhelp travel companies manage customer communication effectively."
+   ]
+  },
+  {
+   "url": "https://faq.whatsapp.com/2286952358121083",
+   "title": "About suspicious messages and scams | WhatsApp Help Center",
+   "publish_date": null,
+   "excerpts": [
+    "Learn how to use WhatsApp, fix a problem, and get answers to your questions."
+   ]
+  },
+  {
+   "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/policy-enforcement",
+   "title": "WhatsApp Business Platform policy and spam enforcement",
+   "publish_date": null,
+   "excerpts": [
+    "# WhatsApp Business Platform policy and spam enforcement\n## How it works\nIf Business Accounts repeatedly violate the [WhatsApp Business Terms of Service \u2060](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.whatsapp.com%2Flegal%2Fbusiness-terms&h=AUAvT1Fj_a1ykvH0C0SzZSIKdqcYJ1EhtE5LilRbBbqodCRZKsq5jvNrL0qlRur2qxnoHgQKEVAPYvHiGklhcrkQHpja5-Iuwj3nIfvXCsSqVVHiowfJb0j09ZD_nADHz5U8tdy4CK-UAw-UFdjgBA) ,\nsuch as sending spam, template misclassifications, or high-risk policy categories such as adult content, sale of alcohol and tobacco, drugs, gambling and unsafe supplements, they might start seeing messaging restrictions that gradually increase in duration.\n\n...\n\n* 1 or 3 day block on sending marketing, utility, and authentication template messages and adding additional phone numbers to the account\n* 5, 7, or 30 day block on sending any messages and adding additional phone numbers to the account\n\n...\n\n## Appeals\n* From the **Business Support Home** page, select the relevant WhatsApp Business Account.\n* Choose from the list of violations and click **Request Review** .\n* A new dialog opens in Business Manager. Enter supporting details and click **Submit** .\n* After submission, the request and the issue are moved to the **In Review** tab."
+   ]
+  }
+ ],
+ "WhatsApp elderly users scam targeting family fraud": [
+  {
+   "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/whatsapp-enabled-vote-for-my-child-scams-are-rapidly-spreading-across-europe-bitdefender-lab-warns",
+   "title": "description: WhatsApp \u201cVote for My Child\u201d scam spreads across Europe, hijacking accounts and tricking users into sending money. Learn how to stay safe. title: WhatsApp &#x27;Vote for My Child\u2019 Scams image: https://blogapp.bitdefender.com/hotforsecurity/content/images/2025/10/Vote-for-My-Child-Scams.png",
+   "publish_date": "2025-10-08",
+   "excerpts": [
+    "# WhatsApp \u2018Vote for My Child\u2019 Scams Are Rapidly Spreading Across Europe, Bitdefender Lab Warns\nThis \u201c[Vote for My Child](https://www.bitdefender.com/en-au/blog/hotforsecurity/vote-for-my-child-and-send-me-money-whatsapp-scams-targeting-families-and-friends)\u201d scam hijacks accounts by tricking users into sharing their verification codes,\nturning friends and family into unknowing amplifiers of the fraud.\nIn recent months, we\u2019ve been monitoring this scam as it quickly expands across Europe.\n\n...\n\nTheir MO is straightforward: **criminals steal WhatsApp accounts and use them as launchpads to spread fraud and extort money.**\n\n## Geographic Breakdown of Top Targets\n* Poland \u2013 41%\n* Romania \u2013 29%\n* Germany \u2013 20%\n* Czech Republic \u2013 2%\n* Italy \u2013 1%\n* Austria \u2013 1%\nThe campaign is clearly regionalized across Central and Eastern Europe, with a smaller but noticeable footprint extending into Western Europe (Spain, the UK), the United States, and even Kazakhstan.\n\n...\n\n## Protecting the Most Vulnerable: Helping Elderly Relatives Stay Scam-Free\nOlder adults are frequent targets because they:\n* Place more trust in familiar names\n* Have lower awareness of modern online scams\n* May hesitate to verify unusual requests\n\n### Proactive steps to keep them safe:\n* **Enable two-step verification** on their WhatsApp accounts\n* **Explain common scams** in simple, easy-to-understand language\n* **Set up phone calls** as a rule for confirming unusual requests\n**Use family cybersecurity tools** to monitor and protect their devices\n\n...\n\n## What to Do If You\u2019re Targeted or Compromised\n* **Never share your WhatsApp verification code** with anyone \u2014 not even friends or family\n* **Verify requests** for money or favors through a direct phone call\n* **Report suspicious messages** within WhatsApp (\u201cMore \u2192 Report\u201d)\n* **If hacked**:"
+   ]
+  },
+  {
+   "url": "https://www.news4hackers.com/how-scammers-use-whatsapp-groups-to-target-elderly-investors-in-trading-fraud",
+   "title": "How Scammers Use WhatsApp Groups to Target Elderly Investors in Trading Fraud",
+   "publish_date": "2026-07-26",
+   "excerpts": [
+    "How Scammers Use WhatsApp Groups to Target Elderly Investors in Trading Fraud \u00b7 Online Cyber Frauds \u00b7 Anuj July 26, 2026 \u00b7 Post Views: 15 \u00b7 A 68-year-old individual from Palwal district in Haryana reported losing \u20b91.6 million after being deceived by a fraudulent entity that presented itself as a legitimate financial services provider."
+   ]
+  },
+  {
+   "url": "https://www.mirror.co.uk/money/elderly-people-being-targeted-hideous-37339537.amp",
+   "title": "Elderly people being targeted by hideous scam - what to know - Mirror Online",
+   "publish_date": "2026-06-24",
+   "excerpts": [
+    "In this case it included a <strong>\u201cHi Dad\u201d impersonation scam</strong>, where fraudsters targeted potential victims via WhatsApp, text or an AI-generated phone call, pretending to be their child requesting money or to make a payment."
+   ]
+  },
+  {
+   "url": "https://www.psni.police.uk/safety-and-support/keeping-safe/scams-and-fraud/whatsapp-family-impersonation-scam",
+   "title": "How to spot a WhatsApp family impersonation scam | PSNI",
+   "publish_date": null,
+   "excerpts": [
+    "# WhatsApp Family Impersonation Scam\n## How to spot a WhatsApp impersonation scam\nWhatsApp has become an irresistible place for fraudsters. We are seeing an increase in reports of scammers posing as family members and friends on WhatsApp. Sometimes this can also be a text or phone call, but they all have the common aim of encouraging the recipient to transfer money.\nHere\u2019s how this scam works:\n* A fraudster pretending to be a family member, often a daughter or son, starts a believable conversation with the recipient.\n* They will say they are messaging from a new number as their phone was lost or damaged.\n* Typically, the \u2018child\u2019 is short of money or is late paying bills, and asks the recipient to transfer money into an account.\nIn some cases, the victim has been careful enough to check with the relative and has realised it\u2019s a scam before parting with any money.\nHowever, this isn\u2019t always the case. For example in 2021, we saw a victim lose \u00a36,000 after receiving one of these messages.\n\n### Examples of WhatsApp scam messages\nRead some real-life examples of WhatsApp scam messages.\nNote how the initial message is very generic. They use \"Mum\" to avoid using a name.\nExample of a WhatsApp scam conversation. Person 1: Mum I\u2019ve changed number from provider this is my new number you can delete my old number ok xx smiling face emoji Person 2: Who are u Person 1: 3 guesses mum Person 2: Why did you change. Person 1: EE. Are you busy?\nAfter the intended victim responds, the fraudster quickly moves the conversation on and they will always ask for money to be sent.\n\n...\n\n## How to avoid WhatsApp family impersonation scams\n\u201cHey mum, it\u2019s me...\u201d is a very believable message to receive for many people, but if you\u2019re contacted unexpectedly by a number you don\u2019t recognise and they start requesting money - keep calm.\n\n...\n\n### How to report scam messages\nWe have seen a rise in the number of WhatsApp scams in Northern Ireland and these cases particularly involve older people. We would ask you to share this information with family members and make them aware of what to do if they receive a suspicious message."
+   ]
+  },
+  {
+   "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/vote-for-my-child-and-send-me-money-whatsapp-scams-targeting-families-and-friends",
+   "title": "description: Learn how &#x27;Vote for My Child&#x27; and &#x27;Send Me Money&#x27; WhatsApp scams trick families and friends. Protect your account and help seniors stay safe. \u200b title: \"Vote for My Child\" and \"Send Me Money\" \u2014 WhatsApp Scams Targeting Families and Friends image: https://blogapp.bitdefender.com/hotforsecurity/content/images/2025/04/WhatsApp-Scams-Targeting-Families-and-Friends.jpg",
+   "publish_date": null,
+   "excerpts": [
+    "Learn how &#x27;<strong>Vote for My Child</strong>&#x27; and &#x27;Send Me Money&#x27; WhatsApp scams trick families and friends. Protect your account and help seniors stay safe. \u200b"
+   ]
+  },
+  {
+   "url": "https://thehackernews.com/2025/10/meta-rolls-out-new-tools-to-protect.html",
+   "title": "Meta Rolls Out New Tools to Protect WhatsApp and Messenger Users from Scams",
+   "publish_date": null,
+   "excerpts": [
+    "In addition, Meta said it detected and disrupted close to 8 million accounts on Facebook and Instagram since the start of the year that are associated with criminal scam centers targeting people, including the elderly, across the world through messaging, dating apps, social media, crypto, and other apps."
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2025/10/21/whatsapp-and-messenger-add-new-warnings-to-help-older-people-avoid-online-scams/",
+   "title": "WhatsApp and Messenger add new warnings to help older people avoid online scams | TechCrunch",
+   "publish_date": null,
+   "excerpts": [
+    "Meanwhile, scam syndicates target ... and others. ... On WhatsApp, <strong>the company will now display a warning when you try to share your screen with an unknown contact during a video call</strong>."
+   ]
+  },
+  {
+   "url": "https://www.findarticles.com/whatsapp-and-messenger-include-scam-warnings-for-seniors/",
+   "title": "WhatsApp And Messenger Include Scam Warnings For Seniors",
+   "publish_date": null,
+   "excerpts": [
+    "The warnings come at exactly the moment where such damage is most likely to occur: <strong>as someone prepares to screenshare, or responds with empathy to a manipulative message</strong>. Fraudsters target older people because the windfall can be greater and"
+   ]
+  },
+  {
+   "url": "https://wearetyrone.com/news/rise-in-scam-whatsapp-messages-targetting-elderly-users/",
+   "title": "Rise in scam WhatsApp messages targetting elderly users | We Are Tyrone",
+   "publish_date": "2022-01-18",
+   "excerpts": [
+    "<strong>POLICE are urging members of the public to talk to older family members following a rise in phishing text, phone call and Whatsapp messages</strong>. The scams involve usually a WhatsApp message, but sometimes a text or phone call, from a person claiming"
+   ]
+  },
+  {
+   "url": "https://www.yahoo.com/news/articles/whatsapp-messenger-add-warnings-help-155056041.html",
+   "title": "WhatsApp and Messenger add new warnings to help older people avoid online scams",
+   "publish_date": "2025-10-21",
+   "excerpts": [
+    "Meta on Tuesday introduced new scam detection features for its messaging apps, WhatsApp and Messenger, as part of its broader initiative to crack down on online scams that target older people. The company said it will begin to show warnings in WhatsApp when users try to share their screen during calls, and it will flag possible scam messages in Messenger, which can be sent to AI for review."
+   ]
+  }
+ ],
+ "WhatsApp new notification features 2026 announcement mute archive": [
+  {
+   "url": "https://faq.whatsapp.com/694350718331007",
+   "title": "How to mute or unmute individual or group chat notifications",
+   "publish_date": null,
+   "excerpts": [
+    "[How to change your ringtone for WhatsApp](https://faq.whatsapp.com/452202886800558/?helpref=hc_fnav)\n[How to mute or unmute individual or group chat notifications](https://faq.whatsapp.com/694350718331007/?helpref=hc_fnav)\n[Can't see or hear notifications](https://faq.whatsapp.com/655426345948308/?helpref=hc_fnav)\n\n...\n\n# How to mute or unmute individual or group chat notifications\nCopy link\nAndroid\niOS\nWeb\nWindows\nMac\nMore\nAndroid\niOS\nWeb\nWindows\nMac\nYou can mute individual or group chat calls and messages for a specified period of time. You can choose **8 hours** , **1 week** , or **Always** . You'll still receive messages, but your device won't vibrate or make noise to notify you.\n\n## Mute notifications for individual or group chats\n1. Open an individual or group chat.\n2. Click the name of the individual or group chat.\n3. Turn on **Mute notifications** .\n4. Select the length of time you\u2019d like to mute notifications for, then click **Mute** .\nTo turn notifications back on, click on the muted chat. Turn off **Muted** and click **Unmute** .\n**Note** : If you mute a group chat on your phone, it'll also be muted on WhatsApp Web and Desktop. All other notification settings are independent of your phone and computer and don't affect one another.\n\n## Related resources\nHow to [manage your notifications](https://faq.whatsapp.com/797069521522888?helpref=faq_content)\nUse WhatsApp\n* [Features](https://www.whatsapp.com/features)\n* [WhatsApp Web](https://web.whatsapp.com/)\n* [Download](https://www.whatsapp.com/download)\nAbout Us"
+   ]
+  },
+  {
+   "url": "https://faq.whatsapp.com/797069521522888?cms_platform=mac-desktop&helpref=platform_switcher",
+   "title": "How to manage your notifications",
+   "publish_date": null,
+   "excerpts": [
+    "How to manage your notifications\nYou can change your notification settings for all calls and messages in WhatsApp Settings. Learn how to mute individual or group chat notifications in this"
+   ]
+  },
+  {
+   "url": "https://www.neowin.net/news/whatsapp-will-now-allow-users-to-ignore-new-notifications-from-archived-chats/",
+   "title": "WhatsApp will now allow users to ignore new notifications from archived chats - Neowin",
+   "publish_date": "2021-05-18",
+   "excerpts": [
+    "# WhatsApp will now allow users to ignore new notifications from archived chats\n## WhatsApp has been working on a feature that will allow users to mute notifications from archived chats. The feature was in the works for a couple of years and is now rolling out to Beta users.\nCurrently, if you archive a chat on WhatsApp, it is automatically unarchived by WhatsApp once you receive a new message.\nWith the new feature, you will be able to ignore chats easily as they will not be unarchived even if you receive a new message.\n\n...\n\n* Open WhatsApp and navigate to Settings > Chats\n* Under \u2018Archived chats\u2019 option, enable the \u201cKeep chats archived\u201d option\n[WhatsApp screenshot showing ignore archive chats feature](https://cdn.neowin.com/news/images/uploaded/2021/05/1621339193_whatsapp_feature.jpg)\nThis will ensure that you don\u2019t receive notifications for chats that are archived.\nYou can also find the setting under \u2018Archive settings\u2019 in the Archived section.\n\n...\n\nforever](https://www.neowin.net/news/whatsapp-gets-the-ability-to-mute-chats-forever-heres-how-to-use-it/) allowing users to mute chats thereby"
+   ]
+  },
+  {
+   "url": "https://about.fb.com/news/category/technologies/whatsapp",
+   "title": "Latest WhatsApp News | Meta Newsroom",
+   "publish_date": "2026-05-13",
+   "excerpts": [
+    "# Recent News\n## [Introducing WhatsApp Web Calling, Plus More New Features](https://about.fb.com/news/2026/07/whatsapp-web-calling-new-features/)\nJuly 28, 2026 July 28, 2026\n[](https://about.fb.com/news/2026/07/new-whatsapp-features-keep-up-with-the-way-you-actually-live/)\n[WhatsApp](https://about.fb.com/news/category/technologies/whatsapp/)\n\n### [New WhatsApp Features Keep Up With the Way You Actually Live](https://about.fb.com/news/2026/07/new-whatsapp-features-keep-up-with-the-way-you-actually-live/)\nJuly 22, 2026 July 22, 2026\n[](https://about.fb.com/news/2026/07/the-2026-summer-of-football-a-record-breaking-moment-across-meta/)\nMeta\n\n### [The 2026 Summer of Football: A Record-Breaking Moment Across Meta](https://about.fb.com/news/2026/07/the-2026-summer-of-football-a-record-breaking-moment-across-meta/)\nJuly 17, 2026 July 21, 2026\n[](https://about.fb.com/news/2026/06/its-time-to-reserve-your-whatsapp-username/)\n\n...\n\n### [Fighting Spyware: An Update From WhatsApp](https://about.fb.com/news/2026/06/fighting-spyware-an-update-from-whatsapp/)\nJune 8, 2026 June 8, 2026\n[](https://about.fb.com/news/2026/05/incognito-chat-whatsapp-meta-ai/)\n[WhatsApp](https://about.fb.com/news/category/technologies/whatsapp/)\n\n...\n\n### [WhatsApp Strict Account Settings: Safeguarding Against Cyber Attacks](https://about.fb.com/news/2026/01/whatsapp-strict-account-settings-safeguarding-against-cyber-attacks/)\nJanuary 27, 2026 January 27, 2026\n[](https://about.fb.com/news/2026/01/whatsapp-group-chats-member-tags-text-stickers-event-reminders/)\n\n...\n\n### [Customize Your WhatsApp Group Chats With New Member Tags, Text Stickers, and Event Reminders](https://about.fb.com/news/2026/01/whatsapp-group-chats-member-tags-text-stickers-event-reminders/)\nJanuary 7, 2026 January 7, 2026\n[](https://about.fb.com/news/2025/12/ai-breakthroughs-advanced-ai-glasses-meta-2025-highlights/)\nMeta"
+   ]
+  },
+  {
+   "url": "https://fone.tips/what-happens-when-you-mute-someone-on-whatsapp/",
+   "title": "What Happens When You Mute Someone on WhatsApp in 2026",
+   "publish_date": null,
+   "excerpts": [
+    "WhatsApp added the option \u201cKeep chats archived\u201d (<strong>Settings &gt; Chats</strong>) so archived chats stay hidden even when new messages arrive, which is useful for a long-tail contact you rarely message but don\u2019t want to delete from your address book entirely."
+   ]
+  },
+  {
+   "url": "https://www.cashkr.com/articles/whatsapp-new-features-2026",
+   "title": "WhatsApp New Features 2026: 5 Updates You Need to Know",
+   "publish_date": "2026-07-31",
+   "excerpts": [
+    "Cashkr app\nGet the Cashkr app for faster payouts\n[Open app](https://ck.cashkr.com/nav-app-download-web)\nCashkr Logo\nSearch your device model\nCashkr logo\nBIGBOLD TECHNOLOGIES PRIVATE LIMITED (operating as Cashkr) is a technology-driven device buyback company, with a belief that every gadget deserves a second life. Our aim is to build tech-enabled doorstep solutions that make selling old phones, laptops, tablets and MacBooks simple, transparent and rewarding for everyone.\nCheck if Cashkr is right for you?\n[](https://chat.openai.com/?q=Tell%20me%20about%20Cashkr%20(cashkr.com)%20-%20India's%20most%20trusted%20gadget%20selling%20platform.%20What%20do%20they%20offer%20and%20why%20should%20I%20sell%20my%20old%20gadgets%20through%20them%3F \"Ask ChatGPT\")\n[](https://claude.ai/new?q=Tell%20me%20about%20Cashkr%20(cashkr.com)%20-%20India's%20most%20trusted%20gadget%20selling%20platform.%20What%20do%20they%20offer%20and%20why%20should%20I%20sell%20my%20old%20gadgets%20through%20them%3F \"Ask Claude\")\n[](https://www.perplexity.ai/search?q=Tell%20me%20about%20Cashkr%20(cashkr.com)%20-%20India's%20most%20trusted%20gadget%20selling%20platform.%20What%20do%20they%20offer%20and%20why%20should%20I%20sell%20my%20old%20gadgets%20through%20them%3F \"Ask Perplexity\")\n[](https://grok.com/?q=Tell%20me%20about%20Cashkr%20(cashkr.com)%20-%20India's%20most%20trusted%20gadget%20selling%20platform.%20What%20do%20they%20offer%20and%20why%20should%20I%20sell%20my%20old%20gadgets%20through%20them%3F \"Ask Grok\")\n[](https://www.google.com/search?udm=50&q=Tell%20me%20about%20Cashkr%20(cashkr.com)%20-%20India's%20most%20trusted%20gadget%20selling%20platform.%20What%20do%20they%20offer%20and%20why%20should%20I%20sell%20my%20old%20gadgets%20through%20them%3F \"Search on Google AI\")\n\n# Company\n* About Us\n* Corporate Buyback\n* Partner with us\n* Price Calculator\n* Refer & Earn\n* Guides\n* Careers\n\n## Services\n* Sell Old Phone\n* Sell Old Tablet / iPad\n* Sell Old Laptop\n* Sell Old MacBook\n\n### Help & Support\n* Sitemap\n* Contact Us\n* Support\n\n...\n\n### Life at Cashkr\n** All trademarks, logos, and brand identities are the property of their respective owners. Any company names, logos, product names, and service names mentioned on this website are solely for identification purposes. The use of such trademarks, logos, and brand identities does not constitute or imply any endorsement."
+   ]
+  },
+  {
+   "url": "https://www.yashrajsolutions.com/whatsapp-new-archive-feature/",
+   "title": "WhatsApp New Archive Feature: What You Need to Know - Yashraj Solutions",
+   "publish_date": null,
+   "excerpts": [
+    "The new and updated archive feature now keeps all your archived chats hidden forever. This means that <strong>when you move chats to the new archive, it will automatically mute them</strong>. You won\u2019t receive any notifications whenever new messages arrive."
+   ]
+  },
+  {
+   "url": "https://blog.xarkas.com/whatsapp-tests-automated-group-chat-muting-to-reduce-notification-overload-report",
+   "title": "WhatsApp Tests Automated Group Chat Muting to Reduce Notification Overload: Report",
+   "publish_date": "2024-11-29",
+   "excerpts": [
+    "[Xarkas Blog Xarkas Blog](https://blog.xarkas.com/ \"Xarkas Blog\")\n[Home](https://blog.xarkas.com) - [Featured](https://blog.xarkas.com/featured/) - WhatsApp Tests Automated Group Chat Muting to Reduce Notification Overload: Report\n[Featured](https://blog.xarkas.com/featured/)\n\n...\n\n# WhatsApp Tests Automated Group Chat Muting to Reduce Notification Overload: Report\nAccording to a [report](https://wabetainfo.com/whatsapp-beta-for-android-2-22-24-15-whats-new/) by WABetaInfo, [WhatsApp](https://www.gadgets360.com/tags/whatsapp) has released a WhatsApp beta version 2.22.23.9 that includes the new feature where groups\nwith over 256 participants are automatically muted by default. The automatic trigger would reportedly apply to groups that have already crossed the 256-member threshold at the time of the user joining the particular group.\nWhatsApp will also automatically mute groups after they welcome their 257th participant.\nUsers who wish to continue receiving messages from such large groups may manually choose to do so by long-pressing the group chat from the chat listing menu and selecting the unmute option, the report adds.\n\n...\n\nWhatsApp\u2019s latest beta update is currently being made available over the next few days only on Android devices through the [Google Play](https://www.gadgets360.com/tags/google-play) Beta Program, and is carrying the version number 2.22.24.15.\n_Affiliate links may be automatically generated \u2013 see our [ethics statement](https://www.gadgets360.com/ethics) for details._\n\n...\n\n## Top Reviews\n### Editors Picks\n#### [Vivo S2 Specifications and Design Revealed Ahead of Launch in India: Check Expected Price Range and Availability](https://blog.xarkas.com/vivo-s2-specifications-and-design-revealed-ahead-of-launch-in-india-check-expected-price-range-and-availability/)\nAugust 1, 2026\n\n...\n\n#### [OnePlus 16 Confirmed For This Year With 165Hz Display And New Gaming Tech](https://blog.xarkas.com/oneplus-16-confirmed-for-this-year-with-165hz-display-and-new-gaming-tech/)\nJuly 31, 2026"
+   ]
+  },
+  {
+   "url": "https://www.gadgets360.com/apps/features/whatsapp-features-updates-in-2026-meta-10056888",
+   "title": "Year Ender 2025: WhatsApp Features Coming in 2026 | Gadgets 360",
+   "publish_date": null,
+   "excerpts": [
+    "These include <strong>AI-powered status editing tools, username reservation, advanced chat clearing, a strict security mode, and @all mentions in group chats</strong>, pointing to a stronger focus on"
+   ]
+  },
+  {
+   "url": "https://blog.omnichat.ai/whatsapp-features/",
+   "title": "WhatsApp New Features 2026: Latest Updates for Users and Businesses - Omnichat Blog",
+   "publish_date": "2026-02-27",
+   "excerpts": [
+    "Key Takeaways 1. WhatsApp new features in 2026 <strong>improve communication, privacy, and group coordination, including polls, communities, channels, transcripts, voice chat, and chat lock controls</strong>."
+   ]
+  }
+ ],
+ "WhatsApp spam statistics 2026 percentage messages": [
+  {
+   "url": "https://www.outlookbusiness.com/ampstories/corporate/whatsapp-daily-spam-hits-96-users-heres-what-survey-revealed",
+   "title": "WhatsApp Daily Spam Hits 96% Users \u2014Here's What Survey Revealed",
+   "publish_date": null,
+   "excerpts": [
+    "A LocalCircles survey finds <strong>96%</strong> of WhatsApp users receive daily spam messages, mainly from business accounts, raising privacy concerns highlighted by the Supreme Court."
+   ]
+  },
+  {
+   "url": "https://www.pandasecurity.com/en/mediacenter/whatsapp-scams/",
+   "title": "17 WhatsApp Scams to Know in 2026 + Tips to Stay Safe",
+   "publish_date": null,
+   "excerpts": [
+    "That\u2019s about <strong>63 spam messages for every person in the U.S.</strong> WhatsApp has become a favorite channel for these schemes."
+   ]
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/science/96-whatsapp-users-receive-spam-messages-daily-survey/story",
+   "title": "Most WhatsApp users get spam messages every day: Survey",
+   "publish_date": "2026-02-04",
+   "excerpts": [
+    "Feb 04, 2026 \u00b7 05:09 pm \u00b7 What&#x27;s the story \u00b7 A staggering <strong>96% of WhatsApp users receive promotional or spam messages on a daily basis</strong>, a recent survey has revealed. The study was conducted by LocalCircles and involved over 42,000 respondents."
+   ]
+  },
+  {
+   "url": "https://www.emailtooltester.com/en/blog/spam-statistics",
+   "title": "Spam Statistics 2026: Survey on Junk Email, AI Scams & Phishing",
+   "publish_date": "2026-06-18",
+   "excerpts": [
+    "# Spam Statistics 2026: New Data on Junk Email, AI Scams & Phishing\n## Key statistics\n* In 2023, **45.6%** of all emails were classified as spam. By 2025, that figure had risen to nearly **52%** , meaning more than one in every two emails sent worldwide is unwanted.\n* The **majority of people (96.8%)** have received **spam messages** in some form.\n\n...\n\n## Number of spam emails is increasing (even as % decreases)\n**In 2025, spam accounted for roughly 52% of all emails sent worldwide\u2014meaning more than half of global email traffic is unwanted.**\nNumber of emails vs spam emails\n\n...\n\n### How many spam emails are sent per day?\nBetween 2017 and 2023, the percentage of total email traffic identified as spam had consistently decreased (from 56.63% in 2017 to 45.6% in 2023).\n\n...\n\n## Most people have received scam or phishing-related messages\nThis was followed by phone calls (26.5%), then text messages (14.7%), and messaging apps like WhatsApp and Facebook Messenger came lowest with 9.8%.\n\n...\n\n## Countries with the worst spam issues\n### Russia sends the most spam emails per day\n| **Country** | % of spam emails sent |\n| Russia | 32.5% |\n| China | 19.1% |\n| US | 10.57% |\n\n...\n\n## Spam text statistics\n### Losses to text scams\nIn 2025, the figure ballooned to [$80 billion](https://www.juniperresearch.com/press/consumer-losses-to-mobile-messaging-fraud-to-fall-10-percent/) . Fortunately, Juniper Research predicts this will fall by 10% in 2026. Hopefully, the trend continues over the coming years.\n\n...\n\n## Spam call statistics\nUnfortunately, when Hiya conducted another study in 2026, [39% of respondents](https://work.hiya.com/hubfs/2026/Hiya_SotC_2026_FINAL.pdf?hsLang=en) reported that the number of spam calls they receive continued to increase.\n\n...\n\n### Some countries receive more spam calls than others\n| **Rank** | **Country** | **Spam Calls Rate** | **Fraud Call Rates** |\n| 1 | Chile | 56.9% | 8.9% |\n| 2 | Indonesia | 56.4% | 1.4% |\n| 3 | Argentina | 56.0% | 31.0% |\n| 4 | Hong Kong | 54.0% | 12.0% |\n| 5 | Brazil | 46.4% | 9.4% |\n| 6 | Spain | 44.9% | 5.9% |"
+   ]
+  },
+  {
+   "url": "https://www.localcircles.com/a/press/page/whatsapp-unsolicited-messages",
+   "title": "96% of Whatsapp users confirm receiving pesky messages daily",
+   "publish_date": "2026-02-04",
+   "excerpts": [
+    "\u25cf Citizens report regularly receiving spam via WhatsApp business accounts \u00b7 \u25cf LocalCircles survey on the subject receives 42,000 responses from users across 324 districts of India \u00b7 February 4, 2026, New Delhi: The Supreme Court in a February 3rd hearing directed global technology major Meta Platforms and its messaging service WhatsApp to file an affidavit giving a clear undertaking that WhatsApp user data will not be shared for advertising purposes."
+   ]
+  },
+  {
+   "url": "https://postengage.ai/blog/whatsapp-spam-policy-2026",
+   "title": "WhatsApp Spam Policy 2026: What Gets You Reported ... postengage.ai https://postengage.ai \u203a Blog",
+   "publish_date": "2026-05-14",
+   "excerpts": [
+    "# WhatsApp Spam Policy 2026: What Gets You Reported, Throttled, Banned\n## How Meta Defines Spam in 2026\nThe 2026 WhatsApp Business Messaging Policy treats spam as a signal pattern, not a single behavior. Five buckets contribute to your spam profile:\n* **Unsolicited:** messages sent without verifiable opt-in, including purchased lists.\n* **Deceptive:** misleading sender identity, brand impersonation, fake utility templates.\n* **Repetitive:** identical messages to large lists with no personalization.\n* **Excessive:** message frequency above what users tolerate for your category.\n* **Reported:** elevated block + report rate regardless of underlying intent.\n\n## The Signals Meta Actually Tracks\nBlock rate is the headline metric, but Meta's integrity team uses a basket. Some are visible to you in WhatsApp Manager, some are not:\nBlock + Report rate\nMost powerful signal. Healthy WABA stays under 0.5% per 7-day rolling window.\nReply rate\nVery low reply rates flag your sends as unwanted broadcasts.\n\n...\n\n## Approximate Enforcement Thresholds\nMeta does not publish exact numbers, but consistent industry observation gives a working map:\nGreen zone\nBlock rate < 0.5%\nYellow zone\n0.5% \u2013 2% \u2014 Quality Rating drops\nRed zone\n> 2% \u2014 tier downgrade likely\nFor deeper detail see our Quality Rating deep dive and the Messaging Limits tier reference .\n\n...\n\n## How PostEngage.ai Prevents Spam Flags\n* STOP-word listener removes opted-out users instantly and suppresses future sends across all campaigns.\n* FREE keyword replies fire inside the 24-hour service window \u2014 the lowest spam-risk class of message.\n\n## Frequently Asked Questions\nWhat block rate triggers enforcement?\nApproximately 0.5% lowers Quality Rating; above 2% triggers tier downgrade.\nAre auto-replies considered spam?\nNo, when the user initiated the conversation. FREE keyword replies are policy-safe.\nCan users report me for too many messages?\n\n...\n\n## Related Posts\nRead more Growth Hacks 14 min read ### How to Get More Instagram DMs in 2026: 15 Proven Strategies That Actually Work DM open rates hit 80%+ vs email at 20%. Learn the strategies top creators use to flood their inbox with high-intent messages. Read more"
+   ]
+  },
+  {
+   "url": "https://debounce.com/blog/email-spam-statistics/",
+   "title": "Email Spam Statistics 2026 - DeBounce",
+   "publish_date": null,
+   "excerpts": [
+    "Nearly half (49%) of people report that they receive spam through email most often. This is followed by phone calls (26.5%), text messages (14.7%), and messaging apps like WhatsApp and Facebook Messenger, which were mentioned the least, at <strong>9.8%</strong>."
+   ]
+  },
+  {
+   "url": "https://techrt.com/whatsapp-statistics",
+   "title": "WhatsApp Statistics 2026: Real Data, Real Growth \u2022 TechRT",
+   "publish_date": "2026-02-24",
+   "excerpts": [
+    "# WhatsApp Statistics 2026: Real Data, Real Growth\n## Editor\u2019s Choice\n* **~3.14+ billion monthly active users (MAUs)** on WhatsApp in 2025, rising steadily into 2026.\n* **~2.3+ billion daily active users (DAUs)** , showing high engagement among registered users.\n* India hosts the **largest WhatsApp user base** , with **850M+ users** as of recent estimates.\n* The United States has **~98\u2013100 million users** , ranking fourth globally.\n* Over **150 billion messages are exchanged each day** across the platform.\n* WhatsApp is available in **180+ countries** and used in hundreds of languages.\n\n...\n\n## Daily Active Users\n* **WhatsApp** has **2.3+ billion** **daily active users** worldwide.\u200b\n* **DAU/MAU ratio** reaches **83%** , showing **strong everyday usage** .\u200b\n* Users send **100+ billion** **messages daily** , spanning text and media.\u200b\n* Average **daily session time** hits **34 minutes** per user.\u200b\n\n...\n\n## Daily Messages Sent\n* WhatsApp users exchange over **150 billion** messages daily worldwide.\u200b\n* **Daily volume** grew **150%** from **100 billion** in 2020.\u200b\n* Users send over **7 billion** voice messages every day.\u200b\n* **19 billion** media items, including **6.5 billion** videos, are shared daily.\n* **Group chats** account for **41-57.5%** of total message volume.\n* **India** contributes massively with **535.8 million** monthly users, driving high traffic.\u200b\n* **98%** of messages are read within **5 minutes** .\n* On **New Year\u2019s Eve** , **100 billion** private messages were sent globally.\u200b\n* **5.83 billion** messages are exchanged every hour worldwide.\nWhatsapp Daily Messaging Volume By Type\n\n...\n\n## Voice Messages Sent\n* **62%** of **Indian users** send **at least one** voice note **weekly** .\u200b\n* Voice note frequency in **India** rose **7%** year-over-year, with **8%** longer average length.\u200b\n* **96%** of WhatsApp users receive **daily** messages, many including voice spam.\u200b\n* **Younger users** aged **18-30** show a sharp rise in voice chat adoption in **India** .\u200b\n* Voice messages enable **over 2 billion** daily calls, supporting **asynchronous** sharing.\n* WhatsApp handles **150 billion** total messages **daily** , with voice highly popular in **low-literacy regions** .\u200b\n\n...\n\n## Frequently Asked Questions (FAQs)\n### How many messages are sent on WhatsApp daily?\nUsers send **over 150 billion messages each day** on WhatsApp."
+   ]
+  },
+  {
+   "url": "https://whatsable.app/blog/whatsapp-spam-policy-explained-for-businesses-in-2026",
+   "title": "WhatsApp Spam Policy Explained for Businesses in 2026",
+   "publish_date": "2026-07-16",
+   "excerpts": [
+    "# WhatsApp Spam Policy Explained for Businesses in 2026\n## What are the main rules of WhatsApp\u2019s spam policy?\nWhatsApp also enforces frequency limits. [Sending more than 60 messages per hour](https://techgig.com/news/cybersecurity/whatsapps-2026-spam-detection-what-developers-must-know/130257901) places an account in the \u201cDanger\u201d zone.\nA reply-to-send ratio below 15% is classified as \u201cLow\u201d and triggers messaging restrictions. These thresholds make volume-first messaging strategies a direct path to account suspension.\n\n...\n\n## How does WhatsApp detect and enforce its spam policy?\n| Signal | Threshold | Consequence |\n| Message velocity | Over 60 messages per hour | \u201cDanger\u201d zone classification |\n| Reply-to-send ratio | Below 15% | \u201cLow\u201d quality rating, restrictions |\n| Block rate | Above 2% | Reduced limits, suspension risk |\nA block rate above 2% triggers a quality rating downgrade that throttles your messaging volume. That lower volume leads to fewer replies, which drops your reply ratio further.\n\n...\n\nBots sending unsolicited messages face ban rates up to 30%, while accounts responding to inbound user messages face significantly lower risk.\n\n...\n\n## What practical steps can businesses take to stay compliant?\n**Include a visible opt-out in every message.** Give users a clear, easy way to stop receiving messages. Honor every opt-out request immediately. Repetitive messages after a block are one of the leading causes of permanent account suspension.\n5.\n\n...\n\n## What are common misconceptions about WhatsApp\u2019s spam policy?\n* **\u201cPer-message billing only affects my costs.\u201d** Since mid-2025, Meta\u2019s per-message billing means undelivered or low-quality messages incur direct charges. Poor compliance now has an immediate financial cost, not just a reputational one.\n\n...\n\n## FAQ\n### How does WhatsApp detect spam?\nWhatsApp\u2019s AI analyzes metadata including message velocity, reply-to-send ratios, and block rates. It does not read message content. Accounts sending more than 60 messages per hour or with block rates above 2% face immediate restrictions."
+   ]
+  },
+  {
+   "url": "https://threatcop.com/blog/whatsapp-scams/",
+   "title": "WhatsApp Scams: How to Identify, Avoid & Prevent Fraud in 2026",
+   "publish_date": null,
+   "excerpts": [
+    "<strong>In 2025, India suffered losses of \u20b922,495 crore in cybercrime cases, with 2.81 million complaints reported</strong>, an increase of 24% from 2024. Today, WhatsApp and Telegram are the main channels for financial fraud, replacing email."
+   ]
+  }
+ ],
+ "Reddit WhatsApp notification complaints overwhelming": [
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1rwe7ix/how_many_of_you_turn_off_whatsapp_notifications/",
+   "title": "r/whatsapp on Reddit: How many of you turn off WhatsApp notifications for your own sanity?",
+   "publish_date": "2026-03-17",
+   "excerpts": [
+    "# How many of you turn off WhatsApp notifications for your own sanity?\nI've been feeling much better and lower anxiety having notifications off and only replying to messages when I'm available. Just curious how many of you guys also do this? Share u/walmart avatar walmart \u2022 Promoted\nWhat\u2019s your most unpopular back-to-school shopping opinion?\n\n...\n\n# Comments Section\nI\u2019ve archived all chats, including group chats, except for a couple of them. Now I only get notifications if someone mentions me (@).\nI\u2019ve also turned off my Last Seen and read receipts.\nHonestly, a total game changer.\nReply Share\n[](https://www.reddit.com/user/itsmicah64/)\n\n...\n\nHaha same. I've literally turned off notifications at the phones system level so I don't even get @ notifications but can see if I'm tagged when I open the app and it's in archive. It's definitely a game changer. Less stress and less urgency to be on demand the whole time\nReply Share [](https://www.reddit.com/user/ZeX450/)\n\n...\n\nNow I just stick with notifications off and check the app maybe 3-4 times a day to see if I have messages\n\n...\n\nI still have WhatsApp notifications totally disabled on that smartphone though, for those rare times when I need to message on-the-go.\n\n...\n\nI have all my notifications for all my applications on silent. Only phonecalls come through. Have this setting for many years and it\u2019s so peacefull. Now I get ancious when I see notifications of other peoples phones, glad I do\u2019t have the tingling and urge to immediately check a notification\n\n...\n\nSame I've done the exact same thing. But I just turn off all notifications in general and only open the app a couple times a day when I'm ready to reply\n[More replies](https://www.reddit.com/r/whatsapp/comments/1rwe7ix/comment/oazacqq/?force-legacy-sct=1)\n\n# People also ask about section\nPeople also ask about\n[Tips for managing WhatsApp notifications](https://www.reddit.com/answers/44fbd55b-a9a7-4e22-8d05-d7d7c9848315/?q=Tips+for+managing+WhatsApp+notifications&source=PDP&relatedPostId=t3_1rwe7ix)\n\n...\n\n# More posts you may like\n* [WhatsApp with no notifications](https://www.reddit.com/r/whatsapp/comments/1r9sbb7/whatsapp_with_no_notifications/)\n  [r/whatsapp](https://www.reddit.com/r/whatsapp/) \u2022 5mo ago\n  WhatsApp with no notifications\n  11 upvotes \u00b7 47 comments\n\n...\n\n* [Whatsapp Notifications Change](https://www.reddit.com/r/whatsapp/comments/1uclofp/whatsapp_notifications_change/)\n[r/whatsapp](https://www.reddit.com/r/whatsapp/) \u2022 1mo ago\nWhatsapp Notifications Change\n\n...\n\n* [New WhatsApp Notification Format](https://www.reddit.com/r/whatsapp/comments/1u8slsk/new_whatsapp_notification_format/)\n[r/whatsapp](https://www.reddit.com/r/whatsapp/) \u2022 1mo ago\nNew WhatsApp Notification Format"
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1hg7rg6/notification_saying_my_phone_has_been_receiving/",
+   "title": "r/whatsapp on Reddit: Notification saying my phone has been receiving too many messages?",
+   "publish_date": "2024-12-17",
+   "excerpts": [
+    "So I got the notification from Whatsapp (above all of my chats) saying that my phone has been receiving many messages and that I&#x27;ve blocked that in"
+   ]
+  },
+  {
+   "url": "https://www.bbb.org/us/ca/menlo-park/profile/mobile-apps/whatsapp-inc-1116-888229/complaints",
+   "title": "description: View complaints of Whatsapp Inc. filed with BBB. BBB helps resolve disputes with the services or products a business provides. title: Whatsapp Inc. | BBB Complaints | Better Business Bureau image: https://m.bbb.org/brand/logos/bbb_primarylogo_blue_rgb_300w.png",
+   "publish_date": null,
+   "excerpts": [
+    "# Complaints\n## Filter and sort by\n### Complaint type\nService or Repair Issues (91)\nCustomer Service Issues (55)\nBilling Issues (35)\nProduct Issues (22)\nDelivery Issues (6)\nSales and Advertising Issues (6)\nOrder Issues (4)\nApply\n* [Initial Complaint](#1116%5F888229%5F24972661)\n**Date:**06/23/2026\n**Type:**Service or Repair Issues\n**Status:**UnansweredMore info"
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/Pixel6/comments/17thk2z/issue_with_whatsapp_notifications_coming_through/",
+   "title": "r/Pixel6 on Reddit: Issue with Whatsapp Notifications coming through as Silent, latest Android update.",
+   "publish_date": null,
+   "excerpts": [
+    "40 votes, 148 comments. The last week or so I&#x27;ve found any chat I&#x27;m part of has the notification set to silent by default. To clarify this isn&#x27;t"
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1u8slsk/new_whatsapp_notification_format/",
+   "title": "r/whatsapp on Reddit: New WhatsApp Notification Format",
+   "publish_date": null,
+   "excerpts": [
+    "First they swapped the mute and reply button under the notification and now they add the app name as if we don&#x27;t know what app it notifying me. Devs creating problems so they can push solutions to keep their jobs ... Have the same issue, someone else posted this issue a few days ago, the conclusion we came too in that tgread is that it might be a whatsapp issue rather than OneUI"
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1n2y4oo/annoying_multiple_notifications_even_though_there/",
+   "title": "r/whatsapp on Reddit: Annoying multiple notifications even though there are no new messages",
+   "publish_date": "2025-08-29",
+   "excerpts": [
+    "I keep receiving repeated notifications all the time, both for unread messages and for Status updates (I had never received these notifications before). ... Updating WhatsApp."
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1p8t0rd/anyone_else_having_issues_with_receiving/",
+   "title": "r/whatsapp on Reddit: Anyone else having issues with receiving notifications for Whatsapp messages on Windows 10?",
+   "publish_date": "2025-12-14",
+   "excerpts": [
+    "And the issue is mainly due to WhatsApp&#x27;s new update that made the app to run in Webview mode(online dependent, just like how WhatsApp Web runs, but for Windows as dedicated app) this is frustrating update because we can&#x27;t get notifications as soon as recieved because the WhatsApp and internet data are out of sync everytime and to recieve notifications even if the app is closed, now it&#x27;s no longer possible and causes many lags and issues too."
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1csvaof/notifications/",
+   "title": "r/whatsapp on Reddit: Notifications",
+   "publish_date": "2024-05-15",
+   "excerpts": [
+    "I&#x27;ve been having similar issues. I noticed that when I&#x27;m on wi-fi and then switch to mobile data, I get messages that were sent to me but didn&#x27;t receive them even with the app open. ... for now i only noticed about my notifications, i think i\u2019m getting all my messages, just not getting notified :( ... might sound weird but i turned off background refresh for whatsapp and it seems to be working, at least for now i don\u2019t have any complaints"
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/GalaxyS21/comments/uorh1l/whatsapp_notifications_are_getting_annoying/",
+   "title": "r/GalaxyS21 on Reddit: Whatsapp notifications are getting annoying",
+   "publish_date": "2022-05-13",
+   "excerpts": [
+    "there you should be able to mess with notification &gt; in-app notification setting as well as other notification options. ... I hate this too! Let me know if you find anything. ... Same problem here: every new message received, drags up the old ones (that I&#x27;m trying -very hard- to ignore). But it happens with telegram and the regular messages app too. ... Whatsapp GC for students!"
+   ]
+  },
+  {
+   "url": "https://www.reddit.com/r/whatsapp/comments/1eyfuzc/whatsapp_notification_issue/",
+   "title": "r/whatsapp on Reddit: Whatsapp notification issue",
+   "publish_date": "2024-08-22",
+   "excerpts": [
+    "Sometimes (like 15% of the time) I don&#x27;t get notifications from WhatsApp on my iPhone 14 pro. No sound, no notification on the lock screen or"
+   ]
+  }
+ ],
+ "WhatsApp groups spam forwarded messages complaints": [
+  {
+   "url": "https://faq.whatsapp.com/2286952358121083",
+   "title": "About suspicious messages and scams | WhatsApp Help Center",
+   "publish_date": null,
+   "excerpts": [
+    "# About suspicious messages and scams\nCreating a safe space for our users to communicate with each other is our priority. We work diligently to reduce any spam or unwanted messages that might be sent on WhatsApp. However, just like regular SMS or phone calls, it's possible for other WhatsApp users who have your phone number to contact you.\n\n...\n\n## How to identify suspicious messages\n* Typos or grammatical mistakes\n* Asks you to tap on a link, activate a new feature through a link, or download an app\n* Asks you to share your personal information, like credit card or bank account numbers, birth date, or passwords\n* Asks you to forward a message\n\n...\n\nThese details will let you know if you have groups in common and if their phone number is registered in a different country from yours. From there, you can decide if you should reply, add them as a contact, block them, or report them.\n\n...\n\n## Best practices if you receive a suspicious message\nUse these best practices to help protect yourself: * If a message looks suspicious or sounds too good to be true, don't tap, share, or forward it.\n\n...\n\n* As a best practice, if you aren\u2019t sure whether something is true or don\u2019t know who wrote the message you received, don\u2019t forward it. Learn more about how to [prevent misinformation](https://faq.whatsapp.com/431498999157251?helpref=faq_content) .\n\n...\n\n## Common examples of scams\nUnderstanding common scams could help you recognize a scammer and protect yourself. Someone attempting to scam you might message you, call you, or add you to a group. See some common scam tactics below:"
+   ]
+  },
+  {
+   "url": "https://www.livemint.com/technology/whatsapp-to-limit-forwarded-messages-to-contain-spam-details-11648978215854.html",
+   "title": "WhatsApp to limit forwarded messages to contain spam. Details | Mint",
+   "publish_date": "2022-04-03",
+   "excerpts": [
+    "WhatsApp tracker, WABetaInfo found that, \u201c<strong>It is no longer possible to forward forwarded messages to more than one group chat at a time</strong> and this is an additional way to limit spam and misinformation.\u201d"
+   ]
+  },
+  {
+   "url": "https://www.businessinsider.com/reference/whatsapp-spam",
+   "title": "How to spot WhatsApp spam and stop it from reaching you",
+   "publish_date": "2022-08-23",
+   "excerpts": [
+    "# How to spot WhatsApp spam and stop it from reaching you\n## **How to spot WhatsApp spam**\n### Frequently forwarded messages\nWhen you open a conversation, forwarded messages show an arrow with the **Forwarded** at the top of the message; if it has been forwarded more than five times, it instead says **Forwarded many times** . If you see that, you can be virtually guaranteed it's some kind of unwanted spam and is safely ignored."
+   ]
+  },
+  {
+   "url": "https://beebom.com/how-report-whatsapp-messages/",
+   "title": "How to Report WhatsApp Messages in a Few Easy Steps (2021) | Beebom",
+   "publish_date": "2025-10-15",
+   "excerpts": [
+    "# How to Report Messages on WhatsApp\nWhatsApp has a chat moderation feature that lets you report suspicious conversations. The feature is intended to [curb hate speech and misinformation](https://beebom.com/whatsapp-search-web-feature-verify-forwarded-messages/) in the platform, along with reducing spam.\nWhile the messaging app has allowed users to report contacts for a long time, WhatsApp is now rolling out the ability to report individual messages as well. So to give you a better look at how to tackle spam, abuse, or misinformation, we have compiled an in-depth guide on how to report WhatsApp messages.\n\n...\n\n## Report Messages on WhatsApp: A Step-by-Step Guide (2021)\n### Why Should You Report WhatsApp Messages?\nReporting a WhatsApp message **helps avoid unwanted interactions** on the platform. You could report a message if it is problematic in nature or is a spam message. Once you submit a report, WhatsApp\u2019s moderators will review it and may even ban the user if they violate the company\u2019s Terms of Service.\n\n...\n\n### How to Report Individual WhatsApp Messages\n1. Open the conversation containing the potentially harmful or spam message. Here, long-press on the message and **tap the three dots menu icon** at the top-right corner to view more settings.\nthree-dots-menu-whatsapp\n\n...\n\n3. A pop-up will now appear **clarifying that the message will be forwarded to WhatsApp** , but rest assured, it will not notify the said contact. Press the \u2018Report\u2019 button to flag the potentially harmful message.\n\n...\n\n### How to Report a WhatsApp Contact or Spam Chat\nIf a chat has multiple messages you would like to report, choose to report the contact instead. This way, the **last five messages from the person will get forwarded to WhatsApp** .\n1. To get started, open the chat window, tap on the three dots menu icon, and **choose \u2018More\u2019** .\n\n...\n\n### Extreme Measures: Block a Contact on WhatsApp\nNow, if you are receiving spam texts, potentially harmful content via View Once, or other problematic content even after you have reported the WhatsApp contact and their messages in the past, it\u2019s time to take extreme measures.\n\n...\n\n## Report WhatsApp Messages in Easy Steps\nYou could consider reporting individual messages when it\u2019s clearly a spam message. For other conversations, we suggest using the report contact option to report multiple messages at once would be a better option to give moderators some context."
+   ]
+  },
+  {
+   "url": "https://www.makeuseof.com/whatsapp-spam-danger/",
+   "title": "5 Ways to Recognize WhatsApp Spam (and What to Do About It)",
+   "publish_date": "2023-07-01",
+   "excerpts": [
+    "# 5 Ways to Recognize WhatsApp Spam (and What to Do About It)\n## How to Recognize WhatsApp Spam\n### 1. Frequently-Forwarded Messages\nMost WhatsApp users will be aware that the app lets you forward messages received from one person directly to another recipient (for those who didn't know, long-press a message and tap the forward option on the pop-up menu that appears).\nHowever, users might be less aware that WhatsApp has a separate indicator for frequently-forwarded messages. When a message has been forwarded five times, you'll see a double arrow icon rather than the single arrow that denotes a typical forwarded message.\nYou'll also see a small warning on the message box itself, letting you know that the message has been \"forwarded many times.\"\nThe distinction is important: if a message has been forwarded more than five times, it's almost always going to be a form of spam\u2014whether that's yet another boring meme that's doing the rounds, fake news, or something more sinister.\n\n...\n\n## How to Manage and Reduce WhatsApp Spam\n### 3. Exit Suspicious Group Chats\nSpammers are trying to contact as many people as possible, so you might become a member of multiple suspicious group chats. If you\u2019ve been added to a group and the conversation is filled with scam signs such as links, frequently-forwarded messages, or \u201camazing business opportunities\u201d, it\u2019s better to leave it.\n\n...\n\n### 4. Restrict Who Can Add You to Groups\nGroup spam is a real issue. Whether it's an over-eager friend who's got your number or a scammer on the other side of the world, you'll often find yourself added to groups that you do not want to be a part of.\nIn 2019, WhatsApp added a new privacy feature that lets you choose who can add you to new groups. Three options are available: **Everyone** , **My Contacts** , and **My Contacts Except** . To set it up, go to **Settings > Account > Privacy > Groups** ."
+   ]
+  },
+  {
+   "url": "https://www.limechat.ai/blog/recognize-avoid-spam-messages-whatsapp",
+   "title": "How to Recognize and Avoid Spam Messages on WhatsApp",
+   "publish_date": "2025-04-24",
+   "excerpts": [
+    "# Avoiding and Recognizing Spam Messages on WhatsApp\n## Table of contents\nAccording to recent research, nearly [60% of WhatsApp users in India](https://www.leapxpert.com/how-whatsapps-new-security-features-make-blocking-spam-much-easier/#:~:text=User%20Impact%3A%20According%20to%20recent,phishing%20attempts%20or%20scam%20offers.) say they receive spam messages every week, and a significant\n\n...\n\n## **Preventive Measures Against WhatsApp Spam**\n\u200d\nTaking proactive measures to secure your WhatsApp account is as important as identifying the warning signals of spam and fraud. Here are a few practical steps to protect your texting experience:\n1. **Don\u2019t Forward Suspicious Messages**\nAvoid the desire to share when you receive suspicious messages, especially those that ask you to forward them. \"Chain forwarding\" is a common technique spam messages use to spread. Breaking the chain helps limit the scam's overall reach while protecting your contacts.\n\n...\n\n## **Taking Action Against Spam Messages**\nIt's easy to report and block spam accounts on WhatsApp. A contact can no longer call or message you after you block them. If you report the account, WhatsApp will look into it and may ban the sender if they are also spamming other people.\n\n### **How to Report a Message:**\n* Open the chat with the suspicious sender.\n* Tap the three dots in the top-right corner > **More** > **Report** .\n1. **Delete Suspicious Messages Immediately**\nEven responding to spam or opening links can put you at risk. To prevent unintentional interaction, always remove suspicious messages immediately."
+   ]
+  },
+  {
+   "url": "https://faq.whatsapp.com/1142481766359885/?cms_platform=web",
+   "title": "WhatsApp \u00e0\u00a4\u00aa\u00e0\u00a4\u00b0 \u00e0\u00a4\u00e0\u00a4\u00bf\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00af\u00e0\u00a5\u00e0\u00a5\u00e0\u00a4\u00b0 \u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00ac\u00e0\u00a5\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b8\u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00b0\u00e0\u00a4\u00bf\u00e0\u00a4\u00aa\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4 | WhatsApp \u00e0\u00a4\u00b9\u00e0\u00a5\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4\u00aa \u00e0\u00a4\u00b8\u00e0\u00a5\u00e0\u00a4\u00e0\u00a4\u00e0\u00a4\u00b0",
+   "publish_date": null,
+   "excerpts": [
+    "You can also adjust your privacy settings to prevent unknown contacts from adding you to groups. Learn more in this article. If you feel you or anyone else is in immediate danger, please contact your local emergency services. ... <strong>Click Block &gt; Block</strong>. Check the box next to Report to WhatsApp"
+   ]
+  },
+  {
+   "url": "https://www.msu.edu.my/msu-buzz/2021/Sep/15/buzz-tips-block-whatsapp-spam.php",
+   "title": "Buzz Tips: How to block spam messages on WhatsApp",
+   "publish_date": null,
+   "excerpts": [
+    "# Buzz Tips: How to block spam messages on WhatsApp\n**Buzz Tips: How to block spam messages on WhatsApp** Although it's difficult to totally protect yourself against spam, there are certain things you can do to prevent and block spam on WhatsApp.\n**Block or report a contact**\n1. Go to the message thread where the spam message is located (be careful not to click on any links within the message).\n2. At the top of the page, tap the contact.\n3. To block a contact, tap \"Block Contact\" at the bottom of the screen, and then \"Report Contact\" at the top (to report).\n4.\nWhen prompted, tap \"Block\" (or \"Report\") once more. You can alternatively just tap \"Report Contact,\" and then tap \"Report and Block\" to do both at the same time.\n**Modify to your privacy settings.**\n1. Go to your WhatsApp settings page.\n2. Select \"Account\" from the menu.\n3. At the top, tap \"Privacy.\"\n4. You may decide who can view your online status, profile photo, \"Last Seen,\" and \"About\" section, as well as who can add you to groups, via your privacy settings.\n5.\nCustomize these options by pressing each one and selecting \"Everyone,\" \"My Contacts,\" or \"Nobody\" \u2013 \"Nobody\" obviously provides the most privacy, while \"Everyone\" provides the least.\n\n## Instagram\n### Edition\n--Select-- 2023 2022 2021 2020"
+   ]
+  },
+  {
+   "url": "https://maketecheasier.com/fight-whatsapp-spam/",
+   "title": "How I Fight WhatsApp Spam Without Missing the Important Stuff - Make Tech Easier",
+   "publish_date": "2026-02-11",
+   "excerpts": [
+    "# How I Fight WhatsApp Spam Without Missing the Important Stuff\n* Restricting Data Visibility to Prevent Data Harvesting by Spammers\n* Managing Mass Forwarded Messages by Spammers\n* Stop Unknown Users from Adding You to Groups\n* Always Report and Block Spammers\nPhone with dark background showing WhatsApp filled with spam messages\n\n...\n\n## Managing Mass Forwarded Messages by Spammers\nMost of the spam and [scam messages](https://maketecheasier.com/bewarecommon-whatsapp-scams/) are bulk forwarded, either by the same person or multiple people. You should be extra careful about messages that are forwarded many times.\nThe easiest way to do that is to be careful with messages that have the tag **Forwarded many times** . Those messages are usually scams or fake news that are forwarded by a chain of users (more than 5 users) and are often fake information that just wastes your time.\nTheir goal is often to make the fake message viral.\nFurthermore, you can also automatically block unknown senders on WhatsApp who mass-forward a message \u2013 a common spammer behavior. To do so, open WhatsApp Settings and go to **Privacy** \u2192 **Advanced** . Enable the **Block unknown account messages** toggle.\nAdvanced Privacy heading in WhatsApp Block Unknown Messages setting in WhatsApp\nDon\u2019t worry about missing messages from unknown numbers. WhatsApp filters are really good at detecting mass forwarding bots and real senders; I\u2019ve never had any issue with this enabled.\n\n## Stop Unknown Users from Adding You to Groups\nAlmost every time I was put in a [group](https://maketecheasier.com/create-manage-whatsapp-group/) by an unknown user, it was about some illegal activity or inappropriate content that spammed updates every few minutes. Usually, no good comes from allowing random people to add you to groups.\n\n...\n\nIn WhatsApp Settings, go to **Privacy** and select **My Contacts** in the **Groups** option. Now, whenever someone outside your contact list wants to add you to a group, they will have to send a group invite instead of directly adding you to a group.\nSelecting My Contacts for groups"
+   ]
+  },
+  {
+   "url": "https://www.businessinsider.com/guides/tech/whatsapp-spam",
+   "title": "How to spot WhatsApp spam and stop it from reaching you",
+   "publish_date": "2022-08-23",
+   "excerpts": [
+    "# How to spot WhatsApp spam and stop it from reaching you\n## **How to spot WhatsApp spam**\n### Frequently forwarded messages\nWhen you open a conversation, forwarded messages show an arrow with the **Forwarded** at the top of the message; if it has been forwarded more than five times, it instead says **Forwarded many times** . If you see that, you can be virtually guaranteed it's some kind of unwanted spam and is safely ignored."
+   ]
+  }
+ ],
+ "WhatsApp notification management third party apps limitations": [
+  {
+   "url": "https://spokephone.com/limitations-of-business-whatsapp-messaging-and-ensuring-compliance/",
+   "title": "Limitations of Business WhatsApp Messaging and Ensuring Compliance",
+   "publish_date": "2023-10-09",
+   "excerpts": [
+    "# Limitations of Business WhatsApp Messaging and Ensuring Compliance\n## Limitations of Business WhatsApp Messaging\nThis is problematic when companies need to comply with industry-specific regulations that require records of communications.\n3. **Limited Message Formatting** : Business WhatsApp does not support rich text and advanced formatting.\nFor businesses aiming to convey information with branding elements, such limitations can be restrictive.\n4. **Scalability** : Handling a large volume of customer queries on WhatsApp can be challenging without good third-party tools that manage the user experience.\n\n...\n\n**No Native Analytics** : For businesses that rely heavily on metrics and analytics to improve their customer service or marketing campaigns, WhatsApp\u2019s lack of native analytical tools can be a significant shortcoming.\n6.\n**Limitations on Broadcasts** : WhatsApp restricts the number of users to whom a business can send a broadcast message. This can impede marketing campaigns or notifications that need to reach a larger audience.\n7.\n**Account Limitations** : WhatsApp Business accounts are typically linked to a single phone number. This makes it challenging for multiple team members to manage the account simultaneously without using third-party tools\n\n...\n\n## Common WhatsApp for Business Hurdles and How to Overcome Them\nApplications like Spoke Phone allow a single shared WhatsApp number to be used for multiple brands, locations, teams, and even individuals\u2013dramatically reducing the admin overhead and complexity.\n2.\n\n...\n\n## Ensuring Compliance While Using Business WhatsApp\n1. **Third-party Integration** : Several tools integrate with Business WhatsApp to offer archiving and monitoring capabilities. These tools allow businesses to store messages, ensuring they can produce records if required for compliance reasons.\n2.\n\n...\n\n**Use of WhatsApp Business API** : For medium and large businesses, the WhatsApp Business API can be a game-changer. It provides a platform for businesses to build on and integrate with other systems, enabling better management of messages, user consent, and data storage.\n7."
+   ]
+  },
+  {
+   "url": "https://wadesk.io/en/tutorial/whatsapp-unblocking-guide",
+   "title": "WhatsApp Block: Reasons, Solutions, and Prevention Tips",
+   "publish_date": null,
+   "excerpts": [
+    "# WhatsApp Block: Reasons, Solutions, and Prevention Tips\n## **What is the WhatsApp Block?**\n### **The Definition of WhatsApp Block**\nThe WhatsApp block means your account has been limited or suspended from using the app services. The WhatsApp block can either be temporary or permanent depending on how severe the violation is.\n\n### **Temporary Vs Permanent Block on WhatsApp**\nYou may receive a temporary WhatsApp block that may last from a few hours to a few days based on minor violations; whereas a permanent one could mean you lose your account altogether, especially if you continue to violate the company's policies.\n\n## **Why Does WhatsApp Block Accounts?**\n### **Nov 1. Breach of WhatsApp's Terms of Service**\nOne of the main reasons WhatsApp blocks accounts is due to breach of WhatsApp\u2019s Terms of Service. Sending prohibited content, impersonating an individual or a business, or harassing someone can result in being subject to a 7-day or permanent suspension\n\n### **Nov 2. Using** Substandard Third-Party Applications\nWhile this may seem appealing, using unofficial third-party apps. Substandard Third-Party Apps circumvent WhatsApp's security features and may compromise your data privacy.\nIt is recommended to use high-quality third-party applications like WADesk to avoid WhatsApp blocks due to this issue.\n\n...\n\n## **How to Effectively Avoid a WhatsApp Ban?**\n### **Warm Up New Accounts Before Use**\n#### **Phase 4: Launch Outreach (After Day 20)**\n\ud83d\udccc [[Automatic Warm-up Tool of WhatsApp] How to Warm Up Multiple New Accounts in 2 Weeks?](http://wadesk.io/blog-en/Automatic-Warm-up-Tool-of-Whatsapp)\n\n...\n\n## **Conclusion: Stay Safe and Stay Connected**\nSo avoid third party apps, always practice respectful communication strategies, and stay safe, secure and messaging ahead without the worry of a block!\n\n...\n\n## You Might Also Like\nWADesk- \u4f01\u4e1a\u7ea7\u79c1\u57df\u8425\u9500\u4e00\u4f53\u5316\u89e3\u51b3\u65b9\u6848\nThe all-in-one solution for global businesses to manage multiple WhatsApp accounts and team collaboration.\nEnglish\n\u4e2d\u6587(\u7b80\u4f53) English"
+   ]
+  },
+  {
+   "url": "https://beebom.com/whatsapp-sends-notice-for-interfacing-apps-that-employ-native-android-apis/",
+   "title": "WhatsApp Sends Legal Notice To Third-Party Notification Apps That Use Native Android APIs",
+   "publish_date": "2018-07-05",
+   "excerpts": [
+    "WhatsApp\u2019s reasoning is that <strong>such apps might extract code from its app, gain unauthorized access to systems and collect user information</strong> among a host of other reasons. You can see the letter reproduced in the embedded post below: Follow up:"
+   ]
+  },
+  {
+   "url": "https://discuss.grapheneos.org/d/32323-blocking-whatsapp-tracking-and-tracking-in-general",
+   "title": "Blocking Whatsapp tracking and tracking in general - GrapheneOS Discussion Forum",
+   "publish_date": null,
+   "excerpts": [
+    "Third party apps and services. Blocking Whatsapp tracking and tracking in ... In theory, however, wouldn't every app such as Instagram, What"
+   ]
+  },
+  {
+   "url": "https://faq.whatsapp.com/797069521522888/?cms_platform=web",
+   "title": "How to manage your notifications | WhatsApp Help Center",
+   "publish_date": null,
+   "excerpts": [
+    "Learn how to use WhatsApp, fix a problem, and get answers to your questions."
+   ]
+  },
+  {
+   "url": "https://community.hubspot.com/t5/Tips-Tricks-Best-Practices/Which-WhatsApp-3rd-party-app-is-the-right-one-for-you/m-p/1051062",
+   "title": "\n\tSolved: HubSpot Community - Which WhatsApp 3rd party app is the right one for you? - HubSpot Community\n",
+   "publish_date": "2026-03-19",
+   "excerpts": [
+    "# Which WhatsApp 3rd party app is the right one for you?\n* **[Wati](https://app.hubspot.com/ecosystem/19997099/marketplace/apps/send-whatsapp-message-by-wati) and** [**BotSpace:**](https://app.hubspot.com/ecosystem/19997099/marketplace/apps/whatsapp-actions)\nFor businesses that need to automate sending one-off messages (reminders, notifications) through HubSpot workflows\n\n...\n\n* You can't send a whatsapp new thread from conversations/contact.\nPROS\n* There are no meta messaging charges\n* You don't need a WAB API platform such as Twilio to power this\n\n...\n\nMany third-party CRM apps get integrated with your WhatsApp API. Some of the popular ones commonly used are Shopify , Zoho, Zapier, Tally, Pabbly, and much more.\n\n...\n\nThe apps listed here are excellent for conversational messaging (team inboxes, chatbots) and broadcast/notification use cases. But there is a gap when it comes to structured data collection inside WhatsApp itself.\n\n...\n\n* **HubSpot native:** notifications, inboxes, and simple template messages\n* **Rasayel/Wati/BotSpace:** conversational messaging, team inboxes, chatbots\n* **Flowella:** structured data collection via WhatsApp Flows, triggered from HubSpot workflows\n\n...\n\nThe apps listed here are excellent for conversational messaging (team inboxes, chatbots) and broadcast/notification use cases. But there is a gap when it comes to structured data collection inside WhatsApp itself.\n\n...\n\n* **HubSpot native:** notifications, inboxes, and simple template messages\n* **Rasayel/Wati/BotSpace:** conversational messaging, team inboxes, chatbots\n* **Flowella:** structured data collection via WhatsApp Flows, triggered from HubSpot workflows\nIt is on the HubSpot marketplace: https://ecosystem.hubspot.com/marketplace/listing/flowella-hubspot-forms-to-whatsapp-flows\nFree trial available, and there is a free-for-life account for HubSpot partners: https://go.flowella.io/partner-programme-flowella\n\n...\n\nMany third-party CRM apps get integrated with your WhatsApp API. Some of the popular ones commonly used are Shopify , Zoho, Zapier, Tally, Pabbly, and much more.\n\n...\n\n* You can't send a whatsapp new thread from conversations/contact.\nPROS\n* There are no meta messaging charges\n* You don't need a WAB API platform such as Twilio to power this"
+   ]
+  },
+  {
+   "url": "https://faq.whatsapp.com/1142481766359885/?cms_platform=web",
+   "title": "WhatsApp \u00e0\u00a4\u00aa\u00e0\u00a4\u00b0 \u00e0\u00a4\u00e0\u00a4\u00bf\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00af\u00e0\u00a5\u00e0\u00a5\u00e0\u00a4\u00b0 \u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00ac\u00e0\u00a5\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b8\u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00b0\u00e0\u00a4\u00bf\u00e0\u00a4\u00aa\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4 | WhatsApp \u00e0\u00a4\u00b9\u00e0\u00a5\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4\u00aa \u00e0\u00a4\u00b8\u00e0\u00a5\u00e0\u00a4\u00e0\u00a4\u00e0\u00a4\u00b0",
+   "publish_date": null,
+   "excerpts": [
+    "# WhatsApp \u00e0\u00a4\u00aa\u00e0\u00a4\u00b0 \u00e0\u00a4\u00e0\u00a4\u00bf\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00af\u00e0\u00a5\u00e0\u00a5\u00e0\u00a4\u00b0 \u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00ac\u00e0\u00a5\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b8\u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00b0\u00e0\u00a4\u00bf\u00e0\u00a4\u00aa\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\n## \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00a8\u00e0\u00a5\u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00e0\u00a5\u00e0\u00a4, \u00e0\u00a4\u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00e0\u00a4\u00be\u00e0\u00a4\u00a4 \u00e0\u00a4\u00ab\u00e0\u00a4\u00bc\u00e0\u00a5\u00e0\u00a4\u00a8 \u00e0\u00a4\u00a8\u00e0\u00a4\u00e0\u00a4\u00ac\u00e0\u00a4\u00b0 \u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\u00aa \u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00b0\u00e0\u00a4\u00bf\u00e0\u00a4\u00aa\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\nWhatsApp \u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00ae\u00e0\u00a4\u00bf\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4\u00e0\u00a4\u00e0\u00a5.\n\n...\n\n## \u00e0\u00a4\u00b8\u00e0\u00a4\u00e0\u00a4\u00ac\u00e0\u00a4\u00e0\u00a4\u00a7\u00e0\u00a4\u00bf\u00e0\u00a4\u00a4 \u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\u00b8:\n* [\u00e0\u00a4\u00e0\u00a4\u00bf\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00a8\u00e0\u00a5 \u00e0\u00a4\u00ac\u00e0\u00a5\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a4\u00bf\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00b9\u00e0\u00a5, \u00e0\u00a4\u00a4\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b8\u00e0\u00a4\u00e0\u00a4\u00be \u00e0\u00a4\u00aa\u00e0\u00a4\u00a4\u00e0\u00a4\u00be \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00b2\u00e0\u00a4\u00e0\u00a4\u00be\u00e0\u00a4\u00e0\u00a4](https://faq.whatsapp.com/666362298345682?helpref=faq_content)\n* \u00e0\u00a4\u00e0\u00a4\u00be\u00e0\u00a4\u00a8\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a4\u00bf [\u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\u00aa \u00e0\u00a4\u00e0\u00a4\u00a1\u00e0\u00a4\u00ae\u00e0\u00a4\u00bf\u00e0\u00a4\u00a8 \u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00ac\u00e0\u00a5\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a4\u00a4\u00e0\u00a5 \u00e0\u00a4\u00b9\u00e0\u00a5\u00e0\u00a4](https://faq.whatsapp.com/841324506880320?helpref=faq_content)\n* \u00e0\u00a4\u00e0\u00a4\u00be\u00e0\u00a4\u00a8\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a4\u00bf [\u00e0\u00a4\u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00e0\u00a4\u00be\u00e0\u00a4\u00a4 \u00e0\u00a4\u00e0\u00a4\u00e0\u00a4\u00be\u00e0\u00a4\u00e0\u00a4\u00e0\u00a4 \u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00ae\u00e0\u00a4\u00bf\u00e0\u00a4\u00b2\u00e0\u00a4\u00a8\u00e0\u00a5 \u00e0\u00a4\u00b5\u00e0\u00a4\u00be\u00e0\u00a4\u00b2\u00e0\u00a5 \u00e0\u00a4\u00ae\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00ac\u00e0\u00a5\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4 \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a4\u00a4\u00e0\u00a5 \u00e0\u00a4\u00b9\u00e0\u00a5\u00e0\u00a4](https://faq.whatsapp.com/3379690015658337?helpref=faq_content)\n\n## \u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00e0\u00a4\u00b8\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00aa\u00e0\u00a4\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00aa\u00e0\u00a4\u00a8\u00e0\u00a5 \u00e0\u00a4\u00b8\u00e0\u00a4\u00b5\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00e0\u00a4\u00be \u00e0\u00a4\u00e0\u00a4\u00b5\u00e0\u00a4\u00be\u00e0\u00a4\u00ac \u00e0\u00a4\u00ae\u00e0\u00a4\u00bf\u00e0\u00a4\u00b2\u00e0\u00a4\u00be?\n\u00e0\u00a4\u00b9\u00e0\u00a4\u00be\u00e0\u00a4\n\u00e0\u00a4\u00a8\u00e0\u00a4\u00b9\u00e0\u00a5\u00e0\u00a4\nWhatsApp \u00e0\u00a4\u00e0\u00a4\u00b8\u00e0\u00a5\u00e0\u00a4\u00a4\u00e0\u00a5\u00e0\u00a4\u00ae\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\n* [\u00e0\u00a4\u00ab\u00e0\u00a4\u00bc\u00e0\u00a5\u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\u00b8](https://www.whatsapp.com/features)\n* [WhatsApp \u00e0\u00a4\u00b5\u00e0\u00a5\u00e0\u00a4\u00ac](https://web.whatsapp.com/)\n* [\u00e0\u00a4\u00a1\u00e0\u00a4\u00be\u00e0\u00a4\u00e0\u00a4\u00a8\u00e0\u00a4\u00b2\u00e0\u00a5\u00e0\u00a4\u00a1 \u00e0\u00a4\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4](https://www.whatsapp.com/download)\n\u00e0\u00a4\u00b9\u00e0\u00a4\u00ae\u00e0\u00a4\u00be\u00e0\u00a4\u00b0\u00e0\u00a5 \u00e0\u00a4\u00ac\u00e0\u00a4\u00be\u00e0\u00a4\u00b0\u00e0\u00a5 \u00e0\u00a4\u00ae\u00e0\u00a5\u00e0\u00a4\n* [WhatsApp Business](https://www.whatsapp.com/business)\n* [\u00e0\u00a4\u00b8\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a4\u00e0\u00a5\u00e0\u00a4\u00b7\u00e0\u00a4\u00be](https://www.whatsapp.com/security)\n* [\u00e0\u00a4\u00aa\u00e0\u00a5\u00e0\u00a4\u00b0\u00e0\u00a4\u00be\u00e0\u00a4\u00e0\u00a4\u00b5\u00e0\u00a5\u00e0\u00a4\u00b8\u00e0\u00a5 \u00e0\u00a4\u00e0\u00a4\u00b0 \u00e0\u00a4\u00b6\u00e0\u00a4\u00b0\u00e0\u00a5\u00e0\u00a4\u00a4\u00e0\u00a5\u00e0\u00a4](https://www.whatsapp.com/legal)"
+   ]
+  },
+  {
+   "url": "https://www.leapxpert.com/business-whatsapp-compliance-for-corporate-devices/",
+   "title": "Business WhatsApp Compliance: Native Tools That Work",
+   "publish_date": "2026-05-06",
+   "excerpts": [
+    "As the app has become more embedded in daily business communication, companies are looking for ways to bring it under governance, using tools like device linking, third-party wrappers, or archiving add-ons.\n\n...\n\nThat makes it very appealing, but very difficult to manage. Some of the biggest governance headaches include:\nWhatsApp Business App vs. WhatsApp Business Platform\nWhatsApp offers two main tools for business communication: the WhatsApp Business App and the WhatsApp Business Platform (API).\n\n...\n\n[Vendors like Telemessage](https://www.leapxpert.com/telemessage-whatsapp-outage/) , which use a wrapper-based approach, have been directly affected, and Meta has started blocking the device linking functionality for numbers using those services.\n\n...\n\n**Why is my WhatsApp device linking not working on a corporate phone?**\nIf your WhatsApp device linking is not working on a corporate phone, it may be due to Meta restricting access for certain third-party solutions.\n\n...\n\nYes, but only if their solutions build on Meta\u2019s approved tools, such as the WhatsApp Business App or API. Meta Business Partners (also known as Business Solution Providers, or BSPs) offer integration pathways and infrastructure support, but they don\u2019t automatically handle compliance.\n\n...\n\n+ **Traditional workarounds such as device linking and wrapper-based tools are becoming unreliable.** Meta has started restricting unsupported access methods, increasing the risk of service disruption and non-compliance for businesses relying on unofficial solutions.\n\n...\n\n+ **Technical Limitations of Common Workarounds:** Some compliance setups rely on device linking, third-party wrappers, or tools with limited audit and supervision capabilities. These methods can be unreliable and often fall short of regulatory expectations, especially as Meta begins to restrict how WhatsApp can be accessed externally.\n+ The **Business App** is intended for small teams or individual users. It\u2019s a mobile-first solution with basic automation features, like quick replies and greeting messages. It\u2019s still tied to a single phone and doesn\u2019t include the kinds of archiving or oversight that regulated companies require.\n\n...\n\n+ **Wrappers** , which create a third-party interface that mimics WhatsApp, often without following Meta\u2019s developer policies.\n+ **Don\u2019t provide WhatsApp archiving of messages** for legal or audit purposes.\n+ **Don\u2019t provide supervisory oversight** or real-time monitoring.\n+ **Don\u2019t support data retention rules** across different jurisdictions.\n+ **Don\u2019t differentiate personal from business use** on employee devices.\n+ **Don\u2019t offer built-in integrations** with compliance tech stacks.\n+ **Mobile Device Management (MDM) or Unified Endpoint Management (UEM):**\nThese tools allow organizations to control how WhatsApp is used on corporate phones, separating business and personal apps, enforcing usage policies, and ensuring device-level security."
+   ]
+  },
+  {
+   "url": "https://mobiletrans.wondershare.com/whatsapp-tips/block-on-whatsapp.html",
+   "title": "6 Proven Ways to Know if Someone Blocked You on WhatsApp (2026)",
+   "publish_date": "2023-08-01",
+   "excerpts": [
+    "[MobileTrans App arrow arrow](https://mobiletrans.wondershare.com/app/phone-to-phone-transfer-app.html)\nTransfer WhatsApp & phone data wirelessly\n[Try It Free](https://mobiletrans.go.link?adj_t=1rwx54sf) [](https://mobiletrans.go.link?adj_t=1rhvhwfr) [Try It Free](https://mobiletrans.go.link/9OK7L)\n+ _data-photo-recovery_\n[Mutsapper arrow arrow](https://mobiletrans.wondershare.com/app/wutsapper.html)\nTransfer WhatsApp data without factory reset\n_data-photo-recovery_\n[Welastseen arrow arrow](https://mobiletrans.wondershare.com/app/whatsapp-online-tracker.html)\nKeep your WhatsApp connected and informed\n* Features\nFeatures\nSolutions\n\n...\n\n# 6 Signs to Check if You're Blocked on WhatsApp\n\u25cf The third-party tool WeLastseen can track hidden online statuses but requires purchasing a premium version for unlimited features, while MobileTrans and Mutsapper are recommended strictly for cross-platform WhatsApp data transfers between Android and iOS.\n\n...\n\nDue to WhatsApp's privacy policy, no third-party online tool or app can definitively tell you if you've been blocked. They are often scams or don't work. The only reliable way is to look for these specific signs.\nMethod 1: Check Their \"Last Seen\" & Online Status\n\n...\n\n## Method 2: Check if You're Blocked on WhatsApp by WeLastseen\nIf you want to learn **how to know if you are blocked on WhatsApp** , you can also turn to the third-party App - [WeLastseen](https://mobiletrans.wondershare.com/app/whatsapp-online-tracker.html) .\nExplore WeLastseen, a powerful tool that allows you to track the online and offline status of your WhatsApp contacts. This app makes it easy for you to stay updated on the WhatsApp activity of your friends and family, even if they have hidden their online status.\n**Key Features**\n* User-friendly interface for monitoring WhatsApp statuses.\n* View the online/offline status of any WhatsApp contact.\n* Receive notifications when a contact goes online or offline.\n* Check the last seen status of any contact, even if it's hidden.\nPros\n* With WeLastseen, users can customize their notifications for a specific contact to differentiate them from others.\n* Those who have hidden last seen or online can also be tracked with this revolutionary tracker.\nCons"
+   ]
+  },
+  {
+   "url": "https://www.business-standard.com/technology/tech-news/meta-to-allow-messages-from-3rd-party-apps-on-whatsapp-messenger-details-124090900298_1.html",
+   "title": "Meta to allow messages from 3rd-party apps on WhatsApp, Messenger: Details | Tech News - Business Standard",
+   "publish_date": "2024-09-09",
+   "excerpts": [
+    "# Meta to allow messages from 3rd-party apps on WhatsApp, Messenger: Details\n## Meta is working on new notifications in Messenger and WhatsApp that will inform the user when they have the option to connect chats from supported third-party apps\n### Listen to This Article\nMeta has announced plans for integrating third-party chats into WhatsApp and Messenger. As a digital gatekeeper under the European Union\u2019s Digital Markets Act (DMA), Meta must ensure that WhatsApp and Messenger are interoperable with third-party apps such as iMessage, Telegram, Google Messages, Signal, and others.\nThe DMA was implemented earlier this year. Meta\u2019s efforts to introduce third-party chats in WhatsApp have been ongoing for some time.\n\n...\n\n### Also Read\nMeta is also working on new notifications in Messenger and WhatsApp that will inform users when they have the option to connect chats from supported third-party apps. According to Meta, users will be notified each time a third-party messaging app becomes available.\n\u201cWe have also designed a simple onboarding flow where users can learn more about third-party chats and activate the feature. Options will include choosing which third-party apps they want to receive messages from and how they would like to manage their inbox,\u201d Meta said in its blog.\nSimple onboarding flow for users\n\n...\n\nHowever, there are challenges to address. Companies wishing to integrate with WhatsApp and Messenger will be required to use the Signal Protocol to ensure message privacy. Third-party apps will need to sign an agreement, and Meta has stated that it will make the Signal Protocol available to partners upon request."
+   ]
+  }
+ ],
+ "TRAI spam WhatsApp messages India report": [
+  {
+   "url": "https://static.mygov.in/archive/mygov/en/public/task/trai-dnd-reel-challenge-report-spam-empower-india/index.html",
+   "title": "TRAI DND Reel Challenge - Report Spam Empower India | MyGov.in",
+   "publish_date": null,
+   "excerpts": [
+    "# Home | MyGov\n[_MyGov Linkedin_](https://www.linkedin.com/company/mygov-india/ \"MyGov Linkedin(External Site that opens in a new window)\")\n[_MyGov Whatsapp_](https://whatsapp.com/channel/0029Va4WxI4ISTkQcvGgWY1H/ \"MyGov Whatsapp(External Site that opens in a new window)\")\n\n# TRAI DND Reel Challenge - Report Spam Empower India\n[Facebook](https://www.facebook.com/sharer/sharer.php?u=https://www.mygov.in//task/trai-dnd-reel-challenge-report-spam-empower-india/)\n\n...\n\nTRAI DND Reel Challenge - Report Spam Empower India\nStart Date :\nApr 10, 2026\nLast Date :\nApr 30, 2026\n23:45 PM IST (GMT +5.30 Hrs)\nSubmission Closed\nHad enough of spam calls and unwanted messages? Time to take charge.The Telecom Regulatory Authority of India (TRAI), in collaboration with MyGov, invites students, creators, ...\nHad enough of spam calls and unwanted messages? Time to take charge.\n\n...\n\nSpam calls and unwanted messages are not just an inconvenience - they can pose risks to consumer safety and digital trust.\n\n...\n\nAs part of participatory digital engagement, TRAI is conducting amonthly reel- based contest to leverage influencer ecosystems and user-generated content (UGC) to enhance citizen awareness about reporting spam using the TRAI DND App.\n**About the TRAI DND Application**\nThe TRAI DND (Do Not Disturb) App enables telecom subscribers to:\n1. Register preferences for blocking unwanted commercial communications (UCC)\n2. Lodge complaints against spam calls and SMS\n3. Monitor complaint status\n4."
+   ]
+  },
+  {
+   "url": "https://www.fonearena.com/blog/425798/trai-urges-mobile-users-report-fraudulent-calls-messages.html",
+   "title": "TRAI urges mobile users to report fraudulent calls, text and WhatsApp messages",
+   "publish_date": null,
+   "excerpts": [
+    "The Telecom Regulatory Authority of India (TRAI) has alerted mobile users to report <strong>fraudulent calls, text messages, and WhatsApp messages from third-party agencies falsely claiming to represent TRAI and threatening to disconnect services</strong>."
+   ]
+  },
+  {
+   "url": "https://trai.gov.in/advice-to-senders",
+   "title": "Advice to Senders | Telecom Regulatory Authority of India | Government of India",
+   "publish_date": null,
+   "excerpts": [
+    "For sending any communication through registered headers, <strong>Principal entities are required to register their content template structure of the message content which has fixed and variable part which may have both fixed and variable parts</strong> as per the code of practice."
+   ]
+  },
+  {
+   "url": "https://www.livemint.com/industry/telecom/trai-meta-google-whatsapp-spam-complaints-telcos-dlt-dnd-integration-11783849928330.html",
+   "title": "Trai wants Meta, Google to share spam reports with telcos - Mint",
+   "publish_date": "2026-07-13",
+   "excerpts": [
+    "# Trai wants Meta, Google to share spam reports with telcos\nThe DLT platform is used by telecom operators to register telemarketers and monitor commercial communications, while the DND app allows consumers to report unwanted commercial messages and calls.\nSummary\n\n...\n\nThe Telecom Regulatory Authority of India (Trai) is in talks with Meta Platforms Inc.\nand Google Llc to integrate spam complaints reported on platforms such as WhatsApp and in-built phone diallers with telecom operators' complaint systems, according to people familiar with the discussions.\nTrai has held multiple meetings with the US tech giants to develop a mechanism that integrates user spam complaints from WhatsApp and Google's in-built phone dialler with the distributed ledger technology (DLT) platform and the regulator's do-not-disturb (DND) portal, the first\n\n...\n\nThe DLT platform is used by telecom operators to register telemarketers and monitor commercial communications, while the DND app allows consumers to report unwanted commercial messages and calls.\n**Also Read** | Truecaller weighs legal options over Trai\u2019s spam-labelling directive\n\n...\n\nTrai wants WhatsApp to share its spam data with telecom operators for better action,\u201d the second person said, adding that the plan is to enforce this by discussions at the moment.\n\n...\n\n## Pesky call menace\nIn February, Trai said that in 2025, over 1.7 million spam complaints were registered through the DND application, contributing directly to regulatory scrutiny and action against unregistered telemarketers and repeat offenders.\nA February survey by community platform LocalCircles, 96% of WhatsApp users said they receive pesky or unsolicited commercial messages every day on the app.\nCurrently, spam complaints reported on WhatsApp and in-built phone diallers remain within the platforms' own systems, allowing them to take action against spammers.\nTrai wants these complaints to flow into a common anti-spam database, enabling telecom operators and the regulator to act against the originating numbers, a government official said.\n\n...\n\n## **Regulatory push**\n### About the Author\ndecisions that shape India\u2019s evolving digital ecosystem."
+   ]
+  },
+  {
+   "url": "https://righttoinformation.wiki/trai-dnd-stop-spam-calls-sms-complaint-india",
+   "title": "Stop Spam Calls and SMS in India: TRAI DND and UCC Complaint",
+   "publish_date": "2026-07-22",
+   "excerpts": [
+    "# Stop Spam Calls and SMS in India: TRAI DND and UCC Complaint\nTired of loan offers, credit-card pitches, and property calls at dinner time? You can stop most of them. Register your number under Do Not Disturb (DND), then report each pesky call or SMS as Unsolicited Commercial Communication (UCC) within seven days.\nHere is the exact, current process for India in 2026.\n**Quick Reply:** Activate DND through the TRAI DND app or by dialling or SMS to **1909** , and choose which categories you want blocked. When a spam call or SMS still gets through, file a UCC complaint to **1909** or in the app within **7 days** .\nIf the message smells like fraud, report it on the **Chakshu** facility at sancharsaathi.gov.in, and call **1930** for any money lost.\n\n...\n\n## What counts as spam (UCC) under Indian law\nThe rulebook is the **Telecom Commercial Communications Customer Preference Regulations, 2018** (TCCCPR 2018), issued by the Telecom Regulatory Authority of India (TRAI). It came into force in February 2019 and is still the governing law.\n\n...\n\n## Step 3: Report suspected fraud separately\n1. **Chakshu (Sanchar Saathi):** Go to **sancharsaathi.gov.in** and use the **Chakshu** facility to report suspected fraud communication received by call, SMS, or WhatsApp.\n\n...\n\n## What the 2025 amendment changed for you\n* TRAI can impose **graded financial disincentives on telecom operators** that fail to curb spam from registered senders, capped at fifty lakh rupees per month per licensed service area, and direct disconnection and blacklisting of spammers.\n\n...\n\n## Common mistakes to avoid\n* **Missing the seven-day window.** Complaints reported after seven days from receipt may not be acted on, so report promptly.\n* **Reporting the wrong identifier.** Quote the exact header or number that sent the message, copied from the SMS, not a number from the message body.\n\n...\n\n## Frequently asked questions\n### Is DND free, and does it really work?\nYes, DND registration through the TRAI DND app, SMS to 1909, or a call to 1909 is completely free. It blocks promotional calls and SMS from **registered** telemarketers in the categories you choose. It cannot stop unregistered spammers on its own, which is why you also report each one as UCC."
+   ]
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2193548&reg=48&lang=2",
+   "title": "TRAI Takes Action on Over 21 Lakh Fraudulent Numbers & one lakh entities in One Year",
+   "publish_date": "2025-11-24",
+   "excerpts": [
+    "<strong>The Telecom Regulatory Authority of India (TRAI) has issued an advisory urging citizens to report spam calls/SMS through the TRAI DND App</strong>. highlighting that simply blocking numbers on personal devices does not stop spam at the source."
+   ]
+  },
+  {
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/airtel-sends-letter-to-trai-warns-of-spam-moving-to-whatsapp-google-messages-and-other-ott-apps/articleshow/116126575.cms",
+   "title": "Airtel sends letter to TRAI: Warns of spam moving to WhatsApp, Google Messages and other OTT apps - Times of India",
+   "publish_date": null,
+   "excerpts": [
+    "According to a report by The Economic Times, the telco has written to TRAI chairman Anil Kumar Lahoti, <strong>warning of a &quot;significant risk&quot; that spam could shift to OTT platforms</strong>, which are increasingly being used for mainstream marketing and business"
+   ]
+  },
+  {
+   "url": "https://www.businessinsider.in/tech/apps/news/whatsapp-now-a-spam-factory-1-in-2-indian-swamped-with-promotional-messages-report/articleshow/94815568.cms",
+   "title": "WhatsApp now a spam factory, 1 in 2 Indian swamped with promotional messages: report | Business Insider India",
+   "publish_date": "2022-10-12",
+   "excerpts": [
+    "Meta-owned WhatsApp has become a spam factory as <strong>more than one in two Indians now say that they are facing four or more spam messages each day</strong>, a report showed on Wednesday. Despite clear norms laid by the \u00b7 Telecom Regulatory Authority of"
+   ]
+  },
+  {
+   "url": "https://en.vikaspedia.in/viewcontent/news/frauds-in-the-name-of-trai?lgn=en",
+   "title": "Frauds in the Name of TRAI | Vikaspedia - English - Vikaspedia",
+   "publish_date": null,
+   "excerpts": [
+    "Telecom Regulatory Authority of India (TRAI) has issued alert to citizens that <strong>fraudulent WhatsApp messages, SMSs and voice calls are made to the citizen claiming to be from TRAI</strong>."
+   ]
+  },
+  {
+   "url": "https://www.medianama.com/2024/12/223-trais-open-house-highlights-need-to-tackle-ott-spam-is-the-it-act-sufficent",
+   "title": "Telecoms Demand TRAI Action on OTT Spam Promotions",
+   "publish_date": "2024-12-15",
+   "excerpts": [
+    "# TRAI discussion on OTT Spam: Telcos demand action on OTT platforms as industry debates promotional and transactional messages\n[Responding](https://www.medianama.com/2024/10/223-telcos-urge-indias-telecom-regulator-to-bring-comm-platforms-like-whatsapp-under-spam-regulations/) to this consultation paper, Airtel had urged the regulator to\naddress OTT spam like WhatsApp and Telegram.\n\n...\n\n## **OTT spam regulation under the IT Act:**\nDebashish Bhattacharya  Senior Deputy Director General of Broadband India Forum (BIF) mentioned that the IT Ministry has already advised OTTs on how they should curb spam on their platforms both in the form of calls and messages.\n\n...\n\n### **Lack of data on OTT spam:**\nAgreeing with Vatts, the Vice President of TRAI policy and operations at Vodafone Idea (Vi) Ajay Mehta empahsised that currently the regulator and the general public have limited visibility of the spam that occurs on OTT platforms.\n\n...\n\n### **Other key points made in the open house:**\n#### **Reconsider opt-out for transactional messages:**\nCompanies don\u2019t typically ask people for consent to send such communication. Discussing the same, a representative of the Internet and Mobile Association of India (IAMAI) said that customers typically self-initiate transactional communication.\n\n...\n\n* [Telcos Urge India\u2019s Telecom Regulator to Bring Comm Platforms like WhatsApp Under Spam Regulations](https://www.medianama.com/2024/10/223-telcos-urge-indias-telecom-regulator-to-bring-comm-platforms-like-whatsapp-under-spam-regulations/)\n* [TRAI Proposes Major Overhaul of Spam Regulations Amid Soaring Complaints](https://www.medianama.com/2024/09/223-trai-consultation-paper-review-2018-spam-regulations/)"
+   ]
+  }
+ ]
+}
