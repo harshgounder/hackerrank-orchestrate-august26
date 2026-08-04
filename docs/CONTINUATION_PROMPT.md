@@ -235,3 +235,27 @@ e4ac889 (README approach), 5642c4b (best-practices), final wrap commit.
 
 - Results Aug 7. If user returns: report, don't re-litigate. The submission is frozen — do NOT change code/output unless the user explicitly asks (it's already submitted).
 - Any new work (e.g., a writeup, a second project, interview debrief) should be offered, not assumed.
+
+---
+
+## 10. CHAT-STAGE LEADERBOARD (2026-08-04) — THE CURRENT STANDING ⚠️ READ FIRST
+
+**Live board, chat-transcript stage only (Aug 4). We are #504/1970 @ 6.6/10 (top 25.6%).**
+Snapshot + full score-band distribution + top-65 threat list: `docs/scouting/data-deposit/rivals/LEADERBOARD_CHAT_AUG4.md` (committed 3910ec1).
+
+**Official formula (VERIFIED from June Behind-the-Scenes blog, same for Aug):**
+`Final = 0.10·Chat + 0.30·Interview + 0.30·Output + 0.30·Code`
+
+**Chat rubric** (why we got 6.6): Direction & architecture ownership 35% / Technical specificity & constraint 25% / Iteration & verification 25% / Safety & edge cases 15%. Autopsy: bled on Direction (we proposed, user approved — rubric wants USER leading architecture/tradeoffs/pushback) + early-turn technical specificity. Chat is the EASIEST to fake = lowest weight BY DESIGN. A 9.9-chat leader is only **3.3 final points** ahead of us.
+
+**June correlation evidence (VERIFIED):** chat↔code 0.436 (strongest), intv↔output 0.282 (weakest). Chat is a WEAK predictor of winners. "No single metric reproduces the leaderboard" — Output-only sorting captured just 12 of the real Top 50. **The board fully reshuffles Aug 5-7; 90% of the total is unevaluated. We are NOT chasing from 504th — the race starts now.**
+
+**Stage schedule:** Interview eval Aug 5 · Output CSV eval Aug 6 · Code zip + FINAL results Aug 7.
+
+## 11. NEXT SESSION ACTION (highest ROI, ordered)
+
+1. **INTERVIEW REHEARSAL (Aug 5, 30% — our biggest remaining lever).** Full Chakra-sim mock using `docs/interview-prep/` (INTERVIEW_BATTLE_PLAN, PREDICTED_QUESTION_TREE, JUDGE_SIMULATOR, YOUR_SYSTEM_EXPLAINED, FILE_BY_FILE_ANALYSIS, INTERVIEW_COACH, INTERVIEW_EVIDENCE_PACKET). CRITICAL FIX: the **policy.py** answer (user wobbled on it in the real interview Aug 2 — judge probed it hard; user's answer was regex/grammar/spaces — the real answer is the 5-level risk→urgency→trust→group→personal cascade + negation clause-scoping + why risk-first). Drill: file-probing questions ("what is this file"), why-no-AI question, determinism cross-exam, seed-window rejection story, honest-limitations answers.
+2. **Output CSV (Aug 6)** — already 30/30 gold sample + safety 1.000 + 79/79 pytest. Nothing to change (submission frozen).
+3. **Code zip (Aug 7)** — already clean 47-file zip, README verified. Nothing to change.
+4. Re-run `bash scripts/verify.sh` (all gates: sample 100% joint / pytest 79 / mutation 7/7 / determinism byte-identical) ONLY if we touch anything.
+5. Watch Aug 5 (interview scores), Aug 6 (output scores), Aug 7 (final) — leaderboard monitor was armed; re-check board each stage.
