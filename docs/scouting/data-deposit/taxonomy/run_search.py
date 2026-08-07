@@ -7,8 +7,17 @@ OUT = "/home/liebert511/hackerrank-orchestrate-august26/docs/scouting/data-depos
 
 with open(KEYFILE) as f:
     keys = [l.strip() for l in f if l.strip()]
-keys = keys[4:8]  # lines 5-8
-print(f"using {len(keys)} keys", file=sys.stderr)
+
+def _is_alive(i):
+    """Search-alive from key-status.json (fresh source of truth)."""
+    try:
+        status = json.load(open("/home/liebert511/parallel-ai-stack/run-ledger/key-status.json"))
+        return status.get(f"key#{i:02d}", {}).get("alive", True)
+    except Exception:
+        return True
+
+keys = [k for i, k in enumerate(keys, 1) if _is_alive(i)]
+print(f"using {len(keys)} search-alive keys", file=sys.stderr)
 
 QUERIES = [
     # --- attack side ---

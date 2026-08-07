@@ -1,7 +1,9 @@
 """Research wave 2b — Parallel extract, ONE url per call, read excerpts."""
 import json, time, urllib.request, urllib.error, os
 
-KEYS = [l.strip() for l in open(os.path.expanduser("~/Desktop/parallel spams")).read().splitlines() if l.strip()][4:8]
+from keypool import load_search_alive_keys
+
+KEYS = load_search_alive_keys()
 OUT = "/home/liebert511/hackerrank-orchestrate-august26/docs/scouting/data-deposit/raw"
 os.makedirs(OUT, exist_ok=True)
 

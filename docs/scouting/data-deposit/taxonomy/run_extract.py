@@ -9,7 +9,17 @@ os.makedirs(OUTDIR, exist_ok=True)
 
 with open(KEYFILE) as f:
     keys = [l.strip() for l in f if l.strip()]
-keys = keys[4:8]
+
+def _is_alive(i):
+    """Search-alive from key-status.json (fresh source of truth)."""
+    try:
+        import json as _json
+        status = _json.load(open("/home/liebert511/parallel-ai-stack/run-ledger/key-status.json"))
+        return status.get(f"key#{i:02d}", {}).get("alive", True)
+    except Exception:
+        return True
+keys = [k for i, k in enumerate(keys, 1) if _is_alive(i)]
+print(f"using {len(keys)} search-alive keys", file=sys.stderr)
 
 # pull exact URLs from jsonl for queries whose output was truncated
 def find_url(qprefix):

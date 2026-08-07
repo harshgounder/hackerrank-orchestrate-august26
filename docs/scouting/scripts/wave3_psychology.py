@@ -7,7 +7,9 @@ messaging norms. Output → psychology/raw/.
 """
 import json, os, urllib.request, urllib.error, time
 
-KEYS = [l.strip() for l in open(os.path.expanduser("~/Desktop/parallel spams")).read().splitlines() if l.strip()][4:8]
+from keypool import load_search_alive_keys
+
+KEYS = load_search_alive_keys()
 OUT = "/home/liebert511/hackerrank-orchestrate-august26/docs/scouting/data-deposit/psychology/raw"
 os.makedirs(OUT, exist_ok=True)
 

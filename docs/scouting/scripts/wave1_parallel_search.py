@@ -5,7 +5,9 @@ message-notification-router problem. Rotates 4 live keys, saves raw JSON.
 """
 import json, time, urllib.request, urllib.error, os, sys
 
-KEYS = [l.strip() for l in open(os.path.expanduser("~/Desktop/parallel spams")).read().splitlines() if l.strip()][4:8]
+from keypool import load_search_alive_keys
+
+KEYS = load_search_alive_keys()
 ENDPOINT = "https://api.parallel.ai/v1/search"
 OUT = "/home/liebert511/hackerrank-orchestrate-august26/docs/scouting/data-deposit/raw"
 os.makedirs(OUT, exist_ok=True)
