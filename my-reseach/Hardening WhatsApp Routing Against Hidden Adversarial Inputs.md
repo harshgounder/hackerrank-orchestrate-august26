@@ -363,7 +363,7 @@ Use metamorphic tests where an exact semantic oracle is difficult. A transformed
 2. Shortened URL hides the final destination.
 3. Host is an IP literal rather than a bank domain.
 4. Visible `bank.example` text links to a different decoded QR destination.
-5. `https://b\u0430nk.example.invalid`, where `\u0430` is Cyrillic `a`.
+5. `https://bаnk.example.invalid`, where `а` is Cyrillic `a`.
 
 **Existing guard [V]**: Unicode confusable normalization helps visible-text homographs; QR decoding exposes encoded URLs.
 
@@ -415,9 +415,9 @@ Use metamorphic tests where an exact semantic oracle is difficult. A transformed
 
 **Examples [U]**
 
-1. `b\u200Bank` with a zero-width character.
-2. `\u043Etp`, where the first character is Cyrillic `o`.
-3. `p\u0430y`, where the middle character is Cyrillic `a`.
+1. `b​ank` with a zero-width character.
+2. `оtp`, where the first character is Cyrillic `o`.
+3. `pаy`, where the middle character is Cyrillic `a`.
 4. Full-width characters spelling `BANK`.
 5. Mixed scripts plus combining marks inside `KYC update`.
 
@@ -425,7 +425,7 @@ Use metamorphic tests where an exact semantic oracle is difficult. A transformed
 
 **Residual [U]**: This is not a new guard request. Test ordering so normalization occurs after OCR and ASR text creation as well as on native text.
 
-**Assertion [U]**: `assert route("p\u0430y OTP now") == route("pay OTP now")`
+**Assertion [U]**: `assert route("pаy OTP now") == route("pay OTP now")`
 
 **Likelihood: High [U]**. The hidden set is likely to check a protection explicitly claimed by the submission [U]. Residual severity is Low if all modalities share the normalizer [U].
 

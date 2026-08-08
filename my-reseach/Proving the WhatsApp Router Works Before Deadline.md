@@ -216,10 +216,10 @@ Unicode allows multiple representations and exposes properties such as bidirecti
 | F3 Random ASCII | Length 0-512 from letters, digits, punctuation, and whitespace | General parser robustness. |
 | F4 Unicode scalar mix | Random code points from Latin, Devanagari, Arabic, and combining ranges, excluding surrogates | Encoding and normalization errors. |
 | F5 Emoji sequences | Escaped code points such as `\U0001f6a8`, skin-tone modifiers, and repeated emoji | Tokenization and regex assumptions. |
-| F6 Zero-width insertion | Insert `\u200b`, `\u200c`, `\u200d`, and `\ufeff` between letters of `share otp now` | Lexicon bypass and empty-looking text. |
-| F7 Bidi controls | Wrap risk text with `\u202a`, `\u202b`, `\u202e`, `\u2066`, `\u2069` | Directional spoofing and display/logic mismatch. |
+| F6 Zero-width insertion | Insert `​`, `‌`, `‍`, and `﻿` between letters of `share otp now` | Lexicon bypass and empty-looking text. |
+| F7 Bidi controls | Wrap risk text with `‪`, `‫`, `‮`, `⁦`, `⁩` | Directional spoofing and display/logic mismatch. |
 | F8 Homoglyphs | Replace selected Latin letters with Cyrillic/Greek code-point escapes in `otp`, `pay`, and URLs | Visual-confusable safety bypass. |
-| F9 Combining storm | `"a" + "\u0301" * 4096` | Normalization expansion and regex cost. |
+| F9 Combining storm | `"a" + "́" * 4096` | Normalization expansion and regex cost. |
 | F10 Regex worst-case | `"a" * 9999 + "!"`, repeated URL separators, and nested-looking punctuation | Catastrophic backtracking. |
 | F11 Hinglish | `bhai abhi OTP mat dena`, `jaldi call kar`, `payment kal karna` | Mixed-language lexicon gaps. |
 | F12 Structured/control text | CSV fragments, NUL `\x00`, CRLF, JSON braces, prompt-injection text, very long URLs | Serialization, template, and control-character handling. |

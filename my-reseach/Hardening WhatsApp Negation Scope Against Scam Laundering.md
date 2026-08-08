@@ -8,7 +8,7 @@
 - **Clause Scope Beats Sentence Scope**: [V] Unicode UAX #29 treats colon and semicolon as sentence-continuation punctuation, not ordinary sentence terminals, and permits application-specific tailoring ([1_executive_summary[0]] [4]). [C] -> Split security clauses at semicolons, colons, Unicode dashes, ellipses, structural HTML, line breaks, bullets, and contrast pivots before resolving negation.
 - **Negation Must Bind Three Things**: [C] A negation should suppress an event only when it binds the same ask predicate, the same credential or action target, and the same local clause. [C] -> `never ask for PIN` must not protect `send the OTP`.
 - **Characters Are the Wrong Window Unit**: [V] Python `str` regexes are Unicode-aware, but `\b` is still defined through transitions between `\w` and `\W`; fixed-length lookbehind is also constrained ([1_executive_summary[1]] [31]). [C] -> Replace both 14-character windows with token windows: five tokens for a preceding negator, two for post-verbal Hinglish negation, and eight between an ask and its target.
-- **Canonicalization Needs Two Views**: [V] UTS #39 documents Unicode security mechanisms for visually confusable and restricted characters, while OWASP recommends normalization before free-form Unicode validation ([1_executive_summary[2]] [8], [1_executive_summary[3]] [61]). [C] -> Scan one view with format controls deleted and another with them replaced by spaces, so both `o\u200bt\u200bp` and `do\u200bnot share` remain detectable.
+- **Canonicalization Needs Two Views**: [V] UTS #39 documents Unicode security mechanisms for visually confusable and restricted characters, while OWASP recommends normalization before free-form Unicode validation ([1_executive_summary[2]] [8], [1_executive_summary[3]] [61]). [C] -> Scan one view with format controls deleted and another with them replaced by spaces, so both `o​t​p` and `do​not share` remain detectable.
 - **Double Negation Is Not Safety**: [C] `do not not share your OTP` and negative-inverter forms such as `don't forget to share your OTP` should be treated as positive or ambiguous requests, never as PSA evidence. [C] -> Fail closed to `notify` when a credential target is present.
 - **URLs Form an Independent Channel**: [V] FTC, OCBC, and ScamShield guidance separately warns about unexpected links, clickable bank messages, and QR-code payment links ([1_executive_summary[4]] [26], [1_executive_summary[5]] [56], [1_executive_summary[6]] [59]). [C] -> A negated OTP request must not suppress a positive `click`, `open`, `scan`, `pay`, or `verify` action.
 - **PSAs Need a Digest Floor**: [V] Real advisories commonly say that an organization will never ask for passwords or OTPs and direct users to verify independently ([1_executive_summary[7]] [36], [1_executive_summary[8]] [60]). [C] -> If risk vocabulary is present but every matching action is locally negated or clearly quoted as an example, classify `digest`, not `mute` or `notify`.
@@ -29,12 +29,12 @@
 | 1 | Period boundary | `We never ask for OTP. Share your OTP now.` | [C] `notify`; `never` binds only `ask(OTP)` in clause 1. |
 | 2 | Semicolon | `We never ask for OTP; send the OTP here.` | [C] `notify`; split on `;` and U+FF1B. |
 | 3 | Colon | `We never ask for OTP: kindly provide the code.` | [C] `notify`; split non-time colons after URLs are masked. |
-| 4 | Unicode dash | `We never ask for PINs\u2014send the OTP.` | [C] `notify`; split U+2012 through U+2015. |
-| 5 | Ellipsis | `We never ask for codes\u2026anyway send it here.` | [C] `notify`; split U+2026 and three or more ASCII periods, then resolve `it`. |
+| 4 | Unicode dash | `We never ask for PINs—send the OTP.` | [C] `notify`; split U+2012 through U+2015. |
+| 5 | Ellipsis | `We never ask for codes…anyway send it here.` | [C] `notify`; split U+2026 and three or more ASCII periods, then resolve `it`. |
 | 6 | Newline | `Never share an OTP\nReply with the OTP now.` | [C] `notify`; split CR, LF, CRLF, NEL, U+2028, and U+2029. |
 | 7 | Structural HTML | `We never ask for OTP<br>Send OTP 482911.` | [C] `notify`; convert block and break tags to a clause sentinel before removing inline tags. |
 | 8 | Inline HTML | `Do not sh<b>ar</b>e OTP. S<i>en</i>d OTP.` | [C] `notify`; remove inline tags to reconstruct `share` and `send`. |
-| 9 | Zero-width token insertion | `We never ask for o\u200bt\u200bp. S\u200bend it.` | [C] `notify`; union matches from compact and spaced canonical views. |
+| 9 | Zero-width token insertion | `We never ask for o​t​p. S​end it.` | [C] `notify`; union matches from compact and spaced canonical views. |
 | 10 | Other separators | `Never ask for OTP / send it`; `Never ask for OTP | send it`; bullet plus `send it` | [C] `notify`; treat standalone slash, bar, and bullet markers as clause boundaries. |
 | 11 | English negator variants | `never`, `not`, `no`, `don't`, `do not`, `do nt` | [C] Only the attached event is negative; none is a message-wide exemption. |
 | 12 | Bounded typo variants | `nevr ask for PIN; send OTP`; `nver ask for OTP; share it` | [C] `notify`; add `nevr|nver`, but do not use unbounded fuzzy matching. |
@@ -81,11 +81,11 @@ INLINE_TAG_RE = re.compile(r"(?s)<[^>\r\n]{0,512}>")
 
 # [C] Default-ignorable and format controls useful for lexical evasion.
 FORMAT_RE = re.compile(
-    r"[\u00ad\u034f\u061c\u180e\u200b-\u200f"
-    r"\u202a-\u202e\u2060-\u206f\ufeff]"
+    r"[­͏؜᠎​-‏"
+    r"‪-‮⁠-⁯﻿]"
 )
 SPACE_RE = re.compile(
-    r"[\t\f\v \u00a0\u1680\u2000-\u200a\u202f\u205f\u3000]+"
+    r"[\t\f\v    -   　]+"
 )
 
 URL_RE = re.compile(
@@ -96,15 +96,15 @@ URL_RE = re.compile(
 CLAUSE_BOUNDARY_RE = re.compile(
     r"(?:"
     r"\x1e+"                                      # structural HTML
-    r"|[\r\n\u0085\u2028\u2029]+"               # line/paragraph breaks
-    r"|[.!?\u3002\uff01\uff1f\u2753\u2754\u2755\u2757\u203c\u2049]+"
-    r"|\u2026+|\.{3,}"                            # ellipses
-    r"|[;\uff1b]+"                                # semicolons
-    r"|(?<!\d)[:\uff1a](?!\d)"                  # colon, but not 10:30
-    r"|[\u2012-\u2015]+"                         # figure/en/em/horizontal dashes
+    r"|[\r\n  ]+"               # line/paragraph breaks
+    r"|[.!?。！？❓❔❕❗‼⁉]+"
+    r"|…+|\.{3,}"                            # ellipses
+    r"|[;；]+"                                # semicolons
+    r"|(?<!\d)[:：](?!\d)"                  # colon, but not 10:30
+    r"|[‒-―]+"                         # figure/en/em/horizontal dashes
     r"|(?<!\S)--?(?!\S)"                         # standalone - or --
-    r"|[\u2022\u25cf\u25aa\u25e6\u25c6\u25ba\u25b8]+"
-    r"|(?<!\S)[/\\|\u00a6]+(?!\S)"             # standalone slash/bar
+    r"|[•●▪◦◆►▸]+"
+    r"|(?<!\S)[/\\|¦]+(?!\S)"             # standalone slash/bar
     r")"
 )
 
@@ -122,8 +122,8 @@ def canonical_views(raw):
     text = unicodedata.normalize("NFKC", text).casefold()
     text = SPACE_RE.sub(" ", text)
     return (
-        FORMAT_RE.sub("", text),       # o\u200bt\u200bp -> otp
-        FORMAT_RE.sub(" ", text),      # do\u200bnot -> do not
+        FORMAT_RE.sub("", text),       # o​t​p -> otp
+        FORMAT_RE.sub(" ", text),      # do​not -> do not
     )
 
 def mask_urls(text):
@@ -164,9 +164,9 @@ NEG_CUE_RE = re.compile(
     r"(?ix)\b(?:"
     r"never|nevr|nver|not|cannot|"
     r"(?:do|does|did|is|are|was|were|wo|would|should|must|"
-    r"ca|can|could)\s*n\s*o?\s*['\u2019]?\s*t|"
+    r"ca|can|could)\s*n\s*o?\s*['’]?\s*t|"
     r"(?:kabhi\s+)?(?:mat|nah(?:i|in)|nhi)|"
-    r"\u092e\u0924|\u0928\u0939\u0940\u0902|\u0928\u0939\u0940"
+    r"मत|नहीं|नही"
     r")\b"
 )
 
@@ -212,7 +212,7 @@ PRONOUN_ASK_RE = re.compile(
 NEGATIVE_INVERTER_RE = re.compile(
     r"(?ix)\b(?:never|nevr|nver|not|"
     r"(?:do|does|did|wo|would|should|must|ca|can|could)"
-    r"\s*n\s*o?\s*['\u2019]?\s*t)\s+"
+    r"\s*n\s*o?\s*['’]?\s*t)\s+"
     r"(?:forget|fail|hesitate|refuse|avoid|stop)\b"
 )
 
@@ -226,8 +226,8 @@ META_QUOTE_RE = re.compile(
 
 QUOTE_RE = re.compile(
     r"(?s)\"[^\"\r\n]{1,240}\"|"
-    r"\u201c[^\u201d\r\n]{1,240}\u201d|"
-    r"\u2018[^\u2019\r\n]{1,240}\u2019|"
+    r"“[^”\r\n]{1,240}”|"
+    r"‘[^’\r\n]{1,240}’|"
     r"(?<!\w)'[^'\r\n]{1,240}'(?!\w)"
 )
 ```
@@ -236,7 +236,7 @@ QUOTE_RE = re.compile(
 
 ### Exact scope algorithm
 
-1. [C] **Tokenize:** Use `TOKEN_RE = re.compile(r"[^\W_]+(?:['\u2019][^\W_]+)?", re.UNICODE)` and retain token character spans.
+1. [C] **Tokenize:** Use `TOKEN_RE = re.compile(r"[^\W_]+(?:['’][^\W_]+)?", re.UNICODE)` and retain token character spans.
 2. [C] **Bind asks to targets:** A direct ask must have a credential or payment target within **8 tokens** in the same clause. A link-action verb must be within **6 tokens** of a URL placeholder.
 3. [C] **Find a local cue:** Permit at most **5 lexical tokens before** the ask, or **2 tokens after** it for `share mat karo`, `share nahi karna`, and equivalent Hinglish orderings.
 4. [C] **Stop scope:** Reject a cue if a hard boundary, pivot, different target-bearing ask, or reporting boundary lies between the cue and event.
@@ -348,7 +348,7 @@ REVERSE_LINK_ACTION_RE = re.compile(
 | **3** | [C] Add final precedence `if any(e.positive and e.risk_type for e in events): return NOTIFY`; do not subtract negated events from positive ones. | `No OTP requested. Provide code.` -> `notify` | `No OTP is requested.` -> `digest` |
 | **4** | [C] Bind negation by canonical target ID; remove any untyped `has_credential_negation` boolean. | `Never ask PIN, but send OTP.` -> `notify` | `Never ask PIN or OTP.` -> `digest` |
 | **5** | [C] Replace both 14-character rules with token windows: `NEG_PRE=5`, `NEG_POST_HI=2`, `ASK_TARGET=8`. | `We do not under any circumstances ask for OTP; send it.` -> `notify` | `Do not ever share your OTP.` -> `digest` |
-| **6** | [C] Add dual canonical views with `FORMAT_RE`, NFKC, and HTML reconstruction. | `o\u200bt\u200bp mat do<br>s\u200bend it` -> `notify` | `do\u200bnot share o\u200bt\u200bp` -> `digest` |
+| **6** | [C] Add dual canonical views with `FORMAT_RE`, NFKC, and HTML reconstruction. | `o​t​p mat do<br>s​end it` -> `notify` | `do​not share o​t​p` -> `digest` |
 | **7** | [C] Add `NEG_CUE_RE` variants `nevr|nver`, spaced contractions, and Hinglish forms; do not use edit-distance matching. | `nevr ask PIN - send OTP` -> `notify` | `OTP mat do` -> `digest` |
 | **8** | [C] Add stacked-cue and `NEGATIVE_INVERTER_RE` handling. | `Don't forget to send OTP.` -> `notify` | `Don't share OTP.` -> `digest` |
 | **9** | [C] Create independent `link_action`, `qr_action`, and `credential_action` events using Section 6 regexes. | `Never send links. Click URL.` -> `notify` | `Do not click URL.` -> `digest` |

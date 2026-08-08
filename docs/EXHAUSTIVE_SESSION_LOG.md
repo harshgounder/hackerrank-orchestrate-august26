@@ -269,7 +269,7 @@ KIN-optional needed for the report's own fixture. Fixed each with evidence.
 ## 12. P1-16 UNICODE/ZERO-WIDTH HARDENING + M1 (14b1a95)
 
 **What broke (external research prompts 2+3):** ZWSP between LETTERS
-(`s\u200bh\u200ca\u200br\u200be o\u200bt\u200bp`) bypassed every lexicon —
+(`s​h‌a​r​e o​t​p`) bypassed every lexicon —
 the space-replacement split words into single letters. Also Cyrillic п/П,
 Greek ρ/α, Cyrillic ѕ were missing from CONFUSABLES.
 

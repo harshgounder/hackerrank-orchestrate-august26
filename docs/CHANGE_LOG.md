@@ -269,7 +269,7 @@ loan_scam on an actual instant-loan fraud.
 
 ## 2026-08-02T15:15:00+05:30 — P1-16: unicode/zero-width hardening + M1 gate-precedence mutation (14b1a95)
 - Change: (1) dual-variant safety matching in features.py + re_search — zero-width chars
-  between letters (s\u200bh\u200ca\u200br\u200be otp) now caught while between-word
+  between letters (s​h‌a​r​e otp) now caught while between-word
   insertion still works; (2) CONFUSABLES extended: Cyrillic п/П, Greek ρ, Cyrillic ѕ,
   Greek α ("shαre otp", "отп" → otp); (3) M1 mutation (risk/urgency gate swap) added
   and killed by new edge_m1_risk_precedes_urgency — the prompt-3 rank-1 safety mutation.
